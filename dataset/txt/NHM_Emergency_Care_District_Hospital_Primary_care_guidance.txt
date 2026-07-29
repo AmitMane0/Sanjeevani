@@ -1,0 +1,198 @@
+======================================================================
+  Topic: Primary care guidance
+======================================================================
+  Source Document: Operational and Technical Guidelines on Emergency Care Services at District Hospital
+  Source: NHM
+  Document URL: https://nhsrcindia.org/sites/default/files/OT_emergency%20services%20at%20DH_inside_dt%2003%20march%202023_revised.pdf
+  Keywords: primary care, general practice, community health, outpatient, clinic, general practitioner, HWC, health centre, first line, initial management
+  Extracted: 2026-07-21 07:23:56
+======================================================================
+
+CD 4 Cluster of Differentiation 4
+CFT Capillary Filling Time
+CHC Community Health Centre
+CKD Chronic kidney disease
+CLD Chronic Liver Disease Speech difficulties and Time
+services.
+The document aims to provide guidance to the state as well as district program managers,
+decision makers and clinical service providers to plan and provide assured emergency care
+at the District Hospital/ SDH. The “operational and technical guidelines on management of
+common emergencies, burns and trauma care at primary care level” strengthens the delivery of
+integrated primary care management of common emergencies at Health and Wellness Centre
+level and to ensure the continuum of care and assured definitive care at higher facilities, the
+current guidelines aims to strengthen the secondary level emergency services.
+hospital treatment from arrival to stabilization; instead, they now include pre-hospital care and
+transportation as well. The major functions of an emergency are as follows:
+1. To prioritize care for individuals who require immediate clinical attention through effective
+triage and to provide appropriate lifesaving care.
+2. To provide efficient and assured management of medical, surgical, and accidental
+y While establishing emergency services in a district hospital, the linkages with
+newly sanctioned critical care blocks also needs to be considered by planners like
+administrators, architects, clinicians etc. This is important because deployment of HR
+will remain a challenge if the emergency and critical care services are dislocated and
+not properly linked.
+bright colors or cartoon characters. However, while coloring, it should be kept in mind
+that some colors like red/pink, yellow and blue are inappropriate and can interfere with
+the clinician’s assessment of patients’ pallor (anemia), icterus (jaundice) and cyanosis etc.
+y Separate well-equipped resuscitation bay for each bed should be maintained in the red
+zone.
+instruments and linens as per need.
+14. Dirty Utility Room
+y This is a dedicated room that is accessible from all clinical areas for keeping contaminated/
+used equipment and contaminated/soiled linens.
+y This room has a pass box (Hatch Box) from where all the equipment & linens can be sent
+contaminated water from main drainage.
+Support Services for Emergency
+Clinical Support Services Other Support Services
+Lab facility – Readily available Point of Care test For maintaining appropriate supplies of sterile
+as per “Free Diagnostic Service Initiative” (FDSI) equipment, instruments and linen, every
+of wide size (e.g. 2’x2’) with seamless joints. Bed stops should be fitted to the floor to
+prevent the bed head from coming into contact with and damaging fittings, monitors, etc.
+y Wall Clocks: A wall clock should be visible in all clinical and waiting areas. Time displayed
+on all clocks should be synchronized
+y Wall charts (algorithms and protocols) of common conditions as quick reference : Need
+Triage
+y Triage is a process of sorting patients after their initial assessment and prioritizing them
+for treatment according to their clinical condition.
+y Quick initial assessment of patients coming to Emergency is vital for saving lives and
+reducing morbidity.
+The nearest referral centres and available referral transport should be identified and mapped
+across Health and Wellness Centres. A directory of contact details of facilities should be
+maintained. Each HWC should have mapped all secondary care facilities providing assured
+emergency care. Every district should have the capacity and capability to provide assured
+emergency services at their designated secondary care facilities i.e. DH, SDH and/or CHC’s.
+highly desirable and essential capacity building for such Human Resource should be
+done.
+y Systems for clinical governance will be effective to assure high quality services. This will
+include regular monitoring and audits (e.g. Early warning signs, adverse events reporting,
+Near miss audit)
+9 Time to initial assessment- This indicator only applies to patients who arrive by
+ambulance. It measures the length of time from arrival into emergency to when an
+initial clinical assessment is completed. The aim is to achieve less than 15 minutes.
+9 Average Turnaround time: Average time a patient stays at the emergency observation
+bed
+12. Handing and taking over of critical equipment
+13. Protocol to ensure safety of the patients’ belongings
+14. Zero Tolerance for Violence on Healthcare Professionals and Clinical Establishment
+15. Clinical protocols for common critical conditions (Snake bite, Shock, Cardiac arrest, Burns,
+Poisoning, Trauma, Injuries etc.)
+1. Receiving the Patient
+y Vital signs are recorded by the doctor/nurse immediately for patients in the red zone and
+within five minutes of arrival for patients in the yellow zone and then every 30 minutes or
+more frequently in both red and yellow zones as per the clinical need. If there is facility,
+critically sick patients must be continuously monitored through multi-para monitors.
+y Doctor on duty, may seek specialist opinion if required.
+Protocol:
+y The doctor on duty should take regular rounds of the patients admitted in the Emergency
+every 4 hours or more frequently as per the clinical need of the patient and to take the
+disposal decision regarding further management of the patient such as shifting in HDU/
+ICU/OT/Ward or discharge/referral. The same should however, be taken in consultation
+management he/she should contact the concerned specialist on telephone or through a
+written communication. If required, the specialist doctor should visit the patient to assess
+the clinical condition of the patient and then take a decision to refer the patient, if needed.
+--- Page 54 ---
+y Patient should be informed about taking care of their belongings, e.g. - mobile phones etc.
+14. Zero Tolerance for Violence on Healthcare
+Professionals and Clinical Establishment
+Violence against healthcare professionals at their workplace is very common now-a-days.
+Almost every doctor is worried about violence at his/her workplace, and very few doctors are
+in emergency care area not only hampers service delivery to the patients but is also dangerous
+to the service providers, leading to fatal outcomes. Hence, there is an urgent need for an
+understanding that violence in an emergency care unit or hospital/clinic or against the medical
+fraternity is a criminal offence and has zero tolerance in any form in any civilized society. It is
+also desired that the Administration department of all hospitals/clinical establishments must
+maintain a zero-tolerance policy, especially for its emergency care unit and implement it.
+Emergency area should have information displayed about the criminal offence against any act
+train them in interpersonal skills, so that the incidences of violence can be prevented to the
+maximum possible.
+15. Clinical protocols for common critical conditions
+Effective and efficient investigation and management of Emergencies in a timely manner
+requires availability of a team of well-trained staff, paramedics and doctors along with necessary
+patient must be made by the responsible healthcare professional(s) in consultation with the
+patient and caregiver as appropriate. This guideline provides systematic step by step algorithms
+for the management of the following emergency clinical conditions as detailed in Annexure III.
+The algorithms provided in the guidelines aims to quickly identify, stabilise, and transfer both
+adult and paediatric cases from the emergency area to the appropriate department in order to
+dna
+lanoitarepO
+Hospital along with emergency department needs to develop and maintain outpatient and
+inpatient surge capacity for the triage, treatment, and tracking of patients at the facility or in
+alternative sites of care during outbreaks, hazardous chemicals exposures, and mass casualty
+performs security and safety assessment of the premises, on an annual basis in terms of the
+functioning of emergency department, closely observing the flow of services in emergency
+area, availability of equipment, drugs and other supplies, clinical and prescription audits
+to check quality of emergency care being provided in order to identify the potential areas
+requiring additional security measures. Identifiable hazards during the assessment should
+PHC-
+CHC-1
+HWC-1
+Emergency
+at District
+Hospital
+HWC-2 CHC-2
+--- Page 66 ---
+Urinary ketones positive
+z IV fluid: Start with NS. Typical rate- 1L over one hour, followed by 1L over 2 hours, followed by 1L every
+4 hours. Slow down further depending on clinical improvement and volume status. Change to 5% DNS
+when blood glucose ≤ 250 mg/dl.
+z Potassium: Only start when patient passing adequate urine. Do not add in the first liter of IV fluid.
+mOsm/kg.
+z IV fluid: Start with NS. Typical rate- 1L over two hours, followed by 1L over 4 hours, followed by
+1L every 6-8 hours. Monitor clinical response and fluid status closely. Change to 5% DNS when
+blood glucose < 250 mg/dl. Use 0.45% NS or 0.45% DNS if serum Na remains persistently high.
+z Potassium: Only start when patient passing adequate urine. Do not add in the first liter of IV
+Recognitio n of Shock
+Hypovolemic shock
+Clinical Features of Shock
+Shift to RED Area Cold + clammy skin
+Suspect shock in a patient
+with combination of altered CRT > 4sec
+hemodynamic parameters
++ clinical & lab picture of Assess & manage ABCDE H/o acute fluid loss
+decreased tissue perfusion A- Airway patenc y & protection (diarrhea, vom iting,
+bleeding)
+60) or vasoactive drugs (wide
+bore IV access, crystalloid,
+2. Clinical:
+Noradrenaline)
+Altered sensorium, decreased
+Hypovolemic Cardiogenic Distributive Obstructive
+z Hemorrhagic z Cardiomyopathy z Septic: follow z Tension pneumothorax
+(trauma, GI (ACS, ACHF, septic shock (Clinical diagnosis- follow
+bleed, PPH) Myocarditis) guidelines trauma guidelines, early
+needle decompression
+Early NIV+ high dose NTG infusion (initial bolus dose of
+500-1000µg given over 2 mins followed by high dose
+infusion at 100 µg/min, titrate as per clinical improvement
+and SBP) target SBP ≤140 mmHg.
+Consider high dose NTG infusion with specialist help.
+Airway, Breathing, Circulation, Dehydration
+Lab investigations for: Serum Electrolytes, Kidney function
+test, Venous blood gas, stool for hanging drop, if clinically
+indicated#
+If signs of shock present
+3. Take daily rounds both morning & evening and additional rounds as per the need.
+4. Monitor/lead the reporting to police for medico-legal cases.
+5. Lead/Supervise the clinical record keeping for the emergency department.
+6. Monitoring the performance of all staff members, including administrative staff, nurses,
+technicians, and physicians.
+1. Quick triaging & initial assessment and resuscitation of the patients coming to the
+Emergency department.
+2. Promptly perform all clinical work required for saving patients life till he/she is transferred
+to a definite care/required department.
+3. Timely inform the specialist and seek consultation whenever required.
+5. Recording of vital signs immediately of patients in red area and within 5 minutes of arrival
+in yellow zone and then every 30 minutes or more frequently in both red and yellow
+zones as per the clinical need.
+6. Reassess/Periodic monitoring of the patient kept under observation to detect any
+complications and support the Medical officer in calling up the Specialist whenever
+Dehydration: Lethargic/Irritable; Sunken eyes;
+Skin pinch normal/goes back slowly/goes back very slowly
+Clinical Priority:
+Red Yellow Green
+Name & Signature of Nurse: Date & Time of Triage Finish:
+--- Page 133 ---
+Annexure
+Clinical Addendum
+Contraindications to Thrombolytic/Fibrinolytic Therapy in acute
+ST-Segment Elevation Myocardial Infarction

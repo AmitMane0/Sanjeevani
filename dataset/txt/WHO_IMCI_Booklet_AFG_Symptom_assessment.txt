@@ -1,0 +1,90 @@
+======================================================================
+  Topic: Symptom assessment
+======================================================================
+  Source Document: IMCI - Integrated Management of Childhood Illness (Booklet)
+  Source: WHO
+  Document URL: https://platform.who.int/docs/default-source/mca-documents/policy-documents/operational-guidance/AFG-MN-62-01-OPERATIONALGUIDANCE-2015-eng-IMCI-Booklet.pdf
+  Keywords: symptom, assessment, evaluation, clinical signs, history, examination, presentation, complaint, clinical assessment, diagnostic
+  Extracted: 2026-07-21 07:25:16
+======================================================================
+
+Afghanistan
+Check for General Danger Signs ..................................... 2
+Then Ask About Main Symptoms: Plan A: Treat Diarrhoea at Home ............................ 12
+Does the child have cough or difficult breathing? ................ 2 Plan B: Treat Some Dehydration with ORS ............. 12 SICK YOUNG INFANT
+Does the child have diarrhoea? ....................................... 3 Plan C: Treat Severe Dehydration Quickly .............. 13
+►Counsel mother about safe home remedy
+No signs of pneumonia or very severe disease ►Treat wheeze if present
+YES NO PNEUMONIA: ►If coughing more than 14 days refer for non-urgent assessment.
+COUGH OR ►Follow-up in 5 days if not improving
+( If wheeze, go to treatment of wheezing)
+Yes Yes ►If SOME DEHYDRATION hydrate, encourage feeding and refer
+days?
+for assessment
+►If no dehydration, follow-up in 5 days if not improving
+►Treat for 5 days with Ciprofloxacin /cotrimoxazole
+--- Page 4 ---
+Does the child have fever? If yes...
+(by history or feels hot or temperature 37.5°C** or above)
+►Give quinine for severe malaria (first dose) in malaria endemic area
+Check stiff neck VERY SEVERE ►Give first dose of Ampicillin & Gentamicin
+►Follow-up in 2 days if fever persists.
+UNLIKELY
+►If fever is present every day for more than 7 days, refer for assessment.
+** These temperatures are based on axillary temperature. Rectal temperature readings are approximately 0.5°C higher.
+*** Other important complications of measles - pneumonia, stridor, diarrhoea, ear infection, and malnutrition - are classified in other tables.
+Throat pain and 1 or none of the
+►Give paracetamol for pain.
+symptoms above VIRAL
+►Advise when to return immediately
+Yes SORETHROAT ►Follow-up in 5 days if no improvement
+The purpose of follow-up care is to assess
+ If the treatment given was effective
+ Whether the child develops a new illness and requires assessment and treatment for this new problem—use the ASSESS AND CLASSIFY chart
+ Whether the child needs referral. Use the boxes that match the child’s previous diagnoses.
+► PNEUMONIA
+Treatment:
+ If the diarrhoea has not stopped (child is still having 3 or more loose stools per day), do a full
+reassessment of the child. Give any treatment needed. Then refer to hospital.
+ If the diarrhoea has stopped (child having less than 3 loose stools per day), tell the mother to
+follow the usual feeding recommendations for the child’s age.
+If fever persists after 2 days:
+ If the treatment given was effective Do a full reassessment of the childlooking for other causes of the problem. > See ASSESS & CLASSIFY
+chart.
+ Whether the child develops a new illness and requires assessment and Assess for other causes of fever.
+treatment for this new problem—use the ASSESS AND CLASSIFY chart
+If fever persists after 2 days, or returns within 14 days:
+ If malaria is the only apparent cause of fever:
+Do a full reassessment of the child looking for other causes of the problem. > See ASSESS - Treat with the first-line oral antimalarial. Advise the mother to return again in 2 days if the fever
+& CLASSIFY chart. persists.
+- If fever has been present for 7 days, refer for assessment.
+ If the child has any general danger sign or stiff neck, treat as VERY SEVERE
+persists. Look at mouth ulcers.
+Smell the mouth.
+Treatment for Eye Infection:
+► If pus is draining from the eye, ask the mother to describe how she has treated the eye infection. If
+ Continue giving iron every 14 days for 2 months.
+ If the child has any new problem, assess, classify and treat the new problem as on the
+ If the child has palmar pallor after 2 months, refer for assessment.
+ASSESS AND CLASSIFY chart.
+► EAR INFECTION ► VERY LOW WEIGHT
+ASK THE MOTHER WHAT THE YOUNG INFANT’S PROBLEMS ARE
+USE ALL BOXES THAT MATCH INFANT’S
+ Determine if this is an initial or follow-up visit for this problem. SYMPTOMS AND PROBLEMS TO
+- if follow-up visit, use the follow-up instructions on the bottom of this chart. CLASSIFY THE ILLNESS.
+- if initial visit, assess the young infant as follows:
+NOT ABLE TO DRINK OR BREASTFEED
+VOMITS EVERYTHING
+HISTORY OF CONVULSION
+LETHARGIC OR UNCONSCIOUS
+CONVULSING NOW
+Skin pinch goes back Slowly or very slowly
+Blood in Stool
+FEVER? (by history/feels hot/temperature 37.5°C or above) Yes___ No___
+Stiff neck
+Measles in last 3 months
+Medication Dose Refer Counsel Follow-up
+___Diazepam and keep the airway open ___Refer URGENTLY to hospital ___Encourage breastfeeding _ _ _ F o l l ow-up in ____ days
+___Ampicillin + gentamycin ___Refer for assessment to prevent low blood sugar
+___Quinine ___Counsel mother about diet
+___Vitamin A ___Increase fluids Return immediately if

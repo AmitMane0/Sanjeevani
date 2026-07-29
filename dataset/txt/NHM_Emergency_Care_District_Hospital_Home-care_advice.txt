@@ -1,0 +1,230 @@
+======================================================================
+  Topic: Home-care advice
+======================================================================
+  Source Document: Operational and Technical Guidelines on Emergency Care Services at District Hospital
+  Source: NHM
+  Document URL: https://nhsrcindia.org/sites/default/files/OT_emergency%20services%20at%20DH_inside_dt%2003%20march%202023_revised.pdf
+  Keywords: home care, self-care, home management, home remedy, oral rehydration, rest, monitoring, follow-up, home treatment, conservative management
+  Extracted: 2026-07-21 07:23:56
+======================================================================
+
+Indicators .........................................................................................................................................................27
+Records and Registers ................................................................................................................................29
+Monitoring and Supervision .......................................................................................................................30
+Standard Protocols for Emergency ..........................................................................................................32
+Surge Management in Emergency/Casualty Department ...................................................................41
+OPD Out Patient Department
+OPT Operation Towel
+ORS Oral rehydration solutions
+OT Operation Theatre
+PA Physician Assistants
+dysfunction of bodily organs.”
+Patients present at the Emergency Department of a hospital, with a wide range of illnesses
+that include Medical emergencies (e.g. Cardiac arrest, Respiratory failure, Stroke, Bites, Burns,
+Poisoning, etc.),Surgical emergencies (such as Acute abdominal pain, Appendicitis, Perforation
+Peritonitis, Gangrene, etc.), Trauma-related emergencies (including Road Traffic crash and other
+of Emergency care system (ECS) has the potential to address over half of the deaths and a
+third of disabilities in low- and middle-income countries.3 Developing ECS does not necessarily
+involve a lot of finance outlay, rather it is more of a restructuring, reorganization, training,
+retraining, protocols, checklists and integration of the various levels of healthcare systems to
+talk a common language of systems that address emergency care in a timely manner with an
+Comprehensive emergency services include rapid assessment and triage, timely provision of
+appropriate interventions including resuscitation and stabilization, and prompt referral to the
+nearest appropriate health facility where indicated. . As per one of the estimates, more than
+50% of total deaths and 40% of total burden of disease in Low Middle Income Countries could
+However, there might also be an existing District Hospital with Emergency already in place.
+Many of such emergencies might have space constraints and the current layout may not be
+feasible. It is therefore important to plan restructuring/remodelling of the current infrastructure
+facility of the existing emergency, since adding new infrastructure might be difficult. What is
+important is to ensure the suggested flow. (Figure 1) At-least the core areas of Emergency
+y This area should be designed in such a way that it can be easily accessed by wheel chair
+bound or otherwise disabled patients.
+y Access to red and yellow zone should be restricted.
+y There should be direct communication between the Reception/Triage area and the
+Nursing Station in the yellow/red zones.
+Emergency.
+y Computerized registration system with mechanism to collect feedback (e.g. For Mera
+Aspataal), and sending SMS for next appointment &follow-ups, is recommended. A space/
+cabin should be marked for registration.
+4. Communication Room
+lanoitarepO
+y Procedure room II: located near red and yellow zone for serious cases requiring continuous
+monitoring and supervision. These patients need invasive bedside procedures such as
+lumbar puncture, chest tube insertion, pleural tap, ascetic tap, bladder catheterization, etc.
+6. Plaster Room
+protocols and other relevant and important documents.
+12. Doctor, Nurse and Technician room
+y This is a rest room with facility of lockers to keep personal belongings. Every Emergency
+should have a designated staff room for doctors, nurses and technicians with provision
+resuscitation arrive in the emergency.
+y Hospitals having more than 300 beds should also have Polytrauma Units for specialized
+monitoring and treatment of Polytrauma cases. In all other hospitals, the Emergency and
+general HDUs should be capable to manage such cases.
+y Cases which require Obstetric or Gynaecological care should go directly to the labour
+with emergencies. This area should have a radiant warmer and an emergency trolley with
+required set of equipment and essential drugs. Those babies with symptoms of gasping/
+apnea/cardiac arrest needs to be resuscitated in the emergency area and ensure the
+baby is warm throughout the transfer.
+this area.
+Yellow area (Observation area)
+This area is to cater to all patients who require observation, monitoring and or investigation along
+with carrying out needed treatment (all yellow triage patients). This area caters the patients who
+are having potential to deteriorate, so they require monitoring, oxygen supply, suction, medical
+--- Page 37 ---
+discharge/refer to higher facility.
+y As hypothermia is a common symptom/sign, a radiant warmer is essential for temperature
+monitoring and management. So, the radiant warmer should be kept in both red and
+yellow zone to receive sick infants (older than 1 month), as they may not be eligible for
+admission to the SNCU or NICU and needs to be stabilized before being transferred/
+y MOs need to complete Medico legal protocols (legal documentation) for MLC cases
+before sending the dead body to the mortuary.
+y Entry should be restricted in this area.
+y Dignified handling of the deceased body and restricted entry to the area needs to be
+ensured.
+Planning for Assured Emergency
+Services
+The nearest referral centres and available referral transport should be identified and mapped
+across Health and Wellness Centres. A directory of contact details of facilities should be
+maintained. Each HWC should have mapped all secondary care facilities providing assured
+4. Critical Care facilities
+Most of the patients will be managed and discharged from the Emergency itself. However, few
+of them will require further monitoring and management in a critical care unit like HDU/ICU.
+Therefore, every district hospital must have access to high quality HDU, ICU or Hybrid HDU
+(having both ventilator and non-ventilator beds). Thus, it is suggested that a district hospital
+y As time is of essence in the management of these patients, the location of the Emergency
+should be such that there is no barrier for rapid access to ambulances and other vehicles.
+The movement of these patients within the facility should not be restricted with general
+hospital traffic.
+y The structure of the emergency should have a clearly demarcated Triage with RED,
+done.
+y Systems for clinical governance will be effective to assure high quality services. This will
+include regular monitoring and audits (e.g. Early warning signs, adverse events reporting,
+Near miss audit)
+y Disaster Management and Preparedness Response: As mentioned earlier, it is pertinent
+Secondary
+Care
+such unforeseen incidences. Regular monitoring must be done to ensure availability
+of buffer stock of various consumables and their periodic replenishment, training of
+various stakeholders such as doctors, paramedical staff and security personnel, mock-
+coronary syndrome, altered mental level, poisoning etc. All critical care units (HDU/ICU) should
+have linkages with Emergency care unit in the DH, so that the patients requiring continuous
+monitoring can be shifted to HDU/ICU, if required.
+Generally, HDU beds are for patients with single organ failure where any specialist can monitor
+and manage. ICU beds are for patients with multiple organ failure and life is at imminent threat
+dna
+Monitoring and Supervision
+Various functions and infrastructure suggested in the guideline needs to be maintained for
+ensuring quality in service delivery; this can only be ensured through regular monitoring and
+supervision. The complex needs to be run with a zero tolerance for non-adherence. During
+rounds, all the supervisory staff needs to follow protocols before entering the complex. Exclusive
+to quality parameters and identify issues being faced in the Emergency (if any) and
+corrective actions.
+y Rounds by In-charge/Supervisor for Emergency for monitoring of quality parameters as
+defined under Quality and mentoring of staff to ensure adherence to various protocols.
+The following activities need to be supervised by the In-charge:
+y Adherence to technical protocols and flow process as indicated in the guidelines.
+y Restriction of unnecessary entry into the complex with adherence to shoe change, PPE
+and hand hygiene protocols of all staff and attendants
+y Ensuring that Triaging, Initial assessment, treatment and prompt referral are being strictly
+etc.
+y Downtime of equipment & stock out rate of emergency medicines to be checked
+y A monitoring checklist is placed at Annexure-XIII.
+--- Page 49 ---
+Monitoring
+and
+Supervision
+There can be a situation where the space is less, and under such circumstances, options need
+to be explored for either vertical extension to fit the indicated processes for ensuring quality.
+Supervisory and monitoring rounds are equally important both for in-house and outsourced
+units and as such it is important that the capacity building of both staff needs to be undertaken
+and prioritized.
+13. Protocol to ensure safety of the patients’ belongings
+14. Zero Tolerance for Violence on Healthcare Professionals and Clinical Establishment
+15. Clinical protocols for common critical conditions (Snake bite, Shock, Cardiac arrest, Burns,
+Poisoning, Trauma, Injuries etc.)
+1. Receiving the Patient
+be an important objective while planning the operationalization of emergency care services.
+The risk management approach of risk identification, assessment, categorization, analysis,
+and monitoring can be adopted while planning. Identification of the cause as to why these
+incidents occur commonly is the mainstay to prevent and manage such situations effectively.
+Evidence suggests that the most incidents of workplace violence occur when the emergency
+alarm buttons in each room, central alarm system, etc. can be installed in the emergency
+area to strengthen security measures. Additionally, the emergency premises should be
+under strict 24-hour CCTV surveillance, to ensure continuous monitoring of the premises,
+and taking prompt actions such as alerting and deploying police personnel at the site of
+the incident.
+children.
+z If there is hypotension or hemodynamic instability, IV fluids should be given.
+Once the patient has recovered, the ASV can be restarted slowly for 10-15 minutes, keeping the
+patient under close observation. Then the normal drip rate should be resumed.
+In case of asthmatic symptoms, give salbutamol bronchodilator.
+on response).
+z Inj. Flumazenil 0.2 mg IV over
+z Vitals monitoring and
+15 seconds. if desired level of
+respiratory support
+ Respiratory distress,
+Before transport RR>60/min, no retractions
+ Irritable/restless/lethargy
+z Maintain temperature
+ Abdominal distension
+Some dehydration
+No dehydration Severe dehydration
+z Oral rehydration Start rehydration by tube (or mouth) with
+z Oral rehydration solution ORS solution: give 20 ml/kg/hour for 6
+solution
+z 75 mL/kg over hours (total of 120 ml/kg)
+plan shall include formation of a disaster management committee, identification of high-risk
+areas and a well-functioning emergency unit with an open space nearby that can be quickly
+cordoned off for managing heavy load of patients. Regular monitoring must be done to ensure
+availability of buffer stock of various consumables; their periodic replenishment, training of
+various stakeholders such as doctors, paramedical staff; security personnel, mock-drills
+instructions.
+(2) Location of the fire extinguishers, hose reel, etc. provided on their respective floors.
+(3) The nearest exit from their work area,
+(4) Their assembly point.
+Matters to be reported to the Fire officer
+Instructions for Fire Incidents
+During any fire incident in the hospital premises, staff should:
+(1) Break the glass of the nearest fire alarm (if they are the first ones to discover the fire)
+(2) Attack the fire with fire extinguishers/hose reel provided on the floor.
+there.
+g. Phase sequence should be proper as for motorized load.
+h. Load monitoring should be there. to avoid any overloading
+i. A lot of motorized as well as semiconductor material devices are there hence provision of
+power factor improvement should be there.
+4. Monitor/lead the reporting to police for medico-legal cases.
+5. Lead/Supervise the clinical record keeping for the emergency department.
+6. Monitoring the performance of all staff members, including administrative staff, nurses,
+technicians, and physicians.
+7. Developing and implementing Standard Operating Procedures for improving patient care
+in yellow zone and then every 30 minutes or more frequently in both red and yellow
+zones as per the clinical need.
+6. Reassess/Periodic monitoring of the patient kept under observation to detect any
+complications and support the Medical officer in calling up the Specialist whenever
+required.
+Cervical Collar y Chest tube (30,32 y Gloves
+y Tracheotomy kit Fr for Adult & y Tegaderm y Shoe Cover
+16,18,20 Fr for kids) y Pressure Monitoring
+y Gown
+y Chest tube water- (PMO) Line
+66 Normal saline Injection 0.9%
+67 Ondansetron Injection 2 mg/ml
+68 Oral Rehydration Salts Powder for solution As per IP
+69 Oxygen Medicinal Gas Inhalation
+70 Oxytocin Injection 5 IU in 1 ml ampoule, 10 IU/ml
+XII
+Annexure XII
+Sample Format for Monitoring and Supervision of
+Emergency
+Area: Emergency
+6 LAMA Rate
+7 No. of live saving cases treated for snake
+bite, COMA/unresponsive, cardiac arrest,
+poisoning, RTA, shock, seizure, stroke, dog
+bite cases
+Severe pain
+Child not responding to voice
+Lethargy/restless/irritable
+Severe Dehydration
+Urgent referrals from other

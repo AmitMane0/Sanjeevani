@@ -1,0 +1,20 @@
+======================================================================
+  Topic: Emergency warning signs (red flags)
+======================================================================
+  Source Document: Paediatrics STWs - Sepsis and Septic Shock
+  Source: ICMR
+  Document URL: https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952338_paediatrics_sepsis_and_septic_shock_in_children.pdf
+  Keywords: emergency, red flag, warning sign, life-threatening, critical, urgent, danger, emergency department, triage, red flags, escalation, immediate, critical care
+  Extracted: 2026-07-21 07:22:36
+======================================================================
+
+MANAGEMENT
+DIAGNOSTIC ALGORITHM
+CHILD (2-59 MONTHS OF AGE WITH FEBRILE ILLNESS (WITH WARNING SIGNS)
+GOOD PERIPHERAL PERFUSION POOR PERIPHERAL PERFUSION**
+With fast pulse, cold peripheries, poor pulse volume, CRT >3 seconds
+KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES
+*DISABILITY (AVPU SCALE) A Is the child Alert? If not; V Is the child responding to Voice? If not; P Is the child responding to Pain?; U The child who is Unresponsive to voice (or being
+shaken) AND to pain is Unconscious *Anything below A should be classify as danger sign
+October/
+This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and

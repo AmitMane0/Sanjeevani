@@ -1,0 +1,1381 @@
+======================================================================
+  Topic: Common infectious diseases
+======================================================================
+  Source Document: Antibiotic Guidelines (Copenhagen)
+  Source: WHO
+  Document URL: https://platform.who.int/docs/default-source/mca-documents/policy-documents/guideline/COK-AD-17-05-GUIDELINE-2018-eng-Antibiotic-Guidelines.pdf
+  Keywords: infectious, infection, bacterial, viral, antimicrobial, antibiotic, epidemic, outbreak, sepsis, dengue, malaria, typhoid, cholera
+  Extracted: 2026-07-21 07:24:37
+======================================================================
+
+--- Page 1 ---
+antibiotic
+guidelines
+COOK ISLANDS 2018
+Guidelines for empiric and targeted antibiotic treatment,
+prophylaxis, dosing and allergies
+44 » Endocarditis prophylaxis for dental treatment
+45 » Group B streptococcal (GBS) antenatal prophylaxis
+47 » Pre-operative antibiotic prophylaxis
+50 » Pre-term, pre-labour rupture of membrane prophylaxis
+50 » Rheumatic fever prophylaxis
+51 » Splenectomy prophylaxis, vaccination and treatment of acute fever
+51 » Traumatic wound infection prophylaxis
+52 Dosing of antibiotics
+53 » Newborns (children < 28 days old)
+54 » Children > 28 days old
+70 » Dosing with probenecid
+71 » Intravenous to oral switching
+71 » High-dose oral antibiotics for adults
+72 Antibiotic allergy and cross-reactivity
+73 Antimicrobial agents in pregnancy and breastfeeding
+75 Antibiotic substitutions when out-of-stock
+76 Topical antiseptic agents
+79 References and contact
+Foreword
+Appropriate use of antibiotics is important for best health
+outcomes! Clinicians need to make the right choice of antibiotic
+and right dosage for individual patients. Overuse and misuse of
+antibiotics means they will no longer work in the future!
+This document will add significant value to the services provided
+by the MOH with better outcomes for the people in the Cook
+Islands. It can contribute to the development and implementation
+of a national antimicrobial resistance action plan and to raise
+awareness on appropriate use of antibiotics among the general
+public and in all sectors; development of surveillance and
+monitoring system of antibiotic use; and strengthen our health
+systems capacity to contain antimicrobial resistance.
+Therefore it is my pleasure to endorse this handbook as another
+great initiative of the Cook Islands Ministry of Health which will help
+IntroductIon
+These guidelines are based on:
+• Rarotonga Hospital microbiology laboratory results for culture isolates and antimicrobial susceptibility testing,
+from records going back as far as 1996 and up to April 2017 (see Isolates and Antibiogram section)
+• Recent international guidelines, including the Australian Therapeutic Guidelines, US Sanford Guide, and
+Auckland Starship, Counties Manukau DHB, the Red Book and New Zealand BPAC antibiotic guidelines
+• The availability and cost of antibiotics in the Cook Islands
+• Convenience, safety and a low risk of antibiotic resistance in the future.
+These guidelines are intended for use in the hospital and the community, by doctors, pharmacists and nurses, on all
+of the Cook Islands. In individual patient circumstances, recommendations in these guidelines may be over-ruled by
+the prescriber’s judgement or the prescriber may seek advice from an Infectious Diseases or Microbiology Specialist.
+For example, treatment of individual patients should take into account co-morbidities, drug tolerance, contra-
+indications and allergies, potential adverse drug interactions and patient living circumstances and wishes. Empiric
+antibiotic prescriptions should be modified when culture results become available and according to response.
+The World Health Organization does not accept any legal liability or responsibility for loss, damages, costs or
+expenses incurred by the use of, reliance on, or interpretation of the information within this handbook.
+Acknowledgements
+These guidelines have primarily been developed by Dr Richard Everts, Infectious Diseases Specialist and
+Microbiologist (see Contacts). Thanks to my New Zealand Infectious Diseases, Respiratory and Paediatric Specialist
+colleagues and to Cook Islands Ministry of Health staff for their input. A special thanks to all the Rarotonga Hospital
+and community microbiology laboratory, pharmacy and medical staff who have contributed.
+onwards was performed by disk diffusion on Mueller-Hinton agar (or when appropriate Mueller-Hinton agar +
+5% defibrinated horse blood and 20 mg/L β-NAD) and according to EUCAST methods and interpretative criteria.
+Because clinical samples are collected on the minority of patients with infections (especially those patients who are
+failing antibiotic treatment), unselected patients presenting with acute infection will generally have more common
+and antibiotic-susceptible bacterial causes for their infections than is presented in this antibiogram.
+Susceptible results indicate high likely clinical success with that antibiotic, provided compliance, correct dosage
+and surgical intervention if needed.
+Thanks to Geoffrey Wuatai and Peia Ben, Microbiology Laboratory scientists, for their assistance.
+Isolates
+Bloodstream infections – all ages
+Isolates from blood, 8 July 1996 to 31 December 2014. There were 153 likely true isolates from 1846 sets (= 8.3%
+positive)). 18 (0.98%) blood cultures were probably contaminated.
+gram-negative bacilli 3, other non-fermentative gram-negative bacilli 3, Neisseria meningitidis 2, Salmonella typhi 1,
+others 3.
+Bloodstream infections – children
+Isolates from blood, 8 July 1996 to 31 December 2014. Note: All coagulase-negative staphylococci were judged to be
+contaminants and not included in these results.
+E. coli 2 1 0 0 0 1 2
+Neisseria meningitidis 0 0 0 0 0 0 2
+Chest infections
+Isolates from sputum, 9 July 2007 to 31 December 2014 (n= 429). Micro-organisms identified as: Klebsiella spp. 132,
+Streptococcus pneumoniae 82, Group A streptococci 77, Haemophilus influenzae 45, Pseudomonas aeruginosa 44,
+Isolates from all sources, October 2015 to May 2017.
+suscePtIble rarotonga suscePtIble
+antIbIotIc 2015 – 2017 new Zealand 2015
+(no. tested)
+Amoxicillin, ampicillin and penicillin 9% (550) 13%
+Isolates from all sources, October 2015 to May 2017 (susceptibility testing only performed on request).
+antIbIotIc 2015 – 2017 new Zealand
+Ampicillin, amoxicillin and penicillin All All
+Isolates from all sources, October 2015 to May 2017. Includes E. coli, Klebsiella spp., Enterobacter spp., Proteus spp.,
+Citrobacter spp. and Morganella spp.
+antIbIotIc suscePtIble rarotonga 2015 – 2017
+Amoxicillin 22% (250)
+Meropenem 100% (29) -
+--- Page 12 ---
+Empiric and targeted guidelines
+InFectIon FIrst choIce alternatIves comments
+Abdomen Mild: amoxicillin+ Mild: chloramphenicol Metronidazole not needed
+Infection associated clavulanate plus either alone, or trimethoprim+ if biliary infection without
+with biliary or gut doxycycline (8 years or sulfamethoxazole plus obstruction or recent
+pathology, including older) or trimethoprim+ metronidazole. If failing, biliary surgery
+IV plus ciprofloxacin, or
+meropenemRESTRICTED alone
+See Abdomen, Boils, Breast, Diabetic foot sepsis,
+Abscess Drain and culture pus
+Wound infection etc
+Appendicitis See Abdomen
+Arthritis Septic See Joint
+Gram-negative bacilli – ceftriaxone 2 g IV 12-hourly (child: 50 mg/kg up to 2 g 12-hourly)
+plus gentamicin. Cover ceftriaxone-resistant gram-negative bacilli (e.g. with meropenem
+RESTRICTED) if major infection with ceftriaxone-resistant GNB in past or recent travel to Asia,
+Middle East or Southern Europe. If severe penicillin allergy or any cephalosporin allergy,
+use ciprofloxacin alone, gentamicin alone or both ciprofloxacin and gentamicin. If GFR < 20
+mL/min, ceftriaxone plus ciprofloxacin.
+Gram-positive bacilli – usually a contaminant. Continue empiric antibiotics based on
+likely clinical source. Add ampicillin IV if suspect listeria (e.g. pregnancy, or immune-
+compromised with meningitis)
+Yeast – fluconazole 400 mg orally daily (child: 12 mg/kg up to 400 mg daily)
+Biliary tract See Abdomen
+infection
+a bc dE F g hIj k l m n o p q r s t u v w x y z
+--- Page 13 ---
+Bites Cover any recent Staphylococcus Metronidazole plus either Clean, irrigate and debride
+aureus isolates doxycycline (if over 8 years non-viable tissue; submit pus or
+Blastocystis Nil Metronidazole 2 g (child: 30 Usually a non-pathogenic
+hominis mg/kg up to 2 g) orally daily commensal. Give trial of
+for 3 days or metronidazole antibiotic therapy only if
+Gastroenteritis
+500 mg (child 10 mg/kg up persistent diarrhoea and no o
+daily for 7 days (10 days if
+immune-compromised)
+Bloodstream See Bacteraemia, Staphylococcus aureus bloodstream infection, Sepsis – unknown cause, Immune
+infection compromise and sepsis
+Boils Cover any recent Mild: doxycycline (8 years or Small, uncomplicated, non-facial
+Staphylococcus aureus isolates older) plus ciprofloxacin, or boils can often be treated with
+sulfamethoxazole alone Duration of treatment depends on
+Oral step-down options: severity and clinical response. In
+either amoxicillin+clavulanate general, treat acute bone infection
+or cephalexin, plus in adults with high-dose antibiotics
+trimethoprim+ (IV or high-dose oral, see page 71)
+sulfamethoxazole for at least 2 weeks then switch to
+standard-dose oral antibiotics for
+total duration of 6 to 12 weeks.
+In children, treat for 2 to 3 weeks
+--- Page 14 ---
+Bone – vertebral Cover any recent Chloramphenicol +/- As above for non-vertebral
+Vertebral osteomyelitis, Staphylococcus aureus ciprofloxacin. If failing, bone infections
+discitis or epidural isolates vancomycin plus
+abscess Ceftriaxone plus either ciprofloxacin
+Primary or associated metronidazole If failing, ceftriaxone material very useful if can
+with sinusitis, otitis plus chloramphenicol be done safely. If > 2.5 cm or
+media or mastoiditis not responding to antibiotic
+alone, consider referral for
+neurosurgical drainage
+Breast Cover any recent Mild: Chloramphenicol Continue breastfeeding or
+Mastitis or abscess Staphylococcus aureus alone, or metronidazole expressing milk throughout
+isolates plus either doxycycline infection
+or trimethoprim+
+Mild: doxycycline (not more If fail, swab and culture
+--- Page 15 ---
+Bronchiectasis Base antibiotic Cover any recent Get sputum for culture each
+Infective choice on Staphylococcus aureus isolate exacerbation. Treat for 10 to 14 days
+exacerbation (cystic previous sputum Mild to moderate: (mild, good response) or 14 to 21 days
+fibrosis or other culture results ciprofloxacin plus either (severe, slow response)
+cause) If cystic fibrosis, doxycycline (8 years or older), Mild Pseudomonas aeruginosa
+use higher-than- amoxicillin+clavulanate or infection: ciprofloxacin 750 mg orally
+usual doses. chloramphenicol 2 times daily +/- nebulised gentamicin
+Promote sputum Severe: ceftriaxone plus either Severe P. aeruginosa infection:
+clearance and ciprofloxacin or gentamicin. meropenemRESTRICTED 1 g IV 8-hourly
+nutrition If severe penicillin allergy or plus gentamicin IV then nebulised
+meropenemRESTRICTED (plus
+cover MRSA if positive)
+Bronchiolitis Nil Consider antibiotics only if RSV and other viruses are the cause.
+very ill or consolidation on Exclude from pre-school/school until
+Under 1 year or
+“wheezy bronchitis”
+in children See Pneumonia Inhaled hypertonic 3% saline may help
+Bronchitis Nil Most cases viral. Purulent sputum
+alone is not an indication for
+Acute in adults,
+antibiotics. Give antibiotics if suspect
+no underlying
+pneumonia (fever, tachycardia,
+lung disease
+tachypnoea, chest signs or CRP > 30)
+Bronchitis Nil For antibiotic choice Benefit of antibiotics minimal if
+Exacerbation in see Pneumonia – adult, not pneumonia. Give antibiotics
+adults with COPD community-acquired if suspect pneumonia (fever,
+tachycardia, new chest signs or CRP
+for indications worker or late pregnancy (nearing
+If intolerant of azithromycin,
+for antibiotic term, prevents exposure of neonate
+give ciprofloxacin 500 mg
+treatment during delivery)
+mg) orally 2 times daily for
+3 days
+Candida Topical If fail topical treatment, use If severe vaginal infection, repeat
+Skin infection, imidazole (e.g. fluconazole 150 mg orally fluconazole 150 mg every 72 hours for
+vulvo-vaginal or oral miconazole or single dose (for skin or vulvo- 2 or 3 doses
+clotrimazole) vaginitis) or 50-100 mg daily
+See also Urinary
+for 7 days (oro-pharyngeal
+possible (e.g. diabetes, antibiotics,
+tract infection –
+infection)
+inhaled steroids, poor denture
+Candida sp.
+--- Page 16 ---
+Cellulitis Cover any recent Mild: roxithromycin Keep affected limb
+Limb or face Staphylococcus aureus Severe: vancomycin elevated. Do not use
+See also Wound
+necrotising fasciitis)
+infections – post- Mild: trimethoprim+
+trauma, post-operative, sulfamethoxazole, If cellulitis in patient with
+Diabetic foot infection, flucloxacillin or liver cirrhosis, end-stage
+Necrotising fasciitis, cephalexin renal failure, or other
+Ulcers, or Cellulitis – immune-suppression,
+IV alone. If failing, either post-septal (posterior)
+Severe: amoxicillin+
+amoxicillin+clavulanate IV infections arising from
+clavulanate IV or
+or ceftriaxone plus either sinuses or trauma. If pre-
+Clostridium difficile Metronidazole 400 mg Vancomycin 125 mg To administer vancomycin
+Toxin-positive, (child: 10 mg/kg up to 400 (child: 5 mg/kg up to 125 orally, dissolve 500 mg
+antibiotic-associated mg) orally 3 times daily mg) orally 4 times daily for vancomycin powder from
+diarrhoea for 10 days 10 days vial in 10 mL water and
+measure the appropriate
+dose (e.g. 125 mg = 2.5 mL)
+give metronidazole IV plus
+vancomycin orally Stop other antibiotics
+if possible. If numerous
+relapses discuss
+stool transplant with
+Gastroenterologist or
+Infectious Diseases
+Physician
+--- Page 17 ---
+Coagulase-negative Usually contaminants, For choice of antibiotic
+staphylococci except if repeated see Staphylococcus aureus
+isolation in presence of infection
+foreign material (e.g.
+central venous catheter,
+prosthetic joint)
+Common cold Nil Antibiotics do not prevent
+Upper respiratory tract bacterial infection. Nasal
+viral infection purulence or discoloured
+sputum alone do not
+See also Sinusitis or
+predict response to
+Pneumonia
+antibiotics
+Conjunctivitis Mild: cleansing and Moderate or severe: Swab neonates or if suspect
+Bacterial (more likely if lubricants chloramphenicol 0.5% STI – treat chlamydial and
+eyelids glued in morning eye drops during day gonococcal conjunctivitis
+or purulent discharge) +/- chloramphenicol 1% systemically. Consult
+assess for keratitis
+Notifiable, especially
+outbreak
+COPD See Bronchitis –
+Exacerbation in patients
+with COPD
+Coral cuts See Wound infection – For prevention of secondary
+Infected water injuries infection see Traumatic
+wound infection prophylaxis
+– page 51
+Croup See Laryngitis
+Cystic fibrosis See Bronchiectasis
+Cystitis See UTI – Cystitis
+Dental infection See Tooth abscess,
+gingivitis
+Dermatophytoses Topical imidazole (e.g. Terbinafine 250 mg orally Oral treatment indicated if
+6 to 12 weeks for nail compromised, or rash is
+See also Tinea versicolor
+infection). For tinea capitis widespread or involves
+(scalp) infection caused scalp, palms, soles or nails
+by Microsporum canis, use
+griseofulvin 20 mg/kg up
+--- Page 18 ---
+Diabetic foot Very mild infection Mild: trimethoprim+ Bone infection more likely if
+sepsis or heavily colonised sulfamethoxazole ulcer > 2cm2, positive probe to
+Applies also to ulcers or wounds: plus metronidazole. bone, ESR > 70, substantially
+ischaemic, venous, topical antiseptic (see Or chloramphenicol raised CRP or abnormal plain
+and pressure ulcer pages 76 – 77) or natural alone. If failing, x-ray
+and wound infections product (see page 78) ciprofloxacin plus either If unresponsive, investigate for
+Cover any recent amoxicillin+clavulanate surgically drainable abscess or
+or chloramphenicol surgically resectable infected
+When culture results indicate no
+Severe: amoxicillin+ resistant bacteria are present,
+clavulanate IV plus switch to simpler antibiotics
+either trimethoprim+
+Remember regular dressing
+Eczema Dilute bleach 2 to 3 If moderate-severe, For bleach dilution instructions
+Infected (honey- times a week prescribe short courses see Topical antiseptic agents,
+coloured crusting, See page 76 for other of oral antibiotics (see page 77. Soak or wipe over skin
+folliculitis) topical antiseptic Cellulitis – limb or face). for 5 to 10 min, rinse in fresh
+Swab if usual antibiotics water, dry and apply emollient
+options
+fail +/- other prescribed medication
+Mupirocin effective for localised
+infection but resistance develops
+rapidly
+Empyema See Pleural space
+a b cdEF g hIj k l m n o p q r s t u v w x y z
+--- Page 19 ---
+Endocarditis Benzylpenicillin 1.8 g Mild or non-IgE- If MRSA positive in recent
+Unknown cause or (3 MU) (child: 50 mg/kg up mediated penicillin past, hospital-acquired
+penicillin MIC have a very strong association
+with colonic pathology or
+Consult Infectious Diseases
+intra-abdominal cancer
+Specialist, Cardiologist
+Australian Therapeutic
+Guidelines for guidance
+on antibiotic choice, dose
+and duration and need for
+surgery. Treatment depends
+on bacterial species and
+MIC, location and size of
+vegetations, native versus
+and renal function
+Endophthalmitis Intra-vitreal vancomycin If suspect haematogenous
+Post-trauma or 1 mg every 2 to 3 days infection, treat systemically
+postcatarract surgery plus give intra-vitreal
+vancomycin
+Enterococcus Ampicillin IV or amoxicillin Vancomycin If endocarditis, add low-dose
+spp. infection orally gentamicin or ceftriaxone
+If urine infection and
+according to protocol and
+can’t use ampicillin
+nitrofurantoin or
+ciprofloxacin. If wound
+infection (uncommon)
+and can’t use ampicillin or
+amoxicillin then may try
+--- Page 20 ---
+Epididymo- Age < 35 years – more likely > 35 years or after Culture mid-stream urine
+orchitis venereal – give ceftriaxone insertive anal intercourse in all. Test for chlamydia
+Endophthalmitis, or
+Keratitis
+Foot See Diabetic foot infection
+Fungal See Candida,
+infection Dermatophytoses
+Gallbladder See Abdomen
+Gastroenteritis Antibiotics rarely indicated. If particularly severe (see Fluid and electrolyte
+Acute, cause Stool testing seldom comments) or immune- replacement and
+unknown indicated: consider if severe compromised, while stabilisation of co-
+blood in stool, typical
+for 3 days or ciprofloxacin
+of giardiasis or typhoid, Features of severe diarrhoea
+500 mg (child: 12.5 mg/kg
+following antibiotics or include high fever,
+up to 500 mg) orally
+hospitalization tachycardia, leucocytosis,
+days. If oral therapy not
+tenderness, high-volume
+If bacterial cause found, feasible, ceftriaxone IV
+diarrhoea, or blood in
+see individual organism
+If recent antibiotics or the stool. Do not give
+guideline
+hospitalization add antibiotics to children
+metronidazole 400 mg with bloody diarrhoea
+orally 3 times daily for 10 without fever because can
+--- Page 21 ---
+Giardiasis Metronidazole 400 mg Metronidazole 2 g (child Treat if symptomatic. Do not treat if
+(child: 10 mg/kg up to 30 mg/kg up to 2 g) orally carrier, unless pregnant, immune-
+Gonorrhoea Ceftriaxone 250 mg IV If amoxycillin-susceptible Giving IM ceftriaxone without
+(or IM in 1% lignocaine) and no pharyngeal or lignocaine is painful. Dissolve
+as a single dose plus ano-rectal infection, you 1 g ceftriaxone in 2 mL of 1%
+azithromycin 1 g orally may use amoxycillin 3 g lignocaine
+as a single dose orally plus probenecid 1 g
+If disseminated gonococcal
+orally plus azithromycin
+infection give ceftriaxone
+1 g orally, all as single
+2 g IV daily until 2 days after
+--- Page 22 ---
+Herpes zoster See Shingles
+Immune compromise Ceftriaxone. Severe penicillin allergy Take two sets of blood
+and sepsis Add gentamicin if or any cephalosporin cultures and give antibiotics
+Neutropenia (absolute neutropenia or cell- allergy: vancomycin immediately
+neutrophil count of < 0.5 mediated immune plus ciprofloxacin If use gentamicin, replace
+complement deficiency, for staphylococcal
+pneumonia (‘PJP’), TB, or
+cell-mediated immune infection
+Aspergillus spp. infection
+compromise (anti-cancer
+Use meropenem
+Asia, Middle East or
+Southern Europe
+or infection with
+ceftriaxone-resistant
+gram-negative bacilli
+minor streptococcal hypochlorite 0.005% to (soaked in gauze) 1 to agents (see Cellulitis – Limb
+or staphylococcal skin 0.025%, see page 77 for 3 times daily, hydrogen or face)
+infection dilution instructions) is peroxide 1% to 3%, and See Eczema, page 18
+probably effective, non- chlorhexidine+
+for bleach application
+resistance develops
+quickly
+Influenza Nil Add antibiotics if Tamiflu is of little if
+High suspicion (e.g. In exceptional suspect secondary any benefit and only
+pandemic) and severe or circumstances (see bacterial infection. recommended if severely
+high-risk (see comments) comments), Tamiflu® See guidelines for ill (e.g. respiratory failure)
+pneumonia. Cover any or at risk of severe illness
+--- Page 23 ---
+Joint Cover any recent Chloramphenicol. Aspirate joint. S. aureus is most
+Septic arthritis, Staphylococcus aureus If failing, vancomycin common (including MRSA)
+amoxicillin+clavulanate response. In general, treat
+or cephalexin, plus acute septic arthritis in adults
+trimethoprim+ with high-dose antibiotics (IV or
+sulfamethoxazole oral, see page 71) for at least 2
+weeks then switch to standard-
+dose oral antibiotics for total
+duration of 4 to 6 weeks. In
+children, treat for 2 to 3 weeks
+of infected prosthetic joint
+Keratitis Chloramphenicol 0.5% eye If Pseudomonas Swab to detect cause. If fungal,
+Bacterial drops. No subconjunctival aeruginosa grows, use seek expert help
+or systemic antibiotics are framycetin (Soframycin)
+needed
+Keratitis HSV – topical acyclovir VZV ophthalmicus – see
+Shingles
+Viral
+Kidney See UTI – Pyelonephritis
+Laryngitis / For croup, prednisone 1 If severe and suspect Almost always viral
+Croup mg/kg orally, as a single bacterial infection, see
+dose Pneumonia
+Leptospirosis Doxycycline 100 mg orally Benzylpenicillin, Start within 1 week of onset
+--- Page 24 ---
+Lung abscess Cover any recent Mild: cephalexin plus Treat for at least 4 weeks
+Staphylococcus aureus isolates either doxycycline (8 years
+sulfamethoxazole
+Mastitis See Breast Infections
+Mastoiditis Cover any recent Chloramphenicol If chronic, get samples
+Acute Staphylococcus aureus isolates alone. If failing, either for culture. May need
+< 1 month, see factors for penicillin-resistant
+chloramphenicol 1 g (child: or with the first dose
+Neonatal sepsis Streptococcus pneumoniae (see
+25 mg/kg up to 1 g) IV of antibiotic then
+comments) or if S. pneumoniae
+6-hourly alone 6-hourly for 4 days.
+--- Page 25 ---
+Meningitis Ceftriaxone (dose If susceptible to penicillin, use Treat for 7 days
+Haemophilus above) benzylpenicillin
+chloramphenicol (doses above)
+Meningitis Benzylpenicillin 1.8 g If mild penicillin allergy’: When Neisseria
+Neisseria meningitidis (child: 60 mg/kg up to Ceftriaxone 2 g IV 12-hourly meningitidis infection
+1.8 g) IV, 4-hourly for 5 (child: 50 mg/kg up to 2 g is confirmed, stop
+days (child: 5 to 7 days) 12-hourly) dexamethasone. Treat
+pharyngeal clavulanate. If failing, either doxycycline (8 years collection, especially if
+and deep neck amoxicillin+clavulanate or older), trimethoprim+ airway threatened. Refer
+infections plus either doxycycline sulfamethoxazole or to Dentist if infection
+Includes spreading (8 years or older) metronidazole. Or started around tooth
+dental infections, or trimethoprim+ chloramphenicol alone If retro-pharyngeal
+quinsy (peri-tonsilar sulfamethoxazole Severe: chloramphenicol IV. infection starting in cervical
+abscess), floor of Severe: Ceftriaxone +/- Or vancomycin plus spine, see Bone – vertebral
+mouth cellulitis either metronidazole ciprofloxacin
+--- Page 26 ---
+MRSA See Staphylococcus aureus
+Methicillin-resistant infection, Staphylococcus
+Staphylococcus aureus aureus – bloodstream
+Necrotising Call surgeon immediately If unsure or meropenem Clues to necrotising
+fasciitis, cellulitis for debridement and culture not available, ceftriaxone infections: very severe
+or myositis of deep tissue samples plus vancomycin plus pain and tenderness;
+metronidazole rapid progression; local
+clindamycin plus clindamycin plus administer orally
+gentamicin
+Neonatal sepsis Ampicillin 50 mg/kg 6- to If failing, consider Consider adding aciclovir
+Includes bacteraemia, 12-hourly plus either meropenemRESTRICTED plus until herpes simplex
+meningitis and gentamicin (4 to 7 mg/ vancomycin. If penicillin encephalitis has been
+started before or with the
+at 48 to 72 hours if no MRSA
+first dose of antibiotic,
+isolated
+then 6-hourly for 4 days
+See Dosing for newborns, until pneumococcal or
+page 53 haemophilus infection
+ruled out
+Meningitis, chlamydia
+notifiable
+Neutropenia See Immune deficiency and
+Sepsis – Neutropenia
+Orchitis See Epididymo-orchitis
+a b c dE F g hIj k lm n op q r s t u v w x y z
+--- Page 27 ---
+Osteomyelitis See Bone
+Otitis externa Mild: acetic acid 2% Sofradex® effective Keep ear canal dry during and
+daily water). If fever, spread to pinna,
+folliculitis or suspect necrotising
+infection then swab for culture
+and treat with antibiotics to
+cover Staphylococcus aureus
+(see Boils) and Pseudomonas
+aeruginosa (e.g. ciprofloxacin,
+gentamicin)
+Otitis media Antibiotic treatment is Not improving at 2 to Spontaneous resolution is
+Acute usually unnecessary 3 days: amoxicillin+ common. Antibiotics overall
+clavulanate cause harm more often than
+See also Mastoiditis Amoxicillin 30 mg/kg up to
+benefit. Give antibiotics only if
+1 g 2 times daily for 5 days If penicillin or
+worsening symptoms or failure to
+Consider alternative vomiting, lethargy). For others,
+or azithromycin.
+antibiotic if recent amoxicillin educate and give paracetamol
+Chloramphenicol or
+use or recurrent acute otitis and antibiotic prescription to
+doxycycline (only if
+media redeem or start taking only if
+Otitis media Locorten-Vioform 2 to 3 Aural toilet in all. If perforation
+Chronic drops 2 times daily < 6 weeks treat with oral
+suppurative, with or antibiotics (see Otitis media
+without grommets – Acute) and topical steroid/
+antibiotic; if perforation
+> 6 weeks give topical only.
+If prolonged, refer to ENT
+Specialist
+Parotitis See Salivary gland
+infections
+Peritonitis See Abdomen
+Pertussis See Whooping cough
+--- Page 28 ---
+Pelvic Likely sexually acquired, Likely sexually It is difficult to distinguish
+inflammatory mild to moderate acquired, with severe between those cases
+disease (PID) infection: Ceftriaxone penicillin allergy or caused by sexually acquired
+Includes endometritis, 250 mg IV or IM (see any cephalosporin pathogens (Chlamydia
+chorioamnionitis, comments) as a single allergy: gentamicin trachomatis, Neisseria
+acquired: see Abdominal
+as a single dose plus Mycoplasma hominis).
+azithromycin 1 g orally Non-sexually transmitted
+as a single dose 1 week PID occurs after pregnancy
+Likely sexually acquired,
+for sexually transmitted
+severe infection:
+pathogens and treat
+Ceftriaxone 2 g IV daily
+Likely non-sexually Puerperal fever, chlamydia
+acquired: see Abdominal and gonorrhoea are
+infections and consider notifiable
+adding treatment for
+M. hominis with
+--- Page 29 ---
+Pharyngitis / Amoxicillin 50 mg/kg (up to Azithromycin 500 mg Group A streptococcal
+Tonsillitis 1000 mg) once daily orally for (child 12 mg/kg up to pharyngitis cannot reliably
+10 days (not if suspect EBV 500 mg) orally, daily for be clinically distinguished
+infection) 5 days from viral pharyngitis but is
+more likely if there is rigors
+Penicillin V 500 mg (child: 15 Roxithromycin (child 2.5
+Benzathine penicillin G IM years.
+single dose: child 6 to 10 kg
+Give antibiotics if:
+337.5 mg, 10 to 15 kg 450 mg
+• Pacific or Maori person
+pain, trismus) – see Mouth,
+para-pharyngeal and deep
+neck infections
+Consider adding
+corticosteroids if symptoms
+swallowing, drooling)
+Pleural space Mild: amoxicillin+ Mild: cephalexin plus Treat for 3 to 6 weeks
+infection / clavulanate. If failing, either doxycycline
+Drain empyema (gross
+Empyema amoxicillin+clavulanate plus (8 years or older),
+--- Page 30 ---
+Pneumonia Mild/outpatient: doxycycline 200 Mild/outpatient: 90 to 95% of patients with
+Adult, mg daily. If failing, amoxicillin cephalexin plus acute cough do not benefit
+community- 1 g orally 3 times daily plus doxycycline, amoxicillin from antibiotics, even if
+acquired doxycycline plus roxithromycin, purulent sputum. Shortness
+Moderate/inpatient: amoxicillin or chloramphenicol of breath, fever, rapid pulse
+ciprofloxacin
+plus doxycycline 200 mg daily CRP predict benefit from
+Moderate-severe/ antibiotics
+Severe: ceftriaxone plus
+inpatient: mild penicillin
+empyema, lung abscess (4 to
+admission to overseas facility with
+6 weeks), S. aureus infection
+high prevalence of resistant GNR
+(3 to 4 weeks), enteric gram-
+negative bacillus infection
+(3 to 6 weeks)
+Pneumonia Mild: Augmentin plus either Mild: cephalexin plus
+--- Page 31 ---
+Pneumonia See Neonatal sepsis
+Child < 1 month
+Pneumonia Mild: doxycycline (8 years or Mild: chloramphenicol. In all age groups, 25%
+Child > 1 month older), or amoxicillin+ If failing, cephalexin plus to 60% of pneumonia is
+clavulanate. If failing, either doxycycline (8 years caused by bacteria. Consider
+amoxicillin+clavulanate or older) or ciprofloxacin. antibiotics if the child looks
+plus either doxycycline or Or ciprofloxacin plus very sick, is short of breath,
+ciprofloxacin either doxycycline or or has chest auscultation or
+response
+Prostatitis Ciprofloxacin 500 mg orally Trimethoprim 300 mg 90 to 95% of chronic prostate
+Chronic bacterial 2 times daily for 4 weeks orally daily for 4 weeks pain is not due to infection
+and has no proven treatment
+Trimethoprim+
+– avoid repeated courses
+sulfamethoxazole 160+800
+of empiric antibiotics.
+orally 2 times daily for 4
+Test urine and expressed
+aeruginosa – worse outcome as
+Moderate to severe: If ceftazidime-resistant,
+infection single therapy and no
+ceftazidimeRESTRICTED use meropenemRESTRICTED
+benefit in combination,
+If bladder infection, except infective flares
+doxycycline may be of bronchiectasis. For
+effective (despite P. aeruginosa flare of
+Puerperal fever See Pelvic inflammatory
+disease or Streptococcus
+pyogenes infection
+Pyelonephritis See UTI – Pyelonephritis
+Ringworm See Dermatophytoses
+--- Page 32 ---
+Salivary gland Cover any recent Mild: cephalexin plus either Culture pus if draining from
+infection Staphylococcus aureus doxycycline (8 years or salivary gland duct
+Acute bacterial / isolates older) or trimethoprim+ Oral anaerobes and
+suppurative Mild: amoxicillin+ sulfamethoxazole. If severe Staphylococcus aureus are
+penicillin allergy or any
+clavulanate alone. most common bacterial
+cephalosporin allergy:
+If failing, add either causes
+chloramphenicol IV alone
+Salmonella Nil. Antibiotics are of If antibiotic therapy indicated, Treat if neonate or child
+gastroenteritis no benefit in mild or use azithromycin 1 g (child: 20 < 3 months, child 3 to 12
+moderate illness. Treat mg/kg up to 1 g) orally on the months who is febrile
+disease
+School sores See Impetigo
+Sepsis Cover any recent Amoxicillin+clavulanate, If unable to tolerate
+Severe, unknown Staphylococcus aureus chloramphenicol or gentamicin (e.g. acute
+source in adult isolates vancomycin, plus gentamicin kidney injury), replace
+See also Immune Cefazolin plus Cover ceftriaxone resistant
+compromise and sepsis gentamicin. If gram-negative bacilli (e.g.
+– page 22 possible abdominal with meropenemRESTRICTED) if If transporting to hospital
+or pelvic infection, infection with those bacteria and delay is likely to be
+add metronidazole. If in past or recent travel to greater than 30 minutes
+failing, meropenem +/- Asia, Middle East or Southern then give ceftriaxone 100
+--- Page 33 ---
+Sepsis Cover any recent Ciprofloxacin plus vancomycin. If unable to tolerate
+Unknown source Staphylococcus aureus Or chloramphenicol plus gentamicin (e.g. acute kidney
+in child isolates either cefazolin, ceftriaxone or injury), replace gentamicin
+gentamicin with ciprofloxacin
+If < 1 month see Flucloxacillin plus
+Neonatal sepsis ceftriaxone If transporting to hospital
+and delay is likely to be
+If failing, add
+chickenpox 20 mg/kg up to 800 mg) (chickenpox or trigeminal or only if less than 72 hours
+Varicella-zoster orally 5 times a day for multi-dermatome shingles), after onset of rash, except
+virus infection 7 days third trimester pregnancy or if ophthalmic zoster or
+VZV pneumonia give aciclovir immune-compromised
+Treat shingles with
+IV initially (10 to 12.5 mg/kg
+aciclovir in all cases If bacterial super-infection of
+(child: approx 20 mg/kg < 5
+chickenpox or shingles, treat
+Chickenpox is notifiable
+compromised
+Sinusitis Analgesia (e.g. Cover any recent Most cases are viral or
+Acute paracetamol, NSAIDs), Staphylococcus aureus isolates resolve spontaneously
+saline irrigation, within 2 weeks without
+Mild: amoxicillin+
+decongestant for antibiotics. Consider
+clavulanate, cephalexin plus
+3 to 5 days, nasal antibiotics if worsening or
+doxycycline (8 years or older),
+steroid (especially if severe symptoms, or marked
+--- Page 34 ---
+Skin infections See Bites, Boils, Cellulitis, Dermatophytoses, Diabetic foot sepsis, Eczema, Impetigo,
+Necrotising fasciitis, Ulcers, Wounds
+Sore throat See Pharyngitis
+Spinal infection See Bone – vertebral
+Splenectomy See Immune
+compromise and Sepsis
+Staphylococcus Flucloxacillin- Flucloxacillin-resistant Drain any pus
+aureus infection susceptible: (MRSA): Vancomycin is most
+Add rifampicin 300 mg
+Flucloxacillin is most potent and should be used if
+Including MRSA orally 2 times daily for
+potent, followed by severe sepsis, endocarditis,
+metalware infections (e.g.
+amoxicillin-clavulanate, meningitis, brain abscess
+orthopaedic internal fixation)
+For Staphylococcus aureus
+sulfamethoxazole, doxycycline (8 years
+bloodstream infection, see
+followed by or older), macrolides,
+below
+(e.g. azithromycin, may not have an effect see page 71
+roxithromycin) and
+Severe MRSA sepsis:
+chloramphenicol
+combine vancomycin with
+Staphylococcus Vancomycin plus If flucloxacillin-susceptible Remove or replace all IV
+aureus flucloxacillin until but patient has mild catheters present during
+susceptibility known. penicillin allergy: cefazolin. bloodstream infection
+Bloodstream
+Flucloxacillin if If MRSA or patient has
+infection Echocardiogram (if available)
+susceptible. Do not severe penicillin allergy or
+and repeat blood culture 72
+add gentamicin. Add any cephalosporin allergy:
+hours after start IV antibiotics
+rifampicin if prosthetic vancomycin (especially
+in all patients. Look for source
+valve endocarditis if if suspect endocarditis,
+and metastatic infection
+susceptible (ask lab to meningitis, brain abscess or
+(30%), especially joint or bone
+test) neutropenia)
+Can stop high-dose antibiotic
+at 7 days if no evidence of
+endocarditis or metastatic
+infection, no IV drug abuse,
+not relapsed bloodstream
+infection, fever settled and 72-
+hour blood cultures negative
+Streptococcus Penicillin Ceftriaxone, vancomycin
+--- Page 35 ---
+Streptococcus Penicillin or Cefazolin, cephalexin, If severe infection (e.g.
+pyogenes infection amoxicillin ceftriaxone. bacteraemia, sepsis, shock,
+(Group A streptococci) Flucloxacillin also Macrolides (e.g. non-resolving cellulitis) add
+clindamycin (to beta-lactam) for
+STI (Sexually See Chlamydia,
+Transmitted Gonorrhoea, Herpes
+Infection) Simplex, Syphilis or
+Trichomoniasis
+Syphilis Benzathine penicillin Non-pregnant: Do not use procaine penicillin.
+--- Page 36 ---
+Tinea versicolor Selsun shampoo Miconazole 2%
+Caused by Malassesia (selenium sulphide) shampoo, apply once
+orally single dose
+Tonsillitis See Pharyngitis
+Tooth abscess Mild: amoxicillin. Mild: cephalexin, Antibiotic treatment is only
+If severe, spread to If failing, add chloramphenicol an adjunct to an appropriate
+neck, or airways metronidazole or switch dental procedure. Give
+Severe: cefazolin +/-
+compromise, to amoxicillin+ antibiotics if face swelling,
+metronidazole IV, or
+see Mouth, para- clavulanate systemic symptoms or fever
+pharyngeal and deep
+Severe: amoxicillin+ alone
+clavulanate IV
+or penicillin plus
+Notifiable
+5 days
+Typhoid Ciprofloxacin 500 mg Ceftriaxone, IV Use higher dose of ciprofloxacin
+(Proven, highly likely to 1 g (child 20 mg/kg ampicillin, oral if severe infection (until
+or on the advice of up to 750 mg) orally 2 amoxicillin for 14 days, improved) or weight > 100 kg
+the Public Health times daily for 5 to 7 oral trimethoprim+ (for first 2 days). Use lower
+Azithromycin 1 g (child: If severe, dexamethasone 3 mg/
+20 mg/kg up to 1 g) kg IV just before first dose of
+orally daily for 5 days antibiotic then 1 mg/kg 4 times
+daily for 2 days
+Perform CSF analysis in all
+--- Page 37 ---
+Ulcers See Diabetic foot
+sepsis or see Ulcers
+Leg, foot, pressure,
+vascular, diabetic – Haemophilus
+Upper See Common cold
+respiratory tract
+viral infection
+Urinary tract Fluconazole 200 mg If pyelonephritis, use Frequently a contaminant or
+infection (child: 3 mg/kg up fluconazole 400 mg meaningless colonizer, especially
+Candida sp. to 200 mg) orally (child 6 mg/kg up to with indwelling catheter. Treat
+daily for 14 days 400 mg) orally daily for if symptomatic, neutropenic,
+expert advice
+Urinary tract Trimethoprim If susceptible bacteria Twice daily cephalexin and
+infection 300 mg orally isolated, you may use amoxicillin+clavulanate dosing is
+Cystitis in adult men daily for 7 days amoxicillin+clavulanate appropriate for cystitis, not other
+or trimethoprim+ 500+125 mg 2 times infections
+sulfamethoxazole daily for 7 days
+Culture urine before starting
+times daily for 7 days suspected resistance to
+prostatitis or epididymitis.
+first-line antibiotics
+Nitrofurantoin 100 Investigate males with UTI for
+mg 3 times daily for underlying anatomical or functional
+tissues)
+isolate) or failed
+first-line antibiotics,
+use ciprofloxacin
+(see alternatives)
+--- Page 38 ---
+Cystitis in adult daily for 3 days amoxicillin+clavulanate appropriate for cystitis, not other
+women or trimethoprim+ 500+125 mg 2 times infections
+sulfamethoxazole daily for 5 days
+orally 2 times daily care facility resident, recent
+days (neither in the
+for 3 days if proven or antibiotics, recurrent infection,
+first trimester of
+suspected resistance to previous resistant bacteria in
+pregnancy)
+first-line antibiotics urine, other complicating illnesses
+Cephalexin 500 mg 2 or recent travel to Asia, Africa,
+times daily for 5 days Middle East or Southern Europe
+recent resistant amoxicillin+clavulanate. Repeat
+isolate) or failed urine culture 1 to 2 weeks after
+first-line antibiotics, treatment and at subsequent
+use ciprofloxacin ante-natal checks to confirm cure
+Urinary tract Trimethoprim+ If susceptible bacteria Always try to culture urine before
+infection sulfamethoxazole isolated, you may use starting treatment. Do not treat
+Cystitis, child 4+20 mg/kg up to amoxicillin+clavulanate asymptomatic bacteriuria in
+160+800 mg 2 times 15 mg/kg up to 500+125 infants or children
+Treat as pyelonephritis if fever
+Cephalexin 12.5 mg/ If bacteria resistant to or loin pain or tenderness. If age
+kg up to 500 mg all the above antibiotics <1 month, treat with IV antibiotic
+orally 4 times daily or Pseudomonas (see UTI – pyelonephritis, child).
+aeruginosa, use Consider admission to hospital if
+isolate or failed first-
+kg up to 500 mg orally,
+line antibiotics, use Duration of cystitis treatment:
+2 times daily
+ciprofloxacin (see 5 days if age < 1 year, 3 days if
+alternatives) > 1 year
+If recurrent UTI, consider
+prophylactic antibiotics and
+urinary tract imaging
+a b c dE F g hIj k l m n o p q r s tu v w x y z
+--- Page 39 ---
+Urinary Nil unless Cephalexin plus Asymptomatic bacteriuria and pyuria are
+tract symptomatic either trimethoprim+ common and should not be treated
+infection sulfamethoxazole
+Wait for culture Culture urine (not from collection bag) and
+Indwelling results before or doxycycline, or treat only if:
+tract and no nausea amoxicillin+clavulanate
+Cover ceftriaxone-resistant gram-negative
+infection or vomiting): 500+125 mg orally
+bacilli (e.g. with meropenemRESTRICTED) if
+Pyelonephritis, trimethoprim+ 3 times daily for urine infection with those bacteria in past
+adult sulfamethoxazole 10 to 14 days or recent travel to Asia, Africa, Middle East
+160+800 mg 2 times
+resistance to first-line
+for 10 to 14 days 10 to 14 days but may be up to 21 days if
+delayed response
+Moderate to severe:
+ceftriaxone +/- Ultrasound if recurrent pyelonephritis, slow
+ciprofloxacin plus either
+gentamicin response or Proteus mirabilis infection
+amoxicillin+clavulanate
+IV or cefazolin Staphylococcus aureus in the urine often
+tract appropriate, gentamicin 5 to 7.5 mg/
+infection ciprofloxacin 12.5 kg up to 320 mg IV daily
+bacilli if urine infection with those bacteria
+Pyelonephritis, mg/kg up to 500 mg in past or recent travel to Asia, Middle East
+child orally, 2 times daily or Southern Europe: meropenemRESTRICTED
+acute pyelonephritis is 7 to 10 days
+factors for serious
+illness: ceftriaxone Consider antibiotic prophylaxis for 6
+(child > 1 month) months in infants or children with severe
+50 mg/ kg up to 1 g IV or recurrent UTI. Consider urinary tract
+daily. Add gentamicin imaging in infants and children with
+if not responding urinary tract infection, especially if severe,
+recurrent or atypicalI
+Staphylococcus aureus in the urine often
+--- Page 40 ---
+Vaginosis Metronidazole 400 mg orally Metronidazole 2 g orally single Avoiding sex or using
+Bacterial 2 times daily for 5 days dose condoms increases cure
+rate. Treating sexual
+partners is not required
+days) infectivity
+Wound infection Cover any recent Mild: trimethoprim+ Drain pus – this may
+Staphylococcus aureus isolates sulfamethoxazole plus be all that is needed
+Post-trauma
+See also Diabetic Or chloramphenicol alone. wounds
+plus trimethoprim+
+foot infection, Ulcers, If failing, ciprofloxacin plus
+sulfamethoxazole Culture pus to guide
+Wound infection either amoxicillin+clavulanate
+antibiotic choice
+– post-operative Severe: amoxicillin+ or chloramphenicol
+(surgical site), Wound clavulanate IV plus Give tetanus toxoid if
+Severe: chloramphenicol IV plus
+infection – water either trimethoprim+ indicated
+either ciprofloxacin, ceftriaxone
+injuries sulfamethoxazole or
+or gentamicin
+Wound infection Cover any recent Mild: cephalexin plus either Drain pus – this may
+Staphylococcus aureus isolates doxycycline (8 years or be all that is needed
+Post-operative
+chloramphenicol alone
+breast surgery) sulfamethoxazole. If failing, Culture pus to guide
+amoxicillin+clavulanate plus Severe: vancomycin plus either antibiotic choice
+See also Diabetic
+either doxycycline (8 years ceftriaxone, ciprofloxacin
+foot infection, Ulcers,
+or older) or trimethoprim+ or chloramphenicol
+Wound infection –
+sulfamethoxazole IV. Or gentamicin plus
+post-trauma, Wound
+infection – water Severe: amoxicillin+
+sulfamethoxazole or
+injury clavulanate IV or
+--- Page 41 ---
+EEmmppiirriicc aanndd ttaarrggeetteedd gguuiiddeelliinneess
+Wound infection Mild: amoxicillin+ Mild: cephalexin plus Drain pus – this may
+clavulanate. If failing, either doxycycline (8 years be all that is needed
+head and neck surgery) Culture pus to guide
+sulfamethoxazole chloramphenicol alone
+See also Diabetic foot
+Severe: Ceftriaxone +/- Severe: chloramphenicol
+infection, Ulcers, Wound
+either metronidazole IV. Or vancomycin plus
+infection – post-trauma,
+IV or vancomycin. Or ciprofloxacin
+Wound infection – water
+injury
+Wound infection Cover any recent Mild: trimethoprim+ Same as Wound
+Staphylococcus aureus sulfamethoxazole plus infection – post-trauma
+Post-operative (surgical
+isolates metronidazole. Or
+See also Diabetic foot clavulanate or
+infection, Ulcers, Wound chloramphenicol
+infection – post-trauma, Severe: amoxicillin+
+Severe: chloramphenicol
+Wound infection – water clavulanate IV plus
+IV plus either
+injury either trimethoprim+
+Wound infection Cover any recent Mild: trimethoprim+ Drain and culture pus
+Staphylococcus aureus sulfamethoxazole
+Water injuries (coral Hand cellulitis 2 to
+vancomycin or older)
+chloramphenicol IV
+If infection after
+fresh water injury,
+cover Pseudomonas
+bIte (anImal or human) ProPhylaXIs
+All animal and human bites require cleaning, debridement, irrigation and consideration for tetanus prophylaxis. In
+addition, give antibiotic prophylaxis for 5 days if the bite is severe or deep; on the hands, feet or face; close to bone,
+tendon or joint; in an area of venous or lymphatic stasis; or in an immune-compromised patient (e.g. diabetes,
+splenectomy).
+subsequent increase in endocarditis has occurred in the United Kingdom. The 2008 New Zealand guidelines and
+the 2016 Australian guidelines do recommend prophylaxis, including for patients with underlying rheumatic heart
+disease (which is common in the Cook Islands). Dentists in the Cook Islands may or may not choose to give antibiotic
+prophylaxis, depending on their own perspective, the patient’s wishes, and the risks involved in the individual case
+(type of procedure, underlying heart condition).
+Dental care and procedures
+Patients with these high-risk heart valve conditions should have good oral and dental health and care. Prophylactic
+antibiotics are recommended for all procedures that involve manipulation of gingival tissue or the peri-apical
+region of teeth (e.g. extraction) or perforation of the oral mucosa (e.g. tonsillectomy and adenoidectomy).
+Procedures that do NOT require prophylaxis include routine anaesthetic injections through non-infected tissue,
+or orthodontic appliances, adjustment of orthodontic appliances, placement of orthodontic brackets, shedding of
+deciduous teeth and bleeding from trauma to the lips or oral mucosa.
+Antibiotic choice
+Antibiotic regimens for dental procedures and for tonsillectomy/adenoidectomy:
+• Ampicillin 2 g (child: 50 mg/kg up to 2 g), administered:
+▷ Orally (as amoxicillin), 1 hour before the procedure, or
+• Mild penicillin allergy: cephalexin 2 g (child: 50 mg/kg up to 2 ) orally, 1 hour before the procedure; or cefazolin 2 g
+(child: 30 mg/kg up to 2 g) IV or IM (timing as above)
+• Severe penicillin allergy or if penicillin-group or cephalosporin-group antibiotic has been taken more than
+once in the previous month (including those on long-term penicillin prophylaxis for rheumatic fever) then give
+roxithromycin 300 mg (child 5 mg/kg up to 300 mg) orally, azithromycin 500 mg (child 12 mg/kg up to 500 mg)
+orally, or chloramphenicol 1 g (child 25 mg/kg up to 1 g) orally (or IV), 1 hour before the procedure. Note: these
+options are less studied than ampicillin and amoxicillin but likely to be effective.
+• If the antibiotic agent is inadvertently not administered before the procedure, it may be administered up to
+2 hours after the procedure.
+Endocarditis prophylaxis for dental treatment / Prophylaxis
+Based on the New Zealand guidelines 2013 and Australian guidelines 2016.
+Streptococcus agalactiae (GBS) is a normal commensal of the gut and genital tract in up to 30% of healthy young
+women. Giving antibiotics to pregnant women who carry GBS before delivery reduces transmission to the baby and
+reduces neonatal GBS infection.
+Risk-based strategy
+A risk-based GBS strategy is used in New Zealand and Australia, as it is more clinically and cost effective than routine
+Criteria for chorioamnionitis treatment include maternal fever (≥ 38 0C) clinical manifestations such as uterine
+tenderness or purulent amniotic fluid.
+If the mother has chorioamnionitis, take blood cultures and treat with broad-spectrum antibiotics (as per Empiric
+and Targeted guidelines – Pelvic inflammatory disease (PID))
+Which mothers get intra-partum antibiotic prophylaxis?
+Those who do not have active chorioamnionitis (as above) but who have any one or more of the following criteria:
+• A previous GBS-infected baby
+• Membrane rupture for ≥ 18 hours.
+Incidental finding of vaginal or rectal GBS colonisation during pregnancy more than 6 weeks before labour does not
+require intra-partum antibiotic prophylaxis. Instead, repeat low vaginal and rectal swabs at ≥ 37 weeks gestation to
+re-assess colonisation. Write “GBS screening” on the request form.
+Choice of intra-partum antibiotic
+For GBS prophylaxis, give:
+• Benzylpenicillin (penicillin G) 3 g (5 MU) IV for the first dose then 1.8 g (3 MU) IV 4-hourly until delivery
+--- Page 46 ---
+Prophylaxis
+Timing of intra-partum antibiotic
+If risk factors for GBS infection, start at the onset of intervention (e.g. induction of labour), whether or not the
+membranes have ruptured. The antibiotics are probably effective if there is at least 1 hour before the birth.
+Continue until the baby is born.
+Women who have intact membranes and require pre-labour elective or emergency caesarean section do not require
+prophylaxis for GBS infection.
+Discontinue prophylactic antibiotics if pre-term labour does not establish (and membranes are intact).
+Management of the newborn baby
+Based on Observation of mother and baby in the immediate postnatal period: consensus statements guiding practice.
+(New Zealand Ministry of Health, 2012. www.health.govt.nz/.../observation-mother-baby-immediate-postnatal-period)
+Watch for signs of neonatal GBS infection for at least 48 hours, including respiratory distress, apnoea, unstable
+temperature, tachycardia, lethargy, poor-feeding, shock or ‘unwell’. Any baby with these signs should be evaluated
+(e.g. full blood count, blood cultures, +/- lumbar puncture) and given empiric treatment for at least 48 hours – see
+Neonatal sepsis.
+group b streptococcal (gbs) antenatal prophylaxis / Prophylaxis
+--- Page 47 ---
+Pre-oPeratIve antIbIotIc ProPhylaXIs
+General recommendations:
+• Give IV prophylactic antibiotics 0 to 60 minutes before knife to skin incision (ideally 15 to 30 minutes). Remember,
+vancomycin requires a slow infusion: 1 g at 10 mg/minute = 100 minutes.
+• Give oral prophylactic antibiotics 1 to 2 hours before incision. Note: oral route less studied than IV.
+• Indwelling drains and IV catheters do not indicate a need for prolonged prophylaxis.
+• Extended oral or IV prophylaxis beyond 24 hours adds no benefit and increases adverse effects.
+recommended dose For:
+recommended re-dosIng
+antIbIotIc adults PaedIatrIcs Interval (hrs) 1, 2
+Amoxicillin / 2.4 g 50 mg/kg (of amox) 2
+Clavulanate
+pancreatic surgery, acute metronidazole chloramphenicol
+laparotomy
+Prophylaxis / pre-operative antibiotic prophylaxis
+--- Page 48 ---
+expected, see Gastrointestinal
+– colorectal (above)
+Obstetrics / Cefazolin (plus Amoxicillin+ Test and treat for bacterial vaginosis first
+Gynae metronidazole clavulanate,
+if vaginal chloramphenicol
+hysterectomy)
+or vaginal), prolapsed repair
+Caesarean section (elective Cefazolin Amoxicillin+ Give antibiotics before incision (not after
+or emergency) clavulanate, or cord clamp)
+either vancomycin
+ciprofloxacin 500
+mg orally
+Termination of pregnancy Doxycycline 100 mg Test and treat for bacterial vaginosis and
+pre-op, 200 mg chlamydia first
+post-op in all
+metronidazole)
+Orthopaedic Cefazolin (3 Amoxicillin+ Treat skin, urine, dental or any other
+doses, 8- hourly, clavulanate, infections before elective surgery Allow
+Prosthesis insertion or
+for 24 hours chloramphenicol, 5 minutes between dose and tourniquet
+strain Treat for 5 to 7days, or longer if
+bone infection is established
+orally
+Vascular or Cefazolin Amoxicillin+ If MRSA grown from any site in the last 6
+Procedure FIrst choIce alternatIves comments
+Urological Test all elective patients pre-op for urine infection, even if asymptomatic,
+and treat based on culture results
+Vasectomy, scrotal surgery, Nil Nil If clinical or dipstick evidence
+varicocoele ligation, urodynamics, of infection on day of surgery:
+simple diagnostic cystoscopy cefazolin or trimethoprim+
+or ureteroscopy (without sulfamethoxazole
+Lower limb metronidazole if clavulanate, in the last 6 months, use a
+ischaemic limb) chloramphenicol, regimen that covers this strain
+or trimethoprim+ If already receiving antibiotics
+sulfamethoxazole for infection pre-amputation,
+orally stop antibiotics 2 to 5 days after
+amputation if the infected bone
+and tissue has been removed
+or surgery in the presence of head or
+neck cancer
+--- Page 50 ---
+Pre-term, Pre-labour ruPture oF membrane ProPhylaXIs
+Antibiotic prophylaxis for women with membrane rupture before 37 weeks and before the onset of uterine
+contractions is not proven to alter outcomes but is commonly given. Consider giving amoxycillin 250 mg orally
+3 times daily plus roxithromycin 150 mg daily, both for 7 days.
+• Any impending or previous cardiac lifelong
+surgery for rheumatic heart disease
+pre-term, pre-labour rupture of membrane, rhemuatic fever / Prophylaxis splenectomy prophylaxis, vaccination and treatment of acute fever / traumatic wound infection prophylaxis
+--- Page 51 ---
+sPlenectomy ProPhylaXIs, vaccInatIon and treatment oF acute Fever
+Choice of antibiotic for prophylaxis
+• Amoxicillin 250 mg (child: 20 mg/kg up to 250 mg) orally, daily, or
+• Penicillin V 250 mg (child < 1 year: 62.5 mg; 1 to 5 years: 125 mg) orally, 2 times a day
+• Secondary alternative: roxithromycin 150 mg (child: 4 mg/kg up to 150 mg) orally daily.
+Duration of prophylaxis
+Take prophylactic antibiotics for 1 to 3 years after splenectomy and until at least 5 years of age, whichever is longer;
+thereafter stop if fully vaccinated, not suffering repeated infections, and has antibiotics on hand for self-treatment if
+fever (see below). Consider prophylaxis for longer if ongoing immune suppression (e.g. haematological malignancy)
+and for 6 months after an episode of severe infection.
+Vaccination after splenectomy
+Recommended vaccinations include those for pneumococcus, meningococcus, Haemophilus influenzae type B (Hib)
+Handbook 2017 (www.health.govt.nz/immunisation).
+Self-treatment of acute fever
+Patients after splenectomy should have antibiotics on hand in case of acute fever, rigors or any other symptom of
+acute severe infection. Appropriate choices include amoxicillin+clavulanate, chloramphenicol or trimethoprim+
+sulfamethoxazole in high doses (e.g. in adults - amoxicillin+clavulanate 500+125 mg x2, chloramphenicol 1 g or
+trimethoprim+sulfamethoxazole 80+400 mg x2-4). The patient should take these antibiotics STAT and seek medical
+help for investigation and ongoing treatment. See Immune compromise and sepsis.
+traumatIc wound InFectIon ProPhylaXIs
+Traumatic wounds often become infected. All wounds should be managed by washing with tap water or saline (both
+are OK), removal of dirt, debridement of dead tissue, application of a topical antiseptic (e.g. dilute bleach, povidone
+iodine 10% – at least on the first day and ideally also until healed), and covering with a dressing. In addition, wounds
+with the highest risk of infection should be managed with prophylactic antibiotics:
+Relative indications for prophylactic antibiotic:
+• Lots of soil or dirt in the wound
+• Leg or arm wound PLUS either diabetic, weight over 100 kg, oedema or past skin infections
+• Severe crush injury
+• Deep (e.g. muscle, joint) or penetrating (e.g. stab) wound
+• Presentation over 24 hours after injury.
+Antibiotic options
+Cover any recent Staphylococcus aureus isolates. First choice is doxycycline 100 mg (child over 8 years: 4 mg/kg up to
+100 mg) orally daily. Alternative: both trimethoprim+sulfamethoxazole 160+800 mg (child > 1 month: 4+20 mg/kg up to
+160+800) 2 times daily plus metronidazole 400 mg (child: 10 mg/kg up to 400 mg) 2 times daily. Secondary alternative:
+amoxicillin+clavulanate 500+125 mg (child: 15 to 30 mg/kg up to 500+125 mg) 3 times daily. Give prophylaxis for 3 to 5 days.
+For water injuries (e.g. coral cuts) with indications for prophylactic antibiotics, use doxycycline,
+amoxicillin+clavulanate or roxithromycin for prophylaxis.
+See also page 48, prophylaxis for compound fracture.
+splenectomy prophylaxis, vaccination and treatment of acute fever / traumatic wound infection prophylaxis
+--- Page 52 ---
+dosing oF
+--- Page 53 ---
+Dosing of antibiotics
+dosIng For newborns (chIldren < 28 days old)
+Based on the NZ Formulary for Children 2014 and Sanford Guide to Antimicrobial Therapy 2013.
+dose (mg/kg Per dose at Frequency IndIcated)
+body weIght less than 2000 g body weIght more than 2000 g
+antIbIotIc 0 to 7 days 8 to 28 days 0 to 7 days 8 to 28 days
+Ampicillin (IV) 50 q12h 50 q8h 50 q8h 50 q6h
+Amoxicillin (oral) - 30 TDS - 30 TDS
+--- Page 54 ---
+dosIng For chIldren > 28 days old
+These doses do not apply to newborns < 28 days. See the following individual drug tables for amoxicillin,
+cephalexin, chloramphenicol, trimethoprim+sulfamethoxazole, flucloxacillin and penicillin V.
+total daIly dose Frequency
+antIbIotIc (chIld > 28 days, mg/kg) oF doses
+Amoxicillin or ampicillin 25 to 50 8-hourly, 3 times daily 1
+Amoxicillin+clavulanate 25 to 50 of amoxicillin 8-hourly, 3 times daily
+--- Page 55 ---
+dosIng For chIldren – oral amoXIcIllIn by age and weIght
+It does not matter when you take amoxicillin in relation to food.
+--- Page 56 ---
+dosIng For chIldren – oral cePhaleXIn by age and weIght
+It does not matter when you take cephalexin in relation to food.
+--- Page 57 ---
+dosIng For chIldren – oral chloramPhenIcol by age and weIght
+Take chloramphenicol with food to reduce stomach upset.
+--- Page 58 ---
+dosIng For chIldren – oral FlucloXacIllIn by age and weIght
+Take flucloxacillin with a light meal or snack or on an empty stomach, not with a large meal.
+--- Page 59 ---
+dosIng For chIldren – oral PenIcIllIn v by age and weIght
+It does not matter when you take penicillin V in relation to food.
+--- Page 60 ---
+dosIng For chIldren – oral trImethoPrIm+sulFamethoXaZole
+by age and weIght
+--- Page 61 ---
+dosIng For adults
+dose by glomerular FIltratIon rate (ml/mIn) 1, 2
+dose For dose IF
+antIbIotIc > 90 (normal) 50–90 10–50 < 10 haemodIalysIs >100 kg
+Amoxicillin 500 mg to 1 g orally 3 times 2 to 3 times 2 times As for GFR < 10 Increase by 50%
+3 times daily daily daily daily for first 2 days
+--- Page 62 ---
+Erythromycin 250 to 500 mg orally 100% 100% 50 to 75% As for GFR < 10 Increase by 50%
+4 times daily, 500 for first 2 days
+12-hourly
+Metronidazole 7.5 mg/kg (mild- No dose adjustment required in renal impairment Increase by 50%
+moderate infection) for first 2 days
+or 15 mg/kg (severe
+infection) 12-hourly
+(up to 4 g/day)
+Nitrofurantoin 100 mg 3 times daily 100% Avoid Avoid Avoid No change
+--- Page 63 ---
+dosIng For crItIcally Ill adult PatIents
+Infections in ICU are more likely to be caused by resistant organisms and at high microbial loads. Treatment of
+severely ill patients with infections is also difficult because of changes in antibiotic pharmacokinetics due to renal
+failure, oedema and low albumin; as a result, underdosing of antibiotics is common.
+antIbIotIc dose In crItIcal Illness adjustments 1, 2
+Cefazolin Loading dose: 2 g IV if not oedematous; GFR > 150: increase maintenance dose
+2.5 g if oedematous to approx 110 to 125%
+--- Page 64 ---
+Metronidazole Loading dose: 15 mg/kg IV No change in renal impairment except if
+GFR < 10: halve maintenance dose
+--- Page 65 ---
+calculatIon oF glomerular FIltratIon rate
+In patients with renal impairment, antibiotics or their metabolites that are excreted entirely or in part by the kidneys
+can accumulate, and dosage adjustment might be required. Glomerular filtration rate (GFR) is usually proportional
+to renal drug clearance and the Cockcroft-Gault formula is a reasonably accurate way to estimate this (except in
+--- Page 66 ---
+dosIng oF gentamIcIn
+Based on the Australian Therapeutic Guidelines – Antibiotics, 2014 and the Canterbury District Health Board ‘Pink Book’
+Gentamicin is most often used as empirical therapy for suspected gram-negative bacillus infections for the first 48
+hours, after which it is replaced to avoid toxicity. Gentamicin may be used for 2 to 6 weeks in combination with other
+antibiotics, including high-dose IV or nebulised, for serious Pseudomonas aeruginosa lung infections (typically cystic
+fibrosis or other causes of bronchiectasis) or low-dose IV for streptococcal and enterococcal endocarditis.
+Contraindications and precautions
+problems, renal impairment (GFR less than 40 mL/min), advanced age (e.g. over 80 years), chronic liver disease or
+severe cholestasis (serum bilirubin > 90).
+Gentamicin dosing in adults with acute systemic infection
+STEP 1. Ensure patient is hydrated
+STEP 2. Determine dosing weight
+crcl dose* Frequency
+(ml/mIn,)
+Greater than 60 Severe sepsis 7 mg/kg 3 doses (0, 24 and 48 hours) then stop
+Most other infections 4 – 5 mg/kg
+40 – 60 Severe sepsis 7 mg/kg 2 doses (0 and 36 hours) then stop
+Less than 40 Severe sepsis 7 mg/kg 1 dose (0 hours) then stop
+Most other infections 4 mg/kg
+*Round dose to the nearest multiple of 40 mg. Give by IV infusion over 30 min in 100 mL sodium chloride 0.9%.
+Chart only as STAT dose, not regular daily dose.
+--- Page 67 ---
+Gentamicin dosing in adults with streptococcal or enterococcal endocarditis
+Discuss with Infectious Disease Physician as there usually are alternatives to using gentamicin. If CrCL is less than 20
+mL/min, do not use gentamicin; if more than 20 mL/min, consider using gentamicin 3 mg/kg IV once daily and doing
+send-away gentamicin level testing. When testing gentamicin levels, measure the first level 30 minutes after the end
+plus the time elapsed after birth (post-natal age).
+2 For ease of nursing administration, 5 mg/kg given 48-hourly for 1 or 2 doses is an option.
+3 The dose upper limit does not apply to critically ill children with severe sepsis or septic shock. Use up to 10 – 12 mg/kg
+IV 24-hourly for Pseudomonas aeruginosa infections in cystic fibrosis.
+Gentamicin dosing by nebuliser for Pseudomonas aeruginosa infections in
+bronchiectasis
+Use 160 mg (4 mL) nebulised once or 2 times daily after bronchodilation for 2 to 3 weeks in combination with
+intravenous or oral antibiotics for P. aeruginosa infective flares of bronchiectasis.
+dosing of gentamicin
+--- Page 68 ---
+dosIng oF vancomycIn
+Based on the Australian Therapeutic Guidelines – Antibiotics, 2014.
+Loading dose
+For all adults give a loading dose of 25 to 30 mg/kg of actual body weight. The role of a loading dose in children is unclear.
+--- Page 69 ---
+Initial dose and timing of trough concentration measurement for adults
+creatInIne startIng tImIng oF trough (Pre-dose) target trough
+hypotension (“red-man syndrome”).
+Dose adjustment
+Reduce dose of vancomycin or change to another antibiotic if creatinine clearance deteriorates.
+The recommended target trough concentrations are:
+• Adults – intermittent infusion: 15 to 20 mg/L
+• Children – 12-hourly regimen: 7 to 10 mg/L
+Aim for a slightly higher trough concentration in very sick patients or those with central nervous system or
+meningeal infections (e.g. 25 mg/L) and a slightly lower dose in patients with renal impairment or concomitant
+nephrotoxins such as aminoglycosides or loop diuretics. Dose adjustments should be done in a simple linear
+way – for example if the trough concentration is half the target, double the dose. In patients receiving prolonged
+--- Page 70 ---
+dosIng wIth ProbenecId In adults
+Probenecid inhibits renal tubular secretion and probably hepatic metabolism of some penicillin and cephalosporin
+antibiotics. For example, probenecid reduces the clearance of flucloxacillin by 72%, doubles the area under the
+plasma flucloxacillin concentration-time curve and doubles the time that the plasma flucloxacillin concentration
+is above the likely MIC for Staphylococcus aureus. This interaction has been used since 1950 to ‘boost’ the
+concentration of some penicillin and cephalosporin antibiotic concentrations in the blood, thereby making the
+antibiotic more effective or need to be taken less often.
+clInIcal standard
+cIrcumstances treatment 1 ProbenecId-boosted oral regImen
+Severe sepsis High-dose IV antibiotic Not appropriate
+Deep moderate infection Ampicillin 1 g IV 8-hourly Amoxicillin 1 g orally 4 times daily with probenecid
+(e.g. bone, joint, diabetic 500 mg orally 4 times daily
+foot) – after systemic and
+local sepsis is controlled
+Flucloxacillin 2 g IV 6-hourly Flucloxacillin 1 g orally 4 times daily with
+probenecid 500 mg orally 4 times daily
+Probenecid side effects
+Probenecid can cause nausea and headache – this risk is reduced if probenecid is taken with food. When patients
+are taking an antibiotic with probenecid, please advise the patients to take their antibiotic and probenecid together
+at the same time, with food. Probenecid allergy (rash) is uncommon.
+Probenecid interactions
+--- Page 71 ---
+Intravenous to oral swItchIng
+Oral antibiotics may not be reliably absorbed in patients who are septic, but it makes sense to switch the patient to
+oral antibiotics when he/she is recovering because IV antibiotics are approximately 10 times more expensive than
+oral antibiotics, IV antibiotics take longer for nurses to prepare and administer than oral antibiotics, and IV antibiotics
+require venous-access catheters, which can clot, cause pain or become infected.
+When can a patient be switched from IV to oral antibiotics?
+Uncontrolled infection? (e.g. fever > 38°C, pulse > 90, respiratory rate > 20, YES
+hypoperfusion or hypotension, organ dysfunction, toxic neutrophils)
+Guideline specifically recommends prolonged high-dose antibiotic? (e.g. intra-cranial
+YES
+infection, endocarditis, cystic fibrosis or bronchiectasis flare)
+Oral route compromised? (vomiting, bowel obstruction, swallowing disorder,
+Oral medication available? NO
+SWITCH TO ORAL ANTIBIOTICS
+hIgh-dose oral antIbIotIcs In adults
+Administration by the oral route can often achieve similar blood and tissue concentrations to the IV route.
+Do not use oral antibiotics during severe sepsis as gastro-intestinal absorption is unreliable.
+Intravenous to oral switching / high-dose oral antibiotics in adults
+SCITOIBITNA
+EUNITNOC
+hIgh-eXPosure oral regImen rePlacement For Iv antIbIotIc
+Amoxicillin, flucloxacillin or cephalexin – combined with Penicillin or ampicillin, flucloxacillin, or
+probenecid (see page 70) cefazolin, respectively
+--- Page 72 ---
+antibiotic allergy and cross-reactivity
+antIbIotIc allergy and cross-reactIvIty
+Penicillins, cephalosporins and carbapenems (e.g. meropenem)
+Patients may have an allergic reaction to the beta-lactam ring or a side chain of a penicillin or cephalosporin
+antibiotic. The risk of cross-reaction between these antibiotics depends on the similarities between the beta-
+lactam ring structures and between the side chains. For example, penicillins (especially ampicillin), cephalexin
+and cefaclor have similar or identical side chains so cross-reactions are common. On the other hand, ceftriaxone,
+To a carbapenem, 1% Avoid if IgE-mediated,
+eosinophilia or severe reaction
+1 Probably OK if the patient has subsequently been given that other antibiotic without a reaction.
+2 Graded challenge. Perform in safe environment. Start with 1/100 or 1/10 of the full dose. Increase dose every 60 minutes
+until full therapeutic dose is reached. For example, a graded challenge of cephalexin might be 5 mg, 25 mg, 100 mg,
+Aminoglycosides (e.g. gentamicin, tobramycin, amikacin, streptomycin)
+If there is an allergic reaction to any one aminoglycoside, do not prescribe any other aminoglycoside.
+Antibiotic allergy and cross-reactivity
+--- Page 73 ---
+antimicrobial agents in pregnancy and breastfeeding
+antImIcrobIal agents In Pregnancy and breastFeedIng
+From the Australian Therapeutic Guidelines (www.tg.org.au – November 2016 edition).
+antImIcrobIal saFety In Pregnancy saFety when breastFeedIng
+Acyclovir B3 OK
+Amoxicillin A OK, may cause diarrhoea in infant
+Itraconazole B3 Avoid systemic use; insufficient data
+Meropenem B2 OK, may cause diarrhoea in infant
+--- Page 74 ---
+Metronidazole B2 OK, may cause diarrhoea in infant (not
+single, high dose)
+D. Drugs that have caused, are suspected to have caused or may be expected to cause, an increased incidence of
+human fetal malformations or irreversible damage. These drugs may also have adverse pharmacological effects.
+--- Page 75 ---
+antibiotic substitutions when out-of-stock
+antIbIotIc substItutIons when out-oF-stock
+If temporarily unable to obtain an antibiotic, choose another antibiotic from the ‘alternatives’ column in the
+guideline or from the table below.
+out-oF-stock
+antIbIotIc antIbIotIcs wIth a sImIlar (or better) sPectrum oF actIvIty
+Amoxicillin Ampicillin, Amoxicillin+clavulanate
+Amoxicillin+ Cephalexin plus metronidazole, chloramphenicol
+sulfamethoxazole chloramphenicol
+Vancomycin If MRSA then trimethoprim+sulfamethoxazole, doxycycline or chloramphenicol
+--- Page 76 ---
+toPIcal antIsePtIc agents
+What are topical antiseptic agents used for?
+For treatment of impetigo and other minor skin infections. For treatment of heavy colonisation (including
+Pseudomonas aeruginosa, E. coli, Staphylococcus aureus, beta-haemolytic streptococci) and prevention of infection
+in burns, eczema, ulcers (e.g. diabetic, venous) and traumatic wounds (see page 51).
+Topical antiseptic agents are preferred over topical antibiotic agents
+Topical antiseptic agents (see table below) are preferred over topical antibiotic agents (e.g. chloramphenicol, fusidic
+acid, mupirocin, neomycin, sulfadiazine) because topical antiseptic agents are generally broader in spectrum, rarely
+suffer from resistance and rarely cause allergic reactions. Most antiseptic agents are safe to put in a wound.
+0.0125%)), very cheap and readily available in the Cook Islands. See page 77 for bleach dilution instructions for skin,
+wounds and ulcer. Do not apply to skin, wounds or ulcers the more concentrated (0.05 to 0.5%) bleach solutions
+intended for disinfection of hard objects and surfaces, because these will cause tissue damage.
+Dilute bleach is the first-choice topical antiseptic in the Cook Islands for prevention and treatment of infection acute
+traumatic wounds (see page 51), burns (see page 43), post-op wounds, recurrent boils, infected eczema (see page
+18), and chronic ulcers (e.g. diabetic, venous, arterial, pressure). Dilute bleach may also be effective for impetigo
+and other minor skin infections (see page 22).
+Povidone iodine 10% is also effective, available and affordable in the Cook Islands. Povidone iodine 10% is the first
+choice topical antiseptic in the Cook Islands for impetigo and other minor skin conditions (see page 22) and may
+to use on chronic ulcers (e.g. diabetic, venous, arterial, pressure).
+Natural products that contain antiseptics can be found in the Cook Islands (see page 78) and may be effective for
+post-traumatic wounds and even minor skin infections.
+The best topical antiseptic products available overseas are generally expensive. If available, you may use super-
+oxidized solutions (e.g. Microdacyn) in any situation where a topical antiseptic is used. Other products that are
+topical antiseptic agents
+natural cook Islands Products wIth laboratory-Proven
+antImIcrobIal actIvIty
+Key reference: Huish RD et al. J Medicinal Plant Res 2014; 8(41): 1215-22
+For skin conditions traditional healers often advise that certain leaves are chopped up and crushed then mixed
+mouth contains some bacteria that could cause harm on skin wounds.) The leaf mixture itself, or liquid squeezed
+from this mixture, is then applied to the skin. Laboratory scientific studies of Pacific Island natural products show
+that several have antimicrobial activity (see table below). No formal clinical trial of these natural products has been
+published.
+scIentIFIc name cook Islands name actIve Part actIve In-vItro agaInst
+In-vitro activity may be stronger in the first day after picking and processing the leaves.
+In-vitro activity may also be stronger when mixed with cold water compared with hot water or saliva.
+natural cook Islands products with laboratory-proven antimicrobial activity
+--- Page 79 ---
+references and contacts
+reFerences
+• American Society of Health-system Pharmacists (ASHP), Infectious Diseases Society of America (IDSA), Surgical
+Infection Society (SIS) and Society for Healthcare Epidemiology of America (SHEA) guidelines – 2013. Am J
+Health-Syst Pharm 2013; 70: 195-283
+• Australian Therapeutic Guidelines, December 2014
+• Heart Foundation of New Zealand. Group A Streptococcal Sore Throat Management Guideline. 2014 Update.
+Auckland, Heart Foundation of New Zealand
+• New Zealand antimicrobial resistance data from hospital and community laboratories 2015. Institute of
+Environmental Science and Research Limited (ESR), Wellington, New Zealand. Surv.esr.cri.nz/antimicrobial/
+antimicrobial_resistance.php
+• New Zealand Formulary for Children – www.nzfchildren.org.nz/
+• Sanford (USA) Guide to Antimicrobial Therapy, 2016
+• Starship Clinical Guidelines – www.starship.org.nz/for-health-professionals/starship-clinical-guidelines/
+• Global guidelines for the prevention of surgical site infection. World Health Organization 2016
+contact
+Richard Everts Sunview Heights, RD 1, Nelson, New Zealand 7081
+Infectious Diseases Specialist Ph. (0064) 27 463 3284
+and Medical Microbiologist Fax (0064) 3 544 4551
+richard.everts@nbph.org.nz

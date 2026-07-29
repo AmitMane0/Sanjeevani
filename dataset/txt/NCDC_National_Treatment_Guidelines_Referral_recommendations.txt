@@ -1,0 +1,268 @@
+======================================================================
+  Topic: Referral recommendations
+======================================================================
+  Source Document: National Treatment Guidelines for Antimicrobial Use in Infectious Diseases
+  Source: NCDC
+  Document URL: https://ncdc.mohfw.gov.in/uploads/resource/1769332642_File622.pdf
+  Keywords: referral, transfer, specialist, hospital, secondary care, tertiary care, higher centre, consultation, escalation, admission
+  Extracted: 2026-07-21 07:23:44
+======================================================================
+
+Emergence of antimicrobial resistance in pathogens has become a matter of great public health concern. Antimicrobial
+resistance is well recognised as a global threat to human health. Infections caused by antimicrobial-resistant micro-organisms
+in hospitals are associated with increased morbidity, mortality and healthcare costs. Resistance has emerged even to newer and
+more potent antimicrobial agents like carbapenems. Selection and spread of resistant microorganisms in the presence of
+antimicrobials is facilitated by:
+ Self-medication
+ Misuse of drugs
+Antimicrobial resistance is closely linked to inappropriate antimicrobial use. It is estimated that 50% or more of hospital
+antimicrobial use is inappropriate. There is a need for increased education and awareness about antimicrobial resistance among
+the public and health-care professionals. One needs to develop and improve the surveillance system for antimicrobial
+last resort of antibiotics - third generation cephalosporins. High mortality (64%) was seen among patients infected with
+Methicillin resistant Staphylococcus aureus (MRSA). Over all, the antimicrobial resistance is associated with higher mortality
+rate, longer hospital stay, delayed recuperation and long term disability.
+Similar observations on the emergence of antimicrobial resistance in gram-negative and gram-positive bacteria are reported
+also from India. The resistance range varies widely depending on the type of health care setting and the geographical location,
+availability of antimicrobials in hospitals and over the counter, prescribing habits of treating clinicians coming from different
+streams of medicine like allopathy, homeopathy, ayurvedic or quacks. The drug resistance has been reported to develop in a
+microbial population to an antibiotic molecule following its improper and irrational use. To combat the problem of ineffective
+National Malaria Control Programme etc.). etc
+For other pathogens of public health importance like enteric fever, diarrhoeal disease, respiratory infections etc., the individual
+hospitals are following their own antimicrobial policies and hospital infection control guidelines.
+Reliable Indian data on antimicrobial resistance (AMR)for important pathogens of public health importance is an essential pre-
+treatment guidelines.
+Furthermore, need for antibiotics can be reduced by spreading the knowledge of infection control measures and adopting and
+implementing the hospital infection control practices, formation of active hospital infection control teams in each hospital
+working round the clock and monitoring and containing the spread of infections. The importance of hand hygiene cannot be
+more emphasized in helping to control the spread of infections from one patient to another. Access to clean water also helps in
+susceptibility is
+known.
+Hospital acquired C. difficile Metronidazole 400 mg Severe disease:start
+diarrhea oral TDSfor 10 days Vancomycin 250 mg oral
+6h empirically.
+or hourly)//teicplani results.
+Ampicillin 2gm n 12mg/kg IV 12 Guidance from Infectious disease
+iv 4h hourly x 3 doses specialist or clinical microbiologist is
+followed by 6 - recommended
+AND 12 mg once daily
+Infective Endocarditis: Vancomycin Daptomycin can Antibiotic choice as per sensitivity.
+Prosthetic Valve 15mg/kg IV 12 be used in place Guidance from Infectious disease
+awaiting Cultures hourly of Vancomycin/ specialist or microbiologist is
+Teicoplanin for
+(maximum 1gm recommended.
++/-gentamicin
+7mg/kg/day OD if
+admission needed.
+MRSA cover
+may be required if
+Septic arthritis pyogenes Followed by Oral therapy by 4.5gm IV q 6h or biopsy
+Enterobacteriaceae Cloxacillin 500mg q 8h Cefoperazone-
+Or sulbactam 3gm Orthopedic Consultation
+Cephalexin 500mg q 6h IV q 12h is essential for surgical
+AND debridement
+Endophthalmits Post-ocular surgery S.epidermidis Immediate Adjuvant systemic
+Bacterial S. aureus, Streptococci, ophthalmological antibiotics
+enterococci, Gram- negative consultation. ( doubtful value in
+bacilli Immediate vitrectomy+ post cataract
+intravitreal antibiotics surgery
+Combination
+1 Sternotomy site Not known BL-BLI Daptomycin/ Consider de-
+infection (Piperacillin- Linezolid with escalation to 1) Removal of
+tazobactam, carbapenem TMP/SMX , the foreign
+Cefoperazone- doxy/minocycline, body (steel
+teicoplanin
+2 Infection of Not known BL-BLI Carbapenem Consider de-
+vascular (Piperacillin- escalation as per the
+catheters tazobactam, (Empirical isolate,
+Cefoperazone- anti-MRSA susceptibility,
+3 Pneumonia Not known BL-BLI Carbapenem Consider de-
+(Piperacillin- escalation as per the
+tazobactam, isolate,
+Cefoperazone- susceptibility,
+without amikacin effects, drug allergy
+4 Mediastinitis Not known BL-BLI Carbapenem Consider de-
+(Piperacillin- with or escalation as per the
+tazobactam, without isolate,
+5 Urinary tract Not known BL-BLI Carbapenem Consider de-
+infection (Piperacillin- with or escalation as per the
+Cefoperazone- Amikacin susceptibility,
+agents
+1 Sternotomy site Coagulase Vancomycin, Daptomycin Consider de-escalation 1) Consider
+infection Negative Teicoplanin Linezolid to Cotrimoxazole or MICs, risk of
+Staphylococc Cloxacillin or nephrotoxicity
+i Cefazolin , bone
+penetration
+Consider de-escalation for choosing
+to TMP/SMX or the antibiotic
+doxy/minocycline 2) Removal of
+Teicoplanin, Linezolid body (steel
+wires) should
+Consider de-escalation be considered
+to Ampicillin/ Ampi- 3) Longer
+sulbactam duration of
+Enterococcus Vancomycin, duration – 6-
+Teicoplanin, Consider de-escalation 12 months
+to oral agent if may be
+possible after 2-6 required
+sulbactam, with or
+without amikacin
+De-escalation to For Candida
+L-AmB/AmB-d for Fluconazole 800 mg osteomyelitis,
+Candida
+ S pneumoniae meningitis is treated with intravenous Ceftriaxone for 14 days
+ Bacterial meningitis due to Staphyloccocus sp is treated for at least 21 days.
+Chemoprophylaxis for Meningococcal Disease Contacts (including non-vaccinated Hospital Staff): To be effective in
+preventing secondary cases, chemoprophylaxis must be initiated as soon as possible (i.e. not later than 48 hours after diagnosis
+of the case). Mass chemoprophylaxis not needed.
+b. severely ill patients with sepsis
+c. patients known to be colonized with such pathogens, until the culture and susceptibility data are available and de-
+escalation of the antibiotic regimen can be done.
+4. Empirical therapy for suspected CRBSI involving femoral catheters in critically ill patients should include coverage
+for gram-positive pathogens, gram-negative bacilli and Candida species.
+[whichever is longer]
+3. Carditis present (established heart disease or following valve surgery or ballon mitral valvotomy): continue lifelong
+4. Expert consultation should be sought if want to discontinue after 40 years of age instead of life-long prophylaxis as
+recurrence beyond this age is minimal.
+PAEDIATRIC SURGICAL CASES
+Gram stain, can help determine therapeutic choices when decision on empiric therapy is required.
+3. Differentiation between contamination, colonization and infection is important to prevent overuse of antimicrobials. Use
+hospital guidelines based on local antibiograms when choosing antimicrobial therapy whenever possible. If alternatives to
+those recommended as used, reasons in the case records should be documented.
+4. Prescribing antibiotics just in case an infection is present is rarely justified. Where patients are in hospital close
+observation is usually a better option till the diagnosis is made.
+5. Choice of antibiotics: This depends on antibiotic susceptibility of the causative organism. There are some infections,
+which can be treated by one of several drugs. The choice can be based on Toxicity, Efficacy, Rapidity of action,
+Pharmacokinetics and Cost. Use the most effective, least toxic and least expensive antibiotic for the precise duration of
+time needed to cure or prevent infection. Pathogens specific guidance in hospital policy is encouraged.Before
+prescribing consider the following:
+a. Which organism is likely to cause the disease?
+10. Once culture reports are available, the physician should step down to the narrowest spectrum, most efficacious and most
+cost effective option. If there is no step down availed, the reason shall be documented and is subjected to clinical audit.
+11. Some guiding principles for de-escalation /Escalation:
+a. If ESBL +ve: drug choice is monotherapy with carbepenems. Preferably choose group I carbepenem. Piperacillin
+–Tazobactum and Cefoperazone –Sulbactam can be used if in-vitro sensitive and for mild infections.
+drug chart.
+D. Alert Antimicrobials
+To Prevent and Control the Emergence and Spread of Antimicrobial-Resistant Micro-organisms in Hospitals” one major
+strategic goal is to “define guidelines for use of key antibiotics”, (“Alert” antibiotics) targeted in these guidelines are
+ciprofloxacin, ceftazidime, cefotaxime, ceftriaxone, vancomycin (or teicoplanin), imipenem, levofloxacin, meropenem,
+newer preparations of amphotericin.
+Collectively, these are among the drugs most frequently prescribed irrationally which is largely responsible for the current
+escalation of antibiotic costs. They also account for a significant proportion of serious antibiotic toxicity including Clostridium
+difficilediarrhoea and CNS toxicity/seizures as well as the emergence of major antimicrobial resistance. Safer, cheaper and
+equally effective alternatives are often available which allow such agents to be kept in reserve for occasions when there are
+ Complicated intra-abdominal infections
+Once the culture and susceptibility reports are available, choose the most appropriate antibiotic based on spectrum of
+activity, toxicity and cost (‘de-escalation’).
+Indications for Ertapenem use:
+Ertapenem has excellent in-vitro and in-vivo activity against ESBL producing Enterobacteriaceae, but lacks activity against
+ the treatment of infective exacerbations in Cystic fibrosis (CF)
+ severe acute narcotising pancreatitis
+ Outside these clinical settings it should only be used after consultation with a Clinical Microbiologist or ID physician.
+Unlike imipenem , meropenem has not been associated with CNS toxicity. Also, it is administered by convenient IV bolus
+injection. Clinicians must be aware that mechanism of resistance to meropenem and imipenem are different and hence in-vitro
+--- Page 48 ---
+6. LINEZOLID (IV AND ORAL FORMS)
+Linezolid should only be prescribed after consulting an ID specialist or clinical microbiologist and a mandatory order
+form completed.
+ Restricted indications including infections due to proven glycopeptide-insensitive Staphylococcus aureus or
+Health Care Associated Infections or HCAI are a worldwide phenomenon. HCAI have been defined variously at different
+times and by different organizations. Current definitions incorporate infections which were neither incubating nor did they
+manifest or present, during the period of admission in patients admitted in the hospital but were present on or after the 3rd
+calendar day of admission, (the day of hospital admission being calendar day 1).
+B. Reducing the risk of Health care associated infections
+B1. Development of an effective Infection Prevention and Control Program
+World Health Organization’s 2014 report on global surveillance of antimicrobial resistance reveals that antibiotic
+resistance is no longer a prediction for the future; it is happening right now, across the world, and is putting at risk the
+ability to treat common infections in the community and hospitals. It is an increasingly serious threat to global public
+health that requires action across all government sectors and society.
+There are high proportions of antimicrobial resistance (AMR) amongst bacteria that cause common infections (e.g. urinary
+antimicrobial use and to further correlate with antimicrobial resistance surveillance programmes. World Health Organization
+(WHO) highlights the establishment of effective, epidemiologically sound surveillance of antimicrobial use and AMR among
+common pathogens in the community, hospitals and other health-care facilities as one of the key public health priorities.
+Surveillance systems are required to understand trends in antibiotic use and AMR, as well as the long-term temporal
+associations between these two in different areas. Tracking antimicrobial use, and the emergence and spread of resistant strains
+conversion factor of 0.5 equals to total of 7 DDDs dispensed from this prescription. Data can then be collated,
+expressed and evaluated based on any other prescriptions record and then merged.
+2. Hospital pharmacy data: Most hospital pharmacies have the ability to express their drug dispensing information in
+monthly collation of numbers of drugs dispenses by type of drug. ATC/DDD system can be applied in a similar
+fashion to the above out-patient prescription example. The usual divisions within a hospital are wards or various
+departments. Consumption data can be collated for each department separately from the pharmacy records.
+C4. Expressing consumption information
+Most commonly, units for antibiotic consumption include DDD per 1000 inhabitant-days for out-patient data and DDD per
+100 bed-days in hospitals.
+Because the ATC/DDD system is continuously being modified, it is essential that the version (year) of ATC classification in
+use is clearly identified. The most recent classification is usually used. However, one must be aware of changes in the
+the development of interventions and evaluate their impact is a priority.
+The methods for obtaining data are often problematic, especially with regards to data on antimicrobial use. About 80% of
+antibiotics are used in the community and the rest are used in hospitals. There is a lack of community-based databases on
+AMR and antibiotic use in developing countries. Moreover, antibiotics can be obtained easily from private retail pharmacies
+without prescription and pharmacists also advise and dispense antibiotics to patients. Therefore, developing a methodology,
+was launched, and National AIDS Control Organisation (NACO) was constituted to implement the programme.
+During NACP-II (1999-2006), the free ART (Antiretroviral therapy) programme was rolled out on April 1, 2004 in
+eight government hospitals in six high prevalence states has since been scaled up to 400 ART centres where in a total
+of around 16,00,000 patients have been registered in HIV care and nearly 6,00,000 patients are currently on ART. The
+national programme provides free First line, alternate First line and Second line antiretroviral drugs to adults and
+with sterile necrosis to prevent the development of infected necrosis is not recommended.
+Infected necrosis should be considered in patients with pancreatic or extrapancreatic necrosis who deteriorate or fail to
+improve after 7 – 10 days of hospitalization. In these patients, either (i) initial CT-guided fi ne-needle aspiration (FNA) for
+Gram stain and culture to guide use of appropriate antibiotics or (ii) empiric use of antibiotics after obtaining necessary
+cultures for infectious agents, without CT FNA, should be given.
+nausea, vomiting and altered mental status (lethargy to coma). Infants, elderly, and immunocompromised patients may show
+only mild behavioural changes with low-grade fever and little clinical evidence of meningeal inflammation.
+Patients with ABM should be rapidly hospitalized and assessed for consideration of lumbar puncture (LP) if clinically safe.
+Ideally, patients should have fast-track brain imaging before LP, but initiation of antibiotic therapy should not be delayed
+beyond 3 h after first contact of patient with health service.
+low Blood pressure (diastolic blood pressure (DBP) ≤ 60 mm Hg or systolic BP ≤ 90 mm Hg) and
+Age ≥65 years
+Patients with scores 0 and 1 are at low risk of mortality (1.5%) might be suitable for management as hospital outpatients.
+Patients with a score of 2 are at intermediate risk of mortality (9%) and should be considered for hospital supervised treatment.
+Patients with a score of >2 are at high risk of mortality (>19%) and requires ICU care.
+ABBREVIATIONS
+AIDS Acute Immuno Deficiency Syndrome GBS- Guillain Barre syndrome
+ALT- Alanine Amino Transferase GI-Gastro-Intestinal
+AM-CL- Amoxicillin/clavulanate HIV-Human Immunodeficiency Virus
+AMR – Antimicrobial Resistance HSV- Herpes Simplex virus
+ECG- Echo Cardio Gram UTI-Urinary Tract Infection
+ECHO- Echo Cardio Graphy VAP-Ventilator Associated Pneumonia
+EGA-Estimated Gestational Age HAP-Hospital Acquired Pneumonia
+ENT-Ear Nose Throat VDRL-Venereal Disease Research Laboratory
+ESBL-Extended-Spectrum Beta- Lactamase VRE-Vancomycin Associated Enterococci
+Dr..S. Venkatesh, Director, National Centre for Disease Control, New Delhi.
+Dr..L.S. Chauhan, Ex-Director, National Centre for Disease Control, New Delhi.
+Dr. A. K. Gadpayle, Director PGIMER and Medical Superintendent Dr. RML Hospital, New Delhi
+Dr. T. S. Jain, President, Hospital Infection Control Society, India
+Dr. Chand Wattal, Senior Consultant, Clinical Microbiology, Sir Ganga Ram Hospital, New Delhi
+Dr. S. Aneja, Director Professor, Paediatrics, Kalawati Saran Children Hospital & Lady Hardinge Medical College, New Delhi
+Dr. Abdul Ghafur, Consultant Infectious Diseases & Clinical Microbiology, Apollo Hospital, Chennai
+Dr. Manju Puri, Professor &Head Gynecology and Obstetrics, Lady Hardinge Medical College and Smt Sucheta Kriplani Hospital, Delhi
+Dr. Ajit Sinha, Head Surgery, Safadarjang Hospital, New Delhi
+Dr. Varinder Singh, Professor Paediatrics, Kalawati Saran Children Hospital & Lady Hardinge Medical College, New Delhi
+Dr. Usha Baveja, Senior Consultant, Microbiology, Medanta-The Medicity, Gurgaon, Haryana
+Dr. Renu Dutta, Director Professor, Microbiology, Lady Hardinge Medical College, New Delhi
+Dr. Rajni Gaind, Consultant and Professor, Head Microbiology,VMMC & Safdarjang Hospital, New Delhi
+Dr. Raman Sardana, Head & Chairman, Hospital Infection Control & Microbiology, Indraprastha Apollo Hospitals, Sarita Vihar, NewDelhi.
+Dr. Vikas Manchanda, Assistant Professor, Microbiology, Maulana Azad Medical College, New Delhi
+Dr. Anita Kotwani, Ex-Associate Professor, Pharmacology, Vallabhbhai Patel Chest Institute, Delhi
+Dr. Charoo Hans, Head Microbiology, PGIMER and associated Dr. RML Hospital, New Delhi
+Dr. Sudha Chandelia, Assistant Professor, Pediatrics & Division of Critical care, PGIMER and associated Dr. RML Hospital, New Delhi
+Dr. Piyush Jain, Assistant Professor, Medicine, PGIMER and associated Dr. RML Hospital, New Delhi
+Dr. Shashi Khare, Ex-Additional Director, Microbiology, National Centre for Disease Control, New Delhi.
+Dr. Sarika Jain, Assistant Director, Microbiology, National Centre for Disease Control, New Delhi.
+Contributors/Reviewers-
+Dr K. K. Aggarwal, Hon’ble Secretary General, Indian Medical Association, Delhi
+Dr Jagdish Chandra, Director Professor & Head Paediatrics, Kalawati Saran Children Hospital & Lady Hardinge Medical College, Delhi
+Dr.Anupam Prakash, Associate Professor, Medicine, Lady Hardinge Medical College & associated Smt Sucheta Kriplani Hospital, Delhi
+Dr. Ravinder Kaur, Director Professor & Head Microbiology, Lady Hardinge Medical College, New Delhi
+Dr. Sonal Saxena, Professor Microbiology, Lady Hardinge Medical College, New Delhi
+Dr. Anil Garg, C.M.O. (SAG) Medicine, Deen Dayal Upadhayaya Hospital, New Delhi
+Dr. Harish Gandhi, C.M.O. (SAG) Ophthalmology, Deen Dayal Upadhayaya Hospital, New Delhi
+Dr. K. K. Kumra, C.M.O. (SAG) Orthopedics, Deen Dayal Upadhayaya Hospital, New Delhi
+Dr. Manisha Jhawar, President Elect, Surat Ob & Gyn Society, Surat, Gujarat
+Dr. Anurag Aggarwal, Assistant Professor, Pediatrics, Maulana Azad Medical College and associated Lok Nayak Hospital, New Delhi
+Dr. Narender Saini, Former Hon’ble Secretary General, Indian Medical Association, Delhi
+Dr. Rakesk Kumar. Mahajan, Professor & Consultant, Microbiology, PGIMER and associated Dr. RML Hospital, New Delhi
+Dr. Kamini Walia, Sr. Scientist, Indian Council of Medical Research, Ansari Nagar, New Delhi
+Dr. Padmini Srikantiah, Senior Medical Epidemiologist, Centers for Disease Control and Prevention, Delhi
+Dr. S. Roy Choudhury, Professor & Head, Kalawati Saran Children Hospital & Lady Hardinge Medical College, New Delhi
+Dr. Sunil Gupta, Additional Director and Head, Microbiology, National Centre for Disease Control, New Delhi.

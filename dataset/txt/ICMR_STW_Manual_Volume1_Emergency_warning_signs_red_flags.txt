@@ -1,0 +1,453 @@
+======================================================================
+  Topic: Emergency warning signs (red flags)
+======================================================================
+  Source Document: STW Manual Volume 1 - Standard Treatment Workflows
+  Source: ICMR
+  Document URL: https://www.icmr.gov.in/icmrobject/custom_data/pdf/downloadable-books/STW_Manual_v1.pdf
+  Keywords: emergency, red flag, warning sign, life-threatening, critical, urgent, danger, emergency department, triage, red flags, escalation, immediate, critical care
+  Extracted: 2026-07-21 07:23:32
+======================================================================
+
+MANAGEMENT PRINCIPLES:
+- Variable heart sound
+• Categorize AF LOOK FOR IMMEDIATE INTERVENTION
+LOOK FOR RISK FACTORS • Look for immediate intervention INDICATORS:
+• Prior valvular heart disease or indicators
+CHF or MI • Assess stroke risk & need for • Systolic BP 90 mmHg, HR > 150 or
+Pharmacological Cardioversion
+• Plain X-ray chest
+• Immediate cardioversion after heparinization,if
+• Thyroid evaluation
+hemodynamic instability CHF
+2. TEMPORARY PACEMAKER INSERTION • Non-diagnostic ECG
+(iv dopamine or adrenaline may be given till the time TPI can be placed)
+INDICATIONS FOR URGENT TREATMENT/REFERRAL GENERAL APPROACH TO PATIENTS WITH SYMPTOMATIC BRADYCARDIA
+• Hypotension (SBP <90 mmHg), impaired consciousness or 1. Rule out associated conditions
+ongoing chest pain - Renal dysfunction, hyperkalemia
+2. If successful, transfer patient for PCI within 3-24 hours
+POST PROCEDURE
+3. If thrombolysis failed, transfer patient immediately for PCI capable hospital
+4. Enoxaparin (preferred over unfractionated heparin) to be continued till PCI OR discharge
+1. Continue dual antiplatelets for at least 1 year
+Neuralgia or herpes
+PATIENT WITH STEMI IN 12-24 HOURS
+Transfer to PCI capable hospital immediately If ongoing pain, thrombolysis and transfer immediately
+PATIENT WITH STEMI AFTER 24 HOURS
+Angiography with a view to PCI only if any of following/ Contra indications of angiography:
+<120 mins?
+Long acting: 25 -100 mg OD Thrombolyic Therapy:
+Nitrates: Tenecteplase Immediate
+transfer to
+PCI centre
+Ace-inhibitor 10 mg IV bolus, repeat after 30 30 mins
+Ramipril 2.5 -10 mg OD min
+Immediately
+Enalapril 2.5 -10mg BD Alteplase
+Oxygen: 15 mg IV bolus followed by
+If oxygen saturation below 90% 0.75 mg/Kg over 30 min upto No Successful Immediate
+fibrinolysis fibrinolysis
+Morphine: 50 Kg weight, then 0.5 mg/Kg Yes
+Immediate
+Titrated in a dose of 2-4 mg IV every 15 minutes over 60 min up to 35 mg PCI centre
+• Pain lasting for more than 20 minutes • Associated breathlessness, profuse sweating or syncope
+• Recurrent or ongoing pain or rest pain • Hemodynamic instability
+RED FLAG
+Refer as emergency to nearest Primary PCI/Thrombolysis capable centre
+SIGNS
+Rest pain beyond 24hrs or without above features may be referred early for further evaluation
+- Hypotension or LVEF <40%: Refer for
+- Systolic murmur revascularization Revascularization strategy:
+- Arrythmia -Low risk patients: 1. Very High risk: Urgent re-vacsularization (within few hours) after loading preferably
+Conservative management with Ticagrelor or prasugrel if PCI is planned
+Life style modification 2. High risk patients: Early revascularization (within 24 hours)
+Clinical instability GRACE > 140, TIMI >4 GRACE 109-140, TIMI2-3 GRACE <109, TIMI <1
+Elevated Cardiac Enzyme Levels 14
+Immediate invasive Early invasive Delayed invasive Medical/ non-invasive
+Sum Total= GRACE score of patient <2 h 2-24 h 25-72 h strategy
+If at non-PCI-capable hospital Clinical instability. rise in
+Very high risk: Immediate transfer to cTn, or ECG changes
+INVESTIGATIONS PCI-capable hospital
+High risk: same-day transfer
+∙ Rhinorrhoea and nasal congestion in second trimester of pregnancy is considered hormonal in etiology and is to be managed with
+saline irrigation/ drops
+RED FLAGS FOR REFERRAL TO DISTRICT HOSPITAL
+∙ Known diabetic/ immunocompromised
+∙ Suspicion of complications viz. (A) Orbital involvement (Periorbital edema/ erythema, displaced globe,
+treatment at tertiary level
+malignant lesion
+RED FLAG SIGNS
+FOLLOW UP SERVICES QUALITY ASSESSMENT PARAMETERS
+1. Continued nasal lubrication for 2 weeks with liquid 1. Recurrence of episodes
+ICD 10 H90.5
+Disabling hearing impairment (31 or more dB HL in better ear) may affect language development and learning outcomes and
+hence needs urgent intervention
+WHEN TO SUSPECT IN CHILDREN
+UNIVERSAL HEARING SCREENING FOR
+CONGENITAL DEAFNESS
+1. Parental concern about delayed speech, language, and
+developmental delay (refer to red flags) • Community based hearing screening:
+2. Family history of Hearing Loss (HL). i. May be co-ordinated with
+3. Exposure to ototoxic drugs/ hyperbilirubinemia requiring immunization schedule
+audiologist/ ENT specialist. 4. Sensorineural Hearing loss (SNHL) due
+3. Tympanic membrane mobility test/ tympanometry. to various causes as indicated earlier
+RED FLAGS POINTING FOR URGENT HEARING EVALUATION
+- 6months- no head turning to the side of calling
+- 1yr- no babbling/ speech like sound production
+CLINICAL EXAMINATION
+• Airway assessment to rule out stridor or respiratory compromise
+• Look for signs of dehydration
+• Monitor temperature, heart rate, respiratory rate, BP, and signs
+PHC/PRIMARY LEVEL DISTRICT HOSPITAL
+INDICATIONS FOR I&D
+1. Cautiously assess the 1. Hospitalization: As an emergency for close watch and intensive
+airway. If found management. • Necrotizing fibrofascitis
+compromised, do 2. Airway management: In progressive disease, in view of impending • Abscess formation
+endotracheal intubation/ airway compromise, consider securing the airway early. During acute • No response to antibiotics over
+consider tracheotomy respiratory difficulty, tracheostomy should be done if intubation is 48-72 hours
+2. Immediately gain an IV difficult • Deterioration despite antibiotics
+access for hydration, broad 3. Correction of fluid and electrolyte imbalance over 24 hours
+spectrum antibiotics and 4. Antibiotics: Early and aggressive IV antibiotic therapy with a • Airway compromise or impending
+Neoplasia
+• Watery otorrhoea (may be associated with trauma) : CSF Otorrhoea
+CLINICAL EXAMINATIONS INVESTIGATIONS RED FLAGS FOR REFERRAL TO DISTRICT LEVEL
+• Otoscopy as a part of Complete • Pure tone audiometry
+• Periaural abscess or cellulitis
+physician (Tele-otoscopy sugar (fasting and postprandial) • Severe headache with neck stiffness/ vomiting /
+interpreted by physician) • CT/ MRI in suspected complications altered sensorium.
+• Hearing evaluation by (refer to red flags) • Facial palsy/ Neurological defecits
+conversation/ whisper/ Tuning • Soft tissue x ray nasopharynx (To • Diabetic with severe deep seated ear pain / neural
+forks tests examine adenoid enlargement in defecits (Skull base osteomyelitis)
+PRELIMINARY
+DESIRABLE RED FLAGS
+• Temperature chart: fever is usually absent or low-grade in viral pharyngitis
+• Check for vitals/ signs of dehydration due to compromised oral intake due to odynophagia
+• Monitor urine volume & body weight
+• Reduced urine output
+• Identify and treat life-threatening complications
+• Dark, concentrated urine
+• Correct hydration status
+• PD if indicated • Look for underlying CKD • Kidney biopsy
+• Timely referral after stabilisation • Dialysis (PD or HD) • Dialysis (PD or HD)
+RED FLAGS FOR URGENT INDICATIONS FOR DIALYSIS FOLLOW-UP OF AKI
+REFERRAL • Fluid overload • UO > 1L, stable or falling creatinine, no symptoms: stop
+• Pericarditis dialysis
+needed (>6 months) • Prepare treatment plan and refer back to primary care
+ADMISSION CRITERIA: Initial evaluation, kidney biopsy, or management of complications
+TERTIARY CARE HOSPITALS Cold Peripheries Accelerated hypertension
+• Detailed history and clinical examination
+SIMPLE CYSTITIS/ LOWER UTI PRIMARY CARE INITIAL ASSESSMENT
+• Dysuria, urgency, frequency • History and Examination • History
+• Look for red flag signs and • Symptoms
+PYELONEPHRITIS/ UPPER UTI refer • Recurrent UTI
+WHAT IS UTI? • Fever • Refer special groups • Diabetes
+Plenty of Urine alkalinizer recommended eg citrate Phenazopyridine Local Estrogen creams for recurrent Paracetamol Cranberry
+water - Avoid if patient on nitrofurantoin 200mg tid for 2 days UTI in post menopausal women for pain can be used
+RED FLAG SIGNS - REFER
+• Pyelonephritis • Special situations (Children, pregnancy, • Non response within 3 days of AB
+• Complicated UTI males except simple cystitis, catheter UTI) • Recurrent UTI
+hypothyroidism, chronic meningitis
+- Vascular risk factors
+• Presence of red flags
+• Neuroimaging CT/MRI- to rule out subdural hematoma/
+• Lab investigations- CBC, biochemistry, liver function
+hemogram, lipd profile, vit D levels, TFT, VDRL, retrovirus
+• Initiation of treatment/drugs; treatment for co-morbid
+RED FLAGS
+after counselling (whenever feasible and high index of
+conditions (including depression, vision, hearing deficits
+injury
+• Encouraging patient and caregiver participation in an
+immediate need to the person with severe dementia
+• Alcoholism and
+ongoing support program for them.
+• Follow up and monitor for side effects of drugs/ red flags
+falls
+• Avoid antipsychotics until necessary
+in patient/ signs of danger
+• Interaction with, training of MOs at PHC/UPHC and
+• Follow-up of difficult patients under the guidance of
+drops/ falls, stool incontinence, lasting for few mins EPILEPTICUS (SE) -
+out of context
+brief jerks tongue bite, drooling (usually<5 mins) MEDICAL EMERGENCY
+PRIMARY HEALTH CENTRE (MEDICAL OFFICER) REASONS FOR REFERRAL DISTRICT HOSPITALS
+• Clinical diagnosis of epilepsy: detailed history from an eyewitness (centres with specialists like • Careful evaluation of all
+- Anti Epileptic Drug (AED broad spectrum, low dose, start low go slow, except
+status epilepticus) stabilization - CBC, liver function
+- Emergency medical care of status epilepticus • Non response to adequate tests, antiepileptic drug
+• Treatment counselling: side effects/toxicities of drugs, red flags, importance of dose and duration of levels, routine
+adherence, maintaining treatment diary medication biochemistry,
+• Advice on prevention of seizures: regular medication, sleep 7-8 hrs, avoid excess • Serious side effects hemogram, lipid profile,
+• Training of MLP/ANM/ASHA on epilepsy
+• Monitor side effects of
+• For excessive alcohol use, refer to ANM/MLP where psychosocial interventions are RED FLAG SIGNS
+AED
+carried out for substance use disorders
+Out of Hospital/home : Buccal/Intranasal IMDZ with acute repititive seizures/status (0.3-0.5 mg/kg) ICU
+IV Midazolam loading 0.2 mg/kg
+EMERGENCY ROOM
+OR CIV 0.05-0.5 mg/kg/hr
+(can go up to 2 mg/kg/hr)
+patient’s life consciousness occurs within seconds to minutes, • Non responding
+• Focal neurologic signs • Fever, neck stiffness or meningism thunderclap headache) headaches
+(not typical aura) • New onset of severe headache in • New headache type in a patient • Headaches with danger
+• Severe headache pregnancy or postpartum or while with malignancy or signs should be
+awakening from sleep on hormone treatment immunosuppression immediately referred and
+investigated for
+potentially dangerous
+RED FLAG SIGNS conditions
+TREATMENT OF MAJOR CATASTROPHIC HEADACHES AT TERTIARY CENTRE
+Headache with fever, Progressive
+Rule out circulatory shock, ongoing convulsions and hyperthermia/hyperpyrexia(core temperature > 40.5°C • Inj Mannitol
+or hypothermia(< 36.5°C) • Inj Steroids
+Establish IV access-urgent blood for hemogram/sugar/electrolytes/malaria testing-peripheral smear/rapid CRITERIA FOR
+antigen detection REFERRAL
+Altered
+When IV access not available-intra nasal or buccal Midazolam 0.2 mg/kg /intra rectal Diazepam 0.3-0.4 mg/kg and ICU
+management are
+Urgent referral to higher centres with intensive care facilities required.
+AT SECONDARY CARE LEVEL( TALUK, DISTRICT) HEADQUARTERS HOSPITAL
+ESSENTIAL DESIRABLE
+Quinine 20 mg/kg bolus
+mass lesions/herniations.
+• Urgent referral to higher centres with Intensive
+Emergency CT/referral to centre with 24 hour CT facilities care facilities
+CRITERIA FOR REFERRAL
+• Altered sensorium/seizures/focal deficits/hemodynamic instability –where imaging and ICU management are required.
+AT TERTIARY CARE HOSPITALS-SELECTED DISTRICT HOSPITALS/MEDICAL COLLEGES
+• Neuroimaging-MRI/CT with contrast to rule out abscess/herniations.
+If abscess-emergency neurosurgical consultation for favour of aspiration –open/stereotactic
+• Blood cultures-aerobic/anaerobic
+• CSF analysis-biocehmistry/cytology/gram staining/culture-bacterial , AFB and fungal/viral PCR/TB-PCR/fungal antigen
+ICD-10-I63, I64
+SYMPTOMS
+WARNING SIGNS (BEFAST)
+• Numbness or weakness, especially on one side of
+• BALANCE : Loss of balance or
+• Determine time of symptom onset or last known normal, and obtain family • Blood Sugar
+contact information, preferably a cell phone • Lipids
+• Triage and RAPID TRANSFER of patient to nearest district hospital with CT • Renal parameter
+Scan facility or Stroke center with facility for thrombolysis
+• Referal hospital to be notified to handle the referred patient with stroke
+Height gestation
+HIGH RISK PREGNANCY
+DANGER SIGNALS FOR PATIENT TO REPORT TO HEALTH
+FACILITY
+• Any H/o medical illness, previous caesarean section, past obstetric
+Counselling for HIV testing
+• Facility for delivery
+Danger signs • Support persons
+• Institutional delivery • Birth companion
+∙ • Means of transport in emergency
+Birth preparedness
+∙ Early & exclusive breastfeeding for six months • Blood donors (if required in emergency)
+ASSESSMENT OF FUNDAL HEIGHT & ITS CORRELATION WITH
+GESTATIONAL AGE
+analgesics.
+• Sample to be sent for centre.
+• Warning signals to report backa re to be
+histopathology and • Insertion of the dilator
+explained at the time of discharge - severe
+derangement of vital parameters is PPH
+• Call for help
+RED FLAG SIGN:
+SUPPORTIVE MANAGEMENT
+• Rapid Initial Assessment - evaluate vital signs: PR, BP, RR and Temperature
+brief instant) no improvement with treatment
+• Signs of dehydration &
+• Immediately (normal) over 5 days
+classify dehydration
+MANAGEMENT
+d) Skin pinch - goes back very slowly d) Skin pinch - goes back slowly
+NO DEHYDRATION: PLAN A SOME DEHYDRATION: PLAN B SEVERE DEHYDRATION: PLAN C
+• Fluids • Manage in clinic /daycare facility with recommended • Urgent referral to hospital
+• Give extra fluids (as much as child amount of ORS (75ml /kg) over 4 hour period • Mother to continue rehydration by giving
+will take) until diarrhea stops. • If weight is not known frequent sips of ORS during transport or use
+kg kg 15.9 kg 29.9 kg more CAN YOU GIVE INTRAVENOUS
+• 2 yrs or more → 100 -200ml
+(IV) FLUIDS IMMEDIATELY?
+200 - 400 - 600 - 800 - 1200 - 2200 -
+• On ORS packet check whether IN mL 400 600 800 1200 2200 4000
+200ml or 1 litre of clean water is NO
+needed • After 4 hours reassess the child, classify dehydration • Start IV fluid immediately
+• Frequent small sips with spoon or and select appropriate plan (A /B/C) • Ideal fluid is Ringer lactate solution / Normal
+cup. saline (DNS in malnourished)
+• Give extra fluids, zinc supplement, feeding advise and
+• If child vomits, wait 10 minutes
+counselling regarding danger signs* as in plan A
+FIRST GIVE THEN GIVE 70
+then continue slowly. • Follow up in 5 days if no improvement AGE 30 ML/KG IN ML/KG IN
+PATIENT EDUCATION
+and clean water, unsweetened fresh
+• Danger signs*
+fruit juice and coconut water • If child can drink, give ORS by mouth while
+• Hygiene practices
+• Persistent diarrhea:
+• Give ORS (about 5 ml/kg/hour) as soon as
+• Danger signs (return immediately) Preferable test- stool routine microscopy,
+the child can drink: usually after 3-4 hours
+• Passing many watery stools urine routine microscopy, urine culture ,
+DENGUE FEVER
+ICD-10-A90
+SYMPTOMS WARNING SIGNS
+Fever and two of the following
+• Abdominal pain or tenderness
+Dengue without Dengue with Severe
+ASSESSMENT
+warning signs warning signs dengue
+TREATMENT OF PROBABLE DENGUE SEVERE REASONS FOR REFERRAL
+DENGUE
+WITHOUT WARNING SIGNS
+• Cold extremities,
+restlessness
+Look for anemia, acidosis,
+myocardial dysfunction and
+In case of shock, start bolus and arrange for urgent referral with continuous monitoring
+treat accordingly
+by a health professional to facilities with a PICU.
+STABILIZATION FOR OBSERVATION/ TERTIARY CARE CENTRE EMPIRIC MANAGEMENT CONSIDER DISCHARGE WHEN
+MANAGEMENT IN
+Manage urgent issues • All neonates (after appropriate • Consider based on • Afebrile > 48 hours or
+• Decrease body • Young infants with toxic stabilization and/or likely diagnosis, fever is showing
+temperature with appearance. initial management) : sickness status, and defervescence
+hydrotherapy. feed, lethargy, irritability, disease. • Empiric treatment addition to fever)
+• Manage any dehydration, etc. • Confirmed should be tailored resolved/resolving
+life-threatening issue. • >14 days illness without complications of the based on • Physician is satisfied that
+• Consider first dose diagnosis. primary illness subsequently available further care can be
+antibiotic in suspected • Any reason deemed by investigation reports & continued on
+1. World Health Organization. Integrated Management of Childhood Illness: distance learning course.
+http://apps.who.int/iris/bitstream/handle/10665/104772/9789241506823_Module-5_eng.pdf;jsessionid=942F89F89671BA396EC7F46C9B5C1158?sequence=7
+2. Mahajan P, et al. Consensus Guidelines on Evaluation and Management of the Febrile Child Presenting to the Emergency Department in India. Indian Pediatr 2017; 54: 652-60.
+3. World Health Organization 2015. Government of India National Guidelines for Clinical Management of Dengue Fever.
+4. Kliegman RM (ed). Nelson Textbook of Pediatrics 20th edition, 2016.
+DIAGNOSTIC ALGORITHM
+CHILD (2-59 MONTHS OF AGE WITH FEBRILE ILLNESS (WITH WARNING SIGNS)
+GOOD PERIPHERAL PERFUSION POOR PERIPHERAL PERFUSION**
+With fast pulse, cold peripheries, poor pulse volume, CRT >3 seconds
+A Is the child Alert? If not; V Is the child responding to Voice? If not; P Is the child responding to Pain?; U The child who is Unresponsive to voice (or being
+*DISABILITY (AVPU SCALE)
+shaken) AND to pain is Unconscious *Anything below A should be classify as danger sign
+October/
+This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are
+• Not gaining weight
+pitting oedema
+• Lethargic TRIAGE
+• Consider MAM if MUAC is
+• Disinterested in surroundings
+• Inj.. Ampicillin – 50 mg/kg/iv or im X 6hrly Plus inj. Gentamicin- 7.5 mg/kg iv or im, OD for 7-10 days
+Facilities for supportive
+INFECTIONS • If no response within 48 hrs or critically ill give inj. Ceftriaxone 50 mg/kg, OD for 7-10 days
+monitoring,
+(empirically) • When accepting orally, switch to oral amoxicillin 40-45 mg/kg/dose twice a day for 7 days
+Asthma/allergy in family.
+consider asthma.
+PRESENTING GENERAL DANGER SIGNS
+Not able to drink, persistent
+alertness, cyanosis, clubbing, refill time, pulse oximetry. Severe Acute Malnutrition rhonchi.
+stridor, grunting. (SAM).
+DIAGNOSTIC ALGORITHM Child age 2–59 months RED FLAG SIGNS
+with cough and/or Irregular or gasping respiration,
+difficult breathing. cold extremities, altered
+months >50; 1-5 years >20 ) and/or chest indrawing with any of the
+Cough and cold,
+years>40; >5 years >20 ) general danger signs (not able to drink, persistent
+no breathing
+and/or chest indrawing vomiting, convulsions, lethargic or unconscious,
+oxygen saturation>92%. stridor in a calm child or severe malnutrition).
+NO PNEUMONIA PNEUMONIA SEVERE PNEUMONIA
+Red flag signs positive
+No red flag signs
+Admit or refer to facility with following:
+Admit or refer to a facility with
+people or damages things, or gets injured severity (consider another
+• Impatient, always in a hurry, can’t wait for his turn, psychiatric disorder such
+does not care for danger, acts without thinking
+as bipolar affective
+disorder, hypomanic or
+• Treatment of associated problems vegetables. • Tell and show how to do things (modelling),
+(vitamin or mineral deficiency or • Parallel vocalization to improve utterances (making make the tasks simpler, break activities in simple
+epilepsy, ADHD, vision/ hearing the same sound as the child immediately). steps and teach one step at a time, notice and
+issues,) – refer to appropriate STW • Improve conceptual skills by classifying, arranging, praise even minor efforts and improvements
+• Avoid overprotection, sorting, and recognizing and naming activities (for (rewarding or reinforcing), using hand-on-hand
+• Reduced self-esteem and self-confidence • Suicidal idea family
+• Ideas of guilt and unworthiness • Suicidal intent support
+• Immediate risk for attempt
+• Bleak and pessimistic views of the future
+CLINICAL • Ideas or acts of self-harm or suicide
+• No improvement in 2nd • Pregnancy / Lactation period - • Reconfirm Diagnosis
+line treatment Pre Conception counselling and • Assess other psychiatric comorbidities
+• Immediate risk for preferred drug is • Partial Responder - Optimise the SNRI /TCA or Augment
+suicidal attempt / Tab. Sertraline 50 mg – use with Tab. Lithium 300 to 600mg /per day or Tab. Thyroxine
+thought lowest possible dose 25 - 50 ug per day.
+WELLNESS CENTERS PHC
+Identify, educate and refer to PHC INITIATE TREATMENT: FOLLOW UP: REASONS FOR REFERRAL TO TALUK / DISTRICT LEVEL:
+If immediate threat to self/ others, • T. Risperidone • 2 weeks after initial contact: Check for changes • Diagnostic confusion / suspicion of
+refer to Taluk / District center 2mg HSx1 week f/b in symptoms and adverse effects (excess sleep, organic condition
+3 – 4 mg HS + extrapyramidal symptoms (EPS), tiredness) • Substantial risk of harm to self or others
+over-protected primary care (see SUD -Verbal cognitive & social-skill risk of
+increase
+• Consider for assertive module) de-escalation deficits relapse &
+serum levels
+less-sedating follow up • -IV sedation, - Address vocational/ risk of
+Control
+• Reassess at 3-4 weeks – good response: in favour of asthma diagnosis
+• Patient education for compliance, warning signs, triggers, inhaler technique, PEF
+monitoring
+Add low dose • Inhaler technique to be monitored
+reduced, heart rate <100 bpm, respiratory rate <30/ min, room air sPo2 >94%
+• Schedule follow-up outpatient visit at one week
+LIFE-THREATENING EXACERBATION
+Altered sensorium, orthopnea, cyanosis,
+NON-SEVERE ACUTE ASTHMA
+paradoxical breathing, hypotension, and/ or
+• If none of the above features present – manage on outpatient basis
+bradycardia (heart rate <60 bpm) – immediately
+• Continue additional inhaler doses as needed
+refer to higher centre with ICU facility
+ipratropium (1.25 mg/ 0.5 mg),
+repeated as needed at
+20-minute interval RED FLAG SIGNS FOR PEOPLE HAVING EXCERBATION ADMISSION CRITERIA
+• Amoxycillin 500 mg TDS/ • Altered sensorium 1. Severe symptoms; sudden worsening of
+resting dyspnea,
+HISTORY • Rule out precipitating causes like diabetes mellitus, alcohol
+DEFINITION: consumption, recent surgery, UTI, constipation, cold exposure,
+Emergency prolonged travel and neurological conditions
+condition • Medication history
+characterized • Look for risk factors
+DETRUSOR transverse myelitis, stroke, head injury anti-histaminics, anti-diarrhoeals, flavoxate
+INVESTIGATIONS
+As AUR is an acute emergency, no investigation is required before catheterization to relieve symptoms. The volume of urine
+drained should be documented.
+DESIRABLE OPTIONAL (ONLY BY SPECIALISTS)
+• Prostate: inflammation, benign WHEN TO REFER
+• Haematuria with hypertension /
+hyperplasia, malignancy (WARNING SIGNS)
+albuminuria
+• Persistent severe haematuria
+SEMEN ANALYSIS (ESSENTIAL)
+• At least two- samples 1-2 months apart ; Abstinence of 1-3 days.; Collected in sterile, medical grade plastic wide mouth containers.
+• Provided within the lab or transported within an hour at room temperature and examined immediately
+• WHO 2010 criteria for normal report. Volume: >1.5, ml, Sperm conc.: >15 million/ ml, Sperm motility: >40% , Progressive > 32%, Sperm morphology: >4% normal
+forms, Leukocyte density: <1 million/mL
+Readily available, inexpensive, minimal radiation but needs preparation hence may
+X-KUB • Order X-KUB and Ultrasound in all patients of
+not be the preferred test in emergency settings
+suspected renal stones (90% of renal stones are
+Readily available, no radiation, safe test in pregnancy, detects radio-opaque).
+Preferable to do urinary oxalate and citrate levels too.
+MANAGEMENT ALGORITHM
+Warning signs for
+∙ Increase daily fluid Analgesics Flank Pain,
+immediate referral
+intake to ensure a Hydration Hematuria
+∙ Anuria
+Solid • Ch. inflammatory, (e.g. Filariasis, TB)
+• Tumors
+PAINFUL SWELLING
+CONFIRM BY
+• Sudden onset TORTION TESTIS • Scrotal doppler
+• O/E tender enlarged testis, pain (More common in REFER URGENTLY FOR
+increases on elevating testis adolescents)
+ATTEMPT EXPERT CONSULTATION
+• Ac. Epididymitis
+Dermatofibroma;
+based on expert opinions and available scientific evidence. There may be variations in the management of an individual patient based on his/her specific condition, as decided by the

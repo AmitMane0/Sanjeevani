@@ -1,0 +1,28 @@
+======================================================================
+  Topic: Fever
+======================================================================
+  Source Document: Paediatrics STWs - Dengue Fever
+  Source: ICMR
+  Document URL: https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952338_paediatrics_dengue_fever.pdf
+  Keywords: fever, pyrexia, hyperthermia, temperature, febrile, febrile child, fever management
+  Extracted: 2026-07-21 07:22:34
+======================================================================
+
+Ministry of Health and Family Welfare, Government of India
+Standard Treatment Workflow (STW) for the Management of
+DENGUE FEVER
+ICD-10-A90
+SYMPTOMS WARNING SIGNS
+Fever and two of the following
+• Abdominal pain or tenderness
+criteria –
+treatment
+• Bleeding and
+• Paracetamol for fever: avoid • Severe bleeding
+hemoconcentration
+NSAIDs • Rising PCV &
+DISCHARGE CRITERIA (ALL OF THE FOLLOWING CONDITIONS MUST BE PRESENT)
+CLINICAL LABORATORY
+• No fever for 48 hours • Increasing trend of platelet count
+• Improvement in clinical status (check for general well-being, appetite, haemodynamic • Stable haematocrit without intravenous
+status, urine output, respiratory distress) fluids

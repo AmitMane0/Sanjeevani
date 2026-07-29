@@ -1,0 +1,419 @@
+======================================================================
+  Topic: Chest pain
+======================================================================
+  Source Document: Standard Treatment Protocol of Emergency Health Service Package
+  Source: WHO
+  Document URL: https://cdn.who.int/media/docs/default-source/nepal-documents/hss_nepal/standard-treatment-protocol-of-emergency-health-service-package.pdf
+  Keywords: chest pain, cardiac, angina, myocardial infarction, heart attack, cardiovascular, cardiac pain
+  Extracted: 2026-07-21 07:25:10
+======================================================================
+
+Adult Basic Life Support 28
+Paediatric Basic Life Support 29
+Paediatric Cardiac Arrest Algorithm 30
+Adult Cardiac Arrest Algorithm 31
+Adult Tachycardia with a Pulse Algorithm 32
+Adult Bradycardia Algorithm 33
+Adult Post- Cardiac Arrest Care Algorithm 34
+LIST OF EMERGENCY CONDITIONS 35
+1. Respiratory Emergencies 37
+2. Cardiac Emergencies 62
+3. Neurological Emergencies 89
+4. Gastrointestinal Emergencies 101
+Figure 13 Log roll 27
+Figure 14 Log roll 27
+Figure 15 Acute anterior wall myocardial infarction 68
+Figure 16 Acute inferior wall myocardial infarction 68
+Figure 17 Atrial fibrillation with fast ventricular rate 76
+Figure 18 Supraventricular tachycardia 78
+AMS: Acute Mountain Sickness
+ANM: Auxiliary Nurse Midwife
+AP: Angina Pectoris
+APH: Antepartum Haemorrhage
+ARB: Angiotensin Receptor Blockers
+CBD: Common Bile Duct
+CCEEV: Cell Culture Vaccines and Embryonated Egg-based Vaccines
+CCF: Congestive Cardiac Failure
+CCU: Critical Care Unit
+CHB: Complete Heart Block
+CURB: Confusion, Urea, Respiratory rate, Blood pressure
+CVA: Cerebrovascular Accident
+CVS: Cardiovascular System
+CXR: Chest X-ray
+DAI: Diffuse Axonal Injury
+--- Page 14 ---
+STANDARD TREATMENT PROTOCOL OF EMERGENCY HEALTH SERVICE PACKAGE
+ECC: Emergency Cardiovascular Care
+ECG: Electrocardiogram
+ED: Emergency Department
+MAP: Mean Arterial Pressure
+MDGP: Medicine Doctor in General Practice
+MI: Myocardial Infarction
+MO: Medical Officer
+xiii
+NSAID: Nonsteroidal Anti-inflammatory Drugs
+NSSD: National Strategy for Sustainable Development
+NSTEMI: Non- ST Segment Elevation Myocardial Infarction
+O/B: Occult Blood
+OCS: Oral Cortico Steriods
+TE: Thromboembolism
+TIA: Transient Ischemic Attack
+TIMI: Thrombolysis in Myocardial Infarction
+TMJ: Temporomandibular Joint
+TMP: Trimethoprim
+TWG: Technical Working Group
+UA: Unstable Angina
+UFH: Unfractionated Heparin
+UGI: Upper Gastrointestinal
+Edema (HACE), Acute Respiratory Failure, Acute Respiratory Distress Syndrome
+(ARDS)
+2. Cardiac Emergencies: Chest pain, Acute Coronary Syndrome, Acute Myocardial
+Infarction, Arrhythmias- tachyarrhythmias and bradyarrhythmias, Acute Pulmonary
+Edema, Cardiac Tamponade, Cardiogenic Shock, Hypertensive Emergencies
+--- Page 23 ---
+remains in shock).
+Cardiogenic shock
+Assessment and treatment for MI, cardiac tamponade and cardiac arrhythmia
+If there is no clinical evidence of fluid overload, give fluids cautiously (250–500 ml).
+If there is clinical evidence of fluid overload, consider vasopressors.
+--- Page 48 ---
+Paediatric Cardiac Arrest Algorithm
+1. Start CPR CPR Quality
+• Begin bag- mask ventilation and give oxygen
+3-5min the 1 mg/mL concentration).
+• Consider advanced - Amiodarone IV/IO dose: 5 mg/kg bolus during
+airway No cardiac arrest. May repeat up to 3 total doses for
+refractory VF/pulseless VT or
+Lidocaine IV/IO dose: Initial: 1 mg/kg loading
+Go to 7 Hypothermia
+No Tension Pneumothorax
+Tamponade, cardiac
+Toxins
+12. Thrombosis, Pulmonary
+• If no signs of return of spontaneous circulation (ROSC), Thrombosis, Coronary
+go to 10.
+• If ROSC, go to Post Cardiac Arrest Care checklist
+--- Page 49 ---
+Adult Cardiac Arrest Algorithm
+• Give oxygen
+No Go to 5 or 7 Hypothermia
+Tension Pneumothorax
+12. Toxins
+• If no signs of return of spontaneous circulation (ROSC), Thrombosis, Pulmonary
+Thrombosis, Coronary
+go to 10 or 11.
+• If ROSC, go to post cardiac arrest care.
+• Consider appropriateness of continued resuscitation.
+• Maintain patient airway; assist breathing as necessary wide- QRS Tachycardia
+• Oxygen (if hypoxemic)
+• Cardiac monitor to identify rhythm; monitor blood Procainamide IV dose: 20-50 mg/min until
+arrhythmia suppressed, hypotension ensues, QRS
+pressure and oximetry
+• Maintain patient airway; assist breathing as necessary
+• Cardiac monitor to identify rhythm; monitor blood pressure
+and oximetry
+• IV access
+--- Page 52 ---
+Adult Post- Cardiac Arrest Care Algorithm
+ROSC obtained Initial Stabilization Phase
+Resuscitation is ongoing during the post-ROSC
+These evaluations should be done concurrently
+so that decision on targeted temperature
+management (TTM) receive high priority as cardiac
+interventions.
+Obtain 12-lead ECG - Emergent cardiac intervention: Early evaluation
+of 12-lead electrocardiogram (ECG); consider
+hemodynamics for decision on cardiac
+intervention.
+- TTM: If patient isn’t following commands, start
+Consider for emergent cardiac TTM as soon as possible; begin 32-36 degrees
+intervention if Celsius for 24 hours by using a cooling device
+with feedback loop.
+emergent • TTM Other critical care Hypothermia
+activities • Obtain brain CT management Tension Pneumothorax
+• EEG monitoring Tamponade, cardiac
+• Other critical care
+Pulmonary embolism
+Trauma
+Cardiovascular Acute pulmonary edema
+Acute coronary syndrome
+Cardiac tamponade
+Heart failure
+Neurological Acute stroke
+not) n Profound diaphoresis
+n Fever n Agitation/ altered mental status
+Chest pain
+Orthopnea, paroxysmal nocturnal dyspnoea
+Edema
+unstable • Complications of
+• If unable to tolerate NIV COPD treated
+• Respiratory/cardiac • Can use oral
+arrest medications/
+• LOC bronchodilator
+Cough, SOB Tachypnea
+Sputum (rusty, blood stained) Hypotension
+Pleuritic chest pain Cyanosis
+Malaise, anorexia Confusion
+Coarse crepitations
+- Productive cough, SOB - Tachycardia
+- Blood stained/ fetid sputum - Tachypnea
+- Chest pain on deep inspiration - Signs of consolidation
+- Fever, high grade, sudden onset
+Investigations:
+Symptoms Signs
+Sudden onset shortness of breath Tachypnea, tachycardia
+Pleuritic chest pain Decreased movement of affected side
+Fever, cough Decreased vocal resonance
+H/O underlying disease Decreased/ absent breath sounds over affected side.
+Clinical Features:
+Coughing up of blood, bright red frank blood or blood mixed with sputum
+Chest pain, SOB, fever
+Clubbing, lymphadenopathy
+Investigations
+Shortness of breath Sinus tachycardia
+Central chest pain Hypotension
+Cough Increased JVP
+Hemoptysis Peripheral oedema
+Chest imaging Bilateral opacities – not fully explained by effusions, lobar/lung collapse, or
+nodules
+Origin of edema Respiratory failure not fully explained by cardiac failure or fluid overload
+Need objective assessment (e.g. Echocardiography) to exclude hydrostatic
+edema if no risk factor present
+--- Page 80 ---
+2 CARDIAC EMERGENCIES
+Acute chest pain is the recent onset of pain, pressure or tightness in the anterior thorax
+between the suprasternal notch, xiphoid process and bilateral midaxillary lines.
+Chest pain could be a major and frequent manifestation of both cardiac and respiratory
+disease.
+Common causes of acute chest pain
+Visceral Pain • Angina (stable/unstable)
+• Acute myocardial infarction
+• Aortic dissection
+• Aortic aneurysm
+--- Page 81 ---
+Symptoms of potentially life threatening causes of chest pain
+Classification
+Disorder Location Character Radiation/ Associated features
+Perforated peptic Epigastric Severe, sharp Chest
+ulcer
+Difference between cardiac and non-cardiac chest pain
+Cardiac Non-Cardiac or pleuritic
+Centrally located or left sided Located anywhere in the chest
+n n
+2. ECG
+3. USG chest / abdomen
+4. Cardiac biomarkers
+Management:
+1. Initial assessment and resuscitation
+3 Types
+Disorder
+Unstable Angina (UA)
+Non- ST segment elevation
+Myocardial infarction (NSTEMI)
+ST elevation MI (STEMI)
+Clinical features
+±ECG changes + ECG changes ECG : ST elevation
+n n n
+Cardiac enzymes + Elevated cardiac Elevated cardiac
+normal enzymes enzymes
+--- Page 83 ---
+Unstable Angina/ NSTEMI
+Often described together as NSTE- ACS
+May be indistinguishable at initial evaluation.
+Clinical Features
+Chest Pain
+Retrosternal
+Radiation to neck, jaw, left shoulder
+- Transient ST elevation
+- New T wave inversion > 3 mm
+2) Cardiac biomarkers
+CK- MB Troponin
+UA Normal Normal
+c) Known CAD (≥ 50% stenosis)
+d) ST deviation≥ 0.5 mm
+e) Elevated Cardiac markers
+f) ≥ 2 episodes of Angina in 24 hours
+g) Aspirin use in 7 days
+*One point for each
+--- Page 85 ---
+Acute Myocardial Infarction
+A clinical syndrome characterized by sudden onset of severe chest pain due to complete
+occlusion of coronary artery by thrombus.
+WHO Criteria
+1. Chest Pain- Classical
+2. ECG changes - ST elevation
+- T wave inversion
+- Pathological Q wave
+3. Increase in cardiac markers- Troponin, CPK- MB
+*Diagnosis of MI if 2 out of 3 criterias are met
+a) Sudden onset, heavy, squeezing, crushing, stabbing pain, not relieved by rest or
+nitroglycerine
+a) Restless, sweating
+b) Respiratory: Bilateral crackles
+c) Cardiovascular: S3, systolic murmur, pericardial rub
+1) ECG
+--- Page 86 ---
+Figure 15. Acute anterior wall myocardial infarction
+Figure 16. Acute inferior wall myocardial infarction
+Size of infarct Changes in Lead
+1) Anteroseptal V- V
+--- Page 87 ---
+2) Cardiac enzymes:
+• CPK- MB
+• Troponin I
+--- Page 89 ---
+Cardiac Arrhythmias
+Tachyarrhythmia
+Palpitation
+Shortness of breath
+Dizziness, syncope
+Easy fatigability
+Anxiety
+ECG Findings
+Shock
+Seizures
+Ventricular Fibrillation
+It is the most important shockable cardiac arrest rhythm. Rapid irregular uncoordinated
+contraction of the ventricles resulting in immediate loss of cardiac output and can be fatal.
+ECG findings
+Rate >150bpm
+Symptomatic bradyarrhythmias
+Chest pain Hypotension
+Shortness of breath Orthostatic hypotension
+Note: used when there is delay in external pacing.
+3. Transcutaneous pacing
+Refer to cardiac center for TCP.
+--- Page 101 ---
+3) Ventilatory Support
+Non- invasive- Bi PAP, CPAP
+Invasive: Referral for intensive/ cardiac care
+--- Page 102 ---
+--- Page 103 ---
+Cardiac Tamponade
+Rapid accumulation of fluid in the pericardial cavity causing decrease in cardiac output
+and inability to sustain vital functions.
+Fatigue Kussmaul’s sign
+Chest pain Decreased heart sounds
+ECG: Low voltage ECG, electrical alternans
+CXR: Enlarged cardiac silhouette
+Echo: Confirmation of diagnosis
+Management
+3. Correct underlying cause
+Disposition
+Refer to higher center with cardiac care after stabilization.
+--- Page 105 ---
+Clinical Features of hypertensive emergency:
+Headache, vomiting, focal neurological deficit
+Chest pain, palpitation, dizziness
+Blurring of vision
+Muscle weakness, tingling, flaccid paralysis
+Abdominal distension, ileus
+Collapse / syncope – Cardiac arrhythmias
+Investigations: ECG
+K+ level ECG changes
+following exposure to high voltage lines.
+Lightening injuries may occur due to severe electric shock after being struck by
+lightening causing cardiac or respiratory arrest.
+Alternating current (AC):
+- More dangerous than direct current (DC)
+Cutaneous burns at the site of entry of circuit
+Exit wound is larger than the entry wound.
+Cardiac
+Arrhythmias (most common: Ventricular Fibrillation)
+Cardiac arrest
+Neurological
+Seizure, coma
+Investigation:
+CBC, Serum electrolytes, RFT
+ECG, Cardiac enzymes
+Scene and Pre-hospital care
+Keep urine output 2 ml/kg/hr in
+high voltage electric burn
+- Treat cardiac arrhythmias
+- DC shocks if ventricular fibrillation
+- Start CPR if cardiac arrest.
+Admission / refer to Discharge (after 12
+higher centres hrs observation)
+• Cardiac arrhythmias • Asymptomatic
+• Renal failure, patients
+myoglobinuria • Minor low
+C: Circulation - IV fluids
+- Inotropes, antihypertensives, antiarrhythmics,
+defibrillation/cardiac pacing
+Metabolic - Hypertonic dextrose, Hypertonic saline
+- Insulin, Sodium bicarbonate
+6. Disposition:
+If stable: Emergency observation
+If not: ICU for cardiac monitoring/ ventilation
+Watch for:
+1) Intermediate syndrome:
+1) Initially nausea, vomiting, pain abdomen, chest discomfort
+2) Hepatic- liver dysfunction, deranged coagulation profile, bleeding manifestations
+Cardiac- ST and T wave changes
+Respiratory- Pulmonary edema
+2) Nausea, vomiting, pain abdomen
+3) Shortness of breath, chest tightness
+4) Hypotension, shock, cardiac arrhythmias
+5) Metabolic acidosis
+treatment
+• Treat shock
+• Treat cardiac arrhythmias
+• Treat metabolic acidosis
+4) Disposition: ICU monitoring
+Wild honey Poisoning
+• It is consumed as an alternate source of medicine with the belief of reducing
+cardiovascular, gastrointestinal ailments.
+• Intoxication is produced from the vector of a few species of rhododendron due to a
+toxin known as grayanotoxin.
+Inotropes
+- Bradycardia (HR≤ 40): Inj. Atropine 1 ampule (1 ml=0.6 mg) IV stat
+Cardiac pacing considered if persistent bradycardia despite atropine
+3) Disposition
+- Close ECG monitoring for 24-48 hours→ Discharge if asymptomatic
+24-48 hours atropine,
+Refer to higher center
+Consider cardiac pacing
+CCU monitoring
+Discharge and follow up
+delirium
+• Dose: Inj.Physostigmine 0.5 mg -2 mg at 1mg/min stat.
+• Contraindication : cardiac conduction defect
+5. Disposition
+• Observation for 24-48 hours : discharge if asymptomatic
+contain antidote for Pit Viper, so the available antivenom is swelling more than half of
+not indicated for Pit Viper even if there is coagulopathy) limb
+Evidence of cardiovascular collapse - Shock
+- Hypotension
+Evidence of acute kidney injury - Low urine output
+Cutaneous Respiratory Cardiovascular Neurological (45%) Gastro-intestinal
+(90%) (70%) (45%) (45%)
+• Erythema • Cough • Hypotension • Confusion • Odynophagia
+• Tingling • Shortness of • Tachycardia • Aura • Abdominal
+• Warmth breath • Arrhythmias • Anxiety cramps
+• Pruritis • Stridor • Chest pain • Lightheadedness • Nausea, vomiting
+• Urticaria • Hoarseness • Sweating • Diarrhea
+• Angiodema • Incontinence
+Others
+2 Cardiology Atrial fibrillation Heart block
+Cardiac arrhythmias (e.g. Infective endocarditis
+ventricular tachycardia, ventricular Ischaemic heart diseases (e.g.
+arrhythmias) angina pectoris, myocardial
+Cardiac tamponade infarction)
+Cardiogenic shock Myocarditis
+Congestive Cardiac Failure (CCF) Pericardial effusion
+Pericarditis
+liposomal complex)
+2. Fluconazole Tablet 150mg, 200mg Antifungal
+Drugs used for cardiovascular conditions
+Antiarrhythmic
+drugs
+(beta blockers)
+7. Isoprenaline Injection 0.2mg/ml Beta agonist
+Antianginal drugs
+1. Isosorbide dinitrate Tablet (Sublingual) 2.5mg Vasodilators
+2. Isosorbide Tablet 20mg Vasodilators
+13. Emergency Neurological Life support (ENLS) 2019
+14. Highlights of the 2020 American Heart Association. Guidelines for Cardiopulmonary
+Resuscitation (CPR) and Emergency Cardiovascular Care (ECC)
+15. World Health Organization (2016) WHO/SEARO guidelines for the management of
+snake bites.

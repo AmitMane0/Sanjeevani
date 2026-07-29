@@ -1,0 +1,648 @@
+======================================================================
+  Topic: Common infectious diseases
+======================================================================
+  Source Document: Early Warning Alert and Response in Emergencies (EWAR)
+  Source: WHO
+  Document URL: https://applications.emro.who.int/docs/EMRPUB_2018_20364_EN.pdf
+  Keywords: infectious, infection, bacterial, viral, antimicrobial, antibiotic, epidemic, outbreak, sepsis, dengue, malaria, typhoid, cholera
+  Extracted: 2026-07-21 07:24:53
+======================================================================
+
+evaluation protocol
+Humanitarian emergencies often increase the risk of transmission of communicable diseases,
+resulting in increased morbidity and mortality, particularly from outbreak-prone diseases. To address
+this increased risk, WHO and its partners established the Early Warning Alert and Response Network
+(EWARN), a simplified disease surveillance and response system that focuses on early detection of
+and rapid response to outbreaks or unusual health events. Evaluations of EWARN have previously
+been conducted without a standardized methodology in place. This evaluation protocol has been
+developed to provide guidance and standardized methods to ministries of health to evaluate EWARN
+This document was prepared by the Emergency Response and Recovery Branch (ERRB),
+Division of Global Health Protection, Center for Global Health at the Centers for Disease
+Control and Prevention (CDC)1, and the Technical Unit of Pandemic and Epidemic Diseases at
+the Regional Office for the Eastern Mediterranean of the World Health Organization (WHO).
+This guidance was used in pilot evaluations in the Iraqi Kurdistan Region and in Darfur,
+Guideline objectives
+Findings from previous EWARN evaluations consistently revealed these systems were
+primarily used for weekly reporting rather than early outbreak detection and response.
+They also demonstrated poor data quality and seldom resulted in public health action.
+Furthermore, implementation delays and lack of an exit strategy hindered its effectiveness
+Background and rationale
+Humanitarian emergencies often increase the risk of transmission of communicable
+diseases, resulting in increased morbidity and mortality, particularly from outbreak-prone
+diseases. To address this increased risk, the World Health Organization (WHO) and its
+partners established the Early Warning Alert and Response Network (EWARN), a simplified
+disease surveillance and response system that focuses on early detection of and rapid
+response to outbreaks or unusual health events. EWARN is implemented by the ministry of
+health of the affected country, or its equivalent, with support from WHO and other partner
+agencies. It is implemented as an adjunct to the national surveillance system during the
+Alert and Response System). However, all these systems are based on the same principles
+following the WHO guidelines for EWARN implementation2.
+2 Outbreak surveillance and response in humanitarian emergencies: WHO guidelines for EWARN implementation. Geneva: World
+Health Organization; 2012.
+Evaluation Protocol 9
+emergencies.
+The main findings from previous EWARN evaluations consistently revealed that these systems
+were primarily used for weekly reporting rather than early outbreak detection and response,
+demonstrated poor data quality and seldom resulted in public health action. Furthermore,
+implementation delays and lack of an exit strategy hindered its effectiveness and utility
+from the guidelines working group. MMWR. 50;2001 (No. RR13-)
+12 Centers for Disease Control and Prevention. Framework for evaluating public health surveillance systems for early detection of
+outbreaks; recommendations from the CDC Working Group. MMWR. 2004;53 (No. RR-5)
+13 Teutsch SM, Churchill RE, eds. Principles and practice of public health surveillance, 2nd ed. New York: Oxford University Press; 2000.
+10 Evaluation Protocol
+corresponding local counterparts. The size of the evaluation team will depend on the
+extent and scope of the evaluation, but should consist of a minimum of three people
+with experience in infectious disease epidemiology and surveillance in emergencies. The
+evaluation should be planned for a maximum of 2 weeks in-country, although remote data
+collection and analysis may take longer. While this guidance has been developed for the
+· weekly surveillance: case definitions, patient registers, weekly reporting forms database
+and any other data collection and reporting tools;
+· outbreak detection and response: alert notification, verification, and investigation forms,
+laboratory registers, and outbreak logbook/register;
+· laboratory: list of laboratory facilities, specimen referral and reporting forms, registers,
+laboratory standard operating procedures;
+weeks are the same for all materials
+· at district/governorate/central level: alert logbook, laboratory register, epi bulletins,
+outbreak investigation forms and database
+time period: entire evaluation period.
+Central level indicates the highest administrative level at which the system is implemented.
+to interview all persons involved in central administration of EWARN (ministry of health,
+WHO, nongovernmental organizations), Rapid response team leader and/
+or additional members participating in alert verification and outbreak
+investigation and response at central level, central level data manager,
+central public health laboratory technician or infectious disease specialist
+Questionnaires Technical lead and implementation, central level surveillance staff, rapid
+needed response team, data manager, central laboratory (see Appendix 1 for
+questionnaire templates)
+Data sources to Outbreak/alert log, alert investigation forms, central database, weekly
+review bulletins, laboratory registers
+Mid-level key informants include personnel supporting EWARN at the sub-central level,
+sites under evaluation within an administrative areas, i.e. all district, state,
+governorate-level surveillance officers), rapid response team leader and/
+investigation and response at the sub-central level, at least one laboratory
+technician or infectious disease specialist per state or region public health
+laboratory, at least one partner organization supporting health facilities
+that participates in EWARN per sub-central administrative unit
+Questionnaires Surveillance officer, rapid response team, peripheral laboratory, EWARN
+needed partners (see Appendix 1 for questionnaire templates)
+Data sources to Alert notification and verification forms (if available), outbreak/alert log,
+review alert investigation forms
+Field level data collection at the reporting site includes interviews with EWARN staff,
+Community members and non-EWARN facilities in the same area as EWARN reporting sites
+may also be considered for key informant interviews to provide information on their role in
+surveillance and outbreak detection and response in the area, and are also included in Table 4.
+Tool adaptation and piloting
+Lastly, adapt evaluation tools (interview forms, questionnaires and other data collection
+§ quality control procedures
+§ time intervals for data transfer for both alert notification and weekly reporting
+§ mode of outbreak detection (formal, informal)
+§ methods of feedback
+§ types of outputs (e.g. case investigation reports, epidemiological bulletins)
+Health/WHO
+Yes
+Outbreak Alert:
+threshold exceeded
+Fig 2. Outbreak alert and response
+22 Evaluation Protocol
+systematic exclusion or barriers to health care access.
+· Stability:
+functioning tools/equipment and resources for weekly surveillance and outbreak
+24 Evaluation Protocol
+review of pertinent items and topics.
+2. Results and conclusions may be reported separately for weekly surveillance and for
+outbreak detection and response as system performance may vary greatly between these
+objectives. Appendix 9 contains common evaluation findings and causes to consider.
+3. Summarize strengths and weaknesses of the system and provide recommendations
+iv. Data analysis and interpretation responsibilities
+outside of EWARN
+v. Alert/outbreak investigation
+(stability)
+vi. Other (specify):
+implementing future EWARN systems in crisis?
+Percentage of
+14. Which component (weekly reporting or outbreak detection respondents who
+and response) was more difficult to implement? report weekly
+surveillance is
+harder to implement
+What were some constraints or challenges to implementing weekly than outbreak
+reporting? detection and
+response (simplicity,
+acceptability)
+What were some constraints or challenges to implemented outbreak Main reasons for
+detection and response? difference in ease
+of implementation
+a. Monitor health trends
+Most common
+b. Detect outbreaks early likes (acceptability,
+usefulness)
+c. Provide information to donors
+d. Communication problems
+e. No response for alerts or outbreaks
+f. Other (specify):
+21. Do you have any suggestions to improve or update EWARN?
+iii. Data review
+iv. Data analysis and interpretation
+b. Other non-EWARN related duties (specify):
+c. Progress since last meeting
+d. Solicit feedback
+e. Outbreak investigation and response
+40 Evaluation Protocol
+times; do not read responses aloud):
+i. Case definitions
+ii. Outbreak investigation
+iii. Data analysis
+iv. Specimen collection
+--- Page 44 ---
+Question Indicator
+III. Outbreak detection and response
+19. Can you tell me what an alert is? Percentage of
+respondents who
+alert notification
+(usefulness)
+22. Do you maintain an outbreak alert log or register at the central Percentage of
+level? (Ask to see it) YES/NO respondents with
+alert log (data
+24. Do you (or EWARN staff you supervise) have the following Percentage of
+resources for alerts and outbreak investigation (read each respondents without
+resource to the respondent and determine yes or no): resources (specify
+resource}for alert
+a. Specimen collection tools YES/NO
+and outbreak
+investigation
+b. Communication equipment YES/NO
+e. Other (specify):
+26. Is EWARN linked with other surveillance systems (e.g. AFP, (simplicity)
+measles, malaria, etc.)? YES/NO
+If yes, explain.
+V. Weekly bulletins
+a. Timeliness of data
+b. Completeness of data
+c. Ability to detect and respond to outbreaks
+d. Overall utility of EWARN
+VII. Conclusion
+aloud)
+b. Detect outbreaks early
+d. Share information with partners
+c. No commitment from higher authority
+38. Do you have any suggestions to improve or update EWARN? Most common
+4a. What were the barriers to implementation?
+5. Which component (weekly reporting or outbreak detection Percentage of
+and response) was more difficult to implement? respondents who
+report weekly
+What were some constraints or challenges to implementing weekly
+than outbreak
+reporting?
+detection and
+What were some constraints or challenges to implementing
+Main reasons for
+outbreak detection and response?
+difference in ease
+iv. Data review
+v. Data analysis and interpretation
+vi. Alert/outbreak investigation
+vii. Other (specify):
+b. Provide feedback
+c. Training
+d. Outbreak investigation
+e. Collect reporting form
+20. Do you have regular meetings with Ministry of Health/WHO Percentage of
+21. Can you tell me about the most recent EWARN training you Average duration of
+new staff (simplicity,
+data quality)
+23. Of the EWARN priority conditions, which illness(es) require Percentage of
+immediate reporting (instead of waiting until the end of the surveillance
+not read responses aloud) To be modified based on system all immediately
+reportable
+a. Suspected cholera
+conditions (data
+quality)
+f. Acute jaundice syndrome
+report (data quality)
+g. Malaria Percentage of
+surveillance officers
+h. Neonatal tetanus
+j. AFP conditions (data
+k. Viral haemorrhagic fever
+l. Other (specify):
+24. Can you tell me what an alert is? (data quality)
+--- Page 58 ---
+32. Do you maintain an outbreak alert log or register? (Ask to Percentage of
+see it) YES/NO respondents with
+in alert verification
+(timeliness)
+34. Are you involved in outbreak investigation? YES/NO Percentage of
+If yes, explain the last outbreak investigation you participated surveillance officers
+in. involved in outbreak
+(If respondent frequently participates in outbreak investigations, (timeliness)
+complete the rapid response team questionnaire)
+35. Do you have the following resources for alert and outbreak Percentage of
+investigation (read each resource to the respondent and respondents without
+determine yes or no): resources (…
+specify resource) for
+a. Alert report forms and registers YES/NO
+alert and outbreak
+b. Specimen collection tools YES/NO
+36. What laboratories do the reporting sites you supervise use? (timeliness, data
+What is the process of finding out a positive or negative quality, usefulness)
+laboratory result for a suspected outbreak?
+IV. Weekly reporting
+37. Do you have the following resources to collect and report data Percentage of
+47. What additional training would you like to receive? Most common
+10. Do you ever identify and report an immediately notifiable (simplicity, data
+condition or unusual finding that has not already been quality, usefulness)
+reported? (Outbreak detection and response)
+If yes, whom do you report to? What is the process of passing
+on that information?
+a. Monitoring health trends
+b. Detecting outbreaks early
+c. Providing information to donors
+d. Sharing information with partners
+19. What additional training would you like to receive? Most common
+Rapid response team questionnaire
+The rapid response team questionnaire should be used to interview as many members
+as possible of the teams participating in outbreak investigation and response. If only one
+person can be interviewed, it should be the team leader. The purpose of this questionnaire
+is to understand the:
+· alert notification, verification, and outbreak investigation processes.
+· indicators that may be calculated from responses are provided next to the question in
+the “Indicator” column. See Appendix 7 for example calculations.
+I. General
+1. What is your title?
+2. How many members are there in the rapid response/outbreak Average rapid
+investigation team and what are their roles? response team size
+and composition
+II. Training
+4. Can you tell me about the most recent outbreak investigation Percentage of rapid
+training you received? response team
+members trained in
+ii. Form completion
+iii. Outbreak investigation
+v. Control measures
+vi. Report writing
+5. How are you usually notified of alerts or potential outbreaks? Main alert
+(Ask person to explain who notifies him/her; ask, “Is there anyone notification method
+else” a couple of times; do not read responses aloud) (simplicity)
+d. Nongovernmental organizations
+6. Do you maintain an outbreak alert log or register? (Ask to see Percentage of
+it) YES/NO respondents with
+If yes, when was the last time and what was it? weekly bulletins
+10. What was the last outbreak you responded to? Most frequent
+diseases last
+a. Suspected disease
+outcome of last
+outbreak response
+11. Are there times when you are unable to respond/investigate? Main reasons why
+When was the last time it was updated?
+When was the last time it was used or referred to?
+15. Do you have the following resources for alert and outbreak Percentage of
+a. Case investigation report forms YES/NO
+b. Specimen collection tools investigation
+responses aloud)
+a. Reporting verified alerts
+b. Writing outbreak investigation reports
+c. Summarizing control measures
+d. Other (specify):
+IV. Conclusion
+17. What facilitates your work to respond to alerts and outbreak Most common likes
+investigation? of alert verification/
+b. Other non-EWARN related duties
+d. Solicit feedback (acceptability, data
+e. Outbreaks
+f. Collect EWARN forms/data
+g. Other (specify):
+74 Evaluation Protocol
+times; do not read responses aloud): (data quality)
+--- Page 78 ---
+22. Of the EWARN priority conditions, which condition(s) require Percentage of
+immediate reporting (instead of waiting until the end of the respondents who
+not read responses aloud). To be modified based on system reportable
+conditions
+Average number
+b. Acute bloody diarrhoea of immediately
+e. Acute jaundice syndrome
+f. Malaria respondents who
+cannot report
+g. Neonatal tetanus any immediately
+i. AFP
+(data quality)
+j. Viral haemorrhagic fever
+k. Other (specify)
+23. Can you tell me what an alert is? (data quality)
+participated in. verification
+(simplicity)
+31. Are you involved in outbreak investigations? YES/NO/ Percentage of
+SOMETIMES respondents
+If yes, explain the last outbreak investigation you participated involved in outbreak
+in. investigations
+(If respondent frequently participates in outbreak investigations,
+complete rapid response team questionnaire)
+32. Do you maintain an outbreak alert log or register at this Percentage of
+facility? (Ask to see it) YES/NO respondents with
+alert log at reporting
+33. What is the process of finding out a positive or negative Percentage of
+laboratory result for a suspected outbreak? respondents who
+receive feedback on
+laboratory results
+records
+d. Transportation (specify): YES/NO
+f. Not applicable/not involved in alert and outbreak
+investigations
+IV. Weekly surveillance
+44. What additional training would you like to receive? Most common
+b. Disease surveillance activities responsibilities
+c. Alert/outbreak investigation
+(simplicity,
+d. Other non-EWARN related duties (specify): acceptability)
+i. Case definitions (data quality)
+ii. Alert thresholds
+iv. Data analysis
+v. Specimen collection
+vi. Form completion
+8. Of the EWARN priority conditions, which condition(s) require Percentage of
+based on system reportable
+b. Acute bloody diarrhoea
+f. Malaria
+g. Neonatal tetanus cannot report
+k. Other (specify):
+Evaluation Protocol 83
+17. Are you involved in outbreak investigations? YES/NO/ Percentage of
+18. What is the process of finding out a positive or negative Percentage of
+read responses aloud)
+26. What additional training would you like to receive? Most common
+b. Does the laboratory have a written policy for rapid
+notification of outbreak specimens (e.g. for measles,
+cholera)? YES/NO (Ask to see it to verify)
+Evaluation Protocol 89
+--- Page 92 ---
+II. Specimen collection (cholera and measles, can be adapted for
+other priority conditions)
+9. From the prior material reviewed, choose 2 (two) immediately
+Average
+VII. Diagnostics (see the Excel spreadsheet “Lab Worksheet EWARN EMRO”, which can be accessed
+at www.emro.who.int/pandemic-epidemic-diseases/information-resources/index.html. The
+following indicators are in the spreadsheet: diagnostic tests for which SOPs are available (data
+quality) and diagnostic tests for which quality control is performed.)
+98 Evaluation Protocol
+xidneppA
+9. From the prior material reviewed, choose 1 (one) or 2 (two)
+tests that are immediate priority conditions for which the
+laboratory tests regularly. If none, then include one that
+requires more than one case, such as malaria.
+For each, the specimens received on the date of
+(yesterday’s date), how many met the
+15. Record the date (dd/mm/yy) for 10 arbitrarily chosen samples for the two priority tests
+used in question 7 above.
+IF NONE, then include one that requires more than one case, such as malaria.
+Then find the number of days for each sample by subtracting the value of Column A
+from Column B, then subtracting Column B from C, then subtracting C from D, and then
+VII. Diagnostics (See the Introduction sheet in the Excel spreadsheet “Lab Worksheet EWARN
+EMRO” for explanation of requested information. This can be accessed at www.emro.who.int/
+pandemic-epidemic-diseases/information-resources/index.html . The following indicators are in
+the spreadsheet: diagnostic tests for which SOPs are available (data quality) and diagnostic tests for
+which quality control is performed.)
+Rapid diag-
+nostic test for
+cholera
+Vector-borne diseases
+Blood stain
+of for malaria
+species (Giem-
+sa, Wright)
+malaria
+Specimen
+stain of for
+diagnostic
+test for
+dengue
+Other
+Comments:
+e. Data analysis and interpretation
+f. Alert/outbreak investigation
+h. Other non-EWARN related duties
+k. Progress since last meeting
+l. Solicit feedback
+m. Outbreak investigation and response
+n. Other (specify):
+12. How often do your agency/organization staff receive EWARN Frequency of EWARN
+times; do not read responses aloud): trained in EWARN
+14. Can you tell me what an alert is? (data quality)
+15. How are you (your agency/organization) notified of an alert? Main alert
+--- Page 114 ---
+19. Is your agency/organization involved in outbreak Percentage of
+investigations? respondents
+YES/NO/SOMETIMES involved in outbreak
+If yes, explain the last outbreak investigation your agency/ investigations
+organization participated in.
+If respondent frequently participates in outbreak
+investigations, complete rapid response team questionnaire.
+20. Does your agency/organization have the following resources Percentage of
+for alert and outbreak investigation (read each resource to the respondents without
+respondent and determine yes or no): resources (…
+Alert report forms and registers YES/NO specify resource) for
+Specimen collection tools YES/NO alert and outbreak
+Note any specific conditions for which collection tools are investigation
+missing: (stability)
+Transportation (specify): YES/NO
+Other (specify):
+Not applicable/not involved in alert and outbreak
+28. What additional training would you like to receive? Most common
+population/area you cover?
+7. Can you tell me about the most recent training you received Percentage of
+related to infectious disease? community
+respondents trained
+a. Not able to provide information (Circle one, skip to Q8):
+i. Diagnosis
+ii. Case definitions
+v. Form completion
+(acceptability,
+II. Outbreak detection and response
+10. Can you tell me what an alert is? (data quality)
+11. Do you know which illness(s) require immediate reporting? Percentage of
+To be modified based on system respondents who
+can correctly report
+all immediately
+community
+respondents are able
+g. Malaria
+to correctly report
+h. Neonatal tetanus (data quality)
+j. AFP respondents who
+any immediately
+l. Other (specify): reportable
+a. Not enough training
+b. Communication problems
+c. No response for alerts or outbreaks
+20. What additional training would you like to receive? Most common
+supporting health facilities that do not regularly participate in EWARN. The purpose of this
+questionnaire is to understand:
+· how partner does infectious disease surveillance;
+· how they report alerts and how they find out about potential outbreak detected by
+EWARN in nearby areas;
+· their role in outbreak investigation and response.
+Indicators that may be calculated from responses are provided next to the question in the
+“Indicator” column. See Appendix 7 for example calculations.
+2. How do you hear about immediately notifiable conditions? Main alert
+(Circle all that apply; ask person to tell you about the topics, ask, notification method
+4. Does your agency/organization assist in outbreak Percentage of
+investigations? YES/NO respondents
+that participate
+If yes, how? in outbreak
+If no, why not? Skip to Q8. (simplicity)
+5. Do you have the following resources for alerts and outbreak Percentage of
+(No. of informal alerts, divided by total No. of alerts)
+Disease-specific sensitivity (indicate disease: )
+(No. of disease outbreaks detected by EWARN, divided by No. of
+disease outbreaks detected by all systems)
+Overall predictive value positive (PVP)
+(No. of laboratory-confirmed alerts divided by total No. of alerts/
+Average time from alert notification to verification
+(sum of [D–A] for all alerts divided by total No. of alerts)
+Average time from alert verification to outbreak investigation
+started
+(sum of [E–D] for all alerts divided by total No. of alerts)
+beyond the core questions and indicators is desired. They are organized by the attributes
+to which they apply, the appropriate respondent(s), appropriate indicators, and whether
+they meet the outbreak detection and response (ODR) and/or weekly surveillance (WS)
+component of the surveillance system. If a question applies to more than one attribute, the
+additional attributes are indicated in parentheses after the question.
+for EWARN-related surveillance activities;
+· rapid response team – staff responsible for investigating and responding to alerts and
+outbreaks;
+· health facility level staff – staff at facilities responsible for data collection and reporting;
+· nongovernmental organizations/ Ministry of Health supporting health facilities – health
+been any artifactual changes? How are X X
+these handled?
+5.2 If an outbreak occurs, are ill people Surveillance staff at all levels
+likely to come to the clinic? If not, why
+Health facility-level staff
+Surveillance staff at all levels
+surveillance system has improved
+outbreak detection and response? Nongovernmental X
+(acceptability, simplicity, stability) organizations/ministry of health
+supporting health facilities
+· percentage of sites submitting reports on time (i.e. by the weekly deadline);
+· percentage of reported alerts verified within 48 hours;
+· percentage of outbreaks investigated within 72 hours;
+· percentage difference in case counts between the patient register, reporting form and
+database;
+4. Case number concordance between patient register, weekly reporting form and
+database
+· Example: Evaluators selected two priority conditions, suspected cholera and suspected
+measles, and reviewed data from 10 arbitrarily selected weeks. They counted the total
+number of cases for each condition in the patient registers and the weekly reports
+--- Page 164 ---
+Table A7.1. Example of information for suspected cholera and measles
+Facilities reviewed: 2, 8, 11, 15, 17, 21, 23, 27, 30, 34, 39, 42, 46, 53, 57, 61, 65, 70, 73, 78
+Epi weeks reviewed: 27, 30, 33, 35, 39, 41, 44, 47, 48, 51
+Disease No. of cases in No. of cases on No. of cases in
+registers reporting forms database
+Suspected cholera 85 123 116
+Suspected measles 21 18 37
+Total 106 141 153
+· Percentage of sentinel sites reporting 3 times or less = 8/54 × 100 = 15%
+An estimated 15% of reporting units report 30% of the time or less.
+Table A7.2 is based on a review of the outbreak alert log/register used for the following
+calculations of sensitivity, PVP and timeliness.
+162 Evaluation Protocol
+Evaluation Protocol 163
+Table A7.2. Example of information on an outbreak alert log/register used for
+calculating sensitivity, PVP and timeliness
+etaD
+40% of alerts occurring in the area are detected by formal mode.
+Note: Calculating overall and disease-specific sensitivity may require additional information
+external to the system to determine the number of true outbreaks in the area for the given time
+period.
+7. Percent disease-specific alert sensitivity
+Example: From Table A7.2 it is noted that one true measles outbreak was detected by EWARN.
+After discussion with a nongovernmental organization maintaining a separate surveillance
+system for measles, it has been determined that there were two additional measles outbreaks
+that were not detected by EWARN. In total, there were three true outbreaks of measles from
+3 January 2014 to 15 March 2014.
+Disease-specific sensitivity: disease-specific sensitivity may be estimated if an alternate
+surveillance system exists.
+· Disease-specific sensitivity = (No. of disease-specific outbreaks detected by EWARN)/
+(total no. of true disease outbreaks detected by all systems)
+· Measles sensitivity = (No. of measles outbreaks detected by EWARN)/
+(total no. of true outbreaks detected by all systems) = 1/3 × 100 = 33%
+33% of measles outbreaks occurring in the area are detected by the system.
+8. Predictive value positive (PVP) of alerts
+Example:
+· PVP = (No of laboratory-confirmed alerts)/(total number of alerts with results) = 5/8 ×
+100 = 63%
+63% of the alerts detected by the system are true outbreaks.
+164 Evaluation Protocol
+in column A from the value in column E. For example, the time from alert to investigation
+for the first alert is: (5 [January] – 3 [January]) = 2 days. Determine the time from alert to
+investigation for all alerts and calculate the average. Make a note of any outbreaks that were
+not investigated.
+· Average interval (alert to investigation) = (sum of time from alert to investigation for all
+Data flow
+Human resources
+Describe system attributes for weekly surveillance and outbreak response (see
+Appendix 6 for key indicators for analysis)
+Is it timely?
+Analysis of indicators
+Results and conclusions for weekly surveillance objective
+Results and conclusions for outbreak detection and response objective
+Overall strengths and weaknesses
+Recommendations for system improvement
+alternate reporting channels and involvement of multiple organizations
+leading to miscommunication/confusion
+unclear designation of responsibilities for outbreak investigation and
+response
+poor data quality
+use the data generated by the system.
+Activities Actions performed to produce specific outputs using a given set of resources.
+Alert A signal or early warning that could indicate an outbreak or cluster of an epidemic-
+prone disease.
+Alert threshold The critical number of cases (or indicator, proportion, rate, etc.) that is used
+to sound an early warning, launch an investigation at the start of an epidemic and prepare
+to respond to the epidemic.
+Alert verification Systematic assessment of the validity of an alert.
+Assessment A systematic or non-systematic way of gathering relevant information,
+--- Page 178 ---
+of a disease or condition.
+Epidemic (synonym: outbreak) The occurrence in a community or region of cases of an
+illness, specific health-related behaviour, or other health-related events in excess of normal
+expectancy. The community or region and the period in which the cases occur are specified
+precisely. The number of cases indicating the presence of an epidemic varies according to
+the agent, size, and type of population exposed, previous experience or lack of exposure to
+the disease, and time and place of occurrence.
+Epidemic-prone disease A disease likely to cause an epidemic or disease outbreak.
+Evaluation A process that attempts to determine as systematically and objectively as
+possible, the relevance, effectiveness and impact of activities in light of the objectives.
+including from members of the public and the media.
+Line list List of cases including relevant patient information (e.g. demographic information
+and date of onset of disease) used to monitor a suspected or confirmed disease outbreak.
+Mode of detection Formal or informal source from which the disease occurrence information
+or alert originates.
+Operational efficiency The ability of the system to avoid wasting materials, energy, efforts,
+money and time while operating to meet system objectives.
+Outbreak (synonym: epidemic) Because the public sometimes perceives “outbreak” as less
+sensational than “epidemic”, the former is sometimes the preferred word. Sometimes, the
+176 Evaluation Protocol
+--- Page 179 ---
+two words are differentiated, with “outbreak” referring to a localized health problem and
+“epidemic” to one that takes place in a more general area.
+Outbreak investigation Actions taken to confirm diagnosis and to verify an outbreak.
+Outcomes All possible results that may stem from implementing surveillance and response
+activities.
+Predictive value positive of case definition (PVPcd) Ability of the case definition to identify
+real cases or the proportion of true cases of the disease that meet the case definition.
+Predictive value positive of detecting outbreaks/cases (PVPdo) Ability of the surveillance
+system to detect real alerts, i.e. confirmed alerts (after verification)/all alerts detected. The
+proportion of alerts detected by the system that ultimately were determined to constitute
+an outbreak can be used to characterize the efficiency of the system. In emergencies, the
+ability to determine if outbreaks occurred may make determining PVP difficult as this
+requires laboratory confirmation, which might not be available.
+Priority diseases Diseases/conditions that have been identified to be of important/major
+proportion of cases of a disease detected by the surveillance system divided by the total
+number of cases meeting the case definition.
+Sensitivity of detection of outbreaks Ability of the surveillance system to detect outbreaks.
+Simplicity System structure and ease of operation: surveillance systems should be as simple
+as possible while still meeting objectives. Simplicity also affects the amount of resources
+Timeliness (of reporting) Proportion of all expected reports in a reporting system received by
+a given due date. Timeliness reflects the speed between steps in a public health surveillance
+system and includes alerts notification, outbreak investigation, response and weekly
+surveillance.
+Usefulness Ability of the surveillance system to meet the objective(s) for which it was

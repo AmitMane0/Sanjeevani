@@ -1,0 +1,35 @@
+======================================================================
+  Topic: Referral recommendations
+======================================================================
+  Source Document: Paediatrics STWs - Diarrhea Management
+  Source: ICMR
+  Document URL: https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952338_paediatrics_diarrhea.pdf
+  Keywords: referral, transfer, specialist, hospital, secondary care, tertiary care, higher centre, consultation, escalation, admission
+  Extracted: 2026-07-21 07:22:35
+======================================================================
+
+ACUTE DIARRHEA
+ICD-10-R19.7
+ASK FOR SKIN PINCH TEST REFER TO HOSPITAL
+• Duration • Locate the area on the child’s • Severe malnutrition/ HIV
+• Blood in stool abdomen halfway between the • Severe dehydration
+d) Skin pinch - goes back very slowly d) Skin pinch - goes back slowly
+NO DEHYDRATION: PLAN A SOME DEHYDRATION: PLAN B SEVERE DEHYDRATION: PLAN C
+• Fluids • Manage in clinic /daycare facility with recommended • Urgent referral to hospital
+• Give extra fluids (as much as child amount of ORS (75ml /kg) over 4hour period • Mother to continue rehydration by giving
+will take) until diarrhea stops. • If weight is not known frequent sips of ORS during transport or
+• Safe drinking water
+sweetened tea & coffee, other consciousness and recognize early shock
+• Appropriate feeding practices medicinal teas / infusions. • Refer for hospitalization
+• Vaccination as per IAP guidelines
+• Zinc supplement (Zinc sulphate/ • If prevalance of cholera –
+PERSISTENT DIARRHEA AND DYSENTRY more ill respectively and needs to be
+• Follow up in 5 days if no improvement
+referred for hospitalization
+DISCHARGE CRITERIA
+• Suffcient rehydration (indicated by wt gain
+B) Treat Non intestinal such as UTI / Otitis Media Metronidazole 10mg/kg/dose 8 hourly x 7
+• Follow up in 5 days days (10 days in severe cases)
+• Refer to hospital (See box) • Refer to hospital (See box)
+REFERENCES
+1. IMCI (WHO) module on Diarrhea 2014.

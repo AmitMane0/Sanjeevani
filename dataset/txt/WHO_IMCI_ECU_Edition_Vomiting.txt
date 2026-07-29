@@ -1,0 +1,43 @@
+======================================================================
+  Topic: Vomiting
+======================================================================
+  Source Document: Integrated Management of Childhood Illness (ECU Edition)
+  Source: WHO
+  Document URL: https://knowledgehub.health.gov.za/system/files/elibdownloads/2023-05/2022%20IMCI%20chart%20booklet_final.pdf
+  Keywords: vomiting, emesis, nausea, gastritis, food poisoning, enteric
+  Extracted: 2026-07-21 07:25:41
+======================================================================
+
+• Not able to drink or breastfeed FEVER - OTHER CAUSE - if fever persists
+• Has convulsions MEASLES
+• Vomiting everything SUSPECTED MEASLES
+• Develops a fever
+COUGH OR COLD - if no improvement
+subsequent dose • If the child has severe symptoms, REFER URGENTLY
+- Common side-effect symptoms include fever and rash (usually raised and itchy), gastrointestinal
+symptoms (nausea, vomiting, abdominal pain) and respiratory symptoms (dyspnoea, sore throat,
+cough)
+LAMIVUDINE / 3TC (choose one option)
+• Tablets must not be chewed, divided or crushed. Swallow them whole, with or without food
+• There is a possible association between Dolutegravir and increased risk of neural tube defects
+• Side-effects include nausea, vomiting and diarrhoea. Continue if these are mild
+(NTD) if taken in the first six weeks of a pregnancy. Extra care must be taken among girls/
+• There are many drug interactions, and doses must be adjusted for children on TB medicines
+PROVIDE ART
+- Yellow eyes
+- Fever, vomiting, rash (only if on abacavir) • Check ARV doses —these will need to increase as the child grows
+• Check for main symptoms (p. 5 - 10 or 24 - 31). Treat and follow-up accordingly. • Check if child is eligible to transition onto a new ARV regimen. See p. 52 and 59
+• Consider (screen for) TB: Assess, classify and manage (p. 33)
+SIGNS/SYMPTOMS MANAGEMENT
+Yellow eyes (jaundice) or abdominal pain • Stop medicines and REFER URGENTLY
+Rash • If on abacavir, assess carefully. Are there any signs & symptoms of Abacavir hypersensitivity: Is there any fever, nausea, vomiting, diarrhoea or
+abdominal pain? Is there generalized fatigue or achiness? Is there any shortness of breath, cough or pharyngitis? If the child has at least 2 of the
+above, do NOT stop medicine but call for advice or refer URGENTLY
+• If on efavirenz or nevirapine:
+• If the rash is severe and associated with symptoms such as fever, vomiting, oral lesions, blistering, facial swelling, conjunctivitis and skin peeling,
+STOP all mediciness and refer URGENTLY
+• If the rash is mild to moderate, with no systemic symptoms; the medicine can be continued with no interruption but under close observation
+Nausea and vomiting • Advise that the medicines should be given with food. If persists for more than 2 weeks or worsens, call for advice or refer. If vomiting everything, or
+vomiting associated with severe abdominal pain or difficult breathing, REFER URGENTLY
+Diarrhoea • Assess, classify and treat using diarrhoea charts (p. 4, 26, 42-43). Reassure caregiver that if due to ARV, it will improve in a few weeks. Follow-up as
+per Chart Booklet (p. 47). If not improved after two weeks, call for advice or refer

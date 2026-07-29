@@ -1,0 +1,410 @@
+======================================================================
+  Topic: Maternal and child health
+======================================================================
+  Source Document: National Treatment Guidelines for Antimicrobial Use in Infectious Diseases
+  Source: NCDC
+  Document URL: https://ncdc.mohfw.gov.in/uploads/resource/1769332642_File622.pdf
+  Keywords: maternal, pregnancy, antenatal, postnatal, child, paediatric, neonatal, newborn, infant, IMCI, obstetric, gynecological, prenatal, perinatal
+  Extracted: 2026-07-21 07:23:44
+======================================================================
+
+E. Respiratory Tract Infections ...................................................................................................................................................................... 16
+F. Urinary Tract Infections ............................................................................................................................................................................. 17
+G. Obstetrics And Gynaecological Infections ................................................................................................................................................ 18
+H. Bones And Joint Infections ....................................................................................................................................................................... 22
+I. Eye Infections ............................................................................................................................................................................................ 23
+N. Post-Cardiovascular Surgery Infections .................................................................................................................................................... 29
+O. Pediatric Infections ................................................................................................................................................................................... 31
+P. Neonatal Infections .................................................................................................................................................................................... 39
+R. Post Solid Organ Transplant ...................................................................................................................................................................... 40
+S. Surgical Antimicrobial Prophylaxis ........................................................................................................................................................... 41
+malaria, tuberculosis, HIV, influenza. Presently, carbapenem resistance is reported worldwide in more than 50% of strains of
+Klebsiella pneumoniae causing health care associated infections like pneumonia, blood stream infections, infections in the
+newborn and intensive care units. More than 50% of Escherichia coli strains causing urinary tract infections are reported
+worldwide to be resistant to fluoroquinolones. Similarly, patients suffering from gonorrhea are reported to be resistant to the
+last resort of antibiotics - third generation cephalosporins. High mortality (64%) was seen among patients infected with
+guidelines.
+In all cases, the benefit of administering the medicine should be considered in relation to the risk involved. This is particularly
+important during pregnancy where the risk to both mother and foetus must be considered.
+The content of these treatment guidelines will undergo a process of continuous review. Comments or suggestions for
+improvement are welcome.
+there is a need to extend the antimicrobial spectrum beyond a use of a single agent is the treatment of polymicrobial infections.
+Also, it may be used where treatment is initiated for pan-resistant organisms and to prevent emergence of resistance.
+Host factors like age, physiological state of the patient (e.g. pregnancy and lactation), organ function (e.g. renal or hepatic
+function), genetic variation (e.g. G6PD deficiency), allergy or intolerance must be kept in mid while prescribing antimicrobial
+therapy. Due consideration should be give to the efficacy of an antimicrobial agent at the site of infection (e.g. first- and
+treatment of prostatitis).
+The contents of this chapter include the commonst infections encountered in healthcare practice. The first section gives
+treatment guidelines for the adult patients while the second part gives same for the pediatric and neonatal infections. The table
+below describes the infective syndromes, likely causative agnets and the empirical antibiotic therapy advocated aginst them.
+How to use this table:
+E. Respiratory Tract Infections
+F. Urinary Tract Infections
+G. Obstetrics And Gynaecological Infections
+H. Bones And Joint Infections
+I. Eye Infections
+N. Post-Cardiovascular Surgery Infections
+O. Pediatric Infections
+P. Neonatal Infections
+R. Post Solid Organ Transplant
+S. Surgical Antimicrobial Prophylaxis
+Ciprofloxacin 500mg BD is essential
+Azithromycin Oral in for 3 days
+children (20mg/kg) Antibiotics are
+and pregnant women adjunctive therapy.
+(1g)
+F. URINARY TRACT INFECTIONS
+Asymptomatic bacteriuria NOT to be treated except pregnant women and immunocompromised patients. All cases of
+dysuria may not be UTI. Refer to Obstetrics and gynaecology infections for treatment of asymptomatic bacteriuira in
+pregnant women.
+Condition Likely Causative Empiric antibiotics Alternative Comments
+--- Page 18 ---
+G. OBSTETRICS AND GYNAECOLOGICAL INFECTIONS
+ Fluoroquinolones are contraindicated in 1st trimester.
+ Cotrimoxazole is contraindicated in 1st trimester.
+Treat as per direct effects, uterine
+sensitivity result for 7 hypo perfusion due to
+days. maternal anemia
+dehydration, may cause
+fetal cerebral hypo
+prematurity,premature
+labour, hypertension,
+preeclampsia, maternal
+anemia, and amnionitis.
+Need to document
+IV QID until Associated with high
+delivery. Clindamycin 900 risk of pre-term
+or mg IV TID or labour,still birth,neonatal
+Ampicillin 2 gm IV v a n c o m y cin IV or sepsis
+( Loading dose) then teicoplanin for
+Chorioamnionitis Group B streptococcus, Gram negative bacilli, Clindamycin/ Preterm Birth, 9-11%
+chlamydiae, ureaplasma and anaerobes, usually vancomycin/ death rate in preterm
+Polymicrobial teicoplanin and infant’s unfavourable
+cefoperazone- neurologic outcome,
+sulbactum lesser risk to term
+infants.
+If patient is not in
+sepsis then IV
+trachomatis, Clostridium
+perfringens
+Obstetric Sepsis Group A beta-haemolytic If patient is in
+during pregnancy Streptococcus, shock and blood
+E.coli, anaerobes. culture reports are
+pending, then start
+(Vancomycin/
+Teicoplanin)
+Obstetric Sepsis S. pyogenes, S a m e as above Sources of sepsis
+following pregnancy E. coli, outside Genital tract
+S. aureus Mastitis
+S. pneumoniae, UTI
+guidelines
+Tuberculosis in Similar to NON Please refer RNTCP guideline Very small chance of
+pregnancy PREGNANT transmission of infection
+population with WHO has advocated that, all the first line drugs are to fetus.
+--- Page 20 ---
+some exceptions safe in pregnancy and can be used except
+(see comment and streptomycin. SM causes significant ototoxicity to
+chapter 8) the fetus (Pyrazinamide not recommended by US
+VIRAL INFECTIONS (NO ANTIBIOTICS TO BE GIVEN)
+Influenza In 1. Tendency for severe Direct fetal infection
+pregnancy Oseltamivir 75 mg Oral Nebulization with including premature labor rare
+(seasonal And BD for 5 days Zanamvir respules (2) &delivery.
+H1N1) 5 mg each, BD
+for 5 days 2. Treatment should Preterm delivery and
+The best begin within 48 hrs of pregnancy loss.
+preventive onset of symptoms.
+strategy is
+mg) are not
+recommended in
+pregnancy due to safety
+concerns.
+4. Chemoprophylaxis can
+5. Live (nasal Vaccine) is
+contraindicated in
+pregnancy.
+Varicella >20 wks of gestation, VZIG should be offered to susceptible women < 10 Chickenpox during
+presenting within 24 days of the exposure. VZIG has no role in treatment pregnancy does not
+hours of the onset of the once the rash appears. justify termination
+rash, without prior prenatal
+The dose of VZIG is 125 units / 10kg not exceeding diagnosis as only.
+Aciclovir 800mg Oral 5 625 units, IM.
+Acute <18 weeks gestation at diagnosis
+Toxoplasmosis
+in pregnancy Spiramycin 1 gm Oral qid until 16-18
+weeks/Pyrimathamine + sulphadizine. Alternate every
+two weeks–
+Sulphadiazine 75 mg/kg Oral x 1 dose then 50mg/kg
+Folinic Acid (10-20 mg Oral daily) for minimum of 4
+weeks or for duration of pregnancy.
+Malaria In As per national program
+pregnancy
+GENITAL TRACT INFECTIONS
+Candidiasis Candida species Fluconazole oral 150 mg single dose Non-pregnant- If
+Ciprofloxacin MRI, If bone involved ,
+treat for 4-6 wks.
+S. pneumoniae Treat children <2 years
+Acute otitis media H. influenzae Amoxicillin+clavulanate Ceftriaxone If >2 years, afebrile and
+Morexella 90/6.4mg /kg/day bid or 50mg/kg I/M no ear pain- consider
+80,000-1,20,000 units
+Levofloxacin
+Epiglotitis(Supraglotis) Children: Cefotaxime 50 mg/kg IV 8 10 mg/kg IV
+H.influenzae , hourly or ceftriaxone 50 24 hourly +
+S.pyogenes, mg/kg IV 24 hourly clindamycin
+O. PEDIATRIC INFECTIONS
+Specific Conditions
+For Infant below 2 months age (more than 2kg):
+Antibiotic Each dose Frequency Route Duration
+<7 days >7days
+preventing secondary cases, chemoprophylaxis must be initiated as soon as possible (i.e. not later than 48 hours after diagnosis
+of the case). Mass chemoprophylaxis not needed.
+Drug Dose (Adults) Dose (Children) Route Duration
+Rifampicin 600mg/12hr 10mg/kg/12hr Oral Two Days
+Ciprofloxacin 500mg - Oral Single Dose
+Community acquired Pneumonia is categorized in to 2 types –Severe pneumonia (those with respiratory distress) and
+pneumonia (those with fast breathing only, treated on OPD basis).
+(a) For Severe Pneumonia (Children with respiratory distress requiring indoor care)-
+ Under 2 months of age:
+o Inj Cefotaxime / Ceftriaxone and Gentamicin for 10 days
+ Over 2 months of age:
+o Inj. Ampicillin (50mg/kg/dose 6h) + Gentamicin (7.5mg/kg/day OD i.m or i.v) is used. Inj Ampicillin
+can be switched to Oral Amoxycillin (45mg/kg/day TDS) once child is stable and able to take oral feeds.
+Total treatment duration is 7-10 days.
+o In case of no response in 2 days the patient is assessed for complications like empyema, or infection at
+--- Page 32 ---
+switched to oral Cefopodoxime (10mg/kg/day BD) once the child is able to take orally. Total treatment
+duration is 7-10 days.
+o In case the patient has severe sepsis/ septic shock, Inj. Piperacillin + Tazobactam (90mg/kg/dose 6h) +
+MRSA cover with IV Vancomycin (15mg/kg/dose 6h) is recommended.
+Whenever Staphyloccus aureus is suspected in children (see Text Box), the various drug options are:
+It is important to have high index of suspicion for staphylococcal infection as the initial
+choice of antibiotic does not cover this less common but a more severe infection
+adequately. Staphylococcal pneumonia is suspected if any child with pneumonia has:
+ Rapid progression of the disease, or
+ Pneumatocele, or Pneumothorax, or Effusion on chest X-ray, or
+availability, one may use oral Co-trimoxazole (8mg/kg/day of TMP component BD).
+Routine use of macrolide antibiotics for all cases of pneumonia is not advocated. Recent data suggests that (i) the routine
+addition of macrolides to children with CAP does not improve outcome (ii) selective use of macrolides would reduce their
+indiscriminate use and reduce antibiotic resistance.
+Classically the mycoplasma pneumonia presents in an atypical fashion but literature suggests that it can sometimes be difficult
+Macrolide antibiotics should be considered in following clinical scenarios where the likelihood of mycoplasma pneumonia is
+high:
+a. Children with a subacute presentation with prolonged low grade fever, persistent cough, chest signs out of
+proportion to the radiographic abnormality (usually showing perihilar streaky infiltrates).
+b. Children with CAP (acute pneumonia like presentation with radiological evidence of patchy or lobar
+consolidation) who also have or develop extrapulmonary manifestations like myocarditis, hemolytic
+anemias, glomeruonephritis, aseptic arthritis, CNS problems (aseptic meningitis, encephalitis, ataxia), etc.
+c. Non response to first line antibiotics in children who are immunized with Hib/PCV and have no suppurative
+complications of CAP.
+In the first two conditions macrolide antibiotics can be used along with the first line therapy for CAP.
+Vancomycin is recommended. Vancomycin is less effective than the first line drugs for the commoner
+Methicillin sensitive strains of Staphylococcus aureus.
+ Children may continue to be febrile for 5-7 days after starting antibiotic therapy in the case of S. pneumoniae and
+H. influenzae and for 10-14 days in the case of Staphylococcus aureus. The clinical response to therapy should be
+assessed with parameters such decrease in fever, normalization of lab parameters such as CBC count, CRP,
+hours of treatment, high spiking fever and persistent drainage, second line treatment may be instituted.
+Vancomycin should be substituted instead of the first line cloxacillin or co-amoxyclav.
+ All children with non response should be evaluated for presence of pus pockets in the pleural cavity by an
+ultrasound chest. Here the key lies in better drainage rather than in a change of antibiotics. Extraneous causes of
+fever should also be evaluated.
+As these are mostly viral in origin, antibiotics are not needed barring following situations.
+(a) Bacterial Pharyngotonsillitis (Group A Streptococcus) –
+Any of the following Antibiotic Children (<30kg) (days) Children (>30kg) (days)
+(route)
+Penicillin V (Oral) 250 mg BID x 10 days 500 mg BID x 10 days
+ Erythromycin for 14 days, Azithromycin for 5 days, Clarithromycin for 7 days and have similar efficacy but differ in
+terms of cost, duration of therapy, side effects, tolerability, likelihood of drug interaction. Considering all factors,
+Azithromycin in a dose of 10 mg/kg once a day for 5 days in infants less than 6 months and 10 mg/kg on day 1 and
+then 5 mg/kg day on 2 to 5 days is the cheapest, shortest best tolerated and most convenient option and can be safely
+given to infants less than 1 month (unlike all other macrolides).
+GASTRO-INTESTINAL DISEASES
+(1) Dysentery
+Co Amoxycillin+Clavulanic Acid (30-50 mg of Amoxicillin) for 7-10 days.
+b) Complicated / Severe UTI (Febrile UTI, Systemic toxicity, renal angle tenderness or with any urinary
+structural abnormality) and all UTI in children less than 2 months should be treated with parenteral
+antibiotics.
+Inj. Cefotaxime (150-200mg/kg/day 8h OR
+--- Page 36 ---
+Presumptive therapy for initial antimicrobial coverage in critically ill children with severe sepsis and septic shock
+Antibiotics should be administered within 1 hour of the identification of severe sepsis and septic shock, if possible, after
+obtaining appropriate cultures. The initial empiric antibiotic therapy should include one or more drugs that have activity
+against the likely pathogens and that penetrate the presumed source of sepsis. Initially, broad antibiotic coverage is
+recommended. Following are the general rules which can help for decision making:
+I. All children with septic shock should receive coverage for methicillin-resistant Staphylococcus aureus (MRSA)
+initially at recognition of the event.
+II. Coverage for enteric organisms should be added whenever clinical features suggest genitourinary
+and/or gastrointestinal sources (eg, perforated appendicitis or bacterial overgrowth in a child with short gut
+syndrome).
+III. Treatment for Pseudomonas species should be included for children who are immunosuppressed or at risk for
+infection like those with cystic fibrosis).
+IV. When treating empirically, antibiotics which can be given by rapid intravenous bolus (eg, beta-lactam agents or
+Suggested initial empiric antimicrobial regimens based upon patient age, immunocompetence, and previous antibiotic
+administration include:
+1. Children >28 days of age who are normal immunocompetent patient:
+a) Ceftriaxone/Cefotaxime plus Vancomycin //Teicoplanin
+c) Consider adding an aminoglycoside (eg, gentamicin/amikacin) if possibility of genito- urinary source is likely
+d) Consider adding piperacillin-tazobactam / clindamycin / metronidazole if possibility of gastro-intestinal source
+2. Children >28 days who are immunosuppressed or at risk for infection with Pseudomonas species:
+a) Ceftazidime or Cefepime plus Vancomycin/Teicoplanin
+b) add an aminoglycoside or carbapenem in settings where bacterial organisms with extended-spectrum beta-lactamase
+c) addition of a carbapenem is favored over an aminoglycoside if the patient has received any broad-spectrum antibiotics
+like 3rd generation cephalosporin, aminoglycoside or fluoroquinolone within two weeks.
+3. Children who cannot receive penicillin or who have recently received broad-spectrum antibiotics:
+a) Vancomycin/Teicoplanin plus Meropenem*
+* Alternatives to Meropenam
+depending upon culture & sensitivity report.
+MALARIA - As per National Malaria Control Program guidelines. See chapter 8.
+TUBERCULOSIS IN CHILDREN
+Refer to RNTCP guidelines
+ACUTE RHEUMATIC FEVER (ARF)
+[After sensitivity testing] weight < 27 kg :- 0.6 million units intramuscular Single dose
+According to weight of the injection
+child
+Alternative antibiotics
+Azithromycin 12.5 mg/kg/day divided Oral OD 5 days
+4. Expert consultation should be sought if want to discontinue after 40 years of age instead of life-long prophylaxis as
+recurrence beyond this age is minimal.
+PAEDIATRIC SURGICAL CASES
+Clean Surgery Clean Surgery likely to be Contaminated/dirty Surgery or
+contaminated Peritonitis
+mg/Kg/d in 6-8
+h doses)
+P. NEONATAL INFECTIONS
+a. SEPTICEMIA OR PNEUMONIA
+1. In asymptomatic babies at high risk of sepsis eg. presence of foul smelling liquor or two or more risk factors listed
+below warrants the initiation of antibiotic therapy.
+Risk factors for Early onset sepsis are :
+(a) Maternal fever (Temperature > 380C) before delivery or during labor
+(b) Membranes ruptured for more than 24 hours before delivery.
+(c) More than three vaginal examinations during labor.
+--- Page 40 ---
+(f) Perinatal asphyxia. (Apgar < 4 at 1 min of age)
+(g) Meconium stained liquor.
+2. A sepsis screen should be done in such infants. If two sepsis screens (NNF protocols) done at 12 hours interval or a
+single sepsis screen is negative and infant remains asymptomatic at 48 -72 hours, the antibiotics may be
+discontinued.
+Antibiotic Each dose Frequency Route Duration(Days)
+Amikacin.
+o Vancomycin can be added to the regime if staphylococcus is suspected.
+b. NEONATAL MENINGITIS
+Antibiotic Dose Frequency Route Duration
+< 7 days > 7 days (Weeks)
+Head & Neck/ ENT Inj.Cefazolin 2gm IV stat
+Neurosurgery Inj.Cefazolin 2gm or Inj.Cefuroxime 1.5gm IV stat
+Obstetrics& Gynecology Inj.Cefuroxime 1.5gm IV stat
+Inj.Cefuroxime 1.5gm IV stat & BD for 24 hrs(maximum)
+Orthopaedic or
+c. Which antimicrobial agents are available and active against the presumed cause of the illness? Is their range of
+antimicrobial activity appropriate and what information is available about the likelihood of drug resistance?
+d. Check for factors, which will affect choice of drug and dose, e.g., renal function, interactions, allergy, pregnancy
+and lactation.
+e. Check that the appropriate dose is prescribed. If uncertain, contact Infectious Diseases Physician or clinical
+listed in the Antibiotic Policy are as follows:
+ Second line agent in neutropenic patients with septicaemia or pneumonia
+ Empiric therapy of CAPD associated peritonitis (not children), 1g IV stat then 125mg/litre in each bag
+ Empiric therapy of post operative, post traumatic or shunt associated meningitis
+ Empiric therapy of infective exacerbation of cystic fibrosis
+--- Page 47 ---
+ Bacterial meningitis,
+ Pyelonephritis in children,
+ Empiric therapy of septicaemia in children,
+ In ascites for treatment of sub-acute bacterial peritonitis,
+ Skin and soft tissue infections managed via out-patients or the home IV antibiotic programme,
+Chapter 7
+Dosage Guide For Commonly Used Antimicrobial Agents
+ANTIBIOTICS ADVERSE REACTION ROUTE PAEDIATRIC ADULT DOSE
+DOSE
+Amikacin Nephrotoxicity, Ototoxicity Intravenous 15-22.5 mg/Kg/day 15mg/Kg/day q 8-12
+--- Page 54 ---
+Cefuroxime Leukopenia, eosinophilia, allergic Oral 20-30mg/kg/day in 2 250-500md bid
+Chloramphenicol Bone marrow suppression, aplastic Oral 75-100mg/kg/day in 50mg/kg/day in 4
+anaemia, grey baby syndrome, hemolysis 4 divided doses divided doses
+in G6PD deficiency Intravenous Avoid in infants less
+than 3 months
+Ciprofloxacin Nausea, vomiting, abdominal discomfort, Oral 20-30mg/kg/day in 2 250-750mg q 12 hourly
+Mao inhibitors, Nausea headache, day 5mg/kg in 3-4
+dizziness, fall in BP, urticarial, safety in divides doses (not
+pregnancy unknown below one year)
+Gentamicin Nephrotoxicity ototoxicity and optic Intravenous 5-7.5 mg/kg/day in 2- 1.3-6 mg/kg/day in 3
+neuritis Intramuscular 3 divided doses divided doses
+--- Page 55 ---
+Nitofurantoin Discoloration of urine, vertigo, rash, Oral 8 mg/kg/day in 2 50-100 mg q 6 hourly
+dose
+Cefepime 50 mg/kg q 12 h
+Infants >14 days of age and Children >40
+kg in weight
+Ceftazidime 100–15 Divided q 8 h 6 g
+Infants and children <12 years mg/kg/d
+Cefotaxime 2 g
+Infants and children Divided q6-8 h
+a) < 50 kg 100–200 q 8 h
+b) >12 years and >50 kg mg/kg/d
+1–2 g
+Ceftriaxone 50-75 mg/kg/d Divided q 12 h 2 g
+Infants and children
+Vancomycin 40 mg/kg/d Divided q 6-8 2 g
+Infants and children h
+Linezolid
+Infants and children <12 years 10 mg/kg q 8 h
+Children >12 years of age and adolescents 10 mg/kg q 12 h
+Piperacillin 100-300 q 8 h 4 g
+mg/kg/d
+12 h
+Levofloxacin 500 mg
+Children 6 months to 5 years of age 10 mg/kg q12 h
+Children >5 years of age 10 mg/kg q 24 h
+--- Page 56 ---
+Amikacin 15–22.5 q 24 h
+Infants and children mg/kg/d
+Gentamicin 5-7.5 mg/kg/d q 24 h If normal renal function
+Meropenem 20 mg/kg q 8 h 1 g
+Infants ≥3 months of age and children
+Imepenem-cilastin 100 mg/kg/d Divided q 6 h 4 g
+Infants < 3 months of age 60-100 Divided q 6 h
+Infants > 3 months of age and children mg/kg/d
+Fluconazole 12 mg/kg/d q 24 h
+Anidulafungin 1.5 mg/kg/day Limited experience
+Children 2– 17 years of age
+Micafungin 1–4 mg/kg/day 150 mg Limited experience
+Children >2 years of age
+Caspofungin loading dose of 70 mg; may
+Children 3months-17 years 70 mg/m2/day increase to 70
+on day 1 mg/m2/day if
+followed by clinical
+of around 16,00,000 patients have been registered in HIV care and nearly 6,00,000 patients are currently on ART. The
+national programme provides free First line, alternate First line and Second line antiretroviral drugs to adults and
+children as per their eligibility. NACO makes available with updated related infections antimicrobial therapy
+guidelines on regular basis.
+Following links can be refered for further details:
+ENTERIC FEVER
+Acute non-complicated disease: Acute typhoid fever is characterized by prolonged fever, altered bowel function (constipation
+in adults, diarrhea in children), headache, malaise and anorexia. Bronchitic cough and exanthem (rose spots on chest ,
+abdomen, and trunk) may be seen in the early disease.
+Complicated disease: Severe disease can have abdominal pain, occult blood in stools, malena, perforation peritonitis,
+Acute bacterial meningitis (ABM) is a potentially life-threatening neurological emergency.
+Patients generally presents with short history of high-grade fever with prominent headache, neck stiffness, photophobia,
+nausea, vomiting and altered mental status (lethargy to coma). Infants, elderly, and immunocompromised patients may show
+only mild behavioural changes with low-grade fever and little clinical evidence of meningeal inflammation.
+Patients with ABM should be rapidly hospitalized and assessed for consideration of lumbar puncture (LP) if clinically safe.
+BL-BLI- Beta lactam-beta-lactam inhibitor MRSA- Methicillin Resistant Staphylococus aureus
+BMT- Bone Marrow Transplantation MSSA- Methicillin Sensitive Staphylococcus aureus
+BP- Blood Pressure NICU- Neonatal Intensive Care Unit
+CABG- Coronary Artery Bypass graft OD- Once a day
+CAPD- Continuous Ambulatory Peritoneal Dialysis OPD-Outdoor Patient Department
+Dr. T. S. Jain, President, Hospital Infection Control Society, India
+Dr. Chand Wattal, Senior Consultant, Clinical Microbiology, Sir Ganga Ram Hospital, New Delhi
+Dr. S. Aneja, Director Professor, Paediatrics, Kalawati Saran Children Hospital & Lady Hardinge Medical College, New Delhi
+Dr. Abdul Ghafur, Consultant Infectious Diseases & Clinical Microbiology, Apollo Hospital, Chennai
+Dr. Manju Puri, Professor &Head Gynecology and Obstetrics, Lady Hardinge Medical College and Smt Sucheta Kriplani Hospital, Delhi
+Dr. Ajit Sinha, Head Surgery, Safadarjang Hospital, New Delhi
+Dr. Varinder Singh, Professor Paediatrics, Kalawati Saran Children Hospital & Lady Hardinge Medical College, New Delhi
+Dr. Usha Baveja, Senior Consultant, Microbiology, Medanta-The Medicity, Gurgaon, Haryana
+Dr. Renu Dutta, Director Professor, Microbiology, Lady Hardinge Medical College, New Delhi
+Contributors/Reviewers-
+Dr K. K. Aggarwal, Hon’ble Secretary General, Indian Medical Association, Delhi
+Dr Jagdish Chandra, Director Professor & Head Paediatrics, Kalawati Saran Children Hospital & Lady Hardinge Medical College, Delhi
+Dr.Anupam Prakash, Associate Professor, Medicine, Lady Hardinge Medical College & associated Smt Sucheta Kriplani Hospital, Delhi
+Dr. Ravinder Kaur, Director Professor & Head Microbiology, Lady Hardinge Medical College, New Delhi
+Dr. Kamini Walia, Sr. Scientist, Indian Council of Medical Research, Ansari Nagar, New Delhi
+Dr. Padmini Srikantiah, Senior Medical Epidemiologist, Centers for Disease Control and Prevention, Delhi
+Dr. S. Roy Choudhury, Professor & Head, Kalawati Saran Children Hospital & Lady Hardinge Medical College, New Delhi
+Dr. Sunil Gupta, Additional Director and Head, Microbiology, National Centre for Disease Control, New Delhi.

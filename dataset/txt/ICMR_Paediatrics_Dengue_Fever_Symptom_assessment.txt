@@ -1,0 +1,42 @@
+======================================================================
+  Topic: Symptom assessment
+======================================================================
+  Source Document: Paediatrics STWs - Dengue Fever
+  Source: ICMR
+  Document URL: https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952338_paediatrics_dengue_fever.pdf
+  Keywords: symptom, assessment, evaluation, clinical signs, history, examination, presentation, complaint, clinical assessment, diagnostic
+  Extracted: 2026-07-21 07:22:34
+======================================================================
+
+DENGUE FEVER
+ICD-10-A90
+SYMPTOMS WARNING SIGNS
+Fever and two of the following
+• Abdominal pain or tenderness
+8. Hemorrhagic manifestations
+Dengue without Dengue with Severe
+ASSESSMENT
+warning signs warning signs dengue
+TREATMENT OF PROBABLE DENGUE SEVERE REASONS FOR REFERRAL
+• Fluid accumulation
+• Acute abdominal pain
+• Symptomatic ambulatory
+with respiratory distress
+• Decreased urine output
+(tachypnea, tachycardia, normotensive) (tachypnea, tachycardia, hypotension, peripheral pulses not palpable)
+Ringer’s Lactate/ NS 10 ml/kg/hr 20 ml/ kg crystalloid or colloid in 15 minutes
+Assess after every hour by checking HR, Assessment of Shock
+RR, BP, CVP and PCV
+(monitor HR, RR, BP, PCV and CVP)
+PCV Increased PCV Decreased
+infusion rate
+Assessment at second hour
+10ml/kg/hr 1-2 hr
+Further Improvement
+RL 3-5ml/kg/hr
+RL 15ml/kg/hr 3ml/kg for 2-4 hrs
+Assessment Stop at 48 hours
+Continue IV fluids till
+Assessment at third hour stable for 24 hours
+No Improvement Improvement
+Colloids 10ml/kg/hr

@@ -1,0 +1,78 @@
+# Environment Variables
+.env
+.env.local
+.env.*.local
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# IDE & Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# Logs
+logs/
+*.log
+*.log.*
+
+# Cache
+.cache/
+*.cache
+.streamlit/
+
+# OS
+.DS_Store
+Thumbs.db
+.env.swp
+.env.swo
+
+# Node (if using any frontend tools)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Model files (large LLM checkpoints if downloaded)
+*.bin
+*.safetensors
+*.pt
+*.pth
+models/
+checkpoints/
+
+# API keys and secrets
+secrets/
+*_keys.txt
+*.key

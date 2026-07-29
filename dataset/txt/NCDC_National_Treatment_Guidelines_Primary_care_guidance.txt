@@ -1,0 +1,351 @@
+======================================================================
+  Topic: Primary care guidance
+======================================================================
+  Source Document: National Treatment Guidelines for Antimicrobial Use in Infectious Diseases
+  Source: NCDC
+  Document URL: https://ncdc.mohfw.gov.in/uploads/resource/1769332642_File622.pdf
+  Keywords: primary care, general practice, community health, outpatient, clinic, general practitioner, HWC, health centre, first line, initial management
+  Extracted: 2026-07-21 07:23:44
+======================================================================
+
+Similar observations on the emergence of antimicrobial resistance in gram-negative and gram-positive bacteria are reported
+also from India. The resistance range varies widely depending on the type of health care setting and the geographical location,
+availability of antimicrobials in hospitals and over the counter, prescribing habits of treating clinicians coming from different
+streams of medicine like allopathy, homeopathy, ayurvedic or quacks. The drug resistance has been reported to develop in a
+microbial population to an antibiotic molecule following its improper and irrational use. To combat the problem of ineffective
+programme. Despite many microbiology laboratories (in both public as well as private sector) performing routine antibiotic
+susceptibility testing (AST) of at least bacterial pathogens, the data is neither analysed regularly nor disseminated for use by
+clinicians / public health experts / programme managers. Quality control and data sharing by these laboratories are other
+important issues that need attention.
+Recently, Ministry of health has launched ‘National programme for AMR Containment’ in 2012-2017, and one of the key
+DISCLAIMER:
+This publication provides only suggestive guidelines and the opinions expressed herein reflect those of the contributors. The
+protocols described herein are general and may not apply to a specific patient. They should NOT supplant clinical judgment,
+factors like hemodynamics of specific patients, availability of antimicrobials and local antibiogram of healthcare setting.
+Chapter 2.
+SYNDROMIC APPROACH FOR EMPIRICAL THERAPY OF COMMON INFECTIONS
+Empirical or presumptive anti-infective therapy is based on a clinical diagnosis combined with evidence from the literature
+and from the educated experience of the probable pathogens causing the infection. To optimize an accurate microbiological
+diagnosis, clinicians should ensure that diagnostic specimens are properly obtained and promptly submitted to the
+microbiology laboratory, preferably before the institution of antimicrobial therapy. All attempts should be made to establish
+diagnosis of the patients based on the facilities available to the treating doctor and affordability of the patients.
+Merits and limitations of empiric vs definitive antimicrobial therapy should be very clear to the treating doctor prescribing
+antimicrobials.As the laboratory results pertaining to microbiological tests do not become available for 24 to 72 hours, initial
+therapy for infection is often empiric and guided by the clinical presentation. Therefore, a common approach is to use broad-
+spectrum antimicrobial agents as initial empiric therapy with the intent to cover multiple possible pathogens commonly
+associated with the specific clinical syndrome. However, once laboratory results of microbiology tests are available with
+identification of pathogen alongwith antimicrobial susceptibility data, every attempt should be made to narrow the antibiotic
+spectrum. This is a critically helpful and integral component of antimicrobial therapy because it can reduce cost and toxicity
+below describes the infective syndromes, likely causative agnets and the empirical antibiotic therapy advocated aginst them.
+How to use this table:
+The table is divided into sections as indicated below. Each section has 5 rows. Row 1 lists the clinical condition. Row 2 lists
+the most likely agents responsible for this condition, row 3 lists the first line antibiotics while row 4 lists the alternative
+antibiotic. The alternate antibiotic may be prescribed in cases when the first line antibiotics cannot be used due to
+hypersensitivity or patient’s clinical parameters or non-availability of first line drugs. The table is divided into following
+subsections:
+Presumptive therapy for adult patients suspected of infection
+Condition Likely Causative Empiric Alternative Comments
+Organisms (presumptive) antibiotics/Second Line
+antibiotics/First Line
+Acute Viral, None None Rehydration
+Gastroenteritis Entero-toxigenic & (oral/IV) essential
+500mg oral 1 dose
+TID x 7-10 d
+Enteric fever S.Typhi, Outpatients: Majority of strains
+S.Paratyphi A Cefixime 20mg/kg/day Cotrimoxazole 960 mg BD arenalidixic acid
+for 14 days or for 2 weeks resistant.
+pancreatitis: infected Enterococci, S. Tazobactam 4.5 gm IV IV 6hourly treatment is based
+pseudocyst; pancreatic aureus, 8 hourly empirically or on source control
+abscess S. epidermidis, or Meropenem 1gm IV and clinical
+anaerobes, Candida Cefoperazone- 8hourly improvement
+sp. Sulbactam 3gm IV 8 or
+antibiotics as per
+Duration of treatment to be sensitivity of
+decided by clinical & aspirated/drained
+radiological response, secretions.
+minimum two months
+or hourly)//teicplani results.
+Ampicillin 2gm n 12mg/kg IV 12 Guidance from Infectious disease
+iv 4h hourly x 3 doses specialist or clinical microbiologist is
+followed by 6 - recommended
+AND 12 mg once daily
+Tuberculosis in Similar to NON Please refer RNTCP guideline Very small chance of
+pregnancy PREGNANT transmission of infection
+population with WHO has advocated that, all the first line drugs are to fetus.
+--- Page 20 ---
+Mucopurulent
+gonoccocal
+Pelvic S. aureus, Outpatient treatment Drainage of tubo-
+Inflammatory Enterobacteriacae, Ceftriaxone 250 mg IM/IV single dose plus +/- ovarian abscess
+Disease gonococci, gardenella Metronidazole 500 mg BD x 14 days Plus Doxycycline wherever indicated
+--- Page 23 ---
+I. EYE INFECTIONS
+Eyelid infections Likely organisms First line/ Suggested Alternate regimen Remarks
+Regimen
+Blephritis
+eye drops 1drop every 1
+hourly hourly during day time,
+taper according to clinical
+response
+Orbital infections
+Mycotic (Fungal) Aspergillus sp. Systemic therapy: 5mg/kg weeks or longer
+Amphotericin B 0.7-1mg/kg + Or depending upon
+Flucytosine 25mg/kg qid Voriconazole clinical response.
+Patients with
+Organism antibiotics
+For burns wound that is Prophylactic parenteral
+clinically or antibiotics in burns are
+microbiologically not NOT indicated
+infected
+given after debridement
+For burns wound that are Strep pyogenes, i. Burn wound sepsis Antibiotic choices are
+clinically or Enterobacter sp., P i percillin-tazobactam Carbapenem dependent on the
+microbiologically infected S. aureus, or +/- antibiogram of the
+S. epidermidis, Cefoperazone-sulbactam Vancomycin/ individual institution.
+ Febrile after 72 hrs-CT chest and consider empirical antifungal.
+ If fever persists on empirical antibiotics, send two sets blood cultures/day for 2 days
+ Send further cultures if clinical deteriaration
+ Unexplained persistent fever in otherwise stable patient doesn’t require change in empirical antibiotic regimen.
+Continue the regimen till ANC is >500 cells/mm3
+2nd line therapy: Meropenem (120 mg/kg/day in 3 div doses) + Vancomycin (60mg /kg/day in 4 div doses) for 10-14 days
+ In case Ceftriaxone is not available, Inj Cefotaxime (200mg/kg/d, 3-4 divided doses) is given for the same duration.
+ However if strong clinical suspicion for Staphylococcus infection in the form of skin boils, arthritis or flowing
+external wounds – Inj. Vancomycin can be added. In such situations the regimen is given for minimum period of 3
+weeks.
+Classically the mycoplasma pneumonia presents in an atypical fashion but literature suggests that it can sometimes be difficult
+to distinguish mycoplasma pneumonia from a pyogenic pneumonia.
+Macrolide antibiotics should be considered in following clinical scenarios where the likelihood of mycoplasma pneumonia is
+high:
+a. Children with a subacute presentation with prolonged low grade fever, persistent cough, chest signs out of
+consolidation) who also have or develop extrapulmonary manifestations like myocarditis, hemolytic
+anemias, glomeruonephritis, aseptic arthritis, CNS problems (aseptic meningitis, encephalitis, ataxia), etc.
+c. Non response to first line antibiotics in children who are immunized with Hib/PCV and have no suppurative
+complications of CAP.
+In the first two conditions macrolide antibiotics can be used along with the first line therapy for CAP.
+EMPYEMA
+• Proper drainage : Forms the main core of treatment.
+ Antimicrobial Therapy:
+ Anti- Staphylococcal penicillin (Cloxacillin 100-200 mg/kg/day) along with 3rd generation cephalosporin like
+Ceftriaxone may be used as first line drug.
+ Co-Amoxyclav is alternative first line therapy.
+--- Page 33 ---
+ In seriously ill patients with disseminated staphylococcal disease and septic shock to cover for MRSA,
+Vancomycin is recommended. Vancomycin is less effective than the first line drugs for the commoner
+Methicillin sensitive strains of Staphylococcus aureus.
+ Children may continue to be febrile for 5-7 days after starting antibiotic therapy in the case of S. pneumoniae and
+H. influenzae and for 10-14 days in the case of Staphylococcus aureus. The clinical response to therapy should be
+assessed with parameters such decrease in fever, normalization of lab parameters such as CBC count, CRP,
+decrease in drain volume, clearing in chest x-ray, improvement in the overall condition of the patient.
+ The decline in toxicity and fever are good signs of likely response. In case of complete non response after 96
+hours of treatment, high spiking fever and persistent drainage, second line treatment may be instituted.
+Vancomycin should be substituted instead of the first line cloxacillin or co-amoxyclav.
+ All children with non response should be evaluated for presence of pus pockets in the pleural cavity by an
+ultrasound chest. Here the key lies in better drainage rather than in a change of antibiotics. Extraneous causes of
+mg/kg/day IV in 4 divided doses) liposomal Amphotericin B 1-5 mg
+kg/day, usually 3 mg/kg/day
+ Patients without an identified etiology who become afebrile within first 3-5 days of therapy and are clinically well
+with ANC of > 200 cells/cmm can be shifted to oral antibiotics (Cefixime or Co- Amoxy- Clavulanic acid) and
+therapy should be continued for minimum 7 days.
+ However, if fever persists or ANC remains <200 parenteral therapy should be continued with 2nd line antibiotics
+ In clinically stable patients without an identified etiology but with persistent neutropenia, therapy can be stopped after
+2 weeks.
+I. All children with septic shock should receive coverage for methicillin-resistant Staphylococcus aureus (MRSA)
+initially at recognition of the event.
+II. Coverage for enteric organisms should be added whenever clinical features suggest genitourinary
+and/or gastrointestinal sources (eg, perforated appendicitis or bacterial overgrowth in a child with short gut
+syndrome).
+delivered more slowly.
+V. Ongoing antimicrobial therapy should be modified based upon culture results, including antimicrobial susceptibility
+and the patient's clinical course.
+Suggested initial empiric antimicrobial regimens based upon patient age, immunocompetence, and previous antibiotic
+administration include:
+Duration of antibiotic therapy for sepsis
+It will depend on the foci of infection, immune status of the patient and response to the antibiotics. If there are no
+complications the duration of therapy is 7-10 days. Longer courses may be appropriate in patients who have a slow clinical
+response, undrainable foci of infection, bacteremia with S. aureus; some fungal and viral infections or immunologic
+--- Page 37 ---
+deficiencies, including neutropenia Use of procalcitonin levels or similar biomarkers may assist the clinician in the
+discontinuation of empiric antibiotics in patients.
+Management of Central line/long line catheter-Related Infections -
+The treatment for VRE should be based on infection severity and in-vitro susceptibility of the strain to other antibiotics.
+ Linezolid: Linezolid is the only drug specifically approved for the treatment of VRE-blood stream
+infections. Linezolid may be particularly useful in patients who require oral or outpatient therapy (when
+intravenous therapy is undesirable), who are intolerant to glycopeptides, or who have impaired renal function.
+Linezolid is a bacteriostatic agent; furthermore, linezolid toxicity when administered for prolonged courses may
+of these agents.
+ Daptomycin: Not approved for treatment of VRE infection. Not approved for treatment of endocarditis.
+Limited clinical information for VRE, but bactericidal activity makes consideration of this agent as sole therapy
+in serious infections. However, emergence of resistance during therapy has been reported.
+ Doxycycline: Not a first line therapy. For susceptible isolates, not for bacteremia or endocarditis. It should not be
+used as monotherapy.
+ Nitrofurantoin:Uncomplicated UTIs have been treated successfully with nitrofurantoin.
+cannot be used because of resistance.
+ Tigecycline: Tigecycline has in vitro activity against a broad spectrum of Gram-positive and -negative bacteria,
+anaerobes as well as multidrug-resistant pathogens such as MRSA and VRE. However, there is not much clinical
+dataregarding its use for treatment of VRE infections.
+3. Extended Spectrum Βeta-Lactamases (ESBL) Producing Enterobacteriaceae.
+prescribing consider the following:
+a. Which organism is likely to cause the disease?
+b. What is the clinical diagnosis and what other steps should be taken to reach diagnostic precision?
+c. Which antimicrobial agents are available and active against the presumed cause of the illness? Is their range of
+antimicrobial activity appropriate and what information is available about the likelihood of drug resistance?
+d. Check for factors, which will affect choice of drug and dose, e.g., renal function, interactions, allergy, pregnancy
+and lactation.
+e. Check that the appropriate dose is prescribed. If uncertain, contact Infectious Diseases Physician or clinical
+microbiologist. Alternatively, check in the formulary.
+f. What is the duration of treatment?
+g. Is treatment working?
+6. Clinical Diagnosis: The antibiotic treatment chosen must be based on presumptive diagnosis made on some assumption
+regarding the nature of disease. The treating doctor may not have difficulty in choosing the appropriate antibiotic to treat a
+disease caused by a single microorganisms e.g scarlet fever, typhoid, anthrax, as microbiological diagnosis is implicit in
+clinical diagnosis. However, diseases such as pneumonia, meningitis and urinary tract infection can be caused by spectrum
+of bacterial species and doctor may be wrong if he has to guess which antimicrobial agent to use. In such instances one
+should seek a bacteriological diagnosis.
+7. Empiric Therapy – If the causative agent is not known and where delay in initiating therapy would be life threatening or
+risk serious morbidity, antimicrobial therapy based on a clinically defined infection is justified and the following points
+should be taken into consideration :
+a. Do not rush to treat.
+therapy is sufficient (simple UTI can be adequately treated with 3 days of antibiotic).
+9. All IV antibiotics may only be given for 48 – 72 hours without review and consideration of oral alternatives. New
+microbiological or other information (e.g. fever defervescence for at least 24h, marked clinical improvement; low CRP)
+should at this stage often permit a switch to oral antibiotic(s), or switch to an IV narrow spectrum alternative, or cessation
+of antibiotics (no infection present).
+10. Once culture reports are available, the physician should step down to the narrowest spectrum, most efficacious and most
+cost effective option. If there is no step down availed, the reason shall be documented and is subjected to clinical audit.
+11. Some guiding principles for de-escalation /Escalation:
+a. If ESBL +ve: drug choice is monotherapy with carbepenems. Preferably choose group I carbepenem. Piperacillin
+3. Beta –lactam antibiotic and Glycopeptide (vancomycin/teicoplanin)
+4. Sulphamethoxazole and Trimethoprim.
+14. Is Treatment working?: Where treatment is apparently failing, advice from an ID physician/clinical microbiologist
+should normally be sought rather than blindly changing to an alternative choice of antimicrobial agent.
+Antimicrobial drug therapy cannot be considered in isolation and other aspects of therapy must be taken into account in
+cannot obviate the necessity for draining an abscess or removing sequestra or calculi. Failure of treatment can also be due
+to a super-added infection, e.g. phlebitis, development of resistance during therapy or poor tissue penetration.
+13. Laboratory control of the effects of treatment: Whether treatment has been successful or not is best judged by clinical
+criteria, but it is useful to know whether the infecting organism has been eliminated. Reapeated cultures are, therefore
+sometimes indicated.
+B. Reserve Antimicrobials
+These reserve antimicrobials will be made available following a recommendation from the Microbiology Department as per
+culture report or if included in an antimicrobial policy for a clinical specialty that has been agreed with antibiotic management
+team. They are held in reserve to maintain their effectiveness in treating certain difficult infections by reducing the spread of
+microbial resistance and to encourage cost effective prescribing. Before a reserve antibiotic is issued to the ward, the
+pharmacist is instructed to ascertain the indication and if this falls outside the approved policy, to request that the prescriber
+consult the ID Physician/clinical microbiologist.
+The following criteria has been proposed to protect the Carbapenems and Linezolid from overuse –
+1. Severe sepsis as defined by more than one organ failure of new onset and/or elevated serum lactate.
+2. Clinical failure of other classes of antibiotics over 48 hours in terms of worsening inflammatory markers, unresolving
+fever and new/worsening hemodynamic instability.
+3. Underlying severe immuno-suppression – Neutropeniea, immuno-suppressive therapy, Diabetic Ketoacidosis (DKA)
+1. Pan-resistant organism as per culture report with evidence of invasive disease – fever/ leucocytosis/elevated
+procalcitonin (PCT) or culture from a sterile site.
+2. Clinical failure of all other classes of antibiotics over 72 hours.
+The following criteria has been proposed for initiating Rifampicin –
+1. Empiric or proven TB as a part of ATT (4 drug regimen)
+Rifampicin should not be prescribed in our country for any treatment other than for Mycobacteria and for
+chemoprophylaxis of meningoccal meningitis in clinically indicated population
+Rifampicin should not be prescribed alone as an anti-bacterial.
+The following criteria has been proposed for initiating Aminoglycosides –
+drug allergy clarify whether this is an allergy or drug intolerance. In some cases there will be an overlap between drug allergy
+and drug intolerance.
+ Clinical features suggestive of drug allergy:
+One or more symptoms developed during or following drug administration including difficulty breathing, swelling,
+itching, rash, and anaphylaxis, swelling of the lips, loss of consciousness, seizures or congestion involving mucous
+--- Page 46 ---
+ Clinical features suggestive of drug intolerance:
+One or more symptoms developed during or following drug administration including gastrointestinal symptoms e.g.
+nausea, vomiting, diarrhoea, abdominal pain and feeling faint.
+equally effective alternatives are often available which allow such agents to be kept in reserve for occasions when there are
+clear cut microbiological indications. It is critical, therefore, that these Alert antibiotics be prescribed only on the
+recommendation of senior medical staff or after discussion with the on-call Clinical Microbiologist or ID physician.
+E. Alert Antibiotics And Their Indications
+1. CIPROFLOXACIN, INTRAVENOUS
+Currently listed in the antibiotic policy for the following:
+ Pneumonia or septicaemia in neutropenic patients (+ Gentamicin)
+ As a single agent (or in combination with Gentamicin) for treatment of sepsis which has not responded to first line
+treatment or if it is not appropriate for gentamicin to be added to first-line therapy.
+4. CEFTRIAXONE
+ the treatment of infective exacerbations in Cystic fibrosis (CF)
+ severe acute narcotising pancreatitis
+ Outside these clinical settings it should only be used after consultation with a Clinical Microbiologist or ID physician.
+Unlike imipenem , meropenem has not been associated with CNS toxicity. Also, it is administered by convenient IV bolus
+injection. Clinicians must be aware that mechanism of resistance to meropenem and imipenem are different and hence in-vitro
+test for one carbapenem cannot be used to interpret the other.
+Dose
+--- Page 48 ---
+6. LINEZOLID (IV AND ORAL FORMS)
+Linezolid should only be prescribed after consulting an ID specialist or clinical microbiologist and a mandatory order
+form completed.
+ Restricted indications including infections due to proven glycopeptide-insensitive Staphylococcus aureus or
+ Serious (e.g. bacteraemia, osteomyelitis) coagulase negative staphylococcal and MRSA infections and penicillin
+resistant enterococcal infections
+ Empiric therapy in febrile neutropenic patients not responding to first line therapy
+ Continuous ambulatory peritoneal dialysis (CAPD) associated peritonitis
+ Prosthetic valve endocarditis
+Children 3months-17 years 70 mg/m2/day increase to 70
+on day 1 mg/m2/day if
+followed by clinical
+50 mg/m2/day response
+thereafter is inadequate.
+eight government hospitals in six high prevalence states has since been scaled up to 400 ART centres where in a total
+of around 16,00,000 patients have been registered in HIV care and nearly 6,00,000 patients are currently on ART. The
+national programme provides free First line, alternate First line and Second line antiretroviral drugs to adults and
+children as per their eligibility. NACO makes available with updated related infections antimicrobial therapy
+guidelines on regular basis.
+etc.
+Following links can be referred for further details:
+Dengue Clinical Management Guidelines 2014
+http://nvbdcp.gov.in/Doc/Dengue-National- Guidelines-2014.pdf
+Diagnosis and Treatment of Malaria Guidelines 2013
+http://nlep.nic.in/pdf/Guidelines%20for%20Primary,%20Secondary%20and%20TLC%20(Atul%20Shah%2
+0247.2012.pdf
+Guidelines on clinical management of acute encephalitis syndrome including Japanese encephalitis 2009
+http://nvbdcp.gov.in/Doc/Revised%20guidelines%20on%20AES_JE.pdf
+Guidelines on Filariasis Control in India & Its Elimination
+Patients generally presents with short history of high-grade fever with prominent headache, neck stiffness, photophobia,
+nausea, vomiting and altered mental status (lethargy to coma). Infants, elderly, and immunocompromised patients may show
+only mild behavioural changes with low-grade fever and little clinical evidence of meningeal inflammation.
+Patients with ABM should be rapidly hospitalized and assessed for consideration of lumbar puncture (LP) if clinically safe.
+Ideally, patients should have fast-track brain imaging before LP, but initiation of antibiotic therapy should not be delayed
+beyond 3 h after first contact of patient with health service.
+on the location of abscess.
+INFECTIVE ENDOCARDITIS
+Bacterial endocarditis is a life-threatening infectious disease. Clinical manifestations of bacterial endocarditis include fever,
+toxaemia, clubbing, splenomegaly, anaemia, microscopic haematuria, a new onset or changing murmur, evidence of immune
+phenomena such as roth spots, osler nodes.
+The diagnosis of bacterial endocarditis is based on Modified Duke s criteria which involves clinical, laboratory and
+echocardiographic findings.
+Definite IE
+ Pathological lesions; vegetation or intracardiac abscess confirmed by histological examination showing active
+endocarditis
+Clinical criteria
+ 2 major criteria; or
+ 1 major criterion and 3 minor criteria; or
+and staph aureus. Trauma and underlying skin lesion can lead to the development of cellulitis. Cellulitis may also develop due
+to the spread of adjacent infections like osteomyelitis.
+Clinical findings: Clinically rapidly intensifying pain and redness is a common presentation. Fever and lymphadenopathy may
+be present. The borders in cellulitis are not well demarcated. Though group A streptococci and staphylococcus are the most
+common organisms rarely organisms like H influenza, pneumococcus may also cause cellulitis.
+multiple follicles.
+URINARY TRACT INFECTIONS
+The term UTI encompasses a variety of clinical entities viz asymptomatic bacteriuria (ASB), cystitis, prostatitis and
+pyelonephritis.
+Uncomplicated UTI refers to acute cystitis or pyelonephritis in non pregnant outpatient women without anatomic abnormalities
+or instrumentation of urinary tract. Complicated UTI includes all other types of UTI.
+Cystitis: The typical symptoms of cystitis are dysuria, urinary frequency, and urgency. Other symptoms are nocturia,
+low Blood pressure (diastolic blood pressure (DBP) ≤ 60 mm Hg or systolic BP ≤ 90 mm Hg) and
+Age ≥65 years
+Patients with scores 0 and 1 are at low risk of mortality (1.5%) might be suitable for management as hospital outpatients.
+Patients with a score of 2 are at intermediate risk of mortality (9%) and should be considered for hospital supervised treatment.
+Patients with a score of >2 are at high risk of mortality (>19%) and requires ICU care.
+CAPD- Continuous Ambulatory Peritoneal Dialysis OPD-Outdoor Patient Department
+CI- Confidence Interval OT-Operation Theatre
+CLSI- Clinical and Laboratory Standards Institute PANDAS- Pediatric Autoimmune Neuropsychiatric
+CME- Continuing medical education Disorders Associated with Streptococcal Infections
+CMV- Cyto Megalo Virus PCR- Polymerase chain reaction
+Dr. A. K. Gadpayle, Director PGIMER and Medical Superintendent Dr. RML Hospital, New Delhi
+Dr. T. S. Jain, President, Hospital Infection Control Society, India
+Dr. Chand Wattal, Senior Consultant, Clinical Microbiology, Sir Ganga Ram Hospital, New Delhi
+Dr. S. Aneja, Director Professor, Paediatrics, Kalawati Saran Children Hospital & Lady Hardinge Medical College, New Delhi
+Dr. Abdul Ghafur, Consultant Infectious Diseases & Clinical Microbiology, Apollo Hospital, Chennai
+Dr. Manju Puri, Professor &Head Gynecology and Obstetrics, Lady Hardinge Medical College and Smt Sucheta Kriplani Hospital, Delhi
+Dr. Ajit Sinha, Head Surgery, Safadarjang Hospital, New Delhi

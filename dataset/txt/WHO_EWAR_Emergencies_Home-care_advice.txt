@@ -1,0 +1,128 @@
+======================================================================
+  Topic: Home-care advice
+======================================================================
+  Source Document: Early Warning Alert and Response in Emergencies (EWAR)
+  Source: WHO
+  Document URL: https://applications.emro.who.int/docs/EMRPUB_2018_20364_EN.pdf
+  Keywords: home care, self-care, home management, home remedy, oral rehydration, rest, monitoring, follow-up, home treatment, conservative management
+  Extracted: 2026-07-21 07:24:53
+======================================================================
+
+Third-party materials. If you wish to reuse material from this work that is attributed to a third party, such as tables, figures
+or images, it is your responsibility to determine whether permission is needed for that reuse and to obtain permission from
+the copyright holder. The risk of claims resulting from infringement of any third-party-owned component in the work rests
+solely with the user.
+General disclaimers. The designations employed and the presentation of the material in this publication do not imply
+Alert logbook review 131
+Supplementary questions 137
+Key monitoring indicators 145
+Remote evaluation 149
+Administration and logistics 153
+both qualitative and quantitative analysis to evaluate system attributes. The third and final
+phase is the post-evaluation phase, which provides conclusions on system strengths and
+weaknesses, specific recommendations and follow-up measures for system improvements.
+8 Evaluation Protocol
+7 Sudan EWARS 2004, South Sudan EWARN 2009, Sudan EWARS 2009, Pakistan DEWS 2011, South Sudan EWARN 2012, and Somalia
+Communicable Disease Surveillance and Response 2014.
+8 Communicable disease surveillance and response systems: guide to monitoring and evaluating. Geneva: World Health Organization;
+2006.
+9 Emerging and other communicable diseases, surveillance and control. Protocol for the evaluation of epidemiological surveillance
+systems. Communicable disease surveillance and response systems: Guide to monitoring and evaluating. Geneva: World Health
+Organization; 1997 (WHO/EMC/ DIS/97.2).
+10 Data quality monitoring and surveillance system evaluation: a handbook of methods and applications. Stockholm: European Centre
+for Disease Prevention and Control; 2014.
+11 Centers for Disease Control and Prevention. Updated guidelines for evaluating public health surveillance systems: recommendations
+collection and analysis may take longer. While this guidance has been developed for the
+purpose of a comprehensive external evaluation, the methods and indicators may be useful
+for internal periodic monitoring of the system. See Appendix 4 for minimum monitoring
+indicators.
+Process
+When planning an evaluation following a humanitarian emergency, it is important to consider
+possible limitations such as access to health facilities, security concerns, time constraints or
+other restrictions. In order to minimize biases introduced by only evaluating accessible sites,
+two protocol methods are described below: on-site and remote (Table 1). Depending on the
+situation and setting, components of both protocol methods (on-site and remote) may be
+On-site To be used when facilities/sites Interviews of all relevant stakeholders and
+are physically accessible and document review should be conducted
+there are minimal restrictions to in person as outlined in this guidance
+conduct the evaluation document
+Remote To be used when facilities/sites/ Interviews of key stakeholders should
+feedback products and system outputs
+§ to whom, how, and when is feedback provided and outputs shared
+monitoring and supervision
+linkages to existing surveillance system(s) and/or donor-run systems
+training requirements for staff and partners for all aspects of EWARN.
+evolution of the system, strategy for integration into/harmonization with existing
+systems and programmes and transition to a routine surveillance system) and/or
+continued monitoring of the system. Key indicators for monitoring EWARN are outlined
+in Appendix 4. For ease of understanding the findings of the evaluation presented in the
+report, each attribute should be ranked as a Likert score, such as good, fair or poor.
+4. Include 3 months and 6 months post-evaluation follow-up of recommendations, person
+responsible for each recommendation and a timeline for completion of specific activities.
+The suggested times to the next evaluation based on the current evaluation and overall
+the planned activities and funding sources? If no, explain.
+III. Conclusion
+19. What do you find most interesting or useful about EWARN?
+(Circle all that apply; ask person to tell you about the topics, ask,
+“Is there anything else” a couple of times; do not read responses
+d. Overall utility of EWARN
+VII. Conclusion
+36. What do you find most interesting or useful about EWARN? Most common
+(Circle all that apply; ask person to tell you about the topics, ask, likes (acceptability,
+“Is there anything else” a couple of times; do not read responses usefulness)
+Question Indicator
+45. What do you find most interesting or useful about EWARN? Most common
+IV. Conclusion
+17. What do you find most interesting or useful about EWARN? Most common
+aloud)
+a. Monitoring health trends
+b. Detecting outbreaks early
+c. Providing information to donors
+21. Have any new staff been added at your reporting site in the Percentage of new
+past 6 months who participate in EWARN activities? YES/NO staff trained within
+(If yes, note names of new staff and follow-up with staff to last 6 months
+confirm participation)
+(data quality)
+(usefulness)
+VI. Conclusion
+41. What do you find most interesting or useful about EWARN? Most common
+V. Conclusion
+24. What do you find most interesting or useful about Most common
+surveillance? (Circle all that apply; ask person to tell you about likes (acceptability,
+the topics, ask, “Is there anything else” a couple of times; do not usefulness)
+26. What do you find most interesting or useful about EWARN? Most common
+NOTE: give dates as dd/mm/yy
+A. Date B. C. Primary D. Date E. Date of F. Date of G. H. Date of I. Date IHR
+of alert Suspected mode of of alert investigation confirmation/ Result follow-up notification
+notification disease alerta verification started and results (+ve/– or control madeb
+sample received ve) measures (NA = not
+· data manager at all levels – staff responsible for data management at all administrative
+levels for EWARN;
+· community member– individual(s) monitoring the health status of the community, i.e.
+community health workers, leaders, liaisons, etc.;
+14 Sudan EWARS 2004, South Sudan EWARN 2009, Sudan EWARS 2009, Pakistan DEWS 2011, South Sudan EWARN 2012, and Somalia
+Evaluation Protocol 145
+xidneppA
+Appendix 4. Key monitoring indicators
+System information may be collected on a routine (e.g. monthly) basis for continued
+monitoring of the system. Key indicators for early warning surveillance systems include:
+· percentage of sites submitting reports on time (i.e. by the weekly deadline);
+· percentage of reported alerts verified within 48 hours;
+Appendix 5. Remote evaluation
+Due to the changing dynamics of humanitarian emergencies, access to affected areas
+may be restricted, not possible or change during the evaluation process. Therefore, if an
+in-country or on-site evaluation is not feasible, conduct the evaluation remotely. While
+it is recommended to follow the same guidance outlined for the on-site evaluation (i.e.
+Overall strengths and weaknesses
+Recommendations for system improvement
+Follow-up recommendations (3 months and 6 months)
+170 Evaluation Protocol
+Mode of detection Formal or informal source from which the disease occurrence information
+or alert originates.
+Monitoring of surveillance systems The ongoing tracking and analysis of routine
+measurements aimed at detecting changes in the surveillance system.
+Morbidity Disease; any departure, subjective or objective, from a state of physiological or
+An important result of evaluating the representativeness of a surveillance system is the
+identification of population subgroups that might be systematically excluded from the
+reporting system through inadequate methods of monitoring.
+Evaluation Protocol 177

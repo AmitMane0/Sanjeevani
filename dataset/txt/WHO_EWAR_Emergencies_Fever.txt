@@ -1,0 +1,44 @@
+======================================================================
+  Topic: Fever
+======================================================================
+  Source Document: Early Warning Alert and Response in Emergencies (EWAR)
+  Source: WHO
+  Document URL: https://applications.emro.who.int/docs/EMRPUB_2018_20364_EN.pdf
+  Keywords: fever, pyrexia, hyperthermia, temperature, febrile, febrile child, fever management
+  Extracted: 2026-07-21 07:24:53
+======================================================================
+
+§ specimens received with adequate material for testing (Question 9a)
+§ specimens received in recommended container, including packaging and
+temperature (Question 9a)
+§ specimens received with associated specimen form (Question 9a)
+§ specimens with date and place of specimen collection on form (Question 9a)
+j. AFP conditions (data
+quality)
+k. Viral haemorrhagic fever
+l. Other (specify):
+24. Can you tell me what an alert is? (data quality)
+i. AFP
+(data quality)
+j. Viral haemorrhagic fever
+k. Other (specify)
+23. Can you tell me what an alert is? (data quality)
+k. Other (specify):
+Evaluation Protocol 83
+No. of specimens received in the Percentage of
+recommended container, including specimens in the
+packaging and temperature recommended
+container
+the recommended container, specimens in the
+including packaging and recommended
+temperature container
+No. of specimens that had an Percentage of
+j. AFP respondents who
+cannot report
+any immediately
+l. Other (specify): reportable
+Percent received with a label, with a unique identifier (ID) (Question 7a)
+Percent received with adequate material for testing (Question 7a)
+Percent received in recommended container, including packaging and temperature
+(Question 7a)
+Percent received with associated specimen form (Question 7a)

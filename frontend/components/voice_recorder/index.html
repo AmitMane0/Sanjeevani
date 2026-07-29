@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Voice Recorder</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background: transparent;
+      }
+      .wrapper {
+        display: flex;
+        flex-direction: column;
+        gap: 0.6rem;
+        align-items: flex-start;
+      }
+      button {
+        border: none;
+        border-radius: 999px;
+        padding: 0.7rem 1rem;
+        font-size: 0.95rem;
+        font-weight: 600;
+        cursor: pointer;
+        background: #2563eb;
+        color: white;
+        transition: background 0.2s ease;
+      }
+      button.recording {
+        background: #dc2626;
+      }
+      .status {
+        font-size: 0.9rem;
+        color: #4b5563;
+      }
+      .status.error {
+        color: #b91c1c;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrapper">
+      <button id="record-button">🎤 Start Recording</button>
+      <div id="status" class="status">Click to start recording your symptoms.</div>
+    </div>
+    <script src="./index.js"></script>
+  </body>
+</html>

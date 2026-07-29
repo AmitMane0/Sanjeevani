@@ -1,0 +1,25 @@
+======================================================================
+  Topic: Fever
+======================================================================
+  Source Document: Clinical Guideline of Acute Stroke Management
+  Source: WHO
+  Document URL: https://extranet.who.int/ncdccs/Data/MNG_D1_1.%20Clinical%20guideline%20of%20Acute%20Stroke%20.pdf
+  Keywords: fever, pyrexia, hyperthermia, temperature, febrile, febrile child, fever management
+  Extracted: 2026-07-21 07:24:30
+======================================================================
+
+--- Page 15 ---
+Monitoring of blood pressure, ECG, oxygen Automated monitoring of pulse oxymetry,
+saturation, blood glucose, body temperature blood pressure
+Automated ECG monitoring at bedside Established network of rehabilitation
+facilities to provide a continuous process of
+ulceration, and occasionally management of elevated intracranial pressure. It is common
+practice to actively manage neurological status and vital physiological functions such as
+blood pressure, pulse, oxygen saturation, blood glucose and temperature. Neurological
+status can be monitored using validated neurological scales such as the NIH Stroke Scale
+or the Scandinavian Stroke Scale. There is little direct evidence from randomized clinical
+disorders
+Examination
+General condition and vital Fever associated with early deterioration and complications
+functions The risk of stroke its complications and mortality is directly
+related to the degree of hypertension

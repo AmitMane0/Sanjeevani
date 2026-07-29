@@ -1,0 +1,30 @@
+======================================================================
+  Topic: Stroke symptoms
+======================================================================
+  Source Document: Early Warning Alert and Response in Emergencies (EWAR)
+  Source: WHO
+  Document URL: https://applications.emro.who.int/docs/EMRPUB_2018_20364_EN.pdf
+  Keywords: stroke, CVA, cerebrovascular, FAST, hemiplegia, paralysis, aphasia, ischaemic, haemorrhagic, transient ischaemic
+  Extracted: 2026-07-21 07:24:53
+======================================================================
+
+j. AFP conditions (data
+quality)
+k. Viral haemorrhagic fever
+l. Other (specify):
+24. Can you tell me what an alert is? (data quality)
+i. AFP
+(data quality)
+j. Viral haemorrhagic fever
+k. Other (specify)
+23. Can you tell me what an alert is? (data quality)
+k. Other (specify):
+Evaluation Protocol 83
+results? (Ask to see it to verify) YES/NO forms
+a. What is the fastest method for reporting results of
+immediately notifiable conditions? (Choose one of the Method for
+following; do not read responses aloud) reporting results
+j. AFP respondents who
+cannot report
+any immediately
+l. Other (specify): reportable

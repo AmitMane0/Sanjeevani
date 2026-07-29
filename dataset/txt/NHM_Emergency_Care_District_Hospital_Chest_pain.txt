@@ -1,0 +1,180 @@
+======================================================================
+  Topic: Chest pain
+======================================================================
+  Source Document: Operational and Technical Guidelines on Emergency Care Services at District Hospital
+  Source: NHM
+  Document URL: https://nhsrcindia.org/sites/default/files/OT_emergency%20services%20at%20DH_inside_dt%2003%20march%202023_revised.pdf
+  Keywords: chest pain, cardiac, angina, myocardial infarction, heart attack, cardiovascular, cardiac pain
+  Extracted: 2026-07-21 07:23:56
+======================================================================
+
+13. Algorithm for the management of Pulmonary Oedema .......................................................64
+14. Algorithm for the Management of Anaphylaxis ......................................................................65
+15. Algorithm for the management of Chest pain .........................................................................66
+16. Algorithm for the management of Trauma ...............................................................................68
+17. Algorithm for Scorpion Sting ........................................................................................................70
+AMBU Air Mask Bag Unit
+AMC Annual Maintenance Contract
+AMI Acute Myocardial Infarction
+ARDS Acute Respiratory Distress Syndrome
+ASA American Stroke Association
+ATLS, Advanced Trauma Life Support
+AVPU Alert, Verbal, Pain, Unresponsive
+BCLS Basic Cardiac Life Support
+BGL Blood Glucose Level
+BHT Bed Head Ticket
+LP lumbar puncture
+MAMC Maulana Azad Medical College
+MI Myocardial Infarction
+MLC Medicolegal Case
+MNCAH Maternal, Newborn, Child and Adolescent Health and Nutrition
+SPO2 Oxygen saturation
+SR Sinus Rhythm
+STEMI ST-elevation myocardial infarction
+TDS Three times a day
+TIA Transient Ischemic Attack
+dysfunction of bodily organs.”
+Patients present at the Emergency Department of a hospital, with a wide range of illnesses
+that include Medical emergencies (e.g. Cardiac arrest, Respiratory failure, Stroke, Bites, Burns,
+Poisoning, etc.),Surgical emergencies (such as Acute abdominal pain, Appendicitis, Perforation
+Peritonitis, Gangrene, etc.), Trauma-related emergencies (including Road Traffic crash and other
+including infectious outbreak (e.g. COVID-19, SARS etc.), existing malaria, diarrheal diseases
+and viral infections like dengue that require emergency services, Maternal, Perinatal or Non-
+communicable diseases (e.g. Cardiovascular or respiratory, others), or Injuries (e.g. Road
+Crashes, falls, self-harm, burns etc.) are likely to look for and avail Emergency Services as the
+first point of contact or in turn would require to be referred to centers that have such emergency
+with emergencies. This area should have a radiant warmer and an emergency trolley with
+required set of equipment and essential drugs. Those babies with symptoms of gasping/
+apnea/cardiac arrest needs to be resuscitated in the emergency area and ensure the
+baby is warm throughout the transfer.
+training in emergency care.
+Core team Non core team
+Essential: 1. Basic Life Support (Cardiac& Trauma) 1. Triage
+(Triage, recognition and management of
+2. BLS
+critically ill)
+3. Patient support & transport
+2. Advance Life support (Cardiac &
+Trauma) 4. Soft Communication skills
+3. Triage
+9 Number of patients Referred in per month.
+9 Disease wise classification of patients attending emergency as per scope of services
+(e.g.: chest pain, shortness of breath, seizures, poisoning, animal bites, road traffic
+injuries, acute abdomen, burns etc.).
+3. Performance indicators
+9 Total CPR done in a month. (C/I for doing CPR- mutilated, beheaded, walk-in patient)
+9 Proportion of yellow triaged patient were re-triaged to red in the emergency
+9 Proportion of chest pain patients for whom ECG was performed.
+9 Proportion of shortness of breath cases for whom oxygen support was given.
+9 Proportion of fracture/dislocation cases for whom closed reduction was performed.
+9 Proportion of stroke cases for whom CT scan was performed
+9 Proportions of head injury cases for whom CT scan was performed
+9 Proportion of chest pain patient received thrombolysis
+9 Total number of teleconsultations done in one month
+9 Number of under 5 children detected with danger signs out of the total reported
+13. Protocol to ensure safety of the patients’ belongings
+14. Zero Tolerance for Violence on Healthcare Professionals and Clinical Establishment
+15. Clinical protocols for common critical conditions (Snake bite, Shock, Cardiac arrest, Burns,
+Poisoning, Trauma, Injuries etc.)
+1. Receiving the Patient
+care facility with timely referral needs to be undertaken for specific cases.
+List of emergency conditions
+Cardiovascular Respiratory Gastrointestinal Neurological &
+Emergencies Emergencies Emergencies Psychiatric
+y Acute Coronary y Acute Dyspnoea y Bleeding PR/Malena Emergencies
+Syndrome/MI y Acute Respiratory y Acute Abdomen y Sudden Onset
+y Acute Chest Pain Distress Syndrome y Acute Appendicitis Paralysis- Paraplegia/
+y Arrhythmias (ARDS) y Acute Cholecystitis Hemiplegia
+y Congestive y Acute asthmatic y Severe Jaundice y TIA/Syncope
+14. Anaphylaxis
+29. Seizure in pediatric age group
+15. Chest pain
+It is imperative to note that these algorithms are dynamic and will need regular review (e.g.
+every two years) and updating in light of emerging evidences and technological advancement.
+z Diabetic Ketoacidosis
+z Ureteric Colic
+z Myocardial Infarction
+z Ruptured Ectopic
+z Trauma Consult Specialist
+tamponade, acute MI with cardiogenic shock, life threatening
+hemorrhage
+Investigation: CBC, ABG/VBG, KFT, Lactate, RBS, cardiac
+enzymes, ECG, X-Ray chest, POCUS
+Hypovolemic Cardiogenic Distributive Obstructive
+Preload  (early) or  late / / PE Tension / 
+PT 
+Cardiac Pump  early or  (late)   (or ) occasionally / 
+Afterload  SVR  SVR  
+TROP-I, D-dimer, NT
+ProBNP
+Cardiac Respiratory
+Others
+(manage accordingly)
+Pulmonary Oedema
+ABCDE Assessment
+Previous cardiac history, history of chest pain, palpitations,
+If patient presents with extreme
+paroxysmal nocturnal dyspnea, orthopnea, tachypnea,
+z Circulation, SBP <90 mm Hg or, 95th percentile for age abdominal pain, hypotension,
+in children
+dysrhythmia, chest pain, collapse
+ABC compromised & danger signs present
+NO YES
+dna
+lanoitarepO
+15. Algorithm for the management of Chest pain
+Chest Pain
+Shift to Red Area
+ABCDE Assessment & Management, Focused History, Relevant examination, ECG
+Normal ECG NSTEMI & Unstable
+STEMI
+Low risk Chest Pain Angina
+Shift to yellow z Consider PCI if available; if not
+available within 2 hrs Admit in consultation
+Annexure
+III
+HEART score for chest pain patients
+History Highly suspicious 2
+(Anamnesis)
+No Pulse ventilation
+Two Rescuers CPR: Begin cycles of 15 CHEST COMPRESSIONS and 2 BREATHS*
+If available, attach cardiac monitor, analyze rhythm and use defibrillator if rhythm shockable**
+Reassess for pulse every 2 mins
+No pulse palpable No pulse palpable
+15. Fluid warming Cabinet 1 for whole Emergency department
+16. Portable Ultrasound Machine with 1-large One machine with appropriate probes for all
+convex, 1-Linear, 1-cardiac probe age groups
+17. Portable X ray 1 for whole Emergency department
+18. Infusion pump 18 (2 for each red bed)
+9. IV Stand hanging from top/roof 12 (1 for each bed)
+10. Portable Ultrasound Machine with 1-large convex, One machine with appropriate
+1-Linear, 1-cardiac probe probes for all age groups
+11. Infusion pump 1 each for 12 beds
+12. BMW (Black, Red, Yellow Bucket, Needle Destroyer, 1 set
+6 LAMA Rate
+7 No. of live saving cases treated for snake
+bite, COMA/unresponsive, cardiac arrest,
+poisoning, RTA, shock, seizure, stroke, dog
+bite cases
+The BLS Ambulance must have a trained paramedic round the clock with ability to manage
+splints, blood transfusion if needed, and administering intravenous drugs and electrolytes under
+tele-guidance. BLS services provide: Obstetrics, trauma care, burns, poisoning, cardiovascular,
+other medical emergencies, surgical emergencies and ophthalmic emergencies. There should
+be direct linkage between higher facilities (DH/Medical College) to lower Facilities (PHC/CHC/
+4. H/o Bleeding
+• Alcohol
+L 5. Pallor/ Known Anaemia for Transfusion L • Anticoagulant 6. Fever with Headache/ chest Pain / Jaundice
+• LOC and vomiting
+7. Fever in patient on chemotherapy / HIV Patients /
+Clinical Addendum
+Contraindications to Thrombolytic/Fibrinolytic Therapy in acute
+ST-Segment Elevation Myocardial Infarction
+Absolute contraindications
+Any prior intracranial haemorrhage
+--- Page 135 ---
+Previous myocardial infarction within preceding 3 mo. Rationale for this criterion was a statement
+indicating that myocardial rupture can result
+if rtPA is given within a few days of acute
+myocardial infarction.
+Former Exclusion Criterion from 2007 AHA/ASA Guidelines
+Evidence of acute trauma (fracture)

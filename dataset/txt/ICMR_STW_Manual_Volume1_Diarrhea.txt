@@ -1,0 +1,635 @@
+======================================================================
+  Topic: Diarrhea
+======================================================================
+  Source Document: STW Manual Volume 1 - Standard Treatment Workflows
+  Source: ICMR
+  Document URL: https://www.icmr.gov.in/icmrobject/custom_data/pdf/downloadable-books/STW_Manual_v1.pdf
+  Keywords: diarrhea, diarrhoea, dysentery, dehydration, ORS, oral rehydration, gastroenteritis, watery stool
+  Extracted: 2026-07-21 07:23:32
+======================================================================
+
+PAEDIATRICS
+ACUTE ENCEPHALITIS SYNDROME
+ACUTE DIARRHEA
+DENGUE FEVER
+FEVER IN CHILDREN
+RENAL AND URETRIC STONES
+SCROTAL SWELLING
+• CONTRIBUTORS
+--- Page 8 ---
+LOOK FOR PRECIPITATING CATEGORIZE AF
+- Rapid rate palpitations with or without
+FACTORS:
+• General fatigue or weakness or • Paroxysmal AF: Episodes of AF for
+exhaustion • Post (cardiac) surgery less than 7 days
+- Variable heart sound
+• Categorize AF LOOK FOR IMMEDIATE INTERVENTION
+LOOK FOR RISK FACTORS • Look for immediate intervention INDICATORS:
+• Prior valvular heart disease or indicators
+CHF or MI • Assess stroke risk & need for • Systolic BP 90 mmHg, HR > 150 or
+• Prior TIA or stroke or embolic anti-coagulation <50/min
+• 12 lead ECG
+• Start Metoprolol if HR >110/ min & no evidence of CHF • QT interval
+• Refer if indicators for early intervention
+RHYTHM CONTROL
+AT DISTRICT HOSPITAL:
+DESIRABLE INVESTIGATIONS:
+• Admit if indicators of early interventions
+Pharmacological Cardioversion
+• Plain X-ray chest
+hemodynamic instability CHF
+• Liver function test
+• Manage precipitating factors if any CAD Normal Heart
+• Troponins
+• Assess stroke, bleeding risk & coagulation parameters Abnormal LVH
+3. Dependent pedal edema • Prior history of RHD, CAD, pregnancy,
+4. Recent weight gain cancer chemotherapy
+5. Easy fatiguability Pleural • Risk factors: HT, DM, smoking,
+6. H/o CHF/ MI Effusions hyperlipidemia or premature CAD in
+first degree relatives
+Ascites
+COMMON ETIOLOGY AND INDICATORS
+SIGNS
+1. Ischemic cardiomyopathy: past MI
+1. Management Protocols for Chronic Heart Failure in India. Mishra S, Mohan JC, Nair T et al. Indian Heart J.2018;70:105-127,
+2. ESC Guidelines for the diagnosis and treatment of acute and chronic heart failure: The Task Force for the diagnosis and treatment of acute and chronic heart failure of the European Society of Cardiology (ESC).
+Developed with the special contribution of the Heart Failure Association (HFA) of the ESC. Ponikowski P, Voors AA. Anker SD et al. European Heart Journal. 2016;37:2129–2200
+3. Chronic heart failure in adults: diagnosis and management. NICE guideline [NG106] Published date: September 2018
+4. 2013 ACCF/AHA Guideline for the Management of Heart Failure. A Report of the American College of Cardiology Foundation/American Heart Association Task Force on Practice Guidelines. Yancy CW, Jessup M,
+• Diffuse retrosternal pain, ACUTE CORONARY SYNDROME
+heaviness or constriction, • Angina at rest or lasting more than 20 minutes
+radiating to arms or neck • Recent worsening of stable angina (crescendo) to
+or back CCS class III
+• Associated with sweating • New onset effort angina of less than 1 month in
+WITH CHEST PAIN
+STABLE ANGINA: GENERAL MANAGEMENT
+1. Manage factors potentaiting angina
+- Anemia, Thyrotoxicosis, Pregnancy, febrille illness
+- Hypertension, Ventricular hypertrophy, CHF
+- Tachy or brady-arrhythmia
+- Drugs : bronchodilators, steroids
+2. Risk factor control
+3. Other atherosclerotic CV disease : PVD, stroke
+1. Angina at rest or lasting more than 20 minutes
+• Radiation to arms or neck or back
+2. Recent worsening of stable angina (crescendo) to CCS
+• Associated with sweating
+class III
+sweating or epigastric discomfort/ syncope 4. Post infarction angina
+More likelihood if known patient of CAD/ ECG: If ST Elevation: Follow ST Elevation MI (STEMI) protocol
+multiple risk factors If no ST Elavation: UA/NSTEMI
+ANGINA UNLIKELY IF:
+Variable Long lasting (hours to Restricted to areas Localized Pricking or piercing Precipitated by movement
+CONSIDER ANGINA IF ACUTE CORONARY SYNDROME:
+• Diffuse retrosternal pain, heaviness or 1.Angina at rest or lasting more than 20 minutes
+constriction. Radiation to arms or neck or back 2.Recent worsening of stable angina (crescendo) to
+• Associated with sweating CCS class III
+• Easily reproduced with post-meal exertion 3.New onset effort angina of less than 1 month in
+ECG:
+More likelihood if known patient of CAD/ multiple - If ST Elevation: Follow ST Elevation MI (STEMI)
+risk factors STW
+- If no ST Elavation: UA/NSTEMI
+• Pain lasting for more than 20 minutes • Associated breathlessness, profuse sweating or syncope
+2. Start ECG monitoring and 2. Continue aspirin and heparin
+-Aspirin, Clopidogrel defibrillator 3. Load with clopidogrel or prasugrel or ticagralor if not already done
+-Heparin/ LMWH 2.Troponin & bio-chemistry if 4. Optimal medical therapy to continue (BB, high dose atorvastatin, ACE-inhibitors,
+-High dose atorvastatin not done intra-venous nitrates if ongoing pain, severe MR or LVF)
+-Metoprolol 3.Serial ECG & 5. Detailed echocardiography
+Killip Points SBP1 Points Heart rate Points Age. y Points Creatinine Points One point for each of following
+Class mm Hg Beats/ min Level, mg/ dL 1. Age >65 yrs
+2. More than 3 risk factors
+I 0 <80 58 <50 0 <30 0 0-0.39 1 3. Known CAD (>50% lesion)
+II 20 80-99 53 50-69 3 30-39 8 0.40-0.79 4 4. Recurrence of angina in 24 hrs
+>90 100
+UNSTABLE ANGINA OR NSTEMI DIAGNOSIS
+Other risk factors Points
+Cardiac arrest at admission 39
+Very high risk High risk Intermediate risk Low risk
+ALTERNATIVE CLINICAL SCENARIOS
+∙ Consider alternate diagnosis if: Unilateral symptoms/ Bleeding/ Crusting/ Cacosmia (foul smell)
+∙ Rule out other contributory factors: Allergy/ upper alveolar dental caries/ DNS/ LPR/ smoking.
+∙ Rhinorrhoea and nasal congestion in second trimester of pregnancy is considered hormonal in etiology and is to be managed with
+saline irrigation/ drops
+∙ Pointers of invasive fungal sinusitis (Facial hypoesthesia, facial skin/palatal/turbinate discoloration)
+CLINICAL EXAMINATION LABORATORY INVESTIGATIONS
+PRELIMINARY Desirable in non-resolving/worsening cases despite antibiotic
+therapy
+∙ Anterior rhinoscopy: Discharge, bleeding, crusting, polyposis
+∙ Oral examination: Dental caries, post nasal drip, palatal discolouration
+∙ Assess for contributory factors listed above ∙ Endoscopy- for guided nasal swabs/ KOH smear
+∙ CT PNS (for suspected complications / non-resolving cases on
+antibiotics for 14 days)
+antibiotics
+∙ Topical/ oral decongestant (Oxymetazline/ pseudoephedrine) for 3-5 days relieves symptoms.
+∙ Worsening of symptoms while
+∙ Adequate hydration and steam inhation.
+on oral antibiotics
+ESPECIALLY IN THE
+polypi/complications)
+1. Address etiology and exacerbating factors. PRESENCE OF NASAL
+2. For allergic rhinitis, antihistamines and nasal steroid spray to be POLYPI, RULE OUT
+given.
+exacerbating 5-7 days may cause
+physical activity / steroid nasal sprays
+factors is the key rebound congestion
+medications. and nasal irrigation.
+to successful and rhinitis
+• Airway assessment to rule out stridor or respiratory compromise
+RED FLAGS FOR REFERRAL TO DISTRICT HOSPITAL
+• Look for signs of dehydration
+• Monitor temperature, heart rate, respiratory rate, BP, and signs
+• Breathing difficulty
+• Primary ear and hearing care training resource, advanced level. Chronic disease prevention and management. WHO 2006
+• Treatment Guidelines for antimicrobial use in common syndromes. ICMR. Department of Health Research. 2017
+• Sagar P, Thakar A, Samant S. Otorhinolaryngology. In Paul VK, Bagga A. eds. Ghai Essential Pediatrics, 9th ed. New Delhi: CBS Publishers & Distributors; 2019. p.357-370
+October/
+This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are
+DESIRABLE RED FLAGS
+• Temperature chart: fever is usually absent or low-grade in viral pharyngitis
+• Check for vitals/ signs of dehydration due to compromised oral intake due to odynophagia
+Assess • Generalized
+• Complete oral and oropharyngeal examination with tongue depressor
+• Volume loss (eg: vomiting, • Check electrolytes, acid-base status
+• Urinalysis
+diarrhea, bleeding); heat
+• Rule out pre-existing kidney disease
+WHAT IS AKI? exposure or heat stroke
+renal or post-renal
+• Identify and correct reversible
+factors TREATMENT OF HYPERKALEMIA
+• Look out for occult causes (e.g. • Calcium gluconate 1000 mg slow IV under ECG
+envenomations, poisoning) monitoring, can be repeated upto 3 times
+• Establishing cause of kidney disease
+• Consider IV iron for dialysis patients
+• Identify and treat reversible factors (hypertension,
+and those not tolerating orally
+volume loss, obstruction, infection)
+PRIMARY CARE INDICATIONS FOR REFERRAL
+• Detailed history and physical examination • Initial evaluation of all newly diagnosed cases
+• Identify and correct reversible factors • Rapid disease progression
+• Stop nephrotoxic agents • New complication
+• Referral after stabilization • Discussion for Renal Replacement Therapy (RRT)
+ADMISSION CRITERIA DISTRICT HOSPITAL
+• Initial evaluation or when patient presents with specific • Detailed history and physical examination
+problems – like acute worsening, development of a new • Investigate to ascertain cause of CKD
+complication • Tailor treatment to cause
+• For creation of vascular access • Identify and manage complications
+• For PD catheter placement or initiation • Vaccination
+• Initiation on HD and for kidney transplant • Identify and correct acute factors
+• Counseling: nutrition, lifestyle, pregnancy in women of child-bearing age
+• Discussion regarding RRT
+PYELONEPHRITIS/ UPPER UTI refer • Recurrent UTI
+WHAT IS UTI? • Fever • Refer special groups • Diabetes
+At least 3 Symptoms • Chills and rigors • Treatment in primary care • Congenital
+(dysuria, frequency, • Loin pain, pelvic pain • Acute cystitis females malformations
+urgency, suprapubic • Renal angle tenderness • Acute cystitis males • Stones
+- TMP-SMX 1 DS BD x 7-10 days near term; supplement with • Symptomatic CAUTI • Young males- - Or norflox 200mg,
+Empiric Inpatient : multivitamin containing - (Fever, back pain, new - Doxy 100mg bd /azithro 1 ciproflox200mg ,
+• Ceftriaxone 1-2 g IV once daily+ /-AMP folic acid) onset delirium, rigors) gm / oflox 300mg BD for cephalexin 250mg
+• Gentamicin +/-AMP • Check repeat urine c/s 7days - Send culture chlamydia + Single dose - Vaginal cream in
+• Others as per c/s- Carbapenem, after Rx to confirm clearing - Rx as complicated of Ceftrioxone 250mg IM post menopausal
+• Neonates and Infants < 1yr FIRST URINARY TRACT INFECTION*
+>105CFU/ml
+- Fever,vomiting, diarrhoea, jaundice, Poor
+• No treatment required
+stream
+medications
+hypothyroidism, chronic meningitis
+- Vascular risk factors
+• Presence of red flags
+• Neuroimaging CT/MRI- to rule out subdural hematoma/
+• Lab investigations- CBC, biochemistry, liver function
+tumors/ NPH(surgically remediable causes of rapid
+tests, hemogram, lipid profile, TFT, VDRL, vit B12 level, vit
+cognitive decline)
+• Fever
+• All the points mentioned in PHC to be followed if patient
+• Initiate therapy for vascular risk factors
+• Rapid progression
+presents to a DH
+• Loss of function of body
+AED– BROAD SPECTRUM (GENERALIZED SEIZURES) DOSE (MAINTENANCE: MG/D) ADVERSE EFFECTS
+Sodium Valproate (avoid in women of child Starting dose :200mg TDS Anorexia, wt gain, nausea, vomiting, tremors,
+bearing age unless non responsive to other drugs) Maintenance Dose: 600-2400 hair loss, PCOS, thrombocytopenia
+Starting dose: 25mg HS (Lower dose with VPA) Sedation, ataxia, dizziness, skin rash, SJS (lower
+weight loss, word finding difficulty, renal
+Maintenance Dose: 100-400
+stones, seizure worsening
+AED (focal seizures)
+Sedation, dizziness, ataxia, skin rash, SJS,
+Starting dose: 100mg BD
+Carbamazepine hyponatremia, seizure worsening in some
+Maintenance dose: 400-1200
+situations
+LASTING UNILATERAL NEURALGIFORM PAIN WITH tertiary tertiary
+CONJUNCTIVAL INJECTION AND TEARING SYNDOME (SUNCT) care centre care centre
+• First or worst • Headache with fever, change in • Rapid onset with strenuous exercise REASONS FOR REFERRAL
+headache of the personality, mental status, level of • Sudden onset (maximal intensity
+patient’s life consciousness occurs within seconds to minutes, • Non responding
+Headache with fever, Progressive
+Sudden Severe headache, Progressive personality change, headache with
+First or Worst headache of life headache altered sensorium, seizure or focal
+neck stifffness deficit
+CT with CT Angiogram/ MR venogram CT scan followed CT/MRI with
+CEREBRAL VENOUS
+SUBARACHNOID INTRACEREBRAL
+THROMBOSIS MENINGIOENCEPHALITIS BRAIN TUMORS
+HEMORRHAGE HEMORRHAGE
+Folic Acid 5 mg/day to be added along with AEDs in all women of child bearing age. Polytherapy and valproate to be avoided in women with epilepsy
+Seizures Antiepileptic medications
+• First ever headache with
+worsening intensity, • Secondary headache disorders- Cerebral venous sinus thrombosis Follow up of anticoagulation
+• Progressive headache with secondary headache disorders with
+other systemic disease essential work up, diagnosis and Give prophylaxis for
+ALL PATIENTS SELECTED PATIENTS
+• Noncontrast brain CT or brain MRI • TT and/or ECT if it is suspected the patient is taking direct thrombin
+• Blood glucose inhibitors or direct factor Xa inhibitors
+• Oxygen saturation • Liver function tests
+• Serum electrolytes/renal function tests • Toxicology screen
+∙ • Means of transport in emergency
+Birth preparedness
+∙ Early & exclusive breastfeeding for six months • Blood donors (if required in emergency)
+ASSESSMENT OF FUNDAL HEIGHT & ITS CORRELATION WITH
+GESTATIONAL AGE
+hours after the procedure for haemorrhage • Cervical laceration before procedure. • No sounding in cases
+or any other symptoms or signs of • Perforation of the uterus • Safety checklist of pregnant uterus.
+complications prior to discharge • Injury to bowel and • Dorsal/lithotomy position • No forceful insertion of
+• Patient can be discharged as soon as she is bladder • Bimanual pelvic examination any instrument
+comfortable and alert. • Pelvic infection prior to the procedure • Abandon the
+Ministry of Health and Family Welfare, Government of India
+Standard Treatment Workflow (STW) for the Management of
+ICD-10-R19.7
+ASK FOR SKIN PINCH TEST REFER TO HOSPITAL
+• Duration • Locate the area on the child’s • Severe malnutrition/ HIV
+• Blood in stool abdomen halfway between the • Severe dehydration
+• Vomiting, fever, cough, recent umbilicus and the side of the • Hypernatremic (Na >145mmol/L) /
+measles, HIV status (if known) abdomen. hyponatremic dehydration (Na
+• Immunization status and pre • Use thumb and first finger to pinch <135 mmol/L)
+DIARRHEA IS
+illness feeding practices and not finger tips. • Dysentery with age <1 yr/ measles
+• >3 loose or watery
+• Fluids/ food/ drugs and other • The fold of the skin should be in a line in past 6 weeks/ dehydration/ sick
+stools/ day
+remedies taken during illness up and down the child’s body. • Dysentery with no improvement
+• Acute Diarrhea <14
+• Firmly pick up all layers of the skin and on antibiotics
+days
+tissue under them. • Persistent diarrhea with
+• Persistent diarrhea
+• Pinch the skin for one second and then dehydration
+>14 days
+EXAMINATION release it. Look to see if the skin pinch • Persistent diarrhea with serious
+• Dysentery – blood
+• General condition of child
+goes back: systemic infection such as
+• Classify malnutrition if any
+brief instant) no improvement with treatment
+• Signs of dehydration &
+• Immediately (normal) over 5 days
+classify dehydration
+MANAGEMENT
+CLASSIFY DEHYDRATION
+2 of following: 2 of following:
+Not enough signs to a) Restless , irritable a) Lethargy / unconscious
+classify some or severe b) Sunken eyes b) Sunken eyes
+dehydration c) Drinks eagerly, thirsty c) Not able to drink/ drinking poorly
+d) Skin pinch - goes back very slowly d) Skin pinch - goes back slowly
+NO DEHYDRATION: PLAN A SOME DEHYDRATION: PLAN B SEVERE DEHYDRATION: PLAN C
+• Fluids • Manage in clinic /daycare facility with recommended • Urgent referral to hospital
+• Give extra fluids (as much as child amount of ORS (75ml /kg) over 4 hour period • Mother to continue rehydration by giving
+will take) until diarrhea stops. • If weight is not known frequent sips of ORS during transport or use
+• Use WHO ORS after each loose NG tube when possible in patients with
+stool (in addition to usual fluid < 4 4 -11 12 -23 2 – 4 5-14 15 years poor drinking
+AGE
+(IV) FLUIDS IMMEDIATELY?
+200 - 400 - 600 - 800 - 1200 - 2200 -
+• On ORS packet check whether IN mL 400 600 800 1200 2200 4000
+200ml or 1 litre of clean water is NO
+needed • After 4 hours reassess the child, classify dehydration • Start IV fluid immediately
+• Frequent small sips with spoon or and select appropriate plan (A /B/C) • Ideal fluid is Ringer lactate solution / Normal
+cup. saline (DNS in malnourished)
+and clean water, unsweetened fresh
+• Danger signs*
+fruit juice and coconut water • If child can drink, give ORS by mouth while
+• Hygiene practices
+• Unsuitable fluids - carbonated the drip is set up
+INVESTIGATIONS
+• Counsel Mother/ Attender 4 times a day x 3 days
+• Some dehydration:
+• Feeding advise • Associated vomitings –
+Preferable Tests- electrolytes
+• Infants on breast feed, to Ondanstetron 0.15 mg/kg/dose IV/oral in
+• Severe dehydration:
+continue more frequent breast addition to rehydration therapy
+Essential tests- CBC, electrolytes
+stool culture
+• Give age appropriate foods to >6 • After 6 hours (infants) and 3 hours (older
+• Dysentery: (no response to antibiotic in 2
+months old based on their pre patients) - evaluate for dehydration and
+days) Preferable test- stool culture & stool
+illness feeding pattern choose the appropriate plan (A, B, or C) to
+routine for trophozoites of Ameoba
+continue treatment
+• Persistent diarrhea:
+• Give ORS (about 5 ml/kg/hour) as soon as
+• Danger signs (return immediately) Preferable test- stool routine microscopy,
+the child can drink: usually after 3-4 hours
+• Passing many watery stools urine routine microscopy, urine culture ,
+(infants) or 1-2 hours (children)
+• Repeated vomitings / very thirsty sepsis screen
+• Develops fever / blood in stools
+• In hypernatremic and hyponatremic
+WHEN CONSIDERING ALTERNATIVE DIAGNOSIS OF dehydration child appears relatively less ill /
+• Follow up in 5 days if no improvement PERSISTENT DIARRHEA AND DYSENTRY more ill respectively and needs to be
+referred for hospitalization
+DISCHARGE CRITERIA
+• Suffcient rehydration (indicated by wt gain
+PERSISTENT DIARRHEA
+• Appropriate fluids to prevent or treat dehydration &/or clinical status)
+• Nutrition: • IV fluids no longer needed
+• If breastfeeding, give more frequent, longer breastfeeds, day and night. • Oral intake = / > losses
+• For other foods, follow feeding recommendations for the child’s age: give
+small, frequent meals (at least 6 times a day), and avoid very sweet foods or
+DYSENTERY
+drinks.
+• Treat dehydration according to assessment.
+• Zinc for 14 days
+• Ciprofloxacin 15mg/kg twice a day and reassess
+A) Intestinal infection:
+• No improvement → Cefixime 10 mg//kg/d, 2 div
+• If blood in stool: Treat like dysentery
+doses. Reassess after 2 days. If better complete
+• If stool routine suggestive of Amoebiasis: Treat for it
+• Refer to hospital (See box) • Refer to hospital (See box)
+REFERENCES
+1. IMCI (WHO) module on Diarrhea 2014.
+2. WHO Treatment for Diarrhea - A manual for physicians and other senior health workers 2005.
+3. WHO GLOBAL TASK FORCE ON CHOLERA CONTROL 2010.
+KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES
+by any route) and/or appearance, inability to • Complex multi-system investigation facilities. • Presenting symptoms (in
+hydrotherapy. feed, lethargy, irritability, disease. • Empiric treatment addition to fever)
+• Manage any dehydration, etc. • Confirmed should be tailored resolved/resolving
+life-threatening issue. • >14 days illness without complications of the based on • Physician is satisfied that
+• Consider first dose diagnosis. primary illness subsequently available further care can be
+pneumonia/ in drawing
+peripheries breathing
+diarrhoea) and they Chronic systemic illness
+are at risk of life Excessive Decreased (congenital or acquired)
+threatening organ Convulsions Stiff neck
+Skin mottling < 70 in <1 year)
+status than age range) tenderness
+SIGNS OF SEVERE DEHYDRATION
+Diarrhoea plus any two of these: Lethargy or unconscious, not able to drink or drinks poorly, Sunken eyes, skin pinch goes back very slowly
+INVESTIGATIONS- (Based on symptoms and available facility)
+Essential – Complete blood counts, peripheral blood Desirable - Blood culture, blood gas, relevant cultures (based on Optional- PCT , USG
+ventilation, 24 hour monitoring (if required)
+**If there is improvement after 1st bolus and
+history of diarrhea present then:
+Start O with face mask @ 4-6 lit/min, or hood @8-10
+Give 70 ml/kg over 5 hours in infants and 2
+• Respiratory distress
+complementary feeding
+• Consider SAM if MUAC <11.5 cm • Dehydration
+• Poor appetite
+or WHZ <-3 SD or bilateral
+Inter-current infections:
+• Pneumonia
+• Diarrhea INVESTIGATIONS
+• Sepsis ESSENTIAL DESIRABLE OPTIONAL
+• Skin infections Hemogram, RBS, LFT, ECG, Stool pH, Stool
+Blood Culture, Blood
+• Severe dehydration
+KFT, Chest X-Ray, microscopic, Urine culture,
+• Untreated tuberculosis gases, Ultrasound
+(empirically) • When accepting orally, switch to oral amoxicillin 40-45 mg/kg/dose twice a day for 7 days
+investigations and IVF
+• If prolonged diarrhea (>7 days): Metronidazole 10-12 mg/kg, 8 hrly for 7-10 days (inj.ectable or oral)
+Facilities for supportive
+monitoring, investigations Conscious: 50 ml of 10% Dextrose or 1 tsf sugar in 3 tsf water orally
+SEVERE and IVF
+DEHYDRATION
+Transfer to intensive care Unconscious: 5 ml/kg of 10% Dextrose IV
+facility to manage shock NO IMPROVEMENT treat as shock
+has a good appetite (taking at least 75% of target calorie intake of 150- 200 kcal/kg/day & 0-6 months old have weight gain of 3-5 gm/kg/day for three days).
+PRIMARY FAILURE OF TREATMENT: (a.) Failure to regain appetite by day 4 (b.) Failure to lose oedema by day 4 (c.) Oedema still present Day 10 (d.) Failure to gain at least 5g/Kg/day for 3
+consecutive days on catchup diet. Look for unrecognized congenital abnormality, inborn errors of metabolism, immune deficiency, other major organ dysfunction, and malignancy.
+APPETITE TEST: Passed if, a child not fed for last 2 hours, when fed by mother in a quiet place consumes HOW TO PREPARE F75 AND F100 F75 F100
+in 1 hour:
+3. Operational guidelines on Facility Based Management of Children with Severe Acute Malnutrition.Available at
+http://nhm.gov.in/nrhm-components/rmnch-a/child-health-immunization/child-health/guidelines.html
+4. Kumar R, Kumar P, Aneja S, Kumar V, Rehan HS. Safety and Efficacy of Low-osmolarity ORS vs. Modified Rehydration Solution for Malnourished Children
+for Treatment of Children with Severe Acute Malnutrition and Diarrhea: A Randomized Controlled Trial. J Trop Pediatr. 2015 Dec;61(6):435-41.
+function tests. CXR, post measles, infected scabies or pyoderma) add Cloxacillin/ aspiration.
+OPTIONAL: ABG, lung Amoxiclavulanic acid. EMPYEMA: drainage with ICD.
+ultrasound, PCT, SUPPORTIVE CARE: Paracetamol for fever, IV fluid, bronchodilators LUNG ABSCESS: change
+tracheal aspirate (inhaled) as needed. antibiotics for longer duration
+(gram stain with WHEN AND WHAT TO SWITCH TO ORAL AND DURATION: (4-6 weeks).
+available, suspecting consider H1N1 infection. with predominant good response to history of sibling death due
+chronic respiratory Start Oseltamivir (as per finding of wheezing on bronchodilator and to pneumonia, multi site
+problems. national guideline). auscultation. personal or family history infections (diarrhea, ear
+of asthma. discharge oral thrush).
+Discharge when child is switched to oral medications, accepting oral for 24 to 48 hours
+for screening) • Time of last alcohol use and amount
+• Binge drinking ( men: 5 drinks over 2 hours; women: 4 drinks over 2 hours)
+• Withdrawal state: insomnia, restlessness, anxiety, tremors. Use of alcohol (or
+benzodiazepines) to relieve or avoid withdrawal symptoms.
+H/ o head injury
+spaces (e.g., malls, cinemas etc.), Recurrent and persistent unwanted and hypoglycaemia
+open spaces (e.g., bridges, vast thoughts (e.g., unwanted sexual and
+• Psychosocial factors:
+playgrounds etc.), using public blasphemous thoughts, fear of harming self
+ongoing stress and
+DIAGNOSIS
+OPPOSITIONAL DEFIANT DISORDER (ODD)
+• Doesn’t obey or listen, back-answers, rude behaviors
+• Demanding, stubborn, throws tantrums when
+demands are not met
+PARENT INTERVIEW FAMILY SITUATION SCHOOLING CHILD INTERVIEW
+• Symptoms- onset, duration, • Health (including mental health) and • Attendance • Develop rapport( discuss neutral topics; avoid direct
+type(ODD, Conduct, ADHD-as wellbeing of family members • Performance tackling of misbehaviors)
+above) and severity • Cohesion, mutual understanding and • Learning • Observe:
+• Developmental problems, harmony in the family problems, - Features of ADHD (restless, fidgety, easily distracted,
+emotional disturbances and • Parenting and childrearing practices: • Classroom attention keeps shifting)
+- Speech and language ability, intelligence, academic
+stress caring and disciplining, criticism, unfair behaviors
+skills and mood
+• Alcohol and substance use comparison and physical punishments, • Recent changes
+MEDICATION (AVOID BEFORE 5 YEARS)
+*PARENT MANAGEMENT TRAINING
+• Analyse the problem behaviors and understand patterns : time of occurance, triggers, • Severe and persistant aggression:
+duration and consequencies - T. Risperidone under close supervision (starting
+• Engage with child in mutually enjoyable, pleasurable activities (playing games, dose-0.25 mg, single daily morning dose after
+relationships, parenting practices and
+• Stressful events (loss, death in the family, separation, frightening malaria
+stressors
+experiences, traumatic abusive or shocking events, humiliating • Chronic infections, chronic
+• Information (from paretns and school) about
+• Inform adverse effects: behavioral activation (marked restlessness and REASONS FOR
+• Severe symptoms
+irritability), onset of hypomanic symptoms, and worsening of suicidal ideas. REFERRAL
+• Complicated picture, or features of
+Stop drug if they are troublesome
+• Reconsider medications, and augmentation strategies mood disorders, adolescents with severe depression, &
+• Review child’s and family’s awareness of the illness and do psycho-education treatment resistant cases, persistent suicidality,
+• Ascertain the presence of psychosocial factors : disturbed home environment, recurrent self-cutting, if necessary in inpatient setting
+parent-child relationships and severe stressors • Family therapy for dysfunctional / discordant families
+• Screen parents for mental health problems and manage accordingly contributing to child’s condition
+• Individual therapy focussing on identifying and challenging negative thoughts, • Cognitive behavior therapy for older children with
+Less intelligent eye-to-eye contact) and
+Disorder (SLD)- Average
+compared to other stereotyped behaviors *in
+intelligence with poor
+children children under 5 years, avoid
+DETAILED DEVELOPMENTAL PHYSICAL EXAMINATION: BEHAVIOURAL PROBLEMS: OTHERS:
+ASSESSMENT: • Height and weight, • Hyperactive • Family situation
+• Assess if child is lagging behind • Head circumference, • Impulsive behaviors • Parents’ awareness of
+in developmental attainments • Vision and hearing • Sleeping and feeding problems the child’s problems
+compared to same-age children • Any noticeable physical anomalies • Aggression • Quality of attention
+FROM PHC Risperidone treatment
+MANAGEMENT Clarify Positive symptoms: Follow • Assessment • Depression/ • Suicidality: • Assess disability & counsel • Proactively
+diagnosis; Follow algorithm algorithm of factors anxiety: -Inpatient about welfare benefits address
+#Encourage
+neuroimaging causing poor Brief care, sexual and
+depression/ anxiety ment • Substance of expressed emotions and relevant
+referral issues
+and extrapyramidal • Consider use: comorbidity; attitudes & behaviors • Educate
+* Watch for
+symptoms; depot anti- Detoxification -Consider ECT interfering with about risk of
+DIAGNOSTIC CRITERIA
+INITIAL ASSESSMENT PSYCHOSOCIAL ASSESSMENT
+∙ Detailed clinical examination – to rule out any medical illnesses ∙ Encourage to talk about psychosocial stressors if any
+which might explain the symptoms ∙ Individual factors – poor copying skills, anxiety, life events, health anxiety,
+∙ Complete history of the onset of all symptoms, exacerbating and medical illnesses
+relieving factors ∙ Family related factors – Substance use in family, interpersonal relationship
+∙ Assessment for any other psychiatric illness such as depression or with family, financial status
+anxiety disorders ∙ Environmental factors – support system, peer relationship, work environment
+A. One or more somatic symptoms that are distressing or result in significant disruption of
+Low Risk OP
+severe runny nose or sneezing (plenty)
+• Antibiotics in acute follicular tonsillitis: • Inhaled bronchodilators: Salbutamol Intermediate IP
+Amoxicillin/ Ampicillin 500mg tid X 5 days nebulization (5mg/ 2.5ml ) 6-8 hourly Risk
+In penicillin sensitive individuals: • Antibiotics if there is purulent sputum and High Risk ICU
+H/ o recent travel, symptoms of upper Erythromycin estolate 250mg q 6 hrly
+• Confusion
+respiratory infection, diarrhoea, myalgia, X5 days with food
+• Respiratory rate ≥30/ min
+breathlessness Refer to higher centre for • If asthma is suspected refer to asthma STW
+Clarithromycin 500 mg PO BD)
+ANTIBIOTIC THERAPY IN THE HOSPITALIZED ICU SETTING
+i. Patients withoutr isk factors for Pseudomonas aeruginosa: Manage as above
+ii. Suspected P. aeruginosa (diabetes, chronic lung disease like bronchiectasis,
+chronic steroid therapy):
+Chest radiogram 2. Oral antibiotics after checking for comorbidities* (Diabetes, CVDs, CKD, CLD, Hepatic
+Repeat if: Pathology, Cancer, Alcohol Abuse, H/ o antibiotics within last 3 months.)
+i. Patient is not improving/ worsening a. Without comorbidities: Cap. Amoxicillin (500 mg TDS) / Tab. Erythromycin
+clinically 250mg QID/ Tab. Doxycycline 100mg BD
+ii. Suspected underlying malignancy b. With comorbidities: Cap. Amoxicillin 500mg TDS + Tab.Azithromycin 500 mg OD
+WHEN TO SUSPECT EXACERBATION
+• Inability to complete sentences, agitation, use of accessory muscles, respiratory
+• Suspect if acute symptomatic worsening, or reduction in
+rate >30/ min, heart rate >110/ min, pulsus paradoxus >25 mm Hg, silent chest,
+PEF to below 80% of personal best, while on continued
+symptoms persist, and repeat if needed
+• Nebulized levosalbutamol/ ipratropium (1.25 mg/ 0.5 mg) three doses at
+• If no response after 24 hours, or symptomatic worsening,
+20-minute interval, then 4-6 hourly or as needed
+or further reduction in PEF, contact physician
+cough, progressively
+Other obstructive airway
+worsening breathlessness
+disorders – Refer Asthma STW
+(Table 1) for features that favor
+Risk factors – tobacco
+smoking, use of solid fuels COPD over asthma
+for cooking, occupational
+TREATMENT
+• Advice smoking cessation and
+counsel for other risk factors Disease progression
+• Inhaled drugs are the mainstay
+• Treatment based on severity
+• Increase dose and/ or frequency SEVERE <50 > 2 > 2 YES
+of levosalbutamol and/ or
+The category with the worst value should be used for severity classification
+ipratropium inhalation, or
+*Complications include respiratory failure, cor pulmonale, and secondary polycythemia
+repeated as needed at
+20-minute interval RED FLAG SIGNS FOR PEOPLE HAVING EXCERBATION ADMISSION CRITERIA
+• Amoxycillin 500 mg TDS/ • Altered sensorium 1. Severe symptoms; sudden worsening of
+resting dyspnea,
+Azithromycin 500 mg OD/ • spO2 <88% despite therapy
+ACUTE ASTHMA AE OF COPD BRONCHIOLITIS
+SYMPTOMS SIGNS SYMPTOMS SIGNS SYMPTOMS SIGNS
+• Wheeze • Tachypnea • Worsening of • Tachypnea • Cough • Cyanosis
+• Shortness of • Tachycardia Dyspnea • Hypoxemia • Shortness of • Nasal Flares
+Breath • Fall in SPO2 • Increase in • Hypercarbia Breath • Tachypnea
+(Salbutamol ±
+(Salbutamol neb SABA +
+BRONCHODILATORS SOS Ipratropium neb SOS SOS
+hourly + Ipratropi- SAMA
+q20 min X 1 hr
+DIURETICS SOS SOS SOS SOS SOS
+40 mg or
+Torsemide
+20 mg)
+No risk factor Mild/ Mod cases:
+Emergency prolonged travel and neurological conditions
+condition • Medication history
+characterized • Look for risk factors
+by a sudden and
+painful inability
+• Focused neurological examination-anal tone, perianal sensation
+and bulbocavernous reflex
+RISK FACTORS OF SPONTANEOUS AUR DUE TO BPH RISK FACTORS OF PRECIPITATED AUR
+• Old age
+• Surgical procedure with general or
+• High serum PSA
+anticholinergic effects, diuretics, alcohol intake
+• Symptom worsening
+• Feacal impaction
+• Increasing PVR during medical therapy
+THE PASSAGE Calculus Stricture Prostatitis Calculus impaction
+THAT PARALYSE Neurological diseases e.g. spinal cord compression, Drug induced eg. opiods, anticholinergics,
+DETRUSOR transverse myelitis, stroke, head injury anti-histaminics, anti-diarrhoeals, flavoxate
+As AUR is an acute emergency, no investigation is required before catheterization to relieve symptoms. The volume of urine
+Evaluation earlier intercourse cryptorchidism, hypospadias,
+than one year if with the PHYSICAL EXAMINATION Chordee
+• Testicular torsion, drug history,
+female age is >35yrs, knowledge of • Body habitus (obesity, trauma and swelling
+family history of ovulatary cycle. Klinefelter’s). Secondary sexual • H/o past surgeries( hernia repair,
+abnormalities, Female obstruction, Cong. Absence of • Nonobstructive: (Genetic, infection, Systemic illness, Prolonged abstinence, Drugs
+factor and unexplained VasDeferens, Hypogonadism Chromosomal, Hormonal, (Sulfasalazine, NFT, Colchicine, Chemotherapy, GnRh analogs,
+CT/RT, Post torsion testes, Spironolactone, Ketokonazole, Anabolic steroids, cocaine, alcohol.
+Note: If a patient is unable to produce semen consider retrograde
+orchitis, Cryptorchidism, Chemicals: heavy metals, herbicides, organic solvents, fungicides,
+∙ Fever with chills and
+lit/day
+rigors
+• Restrict extra salt Fevers with Empiric ∙ Suspected renal failure
+intake and chills & rigors/ Antibiotic/ ∙ Persistent haematuria
+increase dietary Anuria hydration
+fibre.
+• Ischaemic
+PAINLESS
+(e.g. torsion)
+Cystic Fluid accumulation, (e.g. Hydrocele,epididymal cyst)
+Solid • Ch. inflammatory, (e.g. Filariasis, TB)
+• Tumors
+RED FLAG SIGNS
+PAINFUL SWELLING
+ATTEMPT EXPERT CONSULTATION
+• Severe pain
+• Manual detorsion if patient
+• Vomiting
+reports early
+SUSPECTING AC. INFLAM SUSPECTING CH. SUSPECTING TESTICULAR SUSPECTING SUSPECTING
+DISEASE INFLAMMATORY DIS. TUMOR TORSION VARICOCELE
+Essential Desirable Essential Desirable Essential Desirable Essential Desirable Essential Desirable
+• TLC/DLC • Anti filarial • TLC/DLC • Anti filarial Ab • Beta hCG • Scrotal USG • TLC/DLC • Scrotal • TLC/DLC • Scrotal
+• Urinary extravasation Painful Epididymitis
+• Funiculitis
+• Torsion testis • Adenomatoid tumor
+Melanoma, Scrotal
+• Orchitis Painful
+--- Page 71 ---
+CONTRIBUTORS
+Department of Health Research

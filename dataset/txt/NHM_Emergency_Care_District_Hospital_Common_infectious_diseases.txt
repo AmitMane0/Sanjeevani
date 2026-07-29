@@ -1,0 +1,262 @@
+======================================================================
+  Topic: Common infectious diseases
+======================================================================
+  Source Document: Operational and Technical Guidelines on Emergency Care Services at District Hospital
+  Source: NHM
+  Document URL: https://nhsrcindia.org/sites/default/files/OT_emergency%20services%20at%20DH_inside_dt%2003%20march%202023_revised.pdf
+  Keywords: infectious, infection, bacterial, viral, antimicrobial, antibiotic, epidemic, outbreak, sepsis, dengue, malaria, typhoid, cholera
+  Extracted: 2026-07-21 07:23:56
+======================================================================
+
+4. Algorithm for the management of Diabetic Ketoacidosis .....................................................51
+5. Algorithm for the management of Hyperosmolar Hyperglycemic State (HHS) ..............52
+6. Algorithm for the Management of Sepsis .................................................................................53
+--- Page 12 ---
+ID Intradermal
+IM Intra- Muscular
+IMEP Infection Management and Environment Plan
+IMNCI Integrated Management of Neonatal and Childhood Illness
+IV Intra- Venous
+Pro BNP Brain Natriuretic Peptide
+PCI Primary Percutaneous Coronary Intervention
+UTI Urinary Tract Infection
+USG Ultrasound Sonography Test
+VBG Venous Blood Gases
+1000 population.1 Emergency care system is the key to achieving Sustainable Development
+Goal (SDG) targets on universal health coverage, road safety, maternal and child health, non-
+communicable diseases, infectious diseases, disasters, and violence. The lack of access to
+timely emergency care has been recognized by the World Health Organization (WHO) as a
+cause of extensive and serious public health problems. The 72nd World Health Assembly (WHA)
+in 2019 emphasized that timeliness is an essential component of quality and that millions
+of deaths and long-term disabilities from injuries, infections, mental disorders, and other
+emergency conditions could be prevented each year if Emergency care system (ECS) existed
+and patients reach them in time.2
+Despite tremendous improvement in health care delivery in the South East Asia Region (SEAR)
+over the past decades, emergency-related deaths due to Non-Communicable Diseases
+(NCDs) and injuries have increased tremendously while infections, maternal and infant-related
+emergencies remain an important cause of mortality in this region. Among all WHO regions,
+emergency care systems are underdeveloped in many SEAR countries and contribute to 90%
+in the list of common causes of death and are responsible for 11.4% of all deaths in SEAR.4
+Many of the patients with these conditions whether related to Communicable diseases
+including infectious outbreak (e.g. COVID-19, SARS etc.), existing malaria, diarrheal diseases
+and viral infections like dengue that require emergency services, Maternal, Perinatal or Non-
+communicable diseases (e.g. Cardiovascular or respiratory, others), or Injuries (e.g. Road
+Crashes, falls, self-harm, burns etc.) are likely to look for and avail Emergency Services as the
+percentage of attendees at the emergency. Common causes of maternal mortality and “near
+misses” that require visits to emergency services are hemorrhage, hypertensive disease and
+infection, most of which are preventable by known interventions. It is estimated that 10-15%
+pregnancies develop life threatening complications and such women need to be rushed
+to emergency departments of hospitals.5 Also, the top most cause of under-five deaths is
+pneumonia and most of, if not all, need emergency services.6 Emergency departments in
+hospitals also receive and treat sick newborns suffering from common illness like neonatal
+sepsis, meningitis, respiratory distress and children with severe pneumonia, febrile illness like
+meningitis, malaria, surgical emergencies and injuries.
+In India, Road Injuries, Self-harm, fall and other unintentional injuries are one of the main
+causes for morbidity (3814.56 DALYs per 100,000 population) and mortality (67.93 per 100,000
+y This room is meant for senior faculty and staff. It should be equipped with facility for
+computer, phone and relevant literature and books.
+y This room will also have SOPs for critical care procedures, cleaning/infection prevention
+protocols and other relevant and important documents.
+12. Doctor, Nurse and Technician room
+20. Decontamination Area
+y An area earmarked for decontaminating human beings exposed to hazardous material
+like chemicals, radioactive substances and other infectious Materials.
+y It should be in vicinity of the Disaster Management area and should have facility for hot/
+warm showers for male, female and gender neutral separately. There should be space for
+4. Recognition and Management of the
+critically ill
+5. Infection Control
+6. Facility based care of sick new born
+care (include BLS)
+Quality Policy
+It is important to practice evidence based technical protocols in emergency to help in efficient
+delivery of emergency services and minimize the risk of hospital acquired infections. Both
+technical quality and service quality must be ensured. Some of the important components of
+high-quality care are discussed below:
+Infection Control Protocol
+y Careful hand washing practices
+y Standard precautions
+changes.
+y Drugs and equipment should be checked and handed over at the change of every shift.
+y Infection control and waste management protocols should be strictly followed.
+y Hygiene and sanitation should be maintained e.g. routine cleaning and decontamination
+of equipment after every use.
+5. HHS 20. Pyschiatric, alcohol-related & opioid &
+benzodiazepine related emergencies
+6. Sepsis
+21. Shock in child without SAM
+7. Shock in adults
+of ensuring access to assured and quality emergency care during times when demand exceeds
+available resources. This becomes very challenging in case a disaster, mass casualty or an
+epidemic occurs which may overwhelm the emergency department by excessive surge in
+incoming emergency cases. Such situations hamper the smooth running of department and can
+pose delay in providing critical emergency care services to the patients. There are generally
+Hospital along with emergency department needs to develop and maintain outpatient and
+inpatient surge capacity for the triage, treatment, and tracking of patients at the facility or in
+alternative sites of care during outbreaks, hazardous chemicals exposures, and mass casualty
+incidents. Surge capacity is a measurable representation of ability to manage a sudden influx
+of patients. The important elements of the ED plan include:-
+districts and the critical cases should be referred directly from the lower-level facility to
+these mapped facilities.
+y For time dependent conditions like STEMI, Stroke, Sepsis, Accidents, Trauma and Snake
+bite, immediate management at lower facilities should be to recognize, resuscitate and
+refer to the mapped facilities.
+ABCD as required
+z Focused History: Consider SAMPLE
+DIMTOPS {Drugs/withdrawal, Infection, Metabolic, Trauma,
+Others (endocrine, environmental), Psych, Structural/Seizure}
+Onset & Neuro Deficit Initiate ventilatory +
+z Relevant Examination and assessing volume status
+z Send relevant investigations-RBS, ABG/VBG, Urinary Ketone bodies, KFT, ECG
+z Consider-Chest X ray, Blood Culture, Urine Culture (if infection is suspected)
+If DKA/HHS ruled out
+If Blood Glucose >250 mg/dl
+patient). Monitor hourly capillary blood glucose. Aim a reduction of 50mg/dl every hour. Increase rate
+by 1 ml/hour if inadequate response.
+z Look for infection as precipitating cause. Treat if suspected. Check compliance.
+Monitor VBG after 1 hour then 2 hour ly; check urinary ketones periodically.
+Switch to subcutaneous insulin when pH> 7.3, HCO- > 18 mmol/L, urine free of
+hour in a 60 kg patient). Monitor hourly capillary blood glucose. Aim a reduction of 50mg/dl
+every hour. Increase rate by 0.5 ml/hour if inadequate response.
+z Look for and address precipitating factors: Noncompliance, infection, MI, stroke etc.
+Check KFT every 2-4 ho urs till patient improves
+Switch to subcutaneous insulin when sensorium better,
+Annexure
+III
+6. Algorithm for the Management of Sepsis
+Suspected infection*/mental decline/temperature/toxic look
+Look for q SOFA score. If ≥ 2 points-
+suspect sepsis *Look actively for
+infection head to toe
+Shift to Yellow area, 1. RR ≥ 22/min (age dependent cut offs
+(fever with headache,
+keep looking for NO for children)
+sore throat, cough,
+sepsis, manage
+2. SBP ≤ 100 mmHg (< 5th cent for age
+crepitat ions on
+YES
+cellulitis
+Consider Sepsis and shift to RED
+area
+Look for organ dysfunction
+Secure IV-line wide bore for lab investigation- CBC, Serum electrolytes, Blood urea, Serum creatinine,
+ABG/VBG, serum lactate.
+z Blood culture before antibiotics administration is desirable
+z Start crystalloid (RL preferable or NS) 20 ml/kg IV bolus
+z IV antibiotic (Broad spectrum) stat (target within one hour of arrival or septic shock)
+z C onsider repeat Lactate after volume resuscitation and fluid therapy to be titrated to patient
+condition.
+z Routine urine, Chest Xray, Point of care ultrasound.
+Resuscitate and
+Look for source of infection eg.
+look for syndromic
+Pneumonia, UTI, Acute Wound Cellulitis, NO
+fe ver e.g.- Malaria,
+Indwelling catheter, etc.
+Dengue, Scrub
+Look for drainable source of infection Typus, etc.
+Consult Intensivist/
+symptoms + precipitated by dusts, fomites,
+outdoor air pollution + fixed airway
+allergic foods, exercise, seasonal viral infections,
+obstruction without BDR in spirometry + X-ray
+etc. + variable airway obstruction & Broncho-
+best
+aminophylline
+If features of infection (fever, productive cough or Life threatening
+Impending respiratory
+increased WBC count) present,
+failure: Cyanosis, inability to
+z Antibiotic- Amoxycillin or azithromycin maintain respiratory effort,
+depressed mental status,
+SpO2 <90% PaCO2 >40
+Icnotnusbiadteior nE T(T Ianktueb ation
+S(Tpaekcei aSlpiset chiaellipst) help)
+z Antibiotic- Amoxicillin + Clavulanic Acid PO/IV +
+Azithromycin PO only if features of infection present
+(appropriate antibiotic to be given if needed) *
+Admit in
+Improved Admit in ICU/HDU
+3. Surgical treatment if 2. Repeat ASV 10 vials 1. 10 vials ASV over 60 mins with FFP - (max.
+only needed after 2 hrs. if needed 30 vials)
+4. Consider antibiotics in 3. Mechanical 2. Repeat WBCT 6 hourly for 24 hrs.
+case of local necrosis. Ventilation SOS 3. Further ASV if needed (10 vials after 6
+Inj Co-amoxiclav 1.2 4. Consider antibiotics in hours)
+gm TDS case of local necrosis. 4. Serial RFT
+5. Inj. TT 0.5cc IM stat Inj Co-amoxiclav 1.2 5. FFP if bleeding persistent
+gm TDS 6. Hemodialysis SOS
+5. Inj. TT 0.5cc IM stat 7. Consider antibiotics in case of local
+necrosis. Inj Co-amoxiclav 1.2 gm TDS
+8. Inj. TT 0.5cc IM stat (if bleeding tendency
+If no improvement with > 60mL/Kg of fluid resuscitation
+Fluid Refractory shock
+Manage as septic shock: Add broad spectrum antibiotics.
+z Look for evidence of Start Epinephrine (cold shock)/nor epinephrine (warm
+blood loss, if YES: give
+15ml/kg IV over 60min and reassess.
+Assume the child has septic shock
+Start antibiotic treatment
+Switch to oral or nasogastric
+z Give maintenance of IV fluid (4ml/
+z Start Emergency treatment immediately if emergency
+signs*
+signs or SpO < 90% - oxygen, antibiotics
+z Check oxygen saturation
+z Assess COVID risk**
+Upper Respiratory
+management protocol as as per history &
+Infection (URI)
+per FIMNCI guidelines examination findings
+*Emergency sign/Danger sign: not breathing at all or gasping, obstructed breathing/central cyanosis/
+slow IV stat, followed by 3-5 mg/kg/day maintenance
+ Bleeding from any site
+z If sepsis suspected, give 1st dose of IV Antibiotic (IV Ceftriaxone 50  Major congenital
+mg/kg) malformation
+z Inform investigation reports to the referral facility  Birth weight <1800 grams
+improving after 3 hours, send the child
+for IV therapy (as per FIMNCI guidelines).
+Start antibiotics if Add:
+z One or more of the following conditions: Gross blood in z Oral Zinc
+stool, High fever chronic conditions, Immunocompromised < 6 months of age 10 mg OD
+# Consider Doxycycline (>8 years): 2-4 mg/kg single dose Oral ondansetron 0.15mg/kg
+OR Azithromycin (<8 years): 20mg/kg single dose z Probiotic may be considered
+Refer to higher center after initial fluid resuscitation and first dose of antibiotic, if
+Fluid refractory shock, electrolyte abnormalities, abnormal KFT/oliguria, metabolic/respiratory
+acidosis, poor GCS, not responding to oral therapy
+Preparedness during pandemics/mass casualties
+Emergency department is a common hospital access point for all patients with emergency
+condition and a site of immediate response during any outbreak of infectious origin, mass
+causalities, CBRN injuries, epidemic and pandemics.
+In order to prevent the spread of Infection during any outbreak and minimize the cross infection
+in the emergency department, the existing triage system may be modified to a “condition triage
+system” in which the suspected cases with symptoms needs to be screened based on the
+symptoms, prior to the entry in the emergency department. However, such provisions need to
+be introduced only in special circumstances and emergencies.
+What is important for any critical area including emergency is the adherence to Infection
+Prevention Protocol and Universal Precautions. Even during emergency, epidemics and
+pandemic, such special provisions should always be in line with the relevant government
+prevailing policies and directives. It is also suggested that while planning, there should be a
+actions for the same under the guidance of the Emergency Incharge & Nursing Head.
+11. Participation in continuous training programs.
+12. Follow infection control & various hospital policies and ensure all Infection Control Policies
+are in place
+13. Any other task assigned by the Medical officer or the Nursing Incharge of the Emergency
+Cleaning Schedule
+Functional Area Frequency of Level of cleaning/ Method of clean- Evaluation/audit-
+cleaning disinfection ing/disinfection ing frequency
+High Risk Area: Once in two hours Cleaning and Cleaning with Daily by
+Emergency and spot cleaning Intermediate level soap & detergent designated
+as required disinfection plus disinfection supervisor
+with alcohol
+Weekly review
+peroxide
+Monthly auditing
+by infection
+control team.
+Activities Frequency Agent Used
+case of special
+epoxy flooring)
+Cleaning of After every procedure Disinfection, detergent & water
+Instruments followed by sterilization
+Yellow zone Three times in a day and spot cleaning Damp Mop with detergent and

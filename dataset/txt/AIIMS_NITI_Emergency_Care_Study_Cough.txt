@@ -1,0 +1,15 @@
+======================================================================
+  Topic: Cough
+======================================================================
+  Source Document: Emergency and Injury Care at District Hospitals (NITI/AIIMS Study)
+  Source: AIIMS
+  Document URL: https://www.niti.gov.in/sites/default/files/2023-02/AIIMS_STUDY_2_0.pdf
+  Keywords: cough, respiratory tract, bronchitis, pneumonia, respiratory infection, cough management
+  Extracted: 2026-07-21 07:22:27
+======================================================================
+
+3. Fever 3. Isolated fracture of small bones of hand and foot
+R 4. For medico-legal examination R 4. Contusions and Bruises
+5. Minor conditions and low risk conditions (cough, cold,
+E etc.) E
+E E

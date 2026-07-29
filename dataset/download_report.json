@@ -1,0 +1,520 @@
+{
+  "timestamp": "2026-07-21T07:16:23.039873",
+  "total": 31,
+  "downloaded": 2,
+  "already_exists": 25,
+  "failed": 4,
+  "total_size_mb": 70.81067276000977,
+  "documents": [
+    {
+      "index": 1,
+      "source": "WHO",
+      "title": "Integrated Management of Childhood Illness (IMCI) Chart Booklet",
+      "filename": "WHO_IMCI_Chart_Booklet.pdf",
+      "url": "https://cdn.who.int/media/docs/default-source/mca-documents/child/imci-integrated-management-of-childhood-illness/imci-in-service-training/imci-chart-booklet.pdf",
+      "status": "already_exists",
+      "size_mb": 5.058344841003418,
+      "topics": [
+        "Emergency warning signs (red flags)",
+        "Symptom assessment",
+        "Primary care guidance",
+        "Maternal and child health",
+        "Fever",
+        "Cough",
+        "Difficulty breathing",
+        "Diarrhea",
+        "Vomiting"
+      ]
+    },
+    {
+      "index": 2,
+      "source": "WHO",
+      "title": "IMCI - Integrated Management of Childhood Illness (Booklet)",
+      "filename": "WHO_IMCI_Booklet_AFG.pdf",
+      "url": "https://platform.who.int/docs/default-source/mca-documents/policy-documents/operational-guidance/AFG-MN-62-01-OPERATIONALGUIDANCE-2015-eng-IMCI-Booklet.pdf",
+      "status": "already_exists",
+      "size_mb": 1.8008251190185547,
+      "topics": [
+        "Maternal and child health",
+        "Fever",
+        "Cough",
+        "Difficulty breathing",
+        "Diarrhea",
+        "Common infectious diseases",
+        "Emergency warning signs (red flags)"
+      ]
+    },
+    {
+      "index": 3,
+      "source": "WHO",
+      "title": "Integrated Management of Childhood Illness (ECU Edition)",
+      "filename": "WHO_IMCI_ECU_Edition.pdf",
+      "url": "https://knowledgehub.health.gov.za/system/files/elibdownloads/2023-05/2022%20IMCI%20chart%20booklet_final.pdf",
+      "status": "downloaded",
+      "size_mb": 5.571852684020996,
+      "sha256": "91ecf2457f95fdaa",
+      "topics": [
+        "Maternal and child health",
+        "Symptom assessment",
+        "Referral recommendations",
+        "Emergency warning signs (red flags)"
+      ]
+    },
+    {
+      "index": 4,
+      "source": "WHO",
+      "title": "Standard Treatment Protocol of Emergency Health Service Package",
+      "filename": "WHO_Emergency_Treatment_Protocol.pdf",
+      "url": "https://cdn.who.int/media/docs/default-source/nepal-documents/hss_nepal/standard-treatment-protocol-of-emergency-health-service-package.pdf",
+      "status": "already_exists",
+      "size_mb": 5.343796730041504,
+      "topics": [
+        "Emergency warning signs (red flags)",
+        "Symptom assessment",
+        "Primary care guidance",
+        "Referral recommendations",
+        "Fever",
+        "Chest pain",
+        "Abdominal pain",
+        "Difficulty breathing",
+        "Stroke symptoms",
+        "Seizures",
+        "Pregnancy emergencies"
+      ]
+    },
+    {
+      "index": 5,
+      "source": "WHO",
+      "title": "Clinical Guideline of Acute Stroke Management",
+      "filename": "WHO_Acute_Stroke_Guideline.pdf",
+      "url": "https://extranet.who.int/ncdccs/Data/MNG_D1_1.%20Clinical%20guideline%20of%20Acute%20Stroke%20.pdf",
+      "status": "already_exists",
+      "size_mb": 0.6396417617797852,
+      "topics": [
+        "Stroke symptoms",
+        "Emergency warning signs (red flags)",
+        "Referral recommendations"
+      ]
+    },
+    {
+      "index": 6,
+      "source": "WHO",
+      "title": "Antibiotic Guidelines (Copenhagen)",
+      "filename": "WHO_Antibiotic_Guidelines.pdf",
+      "url": "https://platform.who.int/docs/default-source/mca-documents/policy-documents/guideline/COK-AD-17-05-GUIDELINE-2018-eng-Antibiotic-Guidelines.pdf",
+      "status": "already_exists",
+      "size_mb": 2.063920021057129,
+      "topics": [
+        "Common infectious diseases",
+        "Fever",
+        "Primary care guidance",
+        "Home-care advice"
+      ]
+    },
+    {
+      "index": 7,
+      "source": "WHO",
+      "title": "Early Warning Alert and Response in Emergencies (EWAR)",
+      "filename": "WHO_EWAR_Emergencies.pdf",
+      "url": "https://applications.emro.who.int/docs/EMRPUB_2018_20364_EN.pdf",
+      "status": "already_exists",
+      "size_mb": 1.5545978546142578,
+      "topics": [
+        "Emergency warning signs (red flags)",
+        "Common infectious diseases",
+        "Symptom assessment"
+      ]
+    },
+    {
+      "index": 8,
+      "source": "ICMR",
+      "title": "STW Manual Volume 1 - Standard Treatment Workflows",
+      "filename": "ICMR_STW_Manual_Volume1.pdf",
+      "url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/downloadable-books/STW_Manual_v1.pdf",
+      "status": "already_exists",
+      "size_mb": 15.440164566040039,
+      "topics": [
+        "Symptom assessment",
+        "Primary care guidance",
+        "Referral recommendations",
+        "Home-care advice",
+        "Emergency warning signs (red flags)"
+      ]
+    },
+    {
+      "index": 9,
+      "source": "ICMR",
+      "title": "Consensus Guidelines: Febrile Child in Emergency Department",
+      "filename": "ICMR_Febrile_Child_Guidelines.pdf",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952338_paediatrics_fever_in_children.pdf",
+      "status": "already_exists",
+      "size_mb": 0.7943744659423828,
+      "topics": [
+        "Fever",
+        "Emergency warning signs (red flags)",
+        "Symptom assessment",
+        "Referral recommendations",
+        "Maternal and child health"
+      ]
+    },
+    {
+      "index": 10,
+      "source": "ICMR",
+      "title": "Paediatrics STWs - Diarrhea Management",
+      "filename": "ICMR_Paediatrics_Diarrhea.pdf",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952338_paediatrics_diarrhea.pdf",
+      "status": "already_exists",
+      "size_mb": 0.7972345352172852,
+      "topics": [
+        "Diarrhea",
+        "Maternal and child health",
+        "Emergency warning signs (red flags)",
+        "Home-care advice"
+      ]
+    },
+    {
+      "index": 11,
+      "source": "ICMR",
+      "title": "Neurology STWs - Headache",
+      "filename": "ICMR_Neurology_Headache.pdf",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952344_neurology_headache.pdf",
+      "status": "already_exists",
+      "size_mb": 0.8131570816040039,
+      "topics": [
+        "Headache",
+        "Symptom assessment",
+        "Referral recommendations",
+        "Emergency warning signs (red flags)"
+      ]
+    },
+    {
+      "index": 12,
+      "source": "ICMR",
+      "title": "Neurology STWs - Stroke",
+      "filename": "ICMR_Neurology_Stroke.pdf",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952342_neurology_stroke.pdf",
+      "status": "already_exists",
+      "size_mb": 0.7698431015014648,
+      "topics": [
+        "Stroke symptoms",
+        "Emergency warning signs (red flags)",
+        "Referral recommendations",
+        "Symptom assessment"
+      ]
+    },
+    {
+      "index": 13,
+      "source": "ICMR",
+      "title": "Neurology STWs - Epilepsy / Seizures",
+      "filename": "ICMR_Neurology_Epilepsy_Seizures.pdf",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952345_neurology_epilepsy.pdf",
+      "status": "already_exists",
+      "size_mb": 0.7635278701782227,
+      "topics": [
+        "Seizures",
+        "Emergency warning signs (red flags)",
+        "Referral recommendations",
+        "Symptom assessment"
+      ]
+    },
+    {
+      "index": 14,
+      "source": "ICMR",
+      "title": "Neurology STWs - Acute Paralysis",
+      "filename": "ICMR_Neurology_Acute_Paralysis.pdf",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952346_neurology_acute_paralysis.pdf",
+      "status": "already_exists",
+      "size_mb": 0.7508754730224609,
+      "topics": [
+        "Stroke symptoms",
+        "Emergency warning signs (red flags)",
+        "Referral recommendations"
+      ]
+    },
+    {
+      "index": 15,
+      "source": "ICMR",
+      "title": "OBG STWs - Post Partum Haemorrhage (PPH)",
+      "filename": "ICMR_OBG_Postpartum_Haemorrhage.pdf",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768382528_updatedpostpartumhaemorrhage.pdf",
+      "status": "already_exists",
+      "size_mb": 0.207916259765625,
+      "topics": [
+        "Pregnancy emergencies",
+        "Maternal and child health",
+        "Emergency warning signs (red flags)",
+        "Referral recommendations"
+      ]
+    },
+    {
+      "index": 16,
+      "source": "ICMR",
+      "title": "OBG STWs - Antenatal Management",
+      "filename": "ICMR_OBG_Antenatal_Management.pdf",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1771568619_ante-natalmanagementofnormalpregnancy-7.pdf",
+      "status": "already_exists",
+      "size_mb": 0.2449016571044922,
+      "topics": [
+        "Pregnancy emergencies",
+        "Maternal and child health",
+        "Symptom assessment",
+        "Referral recommendations"
+      ]
+    },
+    {
+      "index": 17,
+      "source": "ICMR",
+      "title": "Paediatrics STWs - Dengue Fever",
+      "filename": "ICMR_Paediatrics_Dengue_Fever.pdf",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952338_paediatrics_dengue_fever.pdf",
+      "status": "already_exists",
+      "size_mb": 0.8401393890380859,
+      "topics": [
+        "Fever",
+        "Common infectious diseases",
+        "Maternal and child health",
+        "Emergency warning signs (red flags)"
+      ]
+    },
+    {
+      "index": 18,
+      "source": "ICMR",
+      "title": "Paediatrics STWs - Sepsis and Septic Shock",
+      "filename": "ICMR_Paediatrics_Sepsis.pdf",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952338_paediatrics_sepsis_and_septic_shock_in_children.pdf",
+      "status": "already_exists",
+      "size_mb": 0.744502067565918,
+      "topics": [
+        "Common infectious diseases",
+        "Fever",
+        "Emergency warning signs (red flags)",
+        "Referral recommendations"
+      ]
+    },
+    {
+      "index": 19,
+      "source": "ICMR",
+      "title": "Neurology STWs - Neuro-infections",
+      "filename": "ICMR_Neurology_Neuroinfections.pdf",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952343_neurology_neuroinfections.pdf",
+      "status": "already_exists",
+      "size_mb": 1.4753074645996094,
+      "topics": [
+        "Common infectious diseases",
+        "Headache",
+        "Seizures",
+        "Fever",
+        "Emergency warning signs (red flags)"
+      ]
+    },
+    {
+      "index": 20,
+      "source": "NHM",
+      "title": "Operational Guidelines for Management of Common Emergencies at HWC",
+      "filename": "NHM_Emergency_OGs_HWC.pdf",
+      "url": "https://nhsrcindia.org/sites/default/files/2021-07/Emergency%20OGs%20at%20HWC.pdf",
+      "status": "already_exists",
+      "size_mb": 0.8231801986694336,
+      "topics": [
+        "Emergency warning signs (red flags)",
+        "Symptom assessment",
+        "Primary care guidance",
+        "Referral recommendations",
+        "Home-care advice",
+        "Fever",
+        "Chest pain",
+        "Abdominal pain",
+        "Difficulty breathing",
+        "Pregnancy emergencies"
+      ]
+    },
+    {
+      "index": 21,
+      "source": "NHM",
+      "title": "Operational and Technical Guidelines on Emergency Care Services at District Hospital",
+      "filename": "NHM_Emergency_Care_District_Hospital.pdf",
+      "url": "https://nhsrcindia.org/sites/default/files/OT_emergency%20services%20at%20DH_inside_dt%2003%20march%202023_revised.pdf",
+      "status": "already_exists",
+      "size_mb": 8.796833992004395,
+      "topics": [
+        "Emergency warning signs (red flags)",
+        "Symptom assessment",
+        "Primary care guidance",
+        "Referral recommendations",
+        "Fever",
+        "Chest pain",
+        "Abdominal pain",
+        "Cough",
+        "Difficulty breathing",
+        "Diarrhea",
+        "Vomiting",
+        "Stroke symptoms",
+        "Seizures",
+        "Pregnancy emergencies"
+      ]
+    },
+    {
+      "index": 22,
+      "source": "NHM",
+      "title": "IPHS Guidelines for District Hospitals (101-500 beds)",
+      "filename": "NHM_IPHS_District_Hospital.pdf",
+      "url": "https://nhm.gov.in/images/pdf/guidelines/iphs/iphs-revised-guidlines-2012/district-hospital.pdf",
+      "status": "already_exists",
+      "size_mb": 1.5283327102661133,
+      "topics": [
+        "Primary care guidance",
+        "Referral recommendations",
+        "Emergency warning signs (red flags)",
+        "Maternal and child health"
+      ]
+    },
+    {
+      "index": 23,
+      "source": "NICE",
+      "title": "Headaches in Over 12s: Diagnosis and Management (CG150)",
+      "filename": "NICE_CG150_Headache.pdf",
+      "url": "https://emed.ie/_docs/Neuro-NICE_CG150_Headache_2012.pdf",
+      "status": "failed",
+      "size_mb": 0,
+      "topics": [
+        "Headache",
+        "Symptom assessment",
+        "Referral recommendations",
+        "Emergency warning signs (red flags)",
+        "Primary care guidance"
+      ]
+    },
+    {
+      "index": 24,
+      "source": "NICE",
+      "title": "Chest Pain of Recent Onset (CG95)",
+      "filename": "NICE_CG95_Chest_Pain.pdf",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2913741/pdf/brmedj03808-0001.pdf",
+      "status": "failed",
+      "size_mb": 0,
+      "topics": [
+        "Chest pain",
+        "Emergency warning signs (red flags)",
+        "Symptom assessment",
+        "Referral recommendations"
+      ]
+    },
+    {
+      "index": 25,
+      "source": "NICE",
+      "title": "Cough (Acute): Antimicrobial Prescribing (NG120)",
+      "filename": "NICE_NG120_Cough_Acute.pdf",
+      "url": "https://www.gloshospitals.nhs.uk/documents/8110/GHC_lower_respiratory_tract_antimicrobial_guidelines_v3__final.pdf",
+      "status": "downloaded",
+      "size_mb": 1.8208236694335938,
+      "sha256": "d098893371bef272",
+      "topics": [
+        "Cough",
+        "Primary care guidance",
+        "Home-care advice",
+        "Common infectious diseases"
+      ]
+    },
+    {
+      "index": 26,
+      "source": "NICE",
+      "title": "Acute Abdominal Pain in Pregnancy",
+      "filename": "NICE_RCP_Pregnancy_Abdominal_Pain.pdf",
+      "url": "https://www.rcp.ac.uk/media/pnsglw10/acute-care-toolkit-15_act_pregnancy_nov19_0.pdf",
+      "status": "already_exists",
+      "size_mb": 0.2321033477783203,
+      "topics": [
+        "Abdominal pain",
+        "Pregnancy emergencies",
+        "Maternal and child health",
+        "Emergency warning signs (red flags)",
+        "Referral recommendations"
+      ]
+    },
+    {
+      "index": 27,
+      "source": "NICE",
+      "title": "Intrapartum Care for Women with Medical Conditions (NG121)",
+      "filename": "NICE_NG121_Intrapartum_Care.pdf",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK576723/bin/bm1.pdf",
+      "status": "already_exists",
+      "size_mb": 0.520808219909668,
+      "topics": [
+        "Pregnancy emergencies",
+        "Maternal and child health",
+        "Emergency warning signs (red flags)",
+        "Referral recommendations"
+      ]
+    },
+    {
+      "index": 28,
+      "source": "AIIMS",
+      "title": "Emergency and Injury Care at District Hospitals (NITI/AIIMS Study)",
+      "filename": "AIIMS_NITI_Emergency_Care_Study.pdf",
+      "url": "https://www.niti.gov.in/sites/default/files/2023-02/AIIMS_STUDY_2_0.pdf",
+      "status": "already_exists",
+      "size_mb": 8.725547790527344,
+      "topics": [
+        "Emergency warning signs (red flags)",
+        "Symptom assessment",
+        "Primary care guidance",
+        "Referral recommendations",
+        "Fever",
+        "Chest pain",
+        "Abdominal pain",
+        "Difficulty breathing",
+        "Stroke symptoms",
+        "Seizures"
+      ]
+    },
+    {
+      "index": 29,
+      "source": "CDC",
+      "title": "CDC Guidelines - Antimicrobial Use and Symptom Assessment",
+      "filename": "CDC_Guidelines_Antimicrobial.pdf",
+      "url": "https://stacks.cdc.gov/view/cdc/77661/cdc_77661_DS1.pdf",
+      "status": "failed",
+      "size_mb": 0,
+      "topics": [
+        "Common infectious diseases",
+        "Fever",
+        "Primary care guidance",
+        "Home-care advice",
+        "Symptom assessment"
+      ]
+    },
+    {
+      "index": 30,
+      "source": "CDC",
+      "title": "CDC Core Infection Prevention and Control Practices",
+      "filename": "CDC_Preparedness_Disasters.pdf",
+      "url": "https://www.cdc.gov/museum/pdf/cdcm-pha-stem-preparing-for-disasters-lesson.pdf",
+      "status": "failed",
+      "size_mb": 0,
+      "topics": [
+        "Common infectious diseases",
+        "Home-care advice",
+        "Primary care guidance"
+      ]
+    },
+    {
+      "index": 31,
+      "source": "NCDC",
+      "title": "National Treatment Guidelines for Antimicrobial Use in Infectious Diseases",
+      "filename": "NCDC_National_Treatment_Guidelines.pdf",
+      "url": "https://ncdc.mohfw.gov.in/uploads/resource/1769332642_File622.pdf",
+      "status": "already_exists",
+      "size_mb": 2.688119888305664,
+      "topics": [
+        "Common infectious diseases",
+        "Fever",
+        "Cough",
+        "Difficulty breathing",
+        "Diarrhea",
+        "Vomiting",
+        "Primary care guidance",
+        "Home-care advice"
+      ]
+    }
+  ]
+}

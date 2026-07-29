@@ -1,0 +1,64 @@
+======================================================================
+  Topic: Seizures
+======================================================================
+  Source Document: Clinical Guideline of Acute Stroke Management
+  Source: WHO
+  Document URL: https://extranet.who.int/ncdccs/Data/MNG_D1_1.%20Clinical%20guideline%20of%20Acute%20Stroke%20.pdf
+  Keywords: seizure, convulsion, epilepsy, status epilepticus, febrile seizure, tonic-clonic
+  Extracted: 2026-07-21 07:24:30
+======================================================================
+
+Criteria Yes Unknown No
+1. Age >45 years □ □ □
+2. History of seizures or epilepsy □ □ □
+3. Symptom duration <24 hours □ □ □
+4. At baseline, patient is not wheelchair □ □ □
+management of such problems is a central part of stroke treatment. General treatment
+includes respiratory and cardiac care, fluid and metabolic management, blood pressure
+control, the prevention and treatment of conditions such as seizures, venous
+thromboembolism, dysphagia, aspiration pneumonia, other infections, or pressure
+ulceration, and occasionally management of elevated intracranial pressure. It is common
+Known AV malformation,
+neoplasm, or aneurysm
+Witnessed seizure at stroke
+onset
+Relative Contraindications/Precautions
+Systolic ≤220 or diastolic ≤120 pain, nausea, etc).
+Treat other acute complications of stroke, including
+hypoxia, increased intracranial pressure, seizures, or
+hypoglycemia.
+Labetalol 10 to 20 mg IV for 1–2 min—may repeat or
+ischemia, although some clues suggest one possibility more than the other. For example, ICH
+shows rapid onset, whereas cerebral ischemia may present with TIA. Signs of increased ICP
+and edema (headache, vomiting, hiccups, seizures, and disturbance of consciousness) may also
+be misleading and should not be considered in the differential diagnosis, although rapid
+progression of symptoms and impaired consciousness occur more often after ICH.
+Dementia
+Alcohol and narcotic substances cocaine and other sympathomimetic substances
+Seizures
+Liver disorders Changes in coagulation factors
+Cancer and hematological Changes in coagulation factors
+blocker
+Rarely: endovascular coil
+- For prevent seizure Valproate 400mg/8hr
+- For prevention of gastric ulcer Famotidine
+(20mg/12hr)
+• Ventriculostomy can be beneficial in patients with hydrocephalus and diminished level of
+consciousness after acute SAH.
+Management of Seizures
+• The administration of prophylactic anticonvulsants may be considered in the immediate
+post-hemorrhagic period
+• The routine long-term use of anticonvulsants is not recommended but may be
+considered for patients with risk factors such as prior seizure, parenchymal hematoma,
+infarct, or middle cerebral artery aneurysms
+heparins should be considered for patients at high risk of DVT or pulmonary embolism;
+• Administration of anticonvulsants is recommended to prevent recurrent post-stroke
+seizures. Prophylactic administration of anticonvulsants to patients with recent stroke
+who have not had seizures is not recommended;
+• An assessment of falls risk is recommended for every stroke patient;
+• Calcium/vitamin-D supplements are recommended in stroke patients at risk of falls;
+• Oral anticoagulation (Warfarin 5mg; INR 2.0–3.0) is recommended after ischemic
+stroke associated with AF. Oral anticoagulation is not recommended in patients with
+co-morbid conditions such as falls, poor compliance, uncontrolled epilepsy, or
+gastrointestinal bleeding. Increasing age alone is not a contraindication to oral
+anticoagulation;

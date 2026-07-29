@@ -1,0 +1,306 @@
+======================================================================
+  Topic: Symptom assessment
+======================================================================
+  Source Document: Operational Guidelines for Management of Common Emergencies at HWC
+  Source: NHM
+  Document URL: https://nhsrcindia.org/sites/default/files/2021-07/Emergency%20OGs%20at%20HWC.pdf
+  Keywords: symptom, assessment, evaluation, clinical signs, history, examination, presentation, complaint, clinical assessment, diagnostic
+  Extracted: 2026-07-21 07:24:03
+======================================================================
+
+by the Community 45
+Annexure 2: Estimating the burn surface area 47
+Annexure 3: Elements of the SAMPLE history 48
+Annexure 4: Triage for Emergency conditions at
+the Health and wellness centre 49
+ Medical and Surgical Emergency: Medical emergency is “the sudden
+onset of a medical or surgical condition manifesting itself by acute
+symptoms of sufficient Severity (including severe pain) such that the
+absence of immediate medical attention could reasonably be expected
+to result in placing the patient’s health in serious jeopardy.”
+B. Management of Emergency Health Conditions
+Including
+ Assessment and triaging of the emergency conditions.
+ Early transport, (preferably through ALS/BLS) after possible first aid
+and stabilization.
+medical and surgical emergencies:
+The front line health worker after suitable training, should be capable
+for initial assessment, identifying life-threatening conditions, seeking
+medical care and arranging for referral transport. He/She should be
+trained in identifying emergency conditions that need priority referral
+ Any other life threatening condition
+ Life threatening Burns:
+ Cases with more than 5% body surface area(assessment of burns by rule
+of palm, Annexure 2), Burn of face and neck, hands (not minor), genital
+and perianal area and major joints, burns and concomitant trauma,
+emergency situation safely.
+EARLY IDENTIFICATION
+1. Quick initial assessment of patients coming for Emergency is vital
+for saving lives and reducing morbidity and call for help including
+transport/
+‘Red’ and ‘Yellow’ category patients will need referral to a higher
+facility (as per Referral protocols- Annexure 1)
+Triage is a process of sorting patients after their initial assessment
+and prioritizing themf or treatment according to their clinical acuity.
+The most common triaging method is the 4-level colour coded system
+(Fit India Movement).
+General measures at SHC-HWC level
+1. Appropriate history taking (suggestive format for history taking is
+placed at Annexure 3).
+2. Examine the patient and record vitals- level of consciousness
+PHC/UPHC Health and Wellness Centre:
+a. Triage
+b. Initial assessment & management with the ABCDE approach
+c. Clinical interventions such as insertion of IV line(s)
+d. Catheterization, as indicated
+*This is an indicative and not an exhaustive list.
+The management of the above conditions will depend on the facilities available (including
+infra-structure, HR, drugs, diagnostics and equipment).
+Operational Guidelines for Management of Common Emergencies, Burns and Trauma at Primary Care Level 19
+ The transfer is complete once the patient is received at the referred
+unit.
+ Monitoring and evaluation of the internal and external referrals
+at regular intervals is crucial. This is important to assess needs
+and priorities of the system. To avoid undue referrals and to instill
+at the site or during transportation.
+ The EMT should be able to perform the following:
+ Patient assessment, adult, child and infant cardiopulmonary
+resuscitation, Cardio Pulmonary Resuscitation(CPR).
+ Oxygen therapy.
+identify risk factors for Drowning, poisoning, snake bite
+etc. and take corrective action as appropriate.
+ Initial assessment, identification of life-threatening
+conditions, initial management including Basic Care
+Life Support and arrangement of referral transport as
+needed.
+CHO  Assessment, triaging, initial management and stabilisation
+of all emergencies care patients.
+ Referral of cases requiring specialized care. This will
+groups.
+ Ensure adequate referral and timely follow up.
+ Assessment of the type, frequency and outcome of
+emergencies managed at the health facility so to address
+the gaps in the emergency service provision.
+ Medico – legal records, reporting and documentation
+during transfer.
+ Monthly review, assessment of functionality of equipment
+and adequacy of referral transport arrangements.
+ Ensuring adherence to referral protocols and standard
+ OPD/Treatment Register: One common register for patients of
+OPD/Emergency containing demographic details along with clinical
+findings, chief complaint (if any), and provisional diagnosis along
+with treatment provided.
+ Inventory Register: Should contain information about drugs,
+ At Risk Register for vulnerable patients in the catchment area
+ Emergency Register: One register for patients of Emergency containing
+demographic details along with clinical findings, chief complaint (if any),
+and provisional diagnosis along with treatment provided.
+ Mapping of the Facilities based on the preference of the patients
+knowledge and skills which are essentials to be acquired for the health
+workers at HWC are as below in the table. The training should be mostly
+scenario based and should be followed by evaluation and certification
+to assure learning of the skills.
+Service Training Content Duration
+ To work as a team
+ Ensuring Scene Safety
+ Primary Assessment
+ Assess Consciousness: AVPU scale
+ Look, Feel: chest rise, breathing, carotid pulse
+ To work as a team and team leader
+Endotracheal intubation, Ventilation with
+AMBU Bag and mask
+ Trauma Care: Patient Assessment, Patient
+Stabilization
+ Burn Care: Patient Assessment and
+ Tension pneumothorax management, Chest
+ OBG: PPH & ECLAMPSIA Principles of
+Emergency Management and skills
+ Neonatal: Assessment, Resuscitation,
+Stabilization before transfer
+ Pediatric: Sepsis/Meningitis, Respiratory
+of ambulance
+ Time between dispatch of ambulance to initiation of treatment
+ Response time at emergency for initial assessment
+ Number of complaints received (from 104/GRS) about emergency
+service provision per month.
+ Response time by the referral facility
+women, should be done in conformity with MoHFW’s “Guidelines and
+Protocols for Survivors/Victims of Sexual Violence” 2014 which has
+detailed provisions on treatment, examination, evidence collection, police
+intimation, consent, confidentiality and privacy. Some of the overarching
+and broad points related to medico-legal cases, are reinforced herein
+(6) all cases of suspected or evident poisoning; (7) cases referred
+from court or otherwise for age estimation; (8) cases brought
+dead with improper history creating suspicion of an offense; (9)
+40 Operational Guidelines for Management of Common Emergencies, Burns and Trauma at Primary Care Level
+pharmacological/medical/surgical as well as psychosocial treatment,
+especially in cases of rape/sexual violence and child abuse.
+6. MO to conduct medico-legal examination and prepare medico-legal
+report. In cases of rape/sexual violence of a girl or woman, every
+possible effort should be made to find a female MO, but unavailability
+of lady doctor should not deny or delay the treatment and examination.
+In case a female doctor is not available, a male doctor should conduct
+the examination in the presence of a female attendant.
+7. Procedure:
+ The privacy and dignity of the patient/victim should be ensured
+for 3 years. All medico legal case records are to be retained as per
+state guidelines or by default for lifetime. The MO should receive
+regular trainings on medico legal examination, evidence collection,
+maintaining chain of custody of samples, age estimations, recording
+of dying declarations, and on advanced directives etc.
+--- Page 54 ---
+Annexure 3: Elements of the SAMPLE History
+The SAMPLE approach is a standard way of gathering the key history
+related to an illness or injury. Sources of information include: the ill/injured
+person, family members, friends, bystanders, or prior providers. SAMPLE
+stands for:
+ S: Signs and symptoms
+ The patient/family’s report of signs and symptoms is essential to
+assessment and management.
+ A: Allergies
+ It is important to be aware of medication allergies so that
+treatments do not cause harm. Allergies may also suggest
+anaphylaxis as the cause of acute symptoms.
+ M: Medications
+ Obtain a full list of medications that the person currently takes
+affect treatment decisions and are importantt o understanding
+the person’s chronic conditions.
+ P: Past medical history
+ Knowing prior medical conditions may help in understanding the
+current illness andm ay change management choices.
+Health and wellness Centre
+Triage System
+Triage means initial quick assessment followed by sorting out or
+categorizing patients as per their severity of illness/injury, so initiate
+resuscitation for saving life, if it is so required. Thereafter, right kind
+F ollow 3 “R”:
+ Recognise the problem/illness/condition patient is having (by
+history, examination, vital signs, investigation report (if any e.g
+Blood sugar).
+ Resuscitate by giving appropriate available treatment in timely
+--- Page 58 ---
+Management of FAST Track & patients with Red tags:
+A. Follow ABCD sequence of Assessment and management
+B. Secure IV line, Start Oxygen, start Monitoring vital functions
+C. Look for specific problem and manage
+Transfusion
+Management of YELLOW Tagged:
+E. Follow ABCD sequence of Assessment and management
+F. Secure IV line, Start Oxygen, start Monitoring vital functions
+G. Look for specific problem and manage
+ Fever (<101F)  Patent airway
+ Fresh scratches/
+ Minor symptoms of  Respiratory Rate
+wounds
+existing illness 10 to 24/min
+ Minor symptoms and low  SpO2 >95
+risk conditions (cough, (Trauma)
+cold etc)
+The Glasgow Coma Scale (GCS) is a neurological scale, which aims to
+give a reliable and objective way of recording the conscious state of a
+person for initial as well as subsequent assessment. A patient is assessed
+against the criteria of the scale, and the resulting points give a patient
+score between 3 (indicating deep unconsciousness) and 15 (indicating a
+100 ml IV) in adults and IV/IO 0.5-1 g/kg (2-4 ml/kg
+of 25%D or 5-10 ml/kg of 10%D) in children
+Exposure Expose After examination and initial treatment, cover the
+patient for patient back to prevent hypothermia
+examination
+*The above table needs to be customized for first responders and community volunteers
+removing such resources and facilities which are available only at a health care facility.
+Referred on .........../........./.............. (d/m/yr) at ................................. (time) to .........................................
+...............................................(Name of the facility) for management.
+Provisional Diagnosis/Key symptoms:
+Admitted in the referring facility on .........../........./.............. ( d/m/yr) at ..............................
+......................................................... (time) with chiefc omplaints of :
+delay of the patients who need
+immediate care
+ Rule 9-for assessment of
+degree of burn
+Electrocution  Turn power off, Touch with  CAB protocol
+from live wire breathing)
+ Call ambulance  Scene safety (if at site)
+ Don’t use a blanket or towel,  Primary assessment
+because loose fibres can stick
+ Check for breathing
+(Seizures) sequence of
+ Check for breathing
+Assessment and
+ Don’t give anything by mouth, management
+ Keep comfortable  Monitor vitals, Check
+Physician is available) are already taking it.
+Follow ABC sequence
+of Assessment and
+management
+Start Monitoring vital
+light-headedness also are signs Antiemetic
+of dehydration. If any of these Refer to higher centre if:
+signs and symptoms occur and
+ Vomiting/Diarrhoea
+the patient can’t drink enough
+ The nosebleed follows an an accident, a fall or an
+accident, a fall or an injury. injury.
+Poisoning Signs and symptoms of poisoning If poisoning is suspected:
+include:
+ Remove anything
+sequence of
+for accidental poisoning.
+ Poison on the skin. Remove management
+any contaminated clothing
+centre with proper
+15 to 20 minutes with fresh
+history and with
+running water.
+evidence (pill bottles,
+ Seek medical attention if
+or Diuretics in case
+symptoms worsen, can’t get
+of Congestive Heart
+enough breath, chest pain or
+Near  Call ambulance for referral to  Follow ABCDE
+Drowning higher centre approach for
+assessment and
+ Remove person from the
+advice
+Trauma/  Seek medical advice  HABCDE approach
+Injuries for assessment and
+ Ensure scene safety for self
+prescription.
+centre and obtain tele
+ If previous history of consultation before
+reaction, avoid any self- considering discharge
+medication. In case of (patient may be stable
+health facility.
+Anaphylaxis Due to drugs, food or insect bites  ABC approach for
+ A: Airway and Adrenaline
+ T: Tell the doctor about any
+and also ASV is
+symptoms you have developed
+available.
+Heat Illnesses  Awareness generation  In addition to all the
+cover head.
+ ABCD approach
+ Avoid direct sun heat for assessment and
+(especially during 11 am to
+management.
+32. ECG Electrocardiogram
+33. EMT Emergency Medical Technician
+34. FAST Focused Assessment with Sonography in Trauma
+35. FGD Focussed Group Discussion
+36. FLWs Front line workers
+41. GoI Government of India
+42. GRS Grievance Readressal System
+43. H/O History of
+44. HR Human Resource
+45. HWC Health & Wellness Centre
+71. PR Per-Rectally
+72. PRI Panchayati Raj Institutions
+73. RDT Rapid Diagnostic Test
+74. RL Ringers Lactate
+75. RTA Road Traffic Accident
+--- Page 96 ---
+S. No. Abbreviation
+77. SAMPLE Signs & Symptoms, Allergies, Medications, Past
+Medical History, Last Oral Intake, Events surrounding
+the injury or illness
+78. SBCC Social Behaviour Change Communication

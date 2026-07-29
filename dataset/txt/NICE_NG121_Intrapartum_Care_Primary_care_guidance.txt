@@ -1,0 +1,190 @@
+======================================================================
+  Topic: Primary care guidance
+======================================================================
+  Source Document: Intrapartum Care for Women with Medical Conditions (NG121)
+  Source: NICE
+  Document URL: https://www.ncbi.nlm.nih.gov/books/NBK576723/bin/bm1.pdf
+  Keywords: primary care, general practice, community health, outpatient, clinic, general practitioner, HWC, health centre, first line, initial management
+  Extracted: 2026-07-21 07:24:23
+======================================================================
+
+What this guideline covers .............................................................................................. 5
+Groups that are covered ........................................................................................ 5
+Clinical areas that are covered .............................................................................. 5
+What this guideline does not cover ................................................................................. 7
+Groups that are not covered .................................................................................. 7
+Clinical areas that are not covered ........................................................................ 7
+Methods ............................................................................................................................... 9
+Preamble ........................................................................................................................ 9
+Developing the review questions and outcomes ............................................................. 9
+Searching for evidence ................................................................................................. 15
+Clinical literature search ...................................................................................... 15
+Health economic literature search ....................................................................... 16
+Call for evidence .................................................................................................. 17
+o the baby is identified during labour to be at risk of adverse outcomes
+o they have had no antenatal care.
+Clinical areas that are covered
+The guideline covers the following clinical areas.
+Women at high risk of adverse outcomes for themselves and/or their baby
+because of existing maternal medical conditions
+ Women in labour without known medical conditions who are having a caesarean
+section that was planned during their antenatal care.
+Clinical areas that are not covered
+ Women with mental health problems requiring medication
+ Women with thrombotic disorders
+ intervention reviews – using population, intervention, comparison and outcome
+(PICO)
+ diagnostic reviews and reviews of clinical prediction model accuracy – using
+population, diagnostic test (index test), reference standard and target condition
+(PIRT)
+for women with existing
+medical conditions?
+[C] Intrapartum Stratification of risk What history, clinical Intervention,
+care for women examination and investigation diagnostic and
+with cardiac is most useful to stratify the prognostic
+care for women managed for women with diagnostic
+with sepsis sepsis who present in labour?
+[M] Intrapartum Antimicrobial What is the most clinical and Intervention
+care for women therapy cost effective antimicrobial
+with sepsis therapy for women with sepsis
+ Supplement 3 (NGA staff list).
+Searching for evidence
+Clinical literature search
+Systematic literature searches were undertaken to identify published clinical
+evidence relevant to each review question.
+Databases were searched using medical subject headings, free-text terms and study
+English were not eligible for inclusion.
+The search strategies for the health economic literature search are included in
+Supplement 2 (Health economics). As for the clinical literature searches, economic
+literature searches were updated at least 6–8 weeks in advance of the final
+committee meetings before consultation on the draft guideline; these updates were
+included, results for each outcome were presented separately for each study and
+meta-analysis was not conducted.
+For diagnostic or clinical prediction rule reviews, test-and-treat RCTs were prioritised
+for inclusion. In the absence of such studies, cross-sectional studies and prospective
+or retrospective cohort studies were considered for inclusion. When limited evidence
+When case series were included, descriptive data from the studies were included and
+no further analysis was performed.
+Data synthesis for reviews of diagnostic test accuracy and clinical prediction
+tools
+When diagnostic test accuracy was measured dichotomously, sensitivity, specificity,
+Imprecision This occurs when a study has relatively few participants
+or few events of interest, resulting in wide confidence
+intervals around estimates of effect that include clinically
+important thresholds
+Publication bias This refers to systematic under- or over-estimation of the
+such differences are expected to contribute to a difference in effect size, or may
+affect the balance of benefits and harms considered for an intervention.
+Assessing imprecision and clinical importance in intervention reviews
+Imprecision in GRADE methodology refers to uncertainty around the effect estimate
+and whether or not there is a clinically important difference between interventions
+(that is, whether the evidence clearly supports a particular recommendation or
+appears to be consistent with several candidate recommendations). Therefore,
+considers a positive outcome for the comparison of treatment ‘A’ versus treatment
+‘B’. Three decision-making zones can be differentiated, bounded by the thresholds
+for clinical importance (minimally important differences; MIDs) for benefit and harm.
+The MID for harm for a positive outcome means the threshold at which treatment A is
+less effective than treatment B by an amount that is clinically important to people with
+the condition of interest (favours B).
+When the CI of the effect estimate is wholly contained in 1 of the 3 zones there is no
+(‘serious imprecision’).
+When the CI crosses all 3 zones, the effect estimate is considered to be very
+imprecise because the CI is consistent with 3 possible clinical decisions and there is
+therefore a considerable lack of confidence in the results. The evidence is therefore
+downgraded by 2 levels in the GRADE analysis (‘very serious imprecision’).
+--- Page 26 ---
+Supplement 1: Methods
+Implicitly, assessing whether a CI is in, or partially in, a clinically important zone,
+requires the guideline committee to estimate an MID or to say whether they would
+make different decisions for the 2 confidence limits.
+Figure 1: Assessment of imprecision and clinical importance in intervention
+reviews using GRADE
+MID, minimally important difference
+Defining minimally important differences for intervention reviews
+Each committee was asked whether there were any recognised or acceptable MIDs
+in the clinical literature and community relevant to the review questions under
+consideration. Neither committee was aware of any MIDs that could be used for their
+parts of the guideline.
+In the absence of published or accepted MIDs, the committee agreed to use the
+GRADE default MIDs to assess imprecision. For dichotomous outcomes clinically
+important thresholds for a RR of 0.8 and 1.25 respectively were used as default MIDs
+in the guideline. The same thresholds were used as default MIDs in the guideline for
+continuous outcomes default MIDs are equal to half the median SD of the control
+groups at baseline (or at follow-up if the SD is not available a baseline).
+Diagnostic reviews and clinical prediction models
+Adapted GRADE methodology for diagnostic reviews and prediction models
+For diagnostic reviews and prediction models, an adapted GRADE approach was
+ reference standard.
+More details about the QUADAS-2 tool can be found on the developer’s website.
+Assessing imprecision and clinical significance in diagnostic reviews and prediction
+models
+The judgement of precision for diagnostic and prediction model evidence was based
+prognostic factors and outcomes in the evidence to those defined in the review
+protocol.
+Assessing imprecision and clinical importance in prognostic reviews
+Prognostic studies may have a variety of purposes, for example, establishing typical
+prognosis in a broad population, establishing the effect of patient characteristics on
+treatment effects, the committee agreed to use GRADE default MIDs for intervention
+studies as a starting point from which to assess whether the size of an outcome
+effect in a prognostic study would be large enough to be meaningful in clinical
+practice.
+Qualitative reviews
+contributing to a theme, but rather to the depth of evidence and whether sufficient
+quotations or observations were provided to underpin the findings.
+Assessing clinical significance in qualitative reviews
+For themes stemming from qualitative findings, clinical importance was agreed by the
+relevant committee taking account of the generalisability of the context from which
+the theme was derived and whether it was sufficiently convincing to support or
+Evidence statements
+Evidence statements are presented after the GRADE tables in each evidence report.
+They summarise key features in the available clinical evidence. The wording reflects
+the certainty or uncertainty in the estimate of effect (quantitative evidence) or review
+finding (qualitative evidence). Evidence statements are presented by outcome or
+between the tested treatments or a summary of the effect size of the
+prognostic/risk factor or accuracy of the prediction model)
+ where relevant, whether or not the estimate of effect is clinically important.
+Intrapartum care for women with existing medical conditions or obstetric complications
+and their babies: Supplement 1: Methods
+ a global search that covered all 17 review questions considered in this part of the
+guideline
+ a search tailored specifically to the review question about clinical and cost
+effectiveness of antimicrobial therapy for women in labour with sepsis.
+Titles and abstracts of articles identified through the economic literature searches
+adjusted life-years; QALYs) with the costs of different care options. In addition, the
+health economic input aimed to identify areas of high resource impact; these are
+recommendations which (while cost effective) might have a large impact on Clinical
+Commissioning Group or Trust finances and so need special attention.
+For women at high risk of adverse outcomes for themselves and/or their baby
+ What additional equipment is needed to ensure optimal care of women with
+obesity in the peripartum period?
+Clinical effectiveness evidence was identified for the review question about antenatal
+care planning involving a multidisciplinary team for women with existing medical
+conditions and for the question about ultrasound needle siting of central neuraxial
+blockade for women with obesity. Original health economic modelling was
+undertaken for both of these questions. In the absence of clinical effectiveness
+evidence for the question about equipment needs for women with obesity, cost
+analyses were undertaken.
+--- Page 36 ---
+Clinical effectiveness evidence was identified for the review question about mode of
+birth for women with a large for gestational age baby and original health economic
+modelling was undertaken for this question. Clinical effectiveness evidence was
+identified for the review question about mode of birth for women with breech
+presenting in labour, but original health economic modelling was not undertaken
+the estimate was considered plausible):
+ the intervention dominated other relevant strategies (that is, it was both less costly
+in terms of resource use and more clinically effective compared with all the other
+relevant alternative strategies)
+ the intervention cost less than £20,000 per QALY gained compared with the next
+best strategy
+ the intervention provided clinically important benefits at an acceptable additional
+cost when compared with the next best strategy.
+The committees’ considerations of cost effectiveness are discussed explicitly under
+Recommendations were drafted on the basis of the relevant committee’s
+interpretation of the available evidence, taking account of the balance of benefits,
+harms and costs between different courses of action. When clinical and economic
+evidence was of poor quality, conflicting or absent, the committee drafted
+recommendations based on their expert opinion. The considerations for making
+Santesso N, Carrasco-Labra A, Langendam M et al. (2016) Improving GRADE
+evidence tables part 3: detailed guidance for explanatory footnotes supports creating
+and understanding GRADE certainty in the evidence judgments. Journal of clinical
+epidemiology 74, 28-39

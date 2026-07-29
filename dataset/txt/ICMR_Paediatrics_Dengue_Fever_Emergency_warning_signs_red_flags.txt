@@ -1,0 +1,28 @@
+======================================================================
+  Topic: Emergency warning signs (red flags)
+======================================================================
+  Source Document: Paediatrics STWs - Dengue Fever
+  Source: ICMR
+  Document URL: https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952338_paediatrics_dengue_fever.pdf
+  Keywords: emergency, red flag, warning sign, life-threatening, critical, urgent, danger, emergency department, triage, red flags, escalation, immediate, critical care
+  Extracted: 2026-07-21 07:22:34
+======================================================================
+
+DENGUE FEVER
+ICD-10-A90
+SYMPTOMS WARNING SIGNS
+Fever and two of the following
+• Abdominal pain or tenderness
+Dengue without Dengue with Severe
+ASSESSMENT
+warning signs warning signs dengue
+TREATMENT OF PROBABLE DENGUE SEVERE REASONS FOR REFERRAL
+DENGUE
+WITHOUT WARNING SIGNS
+• Cold extremities,
+restlessness
+Look for anemia, acidosis,
+myocardial dysfunction and
+In case of shock, start bolus and arrange for urgent referral with continuous monitoring by a
+treat accordingly
+health professional to facilities with a PICU.

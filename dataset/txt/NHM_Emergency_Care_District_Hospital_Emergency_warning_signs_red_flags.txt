@@ -1,0 +1,1540 @@
+======================================================================
+  Topic: Emergency warning signs (red flags)
+======================================================================
+  Source Document: Operational and Technical Guidelines on Emergency Care Services at District Hospital
+  Source: NHM
+  Document URL: https://nhsrcindia.org/sites/default/files/OT_emergency%20services%20at%20DH_inside_dt%2003%20march%202023_revised.pdf
+  Keywords: emergency, red flag, warning sign, life-threatening, critical, urgent, danger, emergency department, triage, red flags, escalation, immediate, critical care
+  Extracted: 2026-07-21 07:23:56
+======================================================================
+
+--- Page 3 ---
+Operational and Technical Guidelines on
+EMERGENCY CARE SERVICES
+AT DISTRICT HOSPITAL
+Ministry of Health & Family Welfare
+Introduction .........................................................................................................................................................1
+PART – I ........................................................................................................................................5-44
+Role of Emergency Services ........................................................................................................................6
+Managing Patient Flow ...................................................................................................................................7
+Infrastructure ....................................................................................................................................................8
+Managing Emergencies ................................................................................................................................17
+Planning for Assured Emergency Services ............................................................................................20
+Principles for Planning Emergency Services in Secondary Care .....................................................22
+Human Resource and Capacity Building ................................................................................................24
+Quality Policy ..................................................................................................................................................26
+Records and Registers ................................................................................................................................29
+Monitoring and Supervision .......................................................................................................................30
+Standard Protocols for Emergency ..........................................................................................................32
+Surge Management in Emergency/Casualty Department ...................................................................41
+Crowd Management .....................................................................................................................................43
+PART – II – ANNEXURES ..............................................................................................................45
+1. Algorithm for the management of Acute Abdomen ..............................................................48
+2. Algorithm for the management of Altered Mental State ......................................................49
+3. Algorithm for the management of known Diabetic Patient Presenting to Emergency 50
+4. Algorithm for the management of Diabetic Ketoacidosis .....................................................51
+5. Algorithm for the management of Hyperosmolar Hyperglycemic State (HHS) ..............52
+ECT Electroconvulsive therapy
+EMR Electronic medical records
+EMRI Emergency Response Services
+EMT Emergency Medical Technician
+ENT Ear, Nose, and Throat
+EPAP Expiratory Positive Airway Pressure
+NCD Non Communicable Diseases
+NECT Noncontrast-Enhanced Computed Tomography
+NELS National Emergency Life Support
+NHM National Health Mission
+NHSRC National Health System Resource Center
+Introduction
+An emergency condition is defined as “a condition manifesting itself by acute symptoms of
+sufficient severity (including severe pain) such that the absence of immediate medical attention
+could reasonably be expected to result in placing the individual’s health or life [or the health
+of an unborn child] in serious jeopardy, serious impairment to bodily functions, or serious
+dysfunction of bodily organs.”
+Patients present at the Emergency Department of a hospital, with a wide range of illnesses
+that include Medical emergencies (e.g. Cardiac arrest, Respiratory failure, Stroke, Bites, Burns,
+Poisoning, etc.),Surgical emergencies (such as Acute abdominal pain, Appendicitis, Perforation
+and birth related emergencies (e.g. Eclampsia, Obstructed labour, PPH, etc.), emergencies
+related to infant and children or ‘undifferentiated’ patients- for which the cause may not be
+known immediately.
+Emergency presentations constitute the 15 leading causes of death and disability-adjusted life
+years (DALYs) globally. It is to note that the emergency usage rate in low-income countries is
+about 8 visits per 1000 population as compared to high-income countries with 264 visits per
+1000 population.1 Emergency care system is the key to achieving Sustainable Development
+Goal (SDG) targets on universal health coverage, road safety, maternal and child health, non-
+communicable diseases, infectious diseases, disasters, and violence. The lack of access to
+timely emergency care has been recognized by the World Health Organization (WHO) as a
+cause of extensive and serious public health problems. The 72nd World Health Assembly (WHA)
+in 2019 emphasized that timeliness is an essential component of quality and that millions
+of deaths and long-term disabilities from injuries, infections, mental disorders, and other
+emergency conditions could be prevented each year if Emergency care system (ECS) existed
+and patients reach them in time.2
+The World Bank Disease Control Priorities Project also estimates that the sound organization
+of Emergency care system (ECS) has the potential to address over half of the deaths and a
+third of disabilities in low- and middle-income countries.3 Developing ECS does not necessarily
+involve a lot of finance outlay, rather it is more of a restructuring, reorganization, training,
+retraining, protocols, checklists and integration of the various levels of healthcare systems to
+talk a common language of systems that address emergency care in a timely manner with an
+aim to save limbs and lives by delivering quality care. 1 1
+lanoitarepO
+Despite tremendous improvement in health care delivery in the South East Asia Region (SEAR)
+over the past decades, emergency-related deaths due to Non-Communicable Diseases
+(NCDs) and injuries have increased tremendously while infections, maternal and infant-related
+emergencies remain an important cause of mortality in this region. Among all WHO regions,
+emergency care systems are underdeveloped in many SEAR countries and contribute to 90%
+of deaths and 84% of Disability Adjusted Life Years (DALYs) owing to emergency conditions.1
+WHO has projected the rise in the burden of various diseases causing death in South East
+Asia Region (SEAR) between 2015 and 2030. The projection shows a significant decrease in
+Many of the patients with these conditions whether related to Communicable diseases
+including infectious outbreak (e.g. COVID-19, SARS etc.), existing malaria, diarrheal diseases
+and viral infections like dengue that require emergency services, Maternal, Perinatal or Non-
+communicable diseases (e.g. Cardiovascular or respiratory, others), or Injuries (e.g. Road
+Crashes, falls, self-harm, burns etc.) are likely to look for and avail Emergency Services as the
+first point of contact or in turn would require to be referred to centers that have such emergency
+services available.
+Maternal, Newborn, Child, Adolescent health (MNCAH) related events also form a significant
+percentage of attendees at the emergency. Common causes of maternal mortality and “near
+misses” that require visits to emergency services are hemorrhage, hypertensive disease and
+infection, most of which are preventable by known interventions. It is estimated that 10-15%
+pregnancies develop life threatening complications and such women need to be rushed
+to emergency departments of hospitals.5 Also, the top most cause of under-five deaths is
+complications of prematurity (pre term birth, intrapartum related complications) followed by
+pneumonia and most of, if not all, need emergency services.6 Emergency departments in
+hospitals also receive and treat sick newborns suffering from common illness like neonatal
+sepsis, meningitis, respiratory distress and children with severe pneumonia, febrile illness like
+In India, Road Injuries, Self-harm, fall and other unintentional injuries are one of the main
+causes for morbidity (3814.56 DALYs per 100,000 population) and mortality (67.93 per 100,000
+population).7 Most of these are catered to by the trauma and emergency services at the various
+levels of the health systems.
+An estimate of the country-specific road traffic fatality rates per 100,000 population in 2013
+and 2016 showed that while many countries were able to decrease fatality rates, few countries
+including India showed an increase in their rates from 16.6% in 2013 to 22.6 % in 2016.8 This
+underlines the need for countries to develop robust integrated trauma and emergency services
+and provide their populations with increased access to such services.
+Currently in India, most of the emergency services are confined to the tertiary level only with
+limited access to secondary care and assured advanced referral transport systems. The absence
+of organized emergency care at primary and secondary health care level has a significant
+adverse effect on health outcomes. Therefore, to ensure timely intervention and better survival,
+comprehensive emergency services should be made available at primary, secondary and
+tertiary level with robust referral and transport network.
+Comprehensive emergency services include rapid assessment and triage, timely provision of
+appropriate interventions including resuscitation and stabilization, and prompt referral to the
+nearest appropriate health facility where indicated. . As per one of the estimates, more than
+3 3
+be averted with pre-hospital and emergency care. Therefore, it is necessary to ensure the
+availability of comprehensive emergency services on a 24x7 basis at all level of health facilities.
+Recently, a study was carried out by the Department of Emergency Medicine JPNATC, AIIMS,
+New Delhi, and NITI Aayog to assess the prevailing status of emergency and trauma care at
+government and private hospital settings of India to understand the existing gaps and provide
+a framework for further improvement and the needed policy direction. The study reported that
+among all patients presenting annually to the health facility, 9-13% were emergency and injury
+cases with 19-24% of admissions in government hospitals and 31-39% admission in private
+hospitals. At District Hospitals, live observations revealed that emergency cases account for
+10-12% of all OPD patients on a given day. The top three spectra of cases for the adult patients
+were fever, pain abdomen and trauma, and RTIs. Regarding pediatric cases, fever, diarrhea, and
+respiratory distress were the common conditions to be reported in an emergency.9, 10
+There is a felt need to develop and strengthen Emergency to streamline and provide assured
+emergency services including resuscitation and saving of lives in severe cases. Strengthening
+emergency services at District Hospitals includes strengthening of infrastructure, availability of
+trained human resource, drugs, and equipment to provide a comprehensive range of emergency
+services.
+The document aims to provide guidance to the state as well as district program managers,
+decision makers and clinical service providers to plan and provide assured emergency care
+at the District Hospital/ SDH. The “operational and technical guidelines on management of
+common emergencies, burns and trauma care at primary care level” strengthens the delivery of
+integrated primary care management of common emergencies at Health and Wellness Centre
+level and to ensure the continuum of care and assured definitive care at higher facilities, the
+current guidelines aims to strengthen the secondary level emergency services.
+The key objectives of the guideline include:
+y To develop an integrated Emergency Care Service System which can comprehensively
+address all medical, surgical emergencies inclusive of trauma related care.
+y To provide technical guidance and protocols on common emergency conditions.
+y To provide a systematic approach to manage acute and potentially life-threatening
+conditions.
+y To strengthen Emergency Services at secondary care level by providing Infrastructure,
+HR, Drugs and Equipment as per the need assessment.
+y Implementing quality assurance through a robust mechanism of governance for
+effective provision of emergency services.
+--- Page 23 ---
+dna
+Role of Emergency Services
+Advances in medical care and technology have expanded the scope of what has been the
+traditional domain of emergency services. These services are no longer limited to actual in-
+hospital treatment from arrival to stabilization; instead, they now include pre-hospital care and
+transportation as well. The major functions of an emergency are as follows:
+1. To prioritize care for individuals who require immediate clinical attention through effective
+triage and to provide appropriate lifesaving care.
+2. To provide efficient and assured management of medical, surgical, and accidental
+emergency services by professionally trained and competent staff.
+3. To rapidly resuscitate and stabilise critically ill patients and make timely referral in case
+comprehensive emergency services are unavailable at the current facility.
+4. To ensure preparedness and management for patients of natural calamities, disasters and
+mass casualties.
+and first responders.
+6. To establish linkages with centralized call centres and EMTs in ambulances for ensuring
+assured emergency care during transit.
+7. To ensure readiness of the emergency services for receiving the patients in transit.
+8. To maintain records, registers, forensic material (including sample preservation and chain
+of custody) as evidence in case of medico legal cases.
+Availability of high-quality emergency services should be ensured round the clock i.e. 24*7
+--- Page 25 ---
+Flow
+Managing Patient Flow
+While conceptualizing the Emergency, it is crucial to consider the patient flow. The Security
+guard/hospital attendant should be trained to direct patients toward the Triage area. The
+hospital attendants should support the patients on trolley/stretchers or wheelchairs and take
+them immediately to triage area and assist to shift the patient to other care zones. The flow of
+patient should be as per the algorithm in Figure 1.
+Figure.1: Flow of patient in the emergency
+AMBULANCE
+IN OUT
+TRIAGE
+RED/IMMIDIATE YELLOW/URGENT GREEN/NON-URGENT BLACK/DEAD
+RESUSCITATION, STABILIZATION & OBSERVATION TREATMENT AREA MEDICOLEGAL
+PROTOCOL
+URGENT TREATMENT PROCEDURE
+ISOLATION ROOM MAJOR/MINOR OT MORTUARY
+/PROCEDURE ROOM1 ROOM2
+Infrastructure
+The present guideline gives a suggestive layout, ideal for setting up an Emergency of a 300
+bedded district hospital.
+However, there might also be an existing District Hospital with Emergency already in place.
+Many of such emergencies might have space constraints and the current layout may not be
+feasible. It is therefore important to plan restructuring/remodelling of the current infrastructure
+facility of the existing emergency, since adding new infrastructure might be difficult. What is
+important is to ensure the suggested flow. (Figure 1) At-least the core areas of Emergency
+i.e. Red, Yellow and Green Zones along with the flow of the services must be maintained as
+indicated in the guideline. All other support areas like Emergency OT, Lab, Blood services,
+Plaster room etc. can be linked with the Emergency unit of the district hospital.
+It is advisable that the services of the architect with the expertise in hospital planning may be
+taken to plan an improvement in the existing infrastructure of the health facility for providing
+assured Emergency care.
+General considerations while building the Emergency:
+y Depending on the type and size of the hospital (with a varying bed capacity of DH or SDH)
+the area of Emergency might vary. Some of the common areas like the waiting areas,
+corridors, dirty utility areas, disaster management area, faculty/staff room etc. may be
+altered as per availability of space.
+y While establishing emergency services in a district hospital, the linkages with
+newly sanctioned critical care blocks also needs to be considered by planners like
+administrators, architects, clinicians etc. This is important because deployment of HR
+will remain a challenge if the emergency and critical care services are dislocated and
+not properly linked.
+y The layout plan and flow of services of the emergency care guidelines and IPHS are
+synchronized. While framing the design it is pertinent to see the layout plans of emergency
+setup as depicted in IPHS 2022 for the various bed capacities of hospitals. This will help
+planners in synchronizing the flow and load of the services with a comprehensive and
+Design considerations (Annexure IV):
+Once the critical and support services required along with its flow are decided, it is important to
+consider the various design parameters to provide effective emergency services. Location and
+access to emergency should be a prime consideration while planning and designing:
+y Location: The Emergency should be located at the most visible and accessible place
+of the hospital preferably in the outermost zone that is readily accessible to patient/
+attendants. It should have direct entrance for ambulance and other vehicles. Emergency
+should be connected to the Labour room, Emergency OT, Blood bank/storage, HDU/ICU,
+Surgical wards, other inpatient wards, Mechanized laundry and CSSD etc. It should be
+located preferably on ground floor. In case the space on ground floor is limited, Green
+Zone and Emergency OT can be placed on first floor and should be accessible through
+lift as well as the ramp. Toilets and washrooms should not be placed directly above the
+Emergency OT.
+y Area recommended: The optimum area required for setting up an emergency in a district
+hospital will depend upon the expected volume of Emergency OPD (about 10% of general
+OPD), prospective plans to initiate DNB courses (about 30 beds, which include HDU & ICU
+beds will be required for initiating DNB in Emergency Medicine) and various areas that
+provide emergency services. So, in the present guideline, any fixed area for emergency
+has not been defined. It is important to ensure that the processes and flow for assured
+management of emergency services exist even if the area is small.
+y Access: The planning of emergency services should be such that it gives priority access
+to the patients attending the emergency and facilitates early management. The entrance
+area of the Emergency should have an easy ambulance approach with a unidirectional flow
+with adequate space for free passage of vehicles and covered area for alighting patients.
+Similarly, patients coming to the emergency who need immediate attention should have
+hassle free direct access to the triage area (friendly for differently abled). Emergency
+design should allow rapid access to essential areas with minimum cross traffic.
+Green zone or observation ward should be planned in a way to give access to the patients
+without disturbing the critical care areas.
+It is thus important to categorize various areas of Emergency as directly or immediately
+accessible, readily accessible, and easily accessible based on urgency of access to different
+areas:
+EMERGENCY DEPARTMENT
+DIRECT ACCESS READY ACCESS EASY ACCESS
+• Ambulance • HDU/Intensive care unit • Inpatient wards
+• Triage & Green zone • Emergency Operation theatre • Pharmacy
+• Observation ward/area • Laboratory • OPD
+• Blood bank • Mortuary
+• Medical imaging &
+Radiology
+y There should be proximity between the Triage, Resuscitation area, Procedure rooms,
+Diagnostic services and Operation Theatre for patients coming in ambulances, as staff
+and patients may need to be swiftly moved from one place to another.
+y Blood bank, Radiological imaging, Laboratory and other diagnostic services must be
+readily accessible from Emergency.
+y There should be an elevator (if required) next to emergency for taking patients to OT/
+HDU/ICU/wards.
+Beds in Emergency:
+y All the general and pediatric beds used in emergency should be movable (with wheels,
+foldable/collapsible side-rails and in-built IV fluid stand) for easy shifting of patients when
+required. Additionally, open care radiant warmers and movable trolley beds should be
+available for care of neonates and general emergency cases respectively.
+y Size of pediatric beds will be same as adult beds so that if vacant, adult patients can utilize
+it.
+Paediatric Beds 2 2 4 6 8 10 2
+Total Number of 7 11 21 26 37 44 11
+Emergency Beds
+Provision of Additional Beds
+The IPHS 2022 has considered requirement of the total number of beds in a district, and
+it also provisions for addition of beds during the times of emergency/disaster. However,
+states can still propose for additional beds, depending on the disease burden, program
+requirements, etc. Any such addition of beds can only be considered if the Bed Occupancy
+commensurate human resource, logistic support system should also be ensured.
+Area Wise Specifications
+Specifications for different areas in emergency are as follows:
+1. Entrance:
+y Emergency should preferably have a dedicated entry and an exit (independent of main
+OPD entry with limited access to patient attendants.
+y There should be clearly visible signage indicating the direction to Emergency. Signage
+should be well marked, illuminated and visible, even from the level of the wheelchair, for
+ease of navigation.
+struck by the door. Ramps shall have a slope of 1:15 to 1:18 and should be checked for
+Manoeuvrability of beds and trolleys at turning points.
+2. Reception & Triage Area
+y The area should be accessible preferably by two separate entrances; one for patients
+arriving by the ambulance and the other for walk-in patients. Both entrances should direct
+the patient flow towards the Reception/Triage area. For walk in patient, there should be a
+separate exit and a waiting area.
+y The Reception & Triage area should have clear vision of both the waiting room and the
+ambulance entrance.
+y This area should be designed in such a way that it can be easily accessed by wheel chair
+bound or otherwise disabled patients.
+y Access to red and yellow zone should be restricted.
+y There should be direct communication between the Reception/Triage area and the
+Nursing Station in the yellow/red zones.
+y The Reception/Clerical office should have access to network ports, plug points for
+space for stationery, water cooler dispenser with disposable tumbler and medical records.
+3. Registration
+y Every patient coming to emergency needs to be registered. Registration however can be
+done after initial assessment of the patient.
+y Registration desk should also handle visitors & their enquiries.
+y The registration clerk should be proficient in entry of various data elements for the
+Emergency.
+y Computerized registration system with mechanism to collect feedback (e.g. For Mera
+Aspataal), and sending SMS for next appointment &follow-ups, is recommended. A space/
+4. Communication Room
+y This room, wherever available, will help in coordinating the transmission of information
+from the ambulance to the Emergency staff. This helps the Emergency to be in readiness
+to receive & effectively manage patients being brought.
+y This also sends advance information about the cases which are referred out so that the
+facility is in readiness to receive them as required.
+5. Procedure Rooms I & II
+y Emergency should have 2 procedure rooms.
+y Procedure room I: located near green zone for patients with minor issues who can be
+treated with drugs, injectable, dressing and/or suturing.
+y The plaster room allows for the application of Plaster of Paris (POP) and other splints for
+closed reduction of displaced fractures or dislocations. It should be easily accessible from
+the emergency.
+7. Nursing Station
+y The main nursing station should be between Red & Yellow zone.
+gets sucked in. A high-power exhaust facing towards sky must be operational at ceiling/
+roof height.
+10. OT complex of Emergency
+y This complex can be used to perform all major and minor emergency surgeries/procedures
+and should be readily available round the clock.
+y 2 OTs in Sterile zone i.e. one minor and one major OT can be provisioned in the complex.
+y The OT complex should have a dedicated emergency autoclave area, store room and a
+small nursing station in the clean zone.
+y 2 changing rooms in clean zone i.e. one male and one female and toilet facilities (for male,
+female and a gender neutral) should also be provisioned.
+y A proper hand over of patients, information and all critical equipment must be ensured at
+every change of shift in OT.
+11. Specialist Room
+y This room is meant for senior faculty and staff. It should be equipped with facility for
+computer, phone and relevant literature and books.
+y This room will also have SOPs for critical care procedures, cleaning/infection prevention
+protocols and other relevant and important documents.
+12. Doctor, Nurse and Technician room
+y This is a rest room with facility of lockers to keep personal belongings. Every Emergency
+should have a designated staff room for doctors, nurses and technicians with provision
+etc.
+13. Store Room
+y Store room in service area of Emergency can be used to keep drugs, injectable,
+consumables and linen with maximum stock of 5-7 days. The indent should be based on
+consumption with weekly receipt of supplies from the main store. This helps in keeping
+and small equipment.
+y Store room II is in front of yellow zone, for keeping linen and other necessary items.
+y One small store room inside the Emergency OT complex for keeping the sterile equipment,
+instruments and linens as per need.
+14. Dirty Utility Room
+y Hand washing facility with deep sink should be available here.
+15. Waiting area
+y There should be 2 dedicated waiting areas in the Emergency. One near the entrance for
+relatives and attendants and another near the Lab, Plaster room, Radiology and X-ray
+room for patients being managed in the Emergency.
+y This area must have access to toilets, public telephones and other public utilities such as
+water cooler with adequate circulation space.
+neutral washrooms.
+19. Disaster Management Area (Annexure V)
+y Emergency should have an open area earmarked for management of patients affected
+during disaster/natural calamity.
+y Such area should have multiple direct accesses to the road/main gate and internal
+connectivity to emergency area to facilitate quick staff movement.
+y It should have multi-channel ports with facility for oxygen and suction. It should also have
+electrical points nearby for connecting various life-saving equipment and monitors.
+Effluent Treatment Plant (ETP) and not to the municipal drain to ensure segregation of
+contaminated water from main drainage.
+Support Services for Emergency
+Clinical Support Services Other Support Services
+Lab facility – Readily available Point of Care test For maintaining appropriate supplies of sterile
+as per “Free Diagnostic Service Initiative” (FDSI) equipment, instruments and linen, every
+guidelines by GoI with an assured linkages for emergency should have assured linkages with
+essential round the clock lab services through CSSD & laundry services.
+Integrated lab of the DH.
+linkages for essential round the clock blood
+& sterile equipment/instrument and linen.
+services either within the Emergency or can be
+linked with district Blood Bank/Blood Storage
+y Defining the methods for segregation,
+transportation, disinfecting, cleaning and Centre.
+sterilization of equipment/instrument and linen
+Radiology services – For urgent Point of Care
+USG, X-ray, CT-scan, MRI either within the
+Emergency or with linkages to the radiology area
+of the hospital.
+Plaster Room: The plaster room allows for the Janitor’s Room/Housekeeping: for day to day
+or dislocations. It should be easily accessible
+Biomedical Waste Management: Adherence to
+from the emergency.
+Bio-medical Waste Management Rules, 2018
+&IMEP
+Security services:
+y Entire Emergency area should be continuously
+monitored by electronic surveillance to
+safeguard the wellbeing of patients and staff.
+Signage should be visible even from the level of the wheelchair for ease of navigation. The
+signage should also be displayed in local languages, along with the use of graphic and
+character display. The signboards should indicate the direction of the Emergency from
+major thoroughfares (E.g. a white cross on a red background with the word “Emergency
+Services” is recommended).
+y Fire Safety: Provisions laid down in National building code 2016 (4.5.2-subdivision C-1)
+emergencies in hospitals, such that the probability of injury and loss of life from the effects
+of fire is reduced. All healthcare facilities shall be so designed, constructed, maintained
+and operated to minimize the possibility of a Fire emergency requiring the evacuation of
+occupants, as safety of hospital occupants cannot be assured adequately by depending
+on evacuation alone. Hence measures shall be taken to limit the development and spread
+y Corridors: In general, the total corridor area within the Emergency should be minimized
+to optimize the use of space. Corridors should be of adequate width to allow the cross
+passage of two hospital beds or a hospital bed and linen trolley without difficulty. The
+trolleys or beds should not block corridors. There should be adequate space for free
+movement of trolleys to and fro from consulting rooms.
+y Air Conditioning: The emergency should have an air circulating system which allows
+recirculation and periodic fresh air flow. Wherever feasible, Air Handling Units (AHUs)
+preferably ductless can be planned.
+y Information/Communications Support: As there is high usage of telecommunication
+and information technology in Emergency situations, telephones with the directory of
+the important contacts listed should be available at all staff stations and consultation
+areas. Direct communication should be available between the ambulance service and
+the communication room of emergency. A data entry operator should be available at the
+communication room round the clock.
+y Hand Washing Facilities: Adequate hand washing facilities should be available for staff
+working in the emergency.
+y Clean Electric Power supply: The public health facilities should have access to adequate,
+affordable and reliable electricity supply. Distribution of electric load along with load
+a specialized job and must be given due importance to ensure proper care with reduced
+risks to the patient. (Annexure V)
+y Emergency Power: Must be available for all lights in the Triage, Resuscitation area,
+Procedure rooms, OT complex and Isolation room. In the event of a total power failure,
+sufficient space and power points should be available to enable a backup system.
+y Floor Covering: The floor covering in all patient care areas and corridors should have
+non-slippery surface, impermeable to water/body fluids and easy to clean. The floor of the
+emergency room should be made of light-colored anti-skid vitrified tiles or natural stone
+of wide size (e.g. 2’x2’) with seamless joints. Bed stops should be fitted to the floor to
+prevent the bed head from coming into contact with and damaging fittings, monitors, etc.
+Emergencies
+Managing Emergencies
+Triage
+y Triage is a process of sorting patients after their initial assessment and prioritizing them
+for treatment according to their clinical condition.
+y Quick initial assessment of patients coming to Emergency is vital for saving lives and
+reducing morbidity.
+y A dedicated staff nurse trained in triage and resuscitation should be available 24*7 in
+the triage area. They should be working under the supervision of a Medical Officer. They
+should possess quick assessment skills and seek help when patients requiring urgent
+resuscitation arrive in the emergency.
+y Hospitals having more than 300 beds should also have Polytrauma Units for specialized
+monitoring and treatment of Polytrauma cases. In all other hospitals, the Emergency and
+general HDUs should be capable to manage such cases.
+y Cases which require Obstetric or Gynaecological care should go directly to the labour
+room for their emergency management. If reporting to general emergency, they should
+be sent to the respective area without any delay. Wide awareness in this regard needs to
+be generated.
+y Pregnant women and gynaecological cases reporting with trauma (fracture, fall, RTA),
+animal bites, burn etc. should be managed at Emergency itself. After receiving the first
+line of treatment and stabilization at Emergency, they should be referred to the respective
+area (if required).
+y All children attending an emergency care setting should be assessed immediately
+upon arrival and receive an initial triage and required management by a competent
+appropriately trained nurse or doctor. This will help in promptly identifying immediately
+the life threatening conditions presented in emergency.
+y All sick newborns (0-28 days) should be directed to SNCU for emergency care, if such
+units are functional. Each functional SNCU should organise a space for receiving neonates
+with emergencies. This area should have a radiant warmer and an emergency trolley with
+required set of equipment and essential drugs. Those babies with symptoms of gasping/
+apnea/cardiac arrest needs to be resuscitated in the emergency area and ensure the
+baby is warm throughout the transfer.
+y The most common triaging method is the 4-level color coded system
+(1) Red - Immediate
+(2) Yellow - Urgent
+(3) Green - Non- Urgent
+(4) Black–Dead
+Patients are triaged into Red, Yellow & Green zones as per triage protocol for adult and paediatric
+cases attached in Annexure XV.
+Red area (Resuscitation area):
+This area is the most critical part of any emergency room/
+emergency care facility/emergency department, which Once the emergency case
+serves acutely ill or severely injured. In all red triage reaches the health facility,
+category patients, whole focus is to save life without any definitive care should ideally
+delay. Patients in red area need to be managed on priority
+be initiated within 1 hour.
+above all yellow or green triage patients.
+All the equipment, crash cart, drugs and other supplies
+are made available next to the red bed area to save critical time. Each red bed is equipped
+with multi parameter monitor, portable ventilator, defibrillator and other life saving devices/
+equipment with adequate power supply, oxygen supply, suction and medical gas supply (on
+y Blood tests, X-ray chests and other investigations can be done after initial resuscitation
+and stabilization. However, some of the tests like ABG, Blood Sugar etc. may be required
+immediately.
+y After stabilization of patient’s condition, patient should be shifted to yellow/green zone
+or to HDU/ICU or referred to a higher centre (if required). If the patient is dead, the dead
+Yellow area (Observation area)
+This area is to cater to all patients who require observation, monitoring and or investigation along
+with carrying out needed treatment (all yellow triage patients). This area caters the patients who
+are having potential to deteriorate, so they require monitoring, oxygen supply, suction, medical
+casualty/disaster scenarios. IV fluid need to be hanging from ceiling, care need to be taken not
+to congest the floor, with open hall concept, with hanging curtain partition to maintain privacy. In
+event of a patient deteriorating in the yellow area, the patient needs to be re-triaged and shifted
+to red zone for further management.
+y Activities like IV cannulation, fluid resuscitation, and administration of blood products can
+be undertaken in the yellow zone. Vitals like blood pressure, heart rate, respiratory rate,
+SpO and temperature should be monitored.
+y Once the patient is stabilized (out of danger) in red zone, he/she should then be shifted to
+yellow zone (YZ) i.e. step down I area for continuous observation and treatment.
+y Once the person is well stabilized, a decision needs to be taken by MO along with the
+Planning for Assured Emergency
+Services
+The nearest referral centres and available referral transport should be identified and mapped
+across Health and Wellness Centres. A directory of contact details of facilities should be
+maintained. Each HWC should have mapped all secondary care facilities providing assured
+emergency care. Every district should have the capacity and capability to provide assured
+emergency services at their designated secondary care facilities i.e. DH, SDH and/or CHC’s.
+The District Hospital being the hub of health care needs to provide it comprehensively.
+Managing the immediate emergencies is only the beginning. Ensuring continuum of care in a
+safe and high-quality manner is paramount while planning for setting up emergency/casualty
+in a District Hospital.
+It has four important components:
+1. Assured referral transport
+It is critical that all Emergency cases be safely transported from the site of emergency to
+an adequately resourced emergency facility within the golden hour. All referrals should be
+coordinated for assured services. It is important to communicate with the receiving facilities
+to ensure the readiness to receive the patient. National Ambulance Services along with the
+centralized call centres in most states, are functional and may need strengthening in some
+states. The EMTs in the ambulance, while giving emergency treatment should also coordinate
+with the Referral Hospital about patient’s condition, who is under transit. This will help EMTs
+in getting any specific advice for better management and the hospital will be in readiness to
+receive the patient.
+2. Adequately resourced Emergency with professionally trained staff
+Emergency cases brought to these facilities should receive high quality assured and prompt
+management. This includes appropriate triage, resuscitation if required, and management by
+adequately trained staff, emergency drugs, equipment and a supportive infrastructure along
+with linkages with support services (Radiology, Lab Services, Critical Care etc.)
+3. Intra and inter facility transfer
+Patients who need to be transferred to critical service areas like HDU, ICU, PICU etc. within
+the same hospital or to the other hospital, needs a proper transport system in place. In ideal
+settings, oxygen, monitors (ECG, NIBP & SpO ) and transport ventilators (for patient require
+for
+Assured
+Emergency
+IPPV) should be available. However, if the transport ventilator is not available, at least a manual
+y Personnel required for transport: wherever feasible and available, some personnel trained
+in advanced life support or similar skills should accompany the patient.
+4. Critical Care facilities
+Most of the patients will be managed and discharged from the Emergency itself. However, few
+of them will require further monitoring and management in a critical care unit like HDU/ICU.
+Therefore, every district hospital must have access to high quality HDU, ICU or Hybrid HDU
+(having both ventilator and non-ventilator beds). Thus, it is suggested that a district hospital
+Principles for Planning Emergency
+Services in Secondary Care
+y As time is of essence in the management of these patients, the location of the Emergency
+should be such that there is no barrier for rapid access to ambulances and other vehicles.
+The movement of these patients within the facility should not be restricted with general
+hospital traffic.
+y The structure of the emergency should have a clearly demarcated Triage with RED,
+Yellow, and Green zones for patient management and clear linkages with services such as
+Radiology, Plaster room, Minor OT, Suturing room etc. Details are provided in the section
+under “Infrastructure”.
+y For planning purpose it should be assumed that the patient load in an emergency will
+be about 10% of the OPD footfall. Therefore, a facility with an OPD load of 1000 patient
+should expect 100 cases in Emergency in a day.
+y IPHS sets standards for the number of beds at public health facilities (e.g. 26 beds for
+the emergency in a 300 bedded district hospital), where there are space and/or capacity
+constraints, there should be a minimum of 6 in red zone, 12 in yellow zone, 6 paediatric
+bed, 2 isolation bed and a demarcated green area with facilities for minor procedures,
+dressings etc in emergency units.
+y All staff working in Emergency should have adequate training (including refresher training
+to manage cases effectively) this will include basic life support skills (NELS etc.) and other
+lifesaving procedures as relevant.
+y Quality Improvement through government approved accredited programs (National
+Quality Assurance Standards) must also necessarily include Emergency services in its
+ambit. This will provide opportunity for both internal and external peer reviewed Quality
+Assurance.
+y Accurate and systematic record keeping is essential in Emergency as many of these are
+part of MLC. Therefore, the use of electronic records and well-developed IT systems are
+highly desirable and essential capacity building for such Human Resource should be
+done.
+y Systems for clinical governance will be effective to assure high quality services. This will
+include regular monitoring and audits (e.g. Early warning signs, adverse events reporting,
+Near miss audit)
+y Disaster Management and Preparedness Response: As mentioned earlier, it is pertinent
+for the district to have a preparedness plan for its hospitals for managing disasters. The
+hospital should also designate a nodal officer, preferably the casualty/emergency in-charge
+who will ensure that all required actions are taken to implement the plan for managing
+Planning
+Secondary
+drills including inter-departmental drills, adequate human resource and rapidly available
+ambulance services.
+Critical Care
+Critically ill patients requiring highly skilled lifesaving medical & surgical aid and nursing
+care will be admitted here. This will include the continuing management of major surgical,
+accidents and trauma and medical cases such as head injuries, severe haemorrhage, acute
+coronary syndrome, altered mental level, poisoning etc. All critical care units (HDU/ICU) should
+have linkages with Emergency care unit in the DH, so that the patients requiring continuous
+monitoring can be shifted to HDU/ICU, if required.
+Generally, HDU beds are for patients with single organ failure where any specialist can monitor
+requiring ventilator support with backup for super and multispecialty care. An isolated area for
+immune compromised patients with regulated air pressure should be made available. So, every
+DH should have a hybrid critical care area (HDU +ICU) with both ventilatory and non-ventilatory
+beds.
+This critical care unit should be located close to the support services like Imaging and Laboratory
+so that the staff and ancillaries could be shared. Easy and convenient access from emergency
+is also essential. Nursing station should be placed in such a way that patients are visible from
+the nursing station. The unit will also need other specialized services such as piped suction and
+Capacity Building
+As per Indian Public Health Standards, the number of specialists, medical officers, staff nurse,
+security and supporting staff which may be positioned in the emergency department is as
+follows:
+SDH
+Staff Nurses 6 9 21 21 24 24 9
+Cleaning staff 3 3 3 3 3 3 3
+Emergency services require dedicated and experienced staff on a 24*7 basis. IPHS has laid
+down recommendations for each category of staff for District Hospitals of different beds
+strengths (including Emergency staff). Staffing in Emergency should be in line with these norms.
+Core Team Non - Core Team (Support staff)
+Comprising of: Comprising of:
+y Emergency physician/Anaesthesiologists/ y Health Care Assistants
+Intensivists/doctors/MO’s y Orderlies & Porters
+y Nurses and EMTs y Guards
+Also Pharmacists, Lab and other technicians as
+required.
+In the emergency, the number of core team will
+vary depending upon the bed strength of the
+health facility.
+Building
+CAPACITY BUILDING
+y The doctors, nurses, paramedics posted in Emergency, HDU, ICU needs to be trained in
+Critical & Intensive Care. Such staff that has acquired designated qualification and are
+utilizing their skills by serving in these areas can be considered for additional increment
+or incentives by the State/District.
+9 Newborn: NRP module, Revised NSSK Package, Facility-based management of sick
+newborn for SNCU staff and NBSU staff
+9 Children: Emergency triage and treatment training package, Facility Based
+management of sick children (erstwhile FIMNCI package) both participant and
+facilitators draft manual available. These packages are to be conducted for doctors
+and nurses together.
+y Hospital Management should ensure that all those working in Emergency are provided
+training in emergency care.
+Core team Non core team
+Essential: 1. Basic Life Support (Cardiac& Trauma) 1. Triage
+(Triage, recognition and management of
+2. BLS
+critically ill)
+3. Patient support & transport
+2. Advance Life support (Cardiac &
+Trauma) 4. Soft Communication skills
+3. Triage
+4. Recognition and Management of the
+critically ill
+5. Infection Control
+6. Facility based care of sick new born
+care (include BLS)
+7. Soft communication skills
+8. National Emergency Life Support (NELS)
+Desirable: Disaster Management Disaster Management
+Conducting Training
+Every Doctor, staff nurse, EMT or any other health professional involved in emergency care
+must undergo 1 week NELS training as per MoHFW guidelines.
+In continuation of the same till the pre service teaching and training with adequate duration of
+the course and curriculum is being achieved by the healthcare professionals in the emergency
+setup., the state and district program officers should organise a short duration training for
+emergency and critical care so that the doctors, nurses and paramedics are oriented before
+they are posted in an emergency or any other critical area like HDU/ICU etc.
+Equipment
+For effective functioning of an Emergency, a specific set of equipment will be required. The list
+of such equipment is placed at Annexure-VII, VIII & IX. All the equipment purchased should
+be covered under comprehensive equipment maintenance programme or 3-5 years Annual
+Quality Policy
+It is important to practice evidence based technical protocols in emergency to help in efficient
+delivery of emergency services and minimize the risk of hospital acquired infections. Both
+technical quality and service quality must be ensured. Some of the important components of
+high-quality care are discussed below:
+agents, cleaning process, frequency of cleaning etc.) for housekeeping staff & cleaning
+staff. They should also be oriented on protocols of cleaning in protective, clean & sterile
+zones present in Emergency (Annexure-X).
+y The supervisory rounds for cleaning & housekeeping must be undertaken with every
+change of shift.
+To assess the quality of services being provided, following indicators may be used:
+1. Core Indicators
+(a) Proportion of red patient triaged out of the total emergency cases in a month
+(b) Proportion of CPR performed in declared dead patient out of the total declared
+dead patient in a month
+(c) Proportion of LAMA cases out of the total emergency cases in a month
+(d) Proportion of mortality out of the total emergency cases in a month
+(e) Average time spent by red triaged patient in Emergency: Time of arrival in ED - Time
+of disposition/admission/shifting to OT/shifting to ICU/shifting to ICU/referral/LAMA/
+discharge/total the total emergency cases in a month
+(f) Proportion of red triaged patient referred to higher informed facility out of the total
+red triage emergency cases in a month
+2. Workload indicators
+9 Average number of patients attending emergency in a month.
+9 Total number of patients admitted in the hospital through emergency in a month.
+9 Number of patients Referred out per month.
+9 Number of patients Referred in per month.
+9 Disease wise classification of patients attending emergency as per scope of services
+(e.g.: chest pain, shortness of breath, seizures, poisoning, animal bites, road traffic
+injuries, acute abdomen, burns etc.).
+3. Performance indicators
+9 Total CPR done in a month. (C/I for doing CPR- mutilated, beheaded, walk-in patient)
+9 Proportion of yellow triaged patient were re-triaged to red in the emergency
+9 Proportion of chest pain patients for whom ECG was performed.
+9 Proportion of shortness of breath cases for whom oxygen support was given.
+9 Proportion of chest pain patient received thrombolysis
+9 Total number of teleconsultations done in one month
+9 Number of under 5 children detected with danger signs out of the total reported
+under 5 children
+9 Proportion of children under 5 referred to higher facility out of the total children under
+5 reported to emergency care
+9 % Survival, within 24 hours of admission in emergency, in the following groups in the
+total number of under 5 detected with danger signs in emergency-
+• 0-1 months (data from SNCU)
+• Under 5 yrs of age
+total admissions in that department.
+9 Unplanned re-attendance rate - This indicator includes patients who return to
+Emergency within seven days of the original attendance and are classified as an
+unplanned re-attendance
+9 Patient satisfaction surveys - Patient satisfaction surveys should be conducted
+regularly on a sample of patients to assess service quality. Patient satisfaction can
+also be assessed by feedback through “Mera Asptaal” application.
+9 Equity Indicators - Proportion of BPL patients managed in the Emergency.
+5. Efficiency Indicators
+The facility should measure efficiency indicators monthly ensuring state/national benchmark.
+The following indicator should be measured:
+9 Time to treatment: This indicator applies to all the patients coming to emergency.
+It shows the time taken from arrival to seeing a doctor and nurse who will start the
+treatment for the patient’s condition.
+9 Response time of consultant (Sr. Doctor) and time taken for investigation.
+9 Time to initial assessment- This indicator only applies to patients who arrive by
+ambulance. It measures the length of time from arrival into emergency to when an
+initial clinical assessment is completed. The aim is to achieve less than 15 minutes.
+9 Average Turnaround time: Average time a patient stays at the emergency observation
+bed
+9 Response time of Ambulance- It’s the time between receiving the call for ambulance
+Registers
+Records and Registers
+Following manual or computerized records shall be maintained at Emergency of DH:
+1. Patient admission register
+2. Patient Shifting/ Referral register
+3. Discharge register
+4. M.L.C Register (at least three copies each)
+5. Nurses Handover register (handing and taking over of critical equipments and emergency
+drugs in every shift change)
+6. Blood Bank register
+9. Narcotic register
+10. Stock and indent registers for medicines and consumables
+11. Log book of emergency calls made to on call doctors (time of call, staff name and signature,
+reason for which call made, time of attendance of emergency)
+12. Attendance registers for all categories of staff.
+All members of the health care team are responsible for ensuring that records are:
+adherence to quality parameter.
+y Daily rounds by Hospital Manager and Matron to oversee general functioning, adherence
+to quality parameters and identify issues being faced in the Emergency (if any) and
+corrective actions.
+y Rounds by In-charge/Supervisor for Emergency for monitoring of quality parameters as
+defined under Quality and mentoring of staff to ensure adherence to various protocols.
+The following activities need to be supervised by the In-charge:
+y Number of linen items, bags, trays should be clearly mentioned in the records duly signed
+by in-charge/nurses/ward boy.
+y Functionality and regular cleaning of all equipment being used in Emergency for autoclave/
+washing as per indicators along with records of inventory, manufacture details, AMC/CMC
+y Downtime of equipment & stock out rate of emergency medicines to be checked
+y A monitoring checklist is placed at Annexure-XIII.
+and
+Supervision
+Operationalizing the existing Emergency
+The purpose of this guideline is not only to further strengthen the Emergency but also to maintain
+the layout, flow, processes, and protocols and monitor the quality parameters as defined in
+these guidelines for the desired outcome.
+units and as such it is important that the capacity building of both staff needs to be undertaken
+and prioritized.
+The hospital in-charge and supervisors should also define the pathways for critical care service
+areas. This will ensure smooth functioning of hospital OTs, HDUs, ICUs, Emergency and other
+such critical care areas.
+--- Page 50 ---
+Standard Protocols for Emergency
+The following protocols need to be adhered for Emergency:
+1. Receiving the patient
+2. Triage& Resuscitation (if required)
+3. Registering the patient
+4. Identification of patient
+10. Patient care protocols
+11. Medico-legal cases
+12. Handing and taking over of critical equipment
+13. Protocol to ensure safety of the patients’ belongings
+14. Zero Tolerance for Violence on Healthcare Professionals and Clinical Establishment
+15. Clinical protocols for common critical conditions (Snake bite, Shock, Cardiac arrest, Burns,
+Poisoning, Trauma, Injuries etc.)
+1. Receiving the Patient
+Responsibility: Security Guard/Hospital attendant
+Protocol:
+y Any unknown case brought to the emergency; a proper entry about the unknown case
+needs to be recorded while the treatment is ongoing.
+y Availability of wheelchairs and stretchers should be ensured at the receiving area of
+emergency.
+y Whenever a non-ambulatory patient reaches the emergency door, the on-duty hospital
+attendant should shift the patient to a stretcher or wheel chair depending on patient’s
+condition with the help of the security guard and transfer the patient to the Triage Area
+--- Page 51 ---
+Protocols
+y In case of walk-in patients, patients walk in directly to the Triage area.
+2. Triaging & Resuscitation
+Responsibility: Triage Nurse, Medical Officer. Even the guards and attendants posted in
+Emergency should be oriented to move the cases faster with emergency signs, so that urgent
+attention to critical and seriously ill patients is not missed.
+reducing morbidity and mortality. (Annexure XV)
+y A dedicated staff nurse trained in triage and resuscitation should be available 24*7 in the
+triage area. She/He should be working under the supervision of a Medical Officer.
+y They should possess quick assessment and resuscitation skills and seek help when
+patients requiring urgent resuscitation arrive in the emergency.
+3. Registration of Patient
+Purpose: To provide 24 × 7 dedicated services to the patient coming for emergency care.
+Responsibility: Registration clerk
+Emergency Patient Registration:
+y All patients coming to emergency should be registered at emergency registration counter
+which must be present near to triage and must function 24*7. However, in case of critical
+patients, care must be provided immediately and should not be delayed for the want of
+registration
+y The registration form is filled by the triage nurse mentioning the following details: Name,
+age, sex, address, contact number, time of admission, presenting complaint, triage
+category, MLC- applicable or NA.
+y The registration clerk at the desk then registers the patient as per the details listed in the
+registration forms and generates an Emergency registration number of the patient.
+y For medico legal cases, MLC is mentioned on the Emergency card.
+y During OPD hours, after the initial assessment, if a non-critical patient walks into an
+emergency, they should be directed to go to the concerned OPD after registration at the
+general OPD registration counter of the hospital. Whereas during odd hours or holidays all
+patients walking into hospital are to be registered at the emergency registration counter
+(except in those hospitals where an evening OPD is functional).
+y For referred patients, the same is mentioned on the referral slip along with details of
+of diagnosis, major findings and treatment given. Contact details of the referrer should
+also be provided. Referral slip if available should be retained in hospital records.
+y In addition to Emergency registration number, a centralized MLC number separately
+identifies all the medico-legal cases. MLC number is provided either manually at the
+registration counter or generated online.
+regarding this is sent to the police. Once the patient is identified, information is
+updated in the records.
+9 After doctors’ assessment, a provisional diagnosis is entered in the Emergency card
+by the concerned doctor both for MLC and non-MLC cases.
+y While collecting sample in the phlebotomy area
+y Any procedure/intervention (identifying the correct side of limb/organ prior to intervention)
+y A triage band is given to the patient at the time of registration with his/her registration
+number mentioned on it. The band must be checked before any consultation, investigation,
+procedure and administration of medication. Patient name and parent/spouse name is
+5. Initial Assessment of Patient
+Responsibility: Doctor on duty, nurse on duty.
+y Doctor on duty assesses all the patients coming to the Emergency.
+y In case the doctor is not immediately available the patient is assessed by staff nurse on
+duty and then seen by the doctor as soon as possible.
+y Vital signs are recorded by the doctor/nurse immediately for patients in the red zone and
+within five minutes of arrival for patients in the yellow zone and then every 30 minutes or
+more frequently in both red and yellow zones as per the clinical need. If there is facility,
+critically sick patients must be continuously monitored through multi-para monitors.
+y Doctor on duty, may seek specialist opinion if required.
+y In case of verbal or telephonic orders, they are duly verified and noted prior to
+y A documented plan of care is made after this.
+y In case the patient needs referral to a higher center, findings of initial assessment are
+captured in the Emergency admission record and patient is stabilized before referral.
+y All the patient records are dated, timed, named and signed by the concerned person.
+6. Reassessment of Patient
+Responsibility: Doctor on duty, staff nurse, concerned specialist
+y All the critical (red) patients are kept under observation in the observation area/room.
+These patients are reassessed by the doctor on duty every 30 minutes or as and
+when required. The purpose of reassessment is to monitor vitals, any new complaints/
+deterioration of condition etc. that needs to be addressed appropriately and immediately,
+so that proper interventions are done in time.
+y All non-critical (yellow) patients are reassessed every 4 hours or as and when required.
+y All admitted patients are reassessed by the specialist of concerned specialty at least once
+during each shift.
+the concerned specialist, however in life threatening conditions the doctor on duty can
+refer the patient on his own and then inform the concerned specialist. However, before
+referral of such cases, resuscitation and stabilization should be undertaken for critically
+ill patients.
+y All the notes on patient’s records are to be dated, timed, named and signed by the
+Responsibility: Doctor on duty, concerned specialist
+y The doctor on duty should take regular rounds of the patients admitted in the Emergency
+every 4 hours or more frequently as per the clinical need of the patient and to take the
+disposal decision regarding further management of the patient such as shifting in HDU/
+ICU/OT/Ward or discharge/referral. The same should however, be taken in consultation
+with the concerned department/specialist.
+y Patient should be disposed from emergency as early as possible. Moreover, no patients
+should be kept in the red zone for more than 12 hours and in the yellow zone for more than
+24 hours. The purpose is to ensure that emergency beds are available for new patients
+who are coming with acute illness.
+y While shifting of the patient, hand over between different service areas should be done
+8. Referral of Patients
+8.1 Refer in patients
+Referred – To the Emergency
+Responsibility: Doctor on duty, staff nurse on duty
+y All the patients referred from periphery and other institutes are promptly treated at the
+hospital if the services to be provided are within the scope of the Emergency care unit.
+y If the services required are not available at the emergency unit of the facility, then these
+patients/attendants are informed about the situation and given advice about alternative
+facilities for management. Then the protocol for referred out patient is followed (see below).
+y All the referred in patients are registered in the hospital and a call log regarding referrals
+to the facilities from referring facilities are maintained by nursing staff on the shift duty.
+8.2 Referral Out from Emergency
+y If the patient’s condition is unstable, they should be stabilized in the emergency before
+being referred out.
+y The doctor on duty should inform the hospital to which the patient is being referred.
+y In case of unavailability of beds at the referral hospital, alternatives are explained to the
+relatives of the patient and a decision made accordingly.
+y The EMT should accompany a critical patient in the ambulance, during transport.
+y A fully filled standardized referral card is provided to the patient/attendant at the time of
+referral with details of the reason for referral, investigations done if any and treatment
+provided so far.
+y The ambulance should be fully equipped with resuscitation equipment along with
+experienced and suitably trained emergency medical technician.
+9. Discharge of the Patient
+Responsibility: Doctor on duty, Concerned Specialist, Staff
+y If an inpatient is noticed having left the emergency care unit or is missing from anywhere
+in the hospital premises, without informing any concerned staff member/doctor on duty,
+then he/she will be marked as absconded from hospital and this information will be
+mentioned in the patient record. One time contact with the absconded cases from the
+emergency should be attempted.
+10. Patient Care Protocols
+Purpose: To provide a standardised protocol to be followed in case of critical patients kept
+under observation and to ensure that all the equipment’s are functional at all times.
+Responsibility: Doctor on Duty, Nurse on Duty
+y All the investigations (Laboratory, Radiology, etc.) should be done as soon as possible and
+reports should be made available on priority.
+y The call log of consultations taken by MO on duty from emergency in-charge or specialists is
+maintained by nursing staff on shift duty.
+y Doctors and nurses should follow ethical code of conduct and adhere to universal
+y Hygiene and sanitation should be maintained e.g. routine cleaning and decontamination
+of equipment after every use.
+The detailed TORs of the Emergency staff recruited at Emergency Department is placed at
+Annexure VI
+11. Medico- Legal Cases
+and vehicular accidents), assault, strangulation, sexual offences, criminal abortion, burns,
+mass casualty and any other cases in which foul play is suspected.
+9 All the Medical officers and service providers working in the emergency department
+should be well-versed with Guidelines& Protocols for Medico-legal care for survivors/
+victims of sexual violence
+y The doctor on duty examines the patient and prepares a medico legal report preferably
+in computerized format. In case, the doctor is unable to provide computerized report
+immediately, a manual report should be provided to the patient and the computerized
+report should be provided within one week.
+y The police control room is intimated giving brief details of the case in a written format.
+police authorities. A receipt of the items sealed and handed over to the police is made.
+The patient’s case file is stamped as ‘medico-legal case’.
+Every emergency should have equipment that are clean and ready for use at all point of
+time. This helps in providing timely and assured services. So, with each change of the shift,
+a handing and taking over register for recording operational status of critical equipment like
+oxygen, suction, multi para monitors, ECG’s, defibrillators etc. should be in place. With change
+in the shift the nurses need to sign in the handing and taking over register. This also helps in
+Almost every doctor is worried about violence at his/her workplace, and very few doctors are
+trained to avoid or deal with such situations. It is a real concerning scenario, because violence
+in emergency care area not only hampers service delivery to the patients but is also dangerous
+to the service providers, leading to fatal outcomes. Hence, there is an urgent need for an
+understanding that violence in an emergency care unit or hospital/clinic or against the medical
+fraternity is a criminal offence and has zero tolerance in any form in any civilized society. It is
+also desired that the Administration department of all hospitals/clinical establishments must
+maintain a zero-tolerance policy, especially for its emergency care unit and implement it.
+Emergency area should have information displayed about the criminal offence against any act
+of violence towards health care service providers.
+As effective communication skill plays a key role in averting or handling such situations, it is
+imperative to impart soft skills training to the doctors as part of their medical training and hence,
+train them in interpersonal skills, so that the incidences of violence can be prevented to the
+maximum possible.
+15. Clinical protocols for common critical conditions
+Effective and efficient investigation and management of Emergencies in a timely manner
+requires availability of a team of well-trained staff, paramedics and doctors along with necessary
+infrastructure or supplies in an emergency care.
+Placed below is a table indicating some of the common emergencies categorised under various
+specialties which may come to a district hospital or any other public health facility providing
+secondary care services. The list is not exhaustive.
+Some other common emergency conditions have also been dealt in the upcoming emergency
+and critical care training curriculum for medical officers. The prime objective of the emergency is
+live saving and stabilizing the patient. After initial stabilization, the patient should be transferred
+to definitive care depending upon the symptoms or differential diagnosis, where the treatment
+appropriate higher level health facility where such specialties are available.
+It is important to understand that all care required for the patient may not be possible at
+emergency department by medical officer, so specialist consultation, transfer to appropriate
+care facility with timely referral needs to be undertaken for specific cases.
+List of emergency conditions
+Cardiovascular Respiratory Gastrointestinal Neurological &
+Emergencies Emergencies Emergencies Psychiatric
+Ophthalmological Nephrological Obstetrics & Burns, Trauma &
+Emergencies Emergencies Gynaecological Accidents
+patient must be made by the responsible healthcare professional(s) in consultation with the
+patient and caregiver as appropriate. This guideline provides systematic step by step algorithms
+for the management of the following emergency clinical conditions as detailed in Annexure III.
+The algorithms provided in the guidelines aims to quickly identify, stabilise, and transfer both
+adult and paediatric cases from the emergency area to the appropriate department in order to
+provide assured definitive care in accordance with the respective programme such as F-IMNCI.
+ADULT ALGORITHM PAEDATRIC ALGORITHM
+Surge
+Management
+Emergency/Casualty
+Department
+Surge Management in Emergency/
+Casualty Department
+Emergency departments in most of the public health care facilities are faced with the challenge
+of ensuring access to assured and quality emergency care during times when demand exceeds
+available resources. This becomes very challenging in case a disaster, mass casualty or an
+epidemic occurs which may overwhelm the emergency department by excessive surge in
+incoming emergency cases. Such situations hamper the smooth running of department and can
+pose delay in providing critical emergency care services to the patients. There are generally
+two situations in which emergency departments expect a surge in inflow of patients. These are
+Mass Casualty Incidents or Mass casualty events. Both situation are elaborated below:-
+Mass Casualty Incidents
+Such incidents take place in the vicinity of the hospital/health facility or within the facility itself
+wherein the emergency department may receive a large number of patients that need to be
+evaluated, stabilized, referred to a higher facility or managed within the hospital. Local resources
+of the hospital/medical facility are put under stress and patients are triaged with the aim of
+identifying the patients with the most life threatening injuries to be treated first. This calls for
+mobilizing of adequate medical, nursing and support staff, the creation of surge capacity and
+incorporation of sufficient material resources to provide initial triage, evaluation and solutions.
+Ideally the hospitals should be in readiness to manage mass casualty incidents on their own
+and with their inhouse resources by adequate planning for managing surge.
+adequate care may be compromised. Thus, in such a situation, one should try to do whatever
+best is possible for the maximum number of victims within the available resources. Triaging
+is focused on managing patients with the greatest possibility of survival. A critically ill victim
+of disaster, who under normal circumstances would receive maximum care using maximum
+resources of the hospital, would be low on priority in receiving adequate care in mass casualty
+situation so that available resources can be utilized for the maximum number of patients.1
+All emergency departments of district hospitals should have a plan to manage surge to remained
+prepared for any such conditions that may arise.
+Role of the Emergency Department
+All Emergency Departments should have an ED response plan which is incorporated within
+the hospital disaster plan and co-ordinated with district disaster management protocols. the
+ED plan must be a simple, flexible, comprehensive and adaptable to various disaster settings.
+1 Provider Course Manual for Doctors, National Emergency Life Support. Ministry of Health and Family Welfare [internet]2022
+[Cited 2022,June 30] Available from : https://main.mohfw.gov.in/sites/default/files/Provider%20course%20manual%20for%20
+Doctors.pdf
+Hospital along with emergency department needs to develop and maintain outpatient and
+inpatient surge capacity for the triage, treatment, and tracking of patients at the facility or in
+alternative sites of care during outbreaks, hazardous chemicals exposures, and mass casualty
+incidents. Surge capacity is a measurable representation of ability to manage a sudden influx
+2. Mobilization protocol in coordination with local authorities
+3. Description of roles and responsibilities (job action cards)
+4. Triage criteria Life support
+5. Priorities for definitive care.
+For a well-planned process to manage surge/crowd in emergency department following inputs
+are required:-
+y Staff: Nurses, Physicians, Paramedics and support staff. Training of all the hospital staff
+in basic resuscitation, dressing, wound care and similar first aid so that the potential can
+be utilised when needed. The emergency medical teams (EMT) from adjacent facilities if
+available can be summoned.
+y Supplies: Including equipment like monitors, defibrillators, ventilators, wheelchairs and
+trolleys and emergency medications, oxygen supply and consumables. As a principle,
+10% of equipment, medication and other sundry articles should be kept in reserve.
+y Space: Additional space or open area, with built in suction and oxygen ports as well as
+electrical supply should be kept as a reserve area and can be converted into temporary
+area for triage and emergency care in case of any mass incidence. Bed counts, percentage
+of beds occupied should be regularly monitored on a daily basis.
+y Systems: Policies and procedures that integrate departments within the healthcare
+the hospital staff at all times and co-ordination through activities such as mock drills can
+be built suggestive plan of SoPs are placed at Annexure VI. 2
+2 Christian, Michael. Surge Management for Critical Care Leaders. [internet] 2010[cited 2022 June 30 ] Available from : https://
+www.researchgate.net/publication/294735989_Surge_Management_for_Critical_Care_Leaders
+--- Page 61 ---
+Crowd Management
+Many a times, unforeseen circumstances, may cause crowding at the hospital premises causing
+alarming and potentially violent situations. Emergency Departments in particular, are a high risk
+setting for workplace violence occurring against health care workers and doctors working at
+the forefront, especially the junior doctors and residents, who bear the brunt of such events.3
+be prevented from occurring in order to make the workplace safe for healthcare workers.
+To prevent such incidents from occurring and to tackle these in case the situation arises, should
+be an important objective while planning the operationalization of emergency care services.
+The risk management approach of risk identification, assessment, categorization, analysis,
+and monitoring can be adopted while planning. Identification of the cause as to why these
+incidents occur commonly is the mainstay to prevent and manage such situations effectively.
+Evidence suggests that the most incidents of workplace violence occur when the emergency
+care services are crowded and overburdened and/or short staffed.5 The patients presenting
+in emergency care settings are vulnerable, sometimes intoxicated or not in a lucid state and
+require immediate attention; therefore, soft skills in communicating effectively to prevent
+miscommunication which may otherwise lead to verbal as well as physical violence; play an
+important role. Even in stressful situations, the attending doctors, nurses and paramedics
+should communicate and convey the patient situation and steps being taken to the attendants
+in a bid to build confidence and help prevent any untoward incident.
+Arguments in Emergency Department are not desirable; rather effective communication of the
+service providers mostly calm down agitated attendants of the patients. Some important things
+to consider while planning the operationalization of emergency care services to reduce the
+risks of workplace violence through crowd management are:
+3 Singh G, Singh A, Chaturvedi S, Khan S. Workplace violence against resident doctors: A multicentric study from government
+A. Security, safety and quality assessment: It is imperative that the hospital administration
+performs security and safety assessment of the premises, on an annual basis in terms of the
+functioning of emergency department, closely observing the flow of services in emergency
+area, availability of equipment, drugs and other supplies, clinical and prescription audits
+to check quality of emergency care being provided in order to identify the potential areas
+requiring additional security measures. Identifiable hazards during the assessment should
+be promptly removed or substituted, so that risks can be reduced.
+B. Security Personnel: Provision of security in form of security personnel at the entrance of
+hospital gate as well as Infront of the emergency premises is a must. The security team
+should be competent and skilled in managing the crowd, and only one attendant should be
+allowed to enter the emergency premises with the patient. He/she should also be trained
+in communicating effectively with the crowd and diffusing a potentially violent situation.
+C. Engineering controls: Security infrastructure like barricades, card-based entries, safe rooms,
+alarm buttons in each room, central alarm system, etc. can be installed in the emergency
+area to strengthen security measures. Additionally, the emergency premises should be
+under strict 24-hour CCTV surveillance, to ensure continuous monitoring of the premises,
+and taking prompt actions such as alerting and deploying police personnel at the site of
+by district authorities
+E. Training the Healthcare Workers: Communication is crucial in volatile circumstances and
+needs to be clear, crisp and effective when providing emergency care in healthcare settings.
+Most of the incidents of workplace violence begin with miscommunication. In addition to
+the security measures being undertaken, it is equally important to build capacity of hospital
+staff for tackling such situations. Training on interpersonal communication, and other soft
+skills, mock drills and scenario-based trainings at frequent intervals can be adopted for
+the same to orient staff on skills like de-escalation techniques, avoiding working alone,
+mitigation techniques etc.6
+F. Reporting and Response: In case any kind of workplace violence occurs, ensuring an FIR
+is registered against the perpetrators, as well as necessary legal action is taken against
+them should be responsibility of the hospital administration. In addition to that immediate
+first aid and psychological support to the healthcare worker should be assured. Warning
+should be displayed in the premises regarding the legal implications of violence against
+Annexure I
+Initial Assessment and Management of patient in
+emergency care unit
+ABCDE table
+Assess Act/ Intervene/ treat
+Disability AVPU/GCS, Pupils, Assess & monitor AVPU/GCS + pupils
+Blood glucose (BGL) y If GCS < 9 &/or rapidly deteriorating- ET intubation
+by emergency physician for airway protection
+y Assess & monitor Blood Glucose
+level by finger prick test
+General Principles
+y Saving the life, limb and organ of the patient should be the ultimate aim of the healthcare
+practitioners in the Emergency.
+y All patients visiting emergency should be properly triaged, shifted and adequately
+managed in respective areas.
+y For all critically ill patients, ABCDE protocol should be followed.
+y Every unconscious patient should be categorized as critical and shifted to Red zone of
+the Emergency.
+y Mapping of the facilities providing 24*7 Emergency Services should be done in the
+districts and the critical cases should be referred directly from the lower-level facility to
+these mapped facilities.
+y For time dependent conditions like STEMI, Stroke, Sepsis, Accidents, Trauma and Snake
+bite, immediate management at lower facilities should be to recognize, resuscitate and
+refer to the mapped facilities.
+y All patients in red and yellow zone need to be consulted by the expert/specialists in
+emergency. All red patients need to be admitted on priority basis, if facilities are available
+or else refer after initial stabilization. Those yellow patients who need treatment and
+observation must be admitted.
+y A specialist should be consulted, whenever admit or transfer decision is made.
+y One-week training in NELS is mandatory besides Emergency & Critical Care Training.
+Mapping of Facility
+PHC-
+CHC-1
+HWC-1
+at District
+Hospital
+Acute Abdom en CAUTION (Rule Out)
+z DKA
+z Acute MI
+Unstable Vitals
+z Focused history & Abdominal Examination
+z ECG to rule out Acute Coronary Syndrome
+z Send relevant investigation immediately- CBC,
+KFT, LFT, RBS, ABG/VBG, X-ray Abdomen,
+POCUS Abdomen, ECG
+Individual who is not
+or iented in time, place
+TRIAGE & person
+Shift to Red Area
+Absent,
+Assess and manage ABCDE, check RBS Follow Stroke
+(correct if needed) protocol, if stroke
+Get NCCT Head urgently if stroke suspected suspected
+GCS≤ 8
+GCS z Ensure patency/
+3. Algorithm for the management of known Diabetic Patient
+Presenting to Emergency
+Known Diabetic Patient Prese nting to Emergency
+If unstable vitals or
+looks sick
+z Elevated Lactate levels >2mmol/l despite adequate volume resuscitation
+ABCDE Assessment and Management
+Do RBS immediately, correct if needed
+Secure IV-line wide bore for lab investigation- CBC, Serum electrolytes, Blood urea, Serum creatinine,
+ABG/VBG, serum lactate.
+Focused history + relevant examination & investigation
+Metabolic acidosis, high base
+deficit, elevated lactate level Identify & treat immediate life-threatening conditions like
+tension pneumothorax, anaphylactic shock, pericardial
+tamponade, acute MI with cardiogenic shock, life threatening
+Peak Expiratory Flow Rate (PEFR)
+Serial measurements of Peak Expiratory Flow Rate (PEFR) is a key component in asthma disease
+assessment and response to therapy in emergency department.
+Initial Assessment
+PEFR>=40% (of percentage predicted)  mild to moderate asthma
+SOB/Swelling of lips/tongue & throat, dizziness, hypotension, etc.
+Access and manage ABCDE and remove allergen if
+Danger Signs: Rapid
+possible
+progression of symptoms,
+in children
+dysrhythmia, chest pain, collapse
+ABC compromised & danger signs present
+NO YES
+IV hydrocortisone 100mg stat
+Admit to ICU Observe/ED
+Disposition
+Do not discharge patient immediately. Observe at least for 12 hrs
+--- Page 84 ---
+16. Algorithm for the management of Trauma
+History of Trauma
+Follow TRIAGE Protocol
+Green Area Red Area Yellow Area
+ABCDE assessment and management
+17. Algorithm for Scorpion Sting
+H/o Scorpion Bite
+Triage Unstable Vitals
+YES
+RED YELLOW
+Treatment:
+z Local Lignocaine z Tab. Prazosin 30µg/kg
+infiltration z Nasal O - 4 to 6 litres/min of immediate release
+z Monitor Vitals z Fluid challenge with NS or preparation
+y Every 30 mins Dobutamine 5-15 mg/kg/min or z Antivenom if available
+18. Algorithm for Snake Bite
+H/o Snake/Unknown Bite
+YES NO
+Anti – Snake Venom Reactions
+Anaphylaxis can be of rapid onset and life-threatening, monitor closely after giving ASV
+Look for:
+z Urticaria, itching, fever, chills,
+Alcohol related
+emergencies
+Unstable vitals
+Red Yellow
+Opioid and Benzodiazepine related
+z Give oxygen to keep SpO > 94%
+z Weigh the child (estimate weight if child cannot be weighed)
+z Insert an intravenous line and draw blood for emergency laboratory
+investigations (correct hypoglycemia/hypocalcemia, if present)
+z Give Ringer’s lactate or Normal saline, First bolus 20ml/Kg over 30-60min*
+A child with SAM with cold extremities with CRT > 3 seconds
+Give oxygen to keep SpO > 94%
+z Insert an IV line (draw blood for emergency laboratory investigations)
+z Weigh the child (or estimate the weight) to calculate the volume of fluid
+z Give 5ml/kg 10% Glucose IV
+HCW & face mask of caregiver (preferably only one caregiver)
+z Look for presence of
+emergency/general danger
+z Start Emergency treatment immediately if emergency
+signs*
+signs or SpO < 90% - oxygen, antibiotics
+Infection (URI)
+per FIMNCI guidelines examination findings
+*Emergency sign/Danger sign: not breathing at all or gasping, obstructed breathing/central cyanosis/
+oxygen saturation < 90%, severe respiratory distress, shock, coma, convulsions, inability to breastfeed
+or drink
+every 3 seconds
+Activate Shout for help*
+Response
+Count PR for 10 secs and
+Annexure
+Annexure IV
+Emergency area layout plan
+--- Page 108 ---
+It is pertinent for every health facility to have a preparedness plan for managing disasters. The
+plan shall include formation of a disaster management committee, identification of high-risk
+areas and a well-functioning emergency unit with an open space nearby that can be quickly
+cordoned off for managing heavy load of patients. Regular monitoring must be done to ensure
+availability of buffer stock of various consumables; their periodic replenishment, training of
+various stakeholders such as doctors, paramedical staff; security personnel, mock-drills
+including inter-departmental drills, adequate human resource and rapidly available ambulance
+services. The hospital should also designate a nodal officer, preferably the casualty/emergency
+in-charge who will ensure that all required actions are taken to implement the plan for managing
+such unforeseen incidences. With a well-structured disaster management plan and well-trained
+probability of injury and loss of life from the effects of fire are reduced. All healthcare facilities
+shall be so designed, constructed, maintained and operated as to minimize the possibility of a
+Fire emergency requiring the evacuation of occupants, as safety of hospital occupants cannot
+be assured adequately by depending on evacuation alone. Hence measures shall be taken
+to limit the development and spread of a fire by providing appropriate arrangements within
+Open space
+(1) Hospitals shall make provisions for sufficient open space in and around the hospital
+building to facilitate the free movement of patients and emergency/fire vehicles.
+(2) These open spaces shall be kept free of obstructions and shall be motorable.
+(3) Adequate passage way & clearance for fire fighting vehicles to enter the hospital
+experienced during earthquakes). Therefore, to ensure the safety of hospitals and achieve the
+goal of ‘safer and functional hospitals’, mitigation measures (as presented in NBC) need to be
+undertaken in a programmatic manner by the Ministry of Health on an urgent basis.
+Post-Earthquake Assessment of Hospital Structures
+Hospital buildings shall be inspected by competent licensed engineers after every damaging
+Preparedness during pandemics/mass casualties
+Emergency department is a common hospital access point for all patients with emergency
+condition and a site of immediate response during any outbreak of infectious origin, mass
+causalities, CBRN injuries, epidemic and pandemics.
+In order to prevent the spread of Infection during any outbreak and minimize the cross infection
+in the emergency department, the existing triage system may be modified to a “condition triage
+system” in which the suspected cases with symptoms needs to be screened based on the
+symptoms, prior to the entry in the emergency department. However, such provisions need to
+be introduced only in special circumstances and emergencies.
+What is important for any critical area including emergency is the adherence to Infection
+Prevention Protocol and Universal Precautions. Even during emergency, epidemics and
+pandemic, such special provisions should always be in line with the relevant government
+prevailing policies and directives. It is also suggested that while planning, there should be a
+Terms of Reference
+In charge Specialist - Emergency Department
+Roles & Responsibilities:
+1. Being the team leader for Emergency department he/she has to supervise & guide all the
+team members as well as handle technical & administrative functions of the department.
+2. Guide the team on management of cases coming to or admitted in Emergency Department.
+3. Take daily rounds both morning & evening and additional rounds as per the need.
+4. Monitor/lead the reporting to police for medico-legal cases.
+5. Lead/Supervise the clinical record keeping for the emergency department.
+6. Monitoring the performance of all staff members, including administrative staff, nurses,
+technicians, and physicians.
+9. Conducting regular departmental meetings to discuss patient care issues and identify
+potential problems and implement solutions.
+10. Organizing regular CMEs and periodic capacity building of staff working in ED on critical
+care protocols.
+11. Routinely check all the registers maintained by the staff for proper data entries.
+14. Organizing/conducting mock drills for managing disaster and mass casualties.
+15. Any other job as per the exigencies of work.
+Medical Officer - Emergency Department
+1. Quick triaging & initial assessment and resuscitation of the patients coming to the
+Emergency department.
+2. Promptly perform all clinical work required for saving patients life till he/she is transferred
+to a definite care/required department.
+and ensure completion of patient records form and referral slip at the time of discharge/
+shift/referral to other units/Higher center.
+9. Referral of patients in and out from the Emergency Department mentioning the reason for
+referral and giving referral slip as per the case.
+10. Explain the relatives about the condition of the patient including potential risks and
+12. To take charge of the patients from the Medical officer on previous duty and give proper
+detailed handover to the next Medical Officer at the time of getting relieved from the duty.
+13. To assist Incharge Emergency in preparation of duty rosters, deployment and any other
+task if required.
+14. Organizing & attending CMEs periodically and going through updated GOI guidelines.
+15. To perform all other jobs as may be assigned due to exigencies of work.
+Staff Nurse - Emergency Department
+Roles & Responsibilities
+1. Quick initial assessment as well as triaging of the patients coming to emergency &
+informing doctors for help and support as and when required.
+2. Guiding and supervising the work of cleaning staff, Guards & other staff, to undertake
+procedures as per protocol.
+3. Handing & taking over for operational status of critical equipment, drugs, assigned patients
+etc. with every change of shifts.
+4. To assist the Emergency team in any lifesaving procedures as well as all other procedures
+performed as per the patient’s condition and timely administration of the medicines as
+prescribed by the medical officer.
+5. Recording of vital signs immediately of patients in red area and within 5 minutes of arrival
+in yellow zone and then every 30 minutes or more frequently in both red and yellow
+zones as per the clinical need.
+complications and support the Medical officer in calling up the Specialist whenever
+7. Setting up procedure trays, Emergency Drug trays, tray for managing anaphylactic shock,
+dressing trolleys & preparation of the patients for emergency surgeries.
+8. Write the day/night reports legibly & maintain all the registers reflecting all important
+factors.
+9. To procure stationery (Consent forms, nurse notes, doctor’s sheet, MLC register. Death
+forms etc.) in the Emergency Department.
+10. Notify any untoward incident following the process of incident reporting & taking corrective
+actions for the same under the guidance of the Emergency Incharge & Nursing Head.
+11. Participation in continuous training programs.
+12. Follow infection control & various hospital policies and ensure all Infection Control Policies
+are in place
+13. Any other task assigned by the Medical officer or the Nursing Incharge of the Emergency
+department.
+VII
+Annexure VII
+List of Equipment Required in Emergency
+Emergency Resuscitation Trolley
+Every Emergency should have a resuscitation trolley/crash cart made according
+to the following guidelines:
+Top First Drawer
+Requirements for One Red Area (6 adult and 6 pediatric beds)
+Sl. No. Item Number
+1. Crash cart (with supplies: Emergency Drugs, 2 (1 each adult and paediatric per 6 bed)
+ET Tube, OPA, Laryngoscope with blade,
+syringes, IV Canula, IV Set)
+14. Warmer (warm air blower to prevent 12 (1 for each bed)
+hypothermia)
+15. Fluid warming Cabinet 1 for whole Emergency department
+16. Portable Ultrasound Machine with 1-large One machine with appropriate probes for all
+convex, 1-Linear, 1-cardiac probe age groups
+17. Portable X ray 1 for whole Emergency department
+18. Infusion pump 18 (2 for each red bed)
+19. BMW (Black, Red, Yellow Bucket, Needle 1 set in each area
+Destroyer)
+20. Ultrasonic Nebulizer 4 for Emergency Department
+21. Broselows paediatric emergency tape 3 (1 for red, yellow and triage each)
+22. ECG machine 2 (1 for red and yellow each)
+23. Transport Monitor 8 (4 in red area (2 for adult and 2 for
+Requirements for one Yellow Area (12 beds)
+1. Crash cart (with supplies: Emergency Drugs, ET Tube, 1 set with supplies (Adult)
+OPA, Laryngoscope with blade, syringes, IV Canula,
+1 set with supplies (paediatric)
+cleaning disinfection ing/disinfection ing frequency
+High Risk Area: Once in two hours Cleaning and Cleaning with Daily by
+Emergency and spot cleaning Intermediate level soap & detergent designated
+as required disinfection plus disinfection supervisor
+with alcohol
+Weekly review
+compound,
+by Emergency in-
+hydrogen
+charge
+cleaning
+Store rooms Once in a day Detergent & water
+Emergency ward Once in four hours Damp Mop with detergent and
+water/0.5% chlorine
+Cleaning, Clean after each use Damp mop with detergent/alcohol and
+Annexure XI
+Emergency Drug List
+Sl. No. Drug Formulation Strength
+1 10% dextrose Dextrose IV Injection 5% w/v, 500 ml
+Annexure XII
+Sample Format for Monitoring and Supervision of
+Area: Emergency
+Employees/HR
+Designation (as applicable) Name
+Emergency medicine
+Medical officer
+EMT
+for medicines and
+consumables
+7 Downtime of Critical
+8 Stock out rate of Drugs
+Sl. No. Sub areas Number Frequency of Material Used Person
+Cleaning to Clean Responsible
+1 Triage area
+2 Beds
+3 Bed sheet
+Sl. No Indicators Previous month Current month
+1 Total Number of Patients attended at
+2 Number Referral IN
+3 Number Referral OUT
+poisoning, RTA, shock, seizure, stroke, dog
+bite cases
+8 No. of emergency surgeries done
+Sl. No. Pediatric Indicators Previous month Current month
+1 Number of under 5 detected with danger
+signs out of the total reported under 5
+2 Number & percentage of young infant (upto
+2 months) detected with danger signs out of
+the total Number of under 5 detected with
+danger signs
+3 Number of In-patient admissions or referrals
+out of total number of under 5 detected with
+4 % survival in the following groups in the total
+number of under 5 detected with danger
+signs in emergency-
+a) 0-2 months
+b) More than 2m to under 5 age group
+Annexure XIII
+Ambulance Services
+Ambulance services provide emergency medical response and they should have appropriate
+equipment and a trained emergency paramedical on board. Ambulance Services are of two
+types: The Basic Life Support (BLS) and the Advanced Life Support Ambulances (ALS).
+Basic Life Support
+The BLS “scoop and run” ambulance would be the basic model for all emergency rescue services.
+The BLS Ambulance must have a trained paramedic round the clock with ability to manage
+splints, blood transfusion if needed, and administering intravenous drugs and electrolytes under
+Advanced Life Support
+Advanced Life Support (ALS) ambulances have all the features of the above- but in addition
+provide ventilator support. ALS is currently being used mainly for inter-facility transfers of critical
+patients requiring ventilator support and linking DH and sub-district hospitals with medical
+colleges.
+Admitted in the referring facility on ___/___/____( d/m/yr.) at _________ (time) with chief
+complaints of :
+Summary of Management (Procedures, Critical Interventions, Drugs given for Management):
+Investigations:
+Condition at time of
+Annexure XV
+Triage protocol
+Triage Form for District Hospital, Emergency Department
+Name: Age: Sex:  M  F
+OPD No.: Date & Time of Examination:
+Triage Nurse/officer Name
+Signature
+TTRRIIAAGGEE
+--- Page 131 ---
+TRIAGE FORM for paediatric cases
+Date & Time of Arrival: OPD No:
+Patient Name:
+Clinical Priority:
+Red Yellow Green
+Name & Signature of Nurse: Date & Time of Triage Finish:
+Yellow
+Red Green
+(Should be seen without delay) (Should be seen within 60 min)
+minutes)
+Apnea/Gasping respiration Age < 2 months No emergency or priority signs
+Airway obstruction High fever
+Severe respiratory distress Severe trauma or urgent
+surgical conditions
+Central cyanosis
+Lethargy/restless/irritable
+Severe Dehydration
+Urgent referrals from other
+facility
+Severe malnutrition
+Triage for all sick children:
+Assess Treat
+(cid:31) Not breathing or gaspin g
+If severe acute malnutrition:
+(cid:31) Do not give IV fluids; give O RS
+(cid:31) Proceed immediately to full assessment
+and treatment
+Note: If a child has trauma or other surgical problems, get surgical help, or follow surgical guid elines
+Non-Urgent : Proceed with assessment and further treatment according to the child’s pr iorityW
+Tamil Nadu
+10. Dr. N.R. Biswas, Director IGIMS, Patna, Bihar
+11. Dr. Prof. Praveen Agarwal Professor and Head, Department of Emergency Medicine AIIMS,
+New Delhi
+12. Dr. Siddharth Ramji, Director Professor of Paediatrics and Neonatology and former Dean,
+13. Dr. Prerna Batra, Director Professor, Department of Paediatrics, UCMS & GTB Hospital,
+14. Dr. Prof. Sanjeev Bhoi, Professor & In-charge, Department of Emergency Medicine JPNATC,
+AIIMS, New Delhi
+15. Dr Maneesh Singhal Professor and Head, Department of Plastic Surgery , Jai Prakash
+S NO NAME AND DESIGNATION
+28. Dr. Prof. Ashok Deorari, Department of Neonatology, AIIMS, New Delhi
+29. Dr. Tej Prakash Sinha, Associate Professor, Department of Emergency Medicine, JPNATC,
+30. Dr. Akshay Kumar, Associate Professor, Department of Emergency Medicine, JPNATC,
+31. Dr. Mritunjay Kumar, Assistant Professor, Anaesthesiology, Critical Care & Pain Medicine,
+32. Dr R K Batra, Former HOD, Department of Anaesthesia, AIIM New Delhi
+Goa Medical College
+43. Dr. (Prof) S.K. Gupta, Department of Neurosurgery, PGIMER, Chandigarh
+44. Dr. Prof. Ashish Bhalla, Professor& Head, Department of Emergency Medicine,
+PGI Chandigarh
+45. Dr. Vinay R Pandit, Professor & Head Department of Emergency Medicine,
+JIPMER Puducherry
+46. Prof. Atul Saxena,Professor & Head, Department of Emergency Medicine,
+Baroda Medical college, Vadodara (Gujarat)
+47. Dr. Prof. L.R. Murmu, Department of Emergency Medicine AIIMS, New Delhi
+48. Dr. Ramkaran Chaudhary, Associate Professor, Department of Surgery, AIIMS Jodhpur
+49. Dr. Jayaraj Mymbilly Balakrishnan, Professor and Head, Department of Emergency
+Medicine, KMC Mangalore
+50 Dr. Rajendra Kumar Jha, Professor, Department of Medicine, RIMS Ranchi
+51. Dr. Jeevan Mitra, RIMS Ranchi
+52. Dr. Vivek Chauhan, Assistant Professor, Department of Emergency Medicine, IGIMS,
+Shimla, HP
+53. Dr. Saurav Rai, Narayan Hospital, Bangaluru, Karnataka

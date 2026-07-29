@@ -1,0 +1,313 @@
+======================================================================
+  Topic: Abdominal pain
+======================================================================
+  Source Document: Standard Treatment Protocol of Emergency Health Service Package
+  Source: WHO
+  Document URL: https://cdn.who.int/media/docs/default-source/nepal-documents/hss_nepal/standard-treatment-protocol-of-emergency-health-service-package.pdf
+  Keywords: abdominal pain, acute abdomen, abdomen, belly pain, epigastric, appendicitis, gastrointestinal
+  Extracted: 2026-07-21 07:25:10
+======================================================================
+
+2. Cardiac Emergencies 62
+3. Neurological Emergencies 89
+4. Gastrointestinal Emergencies 101
+5. Genitourinary Emergencies 128
+6. Gynaecology and Obstetrical Emergencies 135
+GCS: Glasgow Coma Scale
+GI: Gastro-Intestinal
+GIB: Gastrointestinal Bleeding
+GPEM: General Practice and Emergency Medicine
+GRBS: General Random Blood Sugar
+UA: Unstable Angina
+UFH: Unfractionated Heparin
+UGI: Upper Gastrointestinal
+USG: Ultrasonography
+UTI: Urinary Tract Infection
+VAS: Visual Analog Scale
+VF: Ventricular Fibrillation
+3. Neurological Emergencies: Coma, Seizures, Acute CNS Infections, Cerebrovascular
+Accidents, Guillain-Barre Syndrome (GBS), Raised Intracranial Pressure
+4. Gastrointestinal Emergencies: Abdominal pain, Acute Gastritis, Acute
+Gastroenteritis, Acute Appendicitis, Acute Cholecystitis, Gastrointestinal Bleeding
+(GIB), Fulminant Hepatic Failure, Acute Pancreatitis, Strangulated/ Obstructed
+Hernia, Intestinal Obstruction, Hollow Viscous Perforation, Peritonitis
+Is there bleeding? hemorrhage - 2 large bore IV
+Look, feel, listen - chest cannulas
+Signs of shock - abdomen - take blood for
+(fast pulse, low B.P. , poor capillary - pelvis cross match and
+return) - long bones investigations
+Acute Coronary Retrosternal left Squeezing Left shoulder, arm, jaw followed by
+Syndrome sided chest or crushing right side. Sweating, shortness of
+epigastric region tightness breath
+Pneumonia Focal chest Pleuritic sharp None, Fever, dyspnea
+Pulmonary Focal chest Pleuritic None, Tachycardia, dyspnea
+Pneumothorax Unilateral Sudden, sharp Back, shoulder sudden onset
+pleuritic dyspnea
+Perforated peptic Epigastric Severe, sharp Chest
+ulcer
+Difference between cardiac and non-cardiac chest pain
+1. Imaging: Chest X-ray, CT Chest
+2. ECG
+3. USG chest / abdomen
+4. Cardiac biomarkers
+Management:
+Echo
+CT head
+USG abdomen
+Management
+Maintain ABC
+Progressive, symmetric muscle weakness and areflexia of lower limbs.
+Ascending weakness involving upper limbs and intercostals.
+History of respiratory infection or gastrointestinal upset 1-4 weeks prior to onset of
+weakness.
+Respiratory muscle paralysis- life threatening.
+--- Page 119 ---
+STANDARD TREATMENT PROTOCOL OF EMERGENCY HEALTH SERVICE PACKAGE
+4 GASTROINTESTINAL EMERGENCIES
+Abdominal pain
+Abdominal pain is the most common complaint which brings the patient to the ER. It is
+divided into three types.
+a. Visceral pain:
+--- Page 120 ---
+Differential diagnosis of acute abdominal pain by location:
+Diffuse pain
+Aortic dissection/Ruptured aortic aneurysm
+Early appendicitis
+Bowel Obstruction
+Gastroenteritis
+Pancreatitis
+Right Upper quadrant pain Left Upper quadrant pain
+Appendicitis (retrocaecal) Myocardial ischemia
+n n
+Cholecystitis/Cholangitis/Hepatitis Left sided pneumonia
+Gastric ulcer
+Right Lower quadrant pain
+Appendicitis
+Diverticulitis (caecal) Left Lower quadrant pain
+n Ectopic pregnancy n Diverticulitis (sigmoid)
+n Endometriosis n Appendicitis
+n Inguinal hernia n Ectopic pregnancy
+n Ruptured ovarian cyst n Inguinal hernia
+- Plain radiograph: abdominal (erect/supine)
+- USG
+- CT abdomen
+3. ECG
+Acute Gastritis
+Gastritis is the inflammation of gastrointestinal mucosa.
+Types:
+1. Type A gastritis: autoimmune disease
+--- Page 126 ---
+Gastrointestinal Bleeding (GIB)
+GI bleeding: Intraluminal blood loss anywhere from oropharynx to anus.
+Common pathogens:
+Drugs- Isoniazid, aspirin, valproate
+Clinical Features:
+Jaundice, pain abdomen, constipation
+Flapping tremor
+Fetor hepaticus
+2. Coagulation profile (PT, INR)
+3. Serology (Hepatitis panel)
+4. USG abdomen
+Resuscitation and initial assessment
+--- Page 132 ---
+Acute Appendicitis
+Appendicitis is the painful inflammation of the vermiform appendix.
+It is one of the most common causes of acute abdomen.
+Right lower quadrant abdominal pain
+Sudden onset, starts around the umbilicus and shifts towards the right lower quadrant within
+a few hours
+1. CBC
+2. RFT, Urine R/E
+3. USG abdomen: if available
+Tubular, non-compressible, more than 6mm structure in USG is suggestive of appendicitis.
+--- Page 133 ---
+Initial assessment + Resuscitation
+• Maintain ABC
+RFT,RBS, LFT
+Lipase, amylase
+USG abdomen: to look for gallstones, CBD dilatation
+--- Page 135 ---
+5. Drugs: NSAIDS, thiazides, tetracyclines
+Diagnosis:2 out of 3 features
+1) Pain abdomen consistent with acute pancreatitis
+(Acute onset of severe, persistent pain abdomen radiating to the back)
+2) Serum lipase or amylase three times greater than upper limit
+3) Characteristic findings on USG or CT abdomen.
+Atlanta classification:
+Interstitial edematous acute Necrotizing acute pancreatitis
+No tissue necrosis
+Clinical features:
+Pain abdomen
+Nausea, vomiting
+Tachycardia, hypotension, shock
+Epigastric tenderness
+Rarely in case of acute hemorrhagic pancreatitis
+Grey turner’s sign- Discoloration of flanks
+Serum calcium
+CXR, AXR
+CT- abdomen
+--- Page 137 ---
+Eventually leads to strangulation
+Inflamed Due to inflammation of sac contents
+eg. appendicitis
+Tender but not tensed
+Overlying skin is edematous, red
+CBC
+RFT, RBS
+--- Page 139 ---
+4 cardinal features (symptoms) Signs
+Abdominal pain Guarding, rebound tenderness
+Vomiting Rigidity
+Distension Exaggerated bowel sounds in
+Hollow Viscous Perforation
+Perforation of any segment of the gastrointestinal tract.
+Duodenal ulcer perforation is a common type of perforation presenting to the ER.
+Causes
+Phase Clinical features
+Initial phase (within 2 hours of onset) Sudden severe pain abdomen, localized to epigastrium
+Second phase (2-12 hrs. after onset) Generalized pain abdomen. Rigidity (board like)
+Third phase (>12 hours after onset) Pain abdomen persists, hypovolemic shock
+Investigations
+prompt action need to be taken to avoid life threatening complications.
+Perforation of gastrointestinal tract
+Trauma (penetrating/ blunt)
+Appendicitis, cholecystitis
+Intestinal obstruction
+Foreign body
+Tachycardia, tachypnea, hypotension
+X-ray abdomen (erect):- ground glass appearance
+RFT, LFT
+--- Page 145 ---
+X-ray KUB
+IVU
+USG abdomen/pelvis
+--- Page 148 ---
+Inability to pass urine, painful urge to pass urine
+Suprapubic pain and pain abdomen
+H/O hematuria, infection
+Urine R/E
+CBC, RFT
+--- Page 150 ---
+Clinical Features
+Occurs in children and adolescent males
+Sudden onset of severe pain in the scrotum, groin, and lower abdomen
+Scrotal swelling, redness
+Classic triad: Pallor
+1. Amenorrhoea 6-8 weeks Features of shock (rapid feeble pulse, low BP)
+2. Pain abdomen Abdominal tenderness
+3. Vaginal bleeding Tender adnexal mass, bulky uterus.
+Fainting attacks /syncope
+Blood grouping and cross matching
+Serum beta hCG/urine pregnancy test
+--- Page 154 ---
+3. Coagulation profile
+4. Blood grouping/ cross matching
+5. USG abdomen
+--- Page 156 ---
+Investigations - Open 16-18G 2 wide bore cannula
+Blood grouping - if bleeding heavily or in shock
+USG abdomen o Inj. NS 1 litre IV fast, reassess
+and repeat
+o Foley catheterisation
+Symptoms and signs
+Bleeding (intra-abdominal and/or vaginal)
+Severe abdominal pain (may decrease after rupture)
+Signs of shock (Rapid maternal pulse, hypotension)
+Abdominal distension
+1. CBC, RFT, RBS, LFT
+2. Blood grouping/ cross matching
+3. USG abdomen and pelvis
+--- Page 158 ---
+Fever
+Foul smelling discharge PV
+Signs of septic shock: pulse increased, BP decreased
+Urine acetone
+CBC, RFT, LFT, RBS
+USG abdomen to rule out molar pregnancy or multiple pregnancy
+--- Page 169 ---
+Inj. Fentanyl 50mcg IV stat
+4. NG tube for decompression of
+abdomen
+(Avoid if suspected base of skull
+Transfer for fracture)
+Hypokalemia: Serum potassium: <3.5 mEq/L
+1. Gastrointestinal: - Diarrhoea, Vomiting
+2. Renal
+Cushing’s Syndrome
+Nausea, vomiting Hypotension
+Malaise, generalized weakness Tachycardia
+Abdominal pain Air hunger (Kussmaul’s breathing)
+Acetone breath
+Confusion, drowsiness, stupor, coma
+shock. It is a medical emergency.
+Pain abdomen, nausea, vomiting
+Fever, high grade
+Confusion, coma, seizures
+Fasting blood sugar
+CT abdomen
+1. Maintain ABC
+warfarin.
+1) Initially nausea, vomiting, pain abdomen, chest discomfort
+2) Hepatic- liver dysfunction, deranged coagulation profile, bleeding manifestations
+Cardiac- ST and T wave changes
+1) Fishy odor in breath
+2) Nausea, vomiting, pain abdomen
+3) Shortness of breath, chest tightness
+4) Hypotension, shock, cardiac arrhythmias
+Latent period: 6-24 hours
+GI symptoms: - Nausea, vomiting, pain abdomen
+- Profuse watery diarrhea → fluid/ electrolyte imbalance
+- Jaundice (after 24-72 hours) → Hypoglycemia, coma
+Wild honey Poisoning
+• It is consumed as an alternate source of medicine with the belief of reducing
+cardiovascular, gastrointestinal ailments.
+• Intoxication is produced from the vector of a few species of rhododendron due to a
+toxin known as grayanotoxin.
+CVS Hypotension, bradycardia, complete heart block, MI
+GI Nausea, vomiting, pain abdomen
+CNS Dizziness, syncope, coma
+blister, bulla bleeding at bite site.
+General Nausea, vomiting Nausea, vomiting, Nausea, vomiting
+features , abdominal pain, abdominal pain, , abdominal pain,
+anxiety anxiety anxiety
+Systemic 1. Neurotoxicity 1. Neurotoxicity 1. Hematotoxicity
+- Itching, swollen lips, tongue
+- Cough ,wheezing, stridor, “lump in throat”
+- Nausea, vomiting, pain abdomen
+Management of EAR:
+• Stop antivenom, place patient in recumbent position
+3. Reduced BP or associated symptoms and signs (eg. hypotonia, collapse,
+syncope, incontinence)
+4. Persistent gastrointestinal symptoms and signs (eg. crampy abdominal pain,
+vomiting)
+Criteria 3 Reduced BP after exposure to a KNOWN allergen for that patient (minutes to
+Caution during pain management in the elderly.
+Special situations:
+a) Pain abdomen: Early administration of IV opioids is considered safe for pain
+abdomen management in the ED. It doesn’t affect the accuracy of evaluation or
+diagnosis.
+b) Trauma: Trauma with hemodynamic instability can consider IV opioids (e.g.
+Status epilepticus
+Others
+4 Gastrointestinal Acute appendicitis Intestinal obstruction
+Acute cholecystitis Intestinal perforation
+Acute pancreatitis Intussusception peritonitis
+Fulminant hepatitis hernia
+Gastric perforation Trauma to abdominal viscera
+Gastrointestinal bleeding (upper Variceal bleeding
+and lower) Others
+insect bite/ Snake bite
+animal bite
+15 Paediatric Acute abdomen Obstructed or absent breathing
+Central cyanosis Severe respiratory distress
+Coma (or seriously reduced level of Shock (cold extremities with
+anhydrase
+inhibitors
+Drugs used for gastrointestinal conditions
+Antiemetics
+1. Ondansetron Injection 2mg/ml 5-HT3 antagonist
+Antiulcer drugs
+1. Sucralfate Suspension Ulcer protective
+Drugs used for gastrointestinal bleed
+1. Octreotide Injection 100mcg/ ml Somatostatin
+analog

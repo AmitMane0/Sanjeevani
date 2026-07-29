@@ -1,0 +1,111 @@
+======================================================================
+  Topic: Primary care guidance
+======================================================================
+  Source Document: Early Warning Alert and Response in Emergencies (EWAR)
+  Source: WHO
+  Document URL: https://applications.emro.who.int/docs/EMRPUB_2018_20364_EN.pdf
+  Keywords: primary care, general practice, community health, outpatient, clinic, general practitioner, HWC, health centre, first line, initial management
+  Extracted: 2026-07-21 07:24:53
+======================================================================
+
+Rapid response team questionnaire 65
+Reporting site staff questionnaire 70
+Clinician questionnaire 81
+Central laboratory questionnaire 88
+Peripheral laboratory questionnaire 97
+review alert investigation forms
+Field level data collection at the reporting site includes interviews with EWARN staff,
+partners supporting reporting sites, clinicians and laboratory personnel, community health
+workers (if applicable) and non-EWARN facilities (if applicable). Table 4 provides guidance on
+key informants to interview and documents to review at reporting sites. Criteria to consider
+Key informants EWARN focal points at all selected reporting sites, at least one health care
+to interview provider at all selected reporting sites, laboratory technician at all selected
+reporting sites (if applicable), at least one community health worker or
+leader in the catchment area of all selected reporting sites, at least one
+facility that does not regularly participate in weekly EWARN reporting per
+sub-central administrative unit in which an EWARN reporting site has been
+selected for evaluation
+Questionnaires Reporting site, clinician, peripheral laboratory, community, non-EWARN
+needed facilities (see Appendix 1 for questionnaire templates)
+Data sources to Patient registers, weekly reporting forms, laboratory registers
+EWARN
+system’s ability to meet its objectives
+system’s ability to help improve clinical, behavioural, social, policy or environmental
+practices.
+Document review: Use the Document review guide (Appendix 2, A–H) to capture the
+c. Health facility staff
+d. Nongovernmental organization staff
+e. Community (e.g. community leaders, community health
+workers, members, etc.)
+f. Media
+bulletins are helpful
+(acceptability,
+b. Change in clinical practice
+usefulness)
+c. Community campaign
+d. nongovernmental organizations
+a. Monitor health trends
+Main reasons weekly
+b. Change in clinical practice bulletins are helpful
+else” a couple of times; do not read responses aloud) (simplicity)
+a. EWARN (surveillance officer or health staff)
+b. Community (e.g. community leaders, community health
+c. Local health authority
+Reporting site staff questionnaire
+The reporting site staff questionnaire should be used to interview staff at facilities that
+support and provide data to EWARN (i.e., clinic managers, clinicians, administrators). The
+purpose of this questionnaire is to understand:
+· amount of time devoted to EWARN,
+a. Monitor health trends Main reasons weekly
+b. Change in clinical practice (acceptability,
+--- Page 83 ---
+xidneppA
+Clinician questionnaire
+The clinician questionnaire should be used to interview health care providers (e.g. doctors,
+nurses, medical assistants) at reporting sites that support and provide data to EWARN. The
+· the role of clinicians in EWARN;
+· their familiarity with EWARN components and content.
+Indicators that may be calculated from responses are provided next to the question in the
+Name of interviewer:
+Date of interview (dd/mm/yy):
+Question Indicator
+I. General
+1. What is your title?
+2. How many months have you been working as a clinician? Average time in
+current position
+a. At this site:
+Percentage of
+respondents
+a. Clinical care
+with additional
+b. Disease surveillance activities responsibilities
+Laboratory location:
+· Hospital Health post Health centre (clinic)
+· Mobile Other medical point
+Peripheral laboratory questionnaire
+b. Surveillance staff/ EWARN reporting channels
+d. Community (e.g. community leaders, community health
+e. Media
+a. Monitor health trends bulletins are helpful
+b. Change in clinical practice usefulness)
+d. Share with stakeholders
+Community questionnaire
+The community questionnaire should be used to interview community health workers
+(CHW) or leaders in areas served by EWARN facilities who may provide informal reporting of
+alerts to EWARN. The purpose of this questionnaire is to understand:
+· the role of community health workers or community leaders in relation to EWARN;
+· community health workers’ familiarity with EWARN components and content;
+· EWARN’s overlap with other reporting requirements.
+b. Health facility staff
+c. Surveillance staff
+e. Other (specify):
+levels for EWARN;
+· community member– individual(s) monitoring the health status of the community, i.e.
+community health workers, leaders, liaisons, etc.;
+14 Sudan EWARS 2004, South Sudan EWARN 2009, Sudan EWARS 2009, Pakistan DEWS 2011, South Sudan EWARN 2012, and Somalia
+Communicable Disease Surveillance and Response 2014
+these handled?
+5.2 If an outbreak occurs, are ill people Surveillance staff at all levels
+likely to come to the clinic? If not, why
+Health facility-level staff
+not?

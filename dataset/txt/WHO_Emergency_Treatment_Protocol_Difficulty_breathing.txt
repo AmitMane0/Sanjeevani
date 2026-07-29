@@ -1,0 +1,479 @@
+======================================================================
+  Topic: Difficulty breathing
+======================================================================
+  Source Document: Standard Treatment Protocol of Emergency Health Service Package
+  Source: WHO
+  Document URL: https://cdn.who.int/media/docs/default-source/nepal-documents/hss_nepal/standard-treatment-protocol-of-emergency-health-service-package.pdf
+  Keywords: breathing, dyspnea, shortness of breath, respiratory distress, tachypnea, wheezing, stridor, asthma, respiratory failure
+  Extracted: 2026-07-21 07:25:10
+======================================================================
+
+STANDARD TREATMENT PROTOCOL OF EMERGENCY HEALTH SERVICE PACKAGE
+ABBREVIATIONS
+ABC: Airway, Breathing, and Circulation
+ABCDE: Airway, Breathing, Circulation, Disability and Exposure
+ABG: Arterial Blood Gas
+AC: Alternating Current
+APH: Antepartum Haemorrhage
+ARB: Angiotensin Receptor Blockers
+ARDS: Acute Respiratory Distress Syndrome
+ASV: Anti Snake Venom
+ATLS: Advanced Trauma Life Support
+SBP: Spontaneous Bacterial Peritonitis
+SIADH: Syndrome of Inappropriate Antidiuretic Hormone Secretion
+SOB: Shortness of Breath
+STEMI: ST elevation MI
+STK: Streptokinase
+health care providers while treating patients in the Emergency room.
+The ABCDE approach in the emergency room has been described.
+The management of Airway, Breathing and Circulation has been elaborated with tables,
+figures and flowcharts along with the services that are needed to be provided as per the
+levels of health facilities.
+Common emergency diseases/conditions, as outlined in the Public Health Service
+Regulations 2020 Schedule 2 is presented, and are grouped as the following:
+1. Respiratory emergencies: Shortness of breath, Acute exacerbation of chronic
+obstructive pulmonary disease (COPD), Bronchial Asthma, Pneumonia, Aspiration
+Pneumonia, Pneumothorax, Hemoptysis, Acute Pulmonary Embolism, Acute
+Mountain Sickness, High Altitude Pulmonary Edema (HAPE), High Altitude Cerebral
+Edema (HACE), Acute Respiratory Failure, Acute Respiratory Distress Syndrome
+(ARDS)
+2. Cardiac Emergencies: Chest pain, Acute Coronary Syndrome, Acute Myocardial
+conditions In case of trauma:
+In-line C-spine immobilization
+B: Breathing
+Rapid: less than 5 min
+- oxygen supplementation
+Assessment Beware Management
+A Can the patient talk? - airway obstruction - clear mouth
+Look, feel, listen - breathing difficulty - Basic airway
+- colour, conscious state - Advanced airway
+- accessory muscle use C spine injury in - C spine protection
+- sounds trauma cases
+B Is breathing normal? Life threatening - give oxygen
+Chest injuries? conditions - assist ventilation
+Look, feel, listen - airway injury - decompress
+• Colour (Cyanosis)
+• Chest movement (Retractions and use of accessory muscles of respiration)
+• Respiratory distress
+• Foreign body (loose dentures)/secretions
+• Injury/swelling of neck, face, throat
+Listen • Noisy breathing
+(snoring, gurgling, stridor)
+• Hoarseness (laryngeal obstruction)
+Feel • Tenderness
+--- Page 36 ---
+Breathing Management
+Once the airway has been secured, check for adequacy of breathing and oxygenation.
+Breathing assessment
+Look • Respiratory rate
+• Symmetrical chest movement
+• Paradoxical breathing (in trauma)
+Listen • Air entry on both sides of chest (decreased or absent breath sounds indicate
+chest pathology)
+• Percussion on the side with decreased air entry
+Hyperresonant: Pneumothorax, Dull: Hemothorax
+Breathing management:
+Steps 1-3 should be followed by the Basic and Primary level health facilities.
+Management from step 4 onwards should be continued by the general hospitals and
+5. Face mask: 6-10 litre per minute
+(Up to 30-40 per min)
+6. Non-rebreathing mask: 10-15 litre per minute
+(More than 40)
+is not maintaining FiO = 100%
+saturation with Tem 2 perature = 34 -37 degrees Celsius
+non-rebreathing Flow rate = 20 L/minutes
+mask or on clinician
+4. Wait for flow to be warm
+Identify life threatening In case of trauma:
+conditions In-line C-spine immobilization
+Look, feel, listen - breathing difficulty with - Basic airway
+- colour, conscious state chest injuries - Advanced airway
+- accessory muscle use - C spine injury - C spine protection
+- sounds
+B Is breathing normal? Life threatening injuries - give oxygen
+Chest injuries? - airway injury - assist ventilation
+Look, feel, listen - Tension/open - decompress
+Shout for help
+Open airway
+Not breathing normally?
+30 chest compressions
+2 rescue breaths
+Open Airway
+Head tilt chin lift (jaw thrust if trauma)
+Check Breathing If no breathing
+Look, Listen and Feel Recovery position
+Yes
+Second dose: 12 mg if required
+Identify and treat underlying cause Antiarrhythmic infusions for stable
+• Maintain patient airway; assist breathing as necessary wide- QRS Tachycardia
+• Oxygen (if hypoxemic)
+• Cardiac monitor to identify rhythm; monitor blood Procainamide IV dose: 20-50 mg/min until
+Heart rate typically < 50/min if bradyarrhythmia.
+Identify and treat underlying cause
+• Maintain patient airway; assist breathing as necessary
+• Cardiac monitor to identify rhythm; monitor blood pressure
+1 RESPIRATORY EMERGENCIES
+Shortness of Breath
+Common presenting feature in the emergency which can be life threatening.
+It is an unpleasant awareness of sensation of breathing.
+Causes
+System Causes
+Pulmonary AE COPD
+Acute severe asthma
+Pneumothorax
+Pneumonia
+History Physical examination
+Onset: Vitals : check for tachycardia, tachypnea, fever,
+sudden/acute onset (within minutes to hours) hypertension/ hypotension, oxygen saturation
+chronic (within days to months) n Use of accessory muscles of respiration and
+Associated symptoms: retractions
+n Cough n Fragmented speech
+n Sputum (colour, amount, blood mixed or n Audible stridor/ wheezes
+not) n Profound diaphoresis
+n Fever n Agitation/ altered mental status
+Pulmonary function tests
+Management
+1. Initial assessment and resuscitation: Maintain airway, breathing, circulation
+2. Establish the most likely cause of dyspnea and initiate treatment.
+3. Acute exacerbation of COPD/ Acute bronchial asthma
+a. Bronchodilators
+b. Steroids
+(COPD)
+It is a chronic slowly progressive irreversible airflow obstruction characterized by
+progressive dyspnea, chronic intermittent cough with sputum, recurrent lower respiratory
+tract infection with history of risk factors (smoking, indoor or outdoor pollution,etc)
+AE of COPD: Sudden increase in shortness of breath with increase in sputum volume and/
+or change in sputum colour.
+Clinical Features
+Symptoms Signs
+Cough Tachypnea, tachycardia
+n n
+Sputum (productive/ purulent) Prominent accessory muscles of respiration, intercostal
+Shortness of breath indrawing, excavation of suprasternal and supra
+Chest tightness clavicular fossa
+Hyperinflated chest, tracheal tug, pursed lip breathing
+Flapping tremor, cyanosis
+Polycythemia (secondary)
+--- Page 59 ---
+Bronchial Asthma
+Chronic inflammatory disorder with airway hyper responsiveness characterized by
+variability of symptoms (wheeze, cough, shortness of breath and chest tightness) and
+proven reversibility with bronchodilators.
+Acute severe asthma Life threatening asthma
+Respiratory rate > 30/min Central cyanosis
+Pulse rate >110/min Silent chest
+--- Page 60 ---
+Initial assessment Maintain ABC
++Resuscitation
+--- Page 61 ---
+Adults and adolescents 12+ years asthma management
+Assess→ Adjust→ Review response
+Preferred STEP 1 STEP 2 STEP 3 STEP 4 STEP 5
+Fever, high grade, continuous Tachycardia
+Cough, SOB Tachypnea
+Sputum (rusty, blood stained) Hypotension
+Pleuritic chest pain Cyanosis
+- Productive cough, SOB - Tachycardia
+- Blood stained/ fetid sputum - Tachypnea
+- Chest pain on deep inspiration - Signs of consolidation
+- Fever, high grade, sudden onset
+in young thin males.
+2. Secondary spontaneous pneumothorax: Occurs in patients with underlying
+pulmonary disease. Eg. COPD, bronchial asthma, lung abscess, Carcinoma lung
+3. Traumatic pneumothorax: Occurs due to penetrating or blunt chest trauma.
+4. Iatrogenic pneumothorax: Occurs as a result of medical interventions e.g.
+Sudden onset shortness of breath Tachypnea, tachycardia
+Pleuritic chest pain Decreased movement of affected side
+Fever, cough Decreased vocal resonance
+Shortness of breath Sinus tachycardia
+Central chest pain Hypotension
+Cough Increased JVP
+>3000 meters in objects without prior acclimatization.
+Clinical Features:
+Cough, shortness of breath (out of proportion to exertion)
+Fatigue, chest tightness
+Tachypnea, cyanosis, tachycardia, bilateral crepitations
+Blood stained frothy sputum
+Investigations:
+--- Page 78 ---
+Acute Respiratory Failure
+Inadequate gas exchange in the lungs causing fall of PaO< 60mm Hg resulting in tissue
+hypoxia. Diagnosis can be done following arterial blood gas analysis.
+Hypoxemia with normal PaCO Hypoxemia and hypercapnia (PaCO
+2 2
+Acute hypoxemic respiratory failure high)
+Ventilatory failure
+Causes Severe pneumonia AE of COPD
+Acute severe asthma Drugs: sedatives, narcotic overdose
+Acute pneumothorax Brainstem lesions
+GBS, myasthenia gravis
+Clinical features Severe dyspnea Dyspnoea
+Tachypnea Tachypnea
+Cyanosis Cyanosis
+Wheezes, crepitations Signs of CO retention: bounding
+--- Page 79 ---
+Acute Respiratory Distress Syndrome (ARDS)
+ARDS Berlin Definition
+Timing Within 1 week of known clinical insult or new or worsening respiratory
+Chest imaging Bilateral opacities – not fully explained by effusions, lobar/lung collapse, or
+nodules
+Origin of edema Respiratory failure not fully explained by cardiac failure or fluid overload
+Need objective assessment (e.g. Echocardiography) to exclude hydrostatic
+edema if no risk factor present
+Rapid onset dyspnea
+Tachypnea
+Features of systemic infection, sepsis, shock
+Restlessness, confusion, coma
+Syndrome sided chest or crushing right side. Sweating, shortness of
+epigastric region tightness breath
+Pneumonia Focal chest Pleuritic sharp None, Fever, dyspnea
+Pulmonary Focal chest Pleuritic None, Tachycardia, dyspnea
+embolism
+Aortic Dissection Substernal Tearing Intrascapular, dyspnea
+Esophageal Substernal Sharp pain Back, Dyspnea, tachycardia
+rupture
+Pneumothorax Unilateral Sudden, sharp Back, shoulder sudden onset
+pleuritic dyspnea
+Perforated peptic Epigastric Severe, sharp Chest
+ulcer
+n Radiation to left arm, shoulder n Worsening with movement or deep
+Aggravated by exertion /emotions inspiration
+Associated with diaphoresis, nausea Association with dyspnea, cough
+Palpitation
+Shortness of breath
+Chest pain
+Dizziness, syncope
+Sudden onset of palpitations
+Anxiety
+Chest pain Hypotension
+Shortness of breath Orthostatic hypotension
+Palpitations Diaphoresis
+‘Flash’ pulmonary edema = Dramatic form of acute decompensated heart failure
+Sudden onset shortness of breath
+Cough
+Pink frothy/ blood stained sputum
+Shortness of breath Tachycardia
+Cough Tachypnea
+Dizziness Raised JVP
+Cold clammy extremities
+Mental confusion
+Hypotension
+Raised JVP
+GCS (Glasgow coma scale)-level of coma
+Breathing pattern, rate, depth
+Neurological assessment
+a. Pupil size and reaction to light
+A: Airway
+Resuscitation
+C: Circulation
+Start empirical therapy within 1 hour of clinical diagnosis. Inj. Dexamethasone
+Resuscitation: Maintain ABC
+Watch for signs of respiratory muscle paralysis:
+- Tachypnea
+- Single breath count
+Watch for tachyarrhythmia
+Guillain Barre Syndrome (GBS)
+A: Maintain Airway
+B: Breathing fast or
+decreased saturation:
+Resuscitation Oxygen supplementation,
+Guarding, rigidity, rebound tenderness
+Distension, bowel sounds absent
+Tachycardia, tachypnea, hypotension
+Investigations
+X-ray abdomen (erect):- ground glass appearance
+Airway: secure airway
+Left lateral position
+Breathing: oxygen to keep SpO >94%
+Circulation:
+- IV access
+Blurring of vision
+Oedema (generalized)
+Shortness of breath (pulmonary oedema)
+Seizures- GTCS
+Initial assessment + Resuscitation
+IV access
+Puerperal Pyrexia
+Initial assessment + Airway: secure airway
+Resuscitation Breathing: oxygen to
+keep SpO >94%
+A: Airway + C-spine
+B: Breathing (Oxygen supplementation)
+C: IV access
+Fluid resuscitation
+Nausea, vomiting Hypotension
+Malaise, generalized weakness Tachycardia
+Abdominal pain Air hunger (Kussmaul’s breathing)
+Acetone breath
+Confusion, drowsiness, stupor, coma
+Fever, high grade
+Confusion, coma, seizures
+Tachycardia, hypotension, tachypnea
+Skin rashes, pigmentation of face and buccal mucosa
+Initial assessment and resuscitation (ABC)
+Airway
+Breathing
+Circulation
+1. Maintain airway:
+Look for inhalational or facial injury
+Suspect airway compromise: Secure airway/ early intubation as needed
+2. Breathing:
+Look for
+o Increased respiratory rate
+- Inhalational injury
+suspected
+- Watch for increased RR,
+decreased SpO
+Resuscitation - maintain airway
+- spinal immobilization
+Breathing:
+- Monitor respiratory rate and SpO
+Supportive treatment 2
+2. Worrying about future, difficulty in concentration
+3. Restlessness, headache, trembling, tingling sensation
+4. Sweating, tachycardia, tachypnea
+5. Disturbed sleep, dizziness, dry mouth
+Anxiety Disorder
+1) Resuscitation
+D: Detect and correct
+3) Supportive care and monitoring
+A: Airway - Endotracheal intubation
+B: Breathing - Supplemental oxygen
+- Ventilation
+C: Circulation - IV fluids
+D: Disability
+1. Airway: Clear airway: If compromised, secure airway
+Breathing: Oxygen supplementation to keep SpO > 95%
+Circulation: Secure IV access
+2. Decontamination
+Risk Assessment
+1) Fishy odor in breath
+2) Nausea, vomiting, pain abdomen
+3) Shortness of breath, chest tightness
+4) Hypotension, shock, cardiac arrhythmias
+5) Metabolic acidosis
+1) Airway • Early airway management since the patient deteriorates very
+Breathing fast.
+• Oropharyngeal airway
+• Assisted ventilation
+Resuscitation • Early airway management:
+A: Airway Oropharyngeal airway
+B: Breathing Assisted ventilation
+C: Circulation • Treat shock:
+Inj. NS 1Litre IV bolus and
+Decontamination Gastric Lavage
+Symptomatic Management If HR≤ 40 bpm, Inj. Atropine 1
+Paracetamol Poisoning
+Resuscitation A: Airway
+Decontamination - Gastric Lavage
+manifestations • Ptosis (less common than in • Venipuncture site
+• Opthalmoplegia cobra) bleeding
+• Pupillary dilatation 2. Respiratory Failure • Gum bleed
+• Difficult to open 3. Renal failure • Epistaxis
+mouth or protrude • Hemoptysis
+when sitting up from • Internal organ
+supine position) bleeding
+2. Respiratory Failure
+1) CBC
+Clear airway (vomitus, secretions)
+Positioning
+Oxygen (via nasal prongs, face mask, bag and mask)
+Assisted ventilation
+- Occurs within 3 hours after initiation of antivenom
+- Itching, swollen lips, tongue
+- Cough ,wheezing, stridor, “lump in throat”
+- Nausea, vomiting, pain abdomen
+Management of EAR:
+Assessment
+Airway: abnormal sound
+Breathing: Work of breathing
+Circulation: BP, Pulse
+Disability: Ptosis, ophthalmoplegia, pupillary dilatation, limitation to open mouth,
+tongue extrusion, inability to swallow, broken neck sign, skeletal muscle weakness,
+loss of gag reflex, paradoxical breathing
+Exposure: Swelling – extent, peripheral pulse
+Syndrome 1 Syndrome 2 Syndrome 4 Syndrome 5
+Clinical features:
+Brief history of fever, cough, and cold which rapidly progress within few hours.
+High fever, shortness of breath
+Noisy breathing
+Dyspnea, dysphagia, drooling of saliva
+Neck hyper extended with the child preferring to lean forward
+Note:
+comforted Agitated or
+Altered sensorium
+Stridor Stridor on coughing, Stridor at rest, worse Stridor at rest and
+no stridor at rest when agitated worse on agitation
+Respiratory distress No distress Tachypnea Chest Marked tachypnea
+indrawing Chest indrawing
+Oxygen saturation >92% (room air) >92% (room air) <92% (room air)
+Hemophilus influenzae
+Cough, difficulty in breathing
+Fever, dyspnea, tachypnea
+Diminished air entry, crepitations
+Chest indrawing, grunting, cyanosis
+Cut-off of fast breathing for the diagnosis of pneumonia:
+Age group Respiratory rate/min
+<2 months 60 or more
+Fast Oral
+age 2–59 Fast Oral
+breathing: amoxicillin
+months breathing amoxicillin
+pneumonia and home
+with Child and/ and home
+and/or months indrawing:
+difficult with Cough pneumonia
+breathing
+and/or
+Chest in First dose difficult
+drawing: antibiotic breathing
+Severe and General First dose
+Pneumonia referral to danger antibiotic
+†General danger signs: not able to drink, persistent vomiting, convulsions, lethargic or
+unconscious, stridor in calm child or severe malnutrition.
+Table: Doses of amoxicillin for children 2–59 months of age with pneumonia
+Category of Age/Weight of Child Dosage of Amoxicillin Dispersible
+Pneumonia Tablets (250 mg)
+Fast 2 months up to 12 months (4–<10 kg) 1 tab twice a day x 5 days (10 tabs)
+pneumonia 12 months up to 5 years (10–19 kg) 2 tabs twice a day x 5 days (20 tabs)
+and chest 12 months up to 3 years (10–<14 kg) 2 tabs twice a day x 5 days (20 tabs)
+in drawing
+It is an acute generalized immunologically mediated event that occurs within minutes
+following exposure to any foreign substances in previously sensitized persons and
+manifests with respiratory distress and vascular collapse.
+It is a serious, life threatening generalized or systemic hypersensitivity reaction.
+Clinical criteria for diagnosis:
+both (eg. generalized hives, pruritis, flushing, swollen lips, tongue, uvula) AND at
+least one of the following:
+1. Respiratory compromise (eg. dyspnea, wheeze-bronchospasm, stridor,
+reduced peak expiratory flow, hypoxemia) OR
+2. Reduced BP or associated symptoms and signs of end- organ dysfunction (eg.
+1. Involvement of skin- mucosal tissue (eg. generalized hives, itch-flush, swollen
+lips-tongue-uvula)
+2. Respiratory compromise (eg. dyspnea, wheeze- bronchospasm, stridor,
+reduced peak expiratory flow, hypoxemia)
+3. Reduced BP or associated symptoms and signs (eg. hypotonia, collapse,
+• Tingling • Shortness of • Tachycardia • Aura • Abdominal
+• Warmth breath • Arrhythmias • Anxiety cramps
+• Pruritis • Stridor • Chest pain • Lightheadedness • Nausea, vomiting
+• Urticaria • Hoarseness • Sweating • Diarrhea
+• Angiodema • Incontinence
+Acute pulmonary embolism Respiratory alkalosis
+Acute pulmonary oedema Ruptured diaphragm
+Acute Respiratory Distress Status Asthmaticus
+Syndrome (ARDS)
+Severe pneumonia
+Aspiration pneumonia
+Tension
+Asthma
+Decompression syndrome
+insect bite/ Snake bite
+animal bite
+15 Paediatric Acute abdomen Obstructed or absent breathing
+Central cyanosis Severe respiratory distress
+Coma (or seriously reduced level of Shock (cold extremities with
+consciousness) capillary refill time >3 seconds
+--- Page 296 ---
+23. GINA (Global initiative for Asthma) guidelines 2019
+24. Signs and symptoms in clinical practice. First Edition. Devendra Richhariya
+25. Revised WHO classification and treatment of childhood pneumonias in health

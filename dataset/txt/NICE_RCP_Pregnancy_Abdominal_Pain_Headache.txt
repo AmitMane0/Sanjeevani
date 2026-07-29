@@ -1,0 +1,59 @@
+======================================================================
+  Topic: Headache
+======================================================================
+  Source Document: Acute Abdominal Pain in Pregnancy
+  Source: NICE
+  Document URL: https://www.rcp.ac.uk/media/pnsglw10/acute-care-toolkit-15_act_pregnancy_nov19_0.pdf
+  Keywords: headache, migraine, tension headache, intracranial, meningitis, encephalitis
+  Extracted: 2026-07-21 07:24:25
+======================================================================
+
+vaginal delivery
+Hyperventilation Can occur throughout pregnancy and postpartum
+Headache
+Headaches are common in pregnancy. The challenge lies in Primary headaches are more common in the first trimester.
+distinguishing between primary headaches and potentially Other causes are more common in the third trimester and
+life-threatening causes. postpartum period.
+Table 4. Differential diagnosis of headache during pregnancy and the postpartum period
+First trimester Second trimester Third trimester Postpartum
+Migraine More common Can occur Can occur More common
+Cluster headache More common Can occur Can occur Can occur
+Meningitis Can occur throughout pregnancy and the postpartum period
+Pre-eclampsia Does not Can occur but not Most common Can occur
+present in common
+first trimester
+Post-dural puncture headache Can occur up to 5 days after a
+regional anaesthetic procedure
+(spinal/epidural)
+--- Page 6 ---
+Acute care toolkit 15: Managing acute medical problems in pregnancy
+Table 4. Differential diagnosis of headache during pregnancy and the postpartum period (continued)
+Cerebral vein thrombosis Can occur Can occur More common Can occur
+Reversible cerebral vasoconstriction syndrome (RCVS) Occurs postpartum
+Stroke Can occur Can occur More common More common
+Idiopathic intracranial hypertension Can occur Can occur Can occur Less common
+Subarachnoid haemorrhage Can occur Can occur More common More common
+Clinical pointers:
+> Posterior reversible encephalopathy syndrome (PRES) can Red flags in the history and examination of a
+present with headache in the third trimester. PRES is pregnant patient presenting with headaches:
+associated with headaches, seizures and cortical blindness,
+caused by vasogenic brain oedema.
+> Sudden-onset headache / thunderclap or worst
+> Reversible cerebral vasoconstriction syndrome (RCVS) only headache ever
+occurs postpartum and is associated with severe hypertension
+> Headache that takes longer than usual to resolve
+and recurrent thunderclap headaches. The hallmark of RCVS
+or persists for more than 48 hours
+is multifocal segmental cerebral artery vasoconstriction on
+> Cerebral vein thrombosis can be associated with pregnancy,
+most commonly in the third trimester and postpartum. > Excessive use of opioids
+Management of headache is as for non-pregnant patients.
+> Migraine: NSAIDS are safe to take up to 32 weeks’ gestation Psychiatric disorders
+> Meningitis/encephalitis: Streptococcus pneumoniae and Pregnancy is a happy and fulfilling time for most, but this isn’t the
+Listeria monocytogenes are more common during pregnancy case for everyone. Take the opportunity to enquire after a woman’s
+> Pre-eclampsia: blood pressure >140/90 mmHg and urinary mental wellbeing when she presents to acute medical services during
+1–3 months of onset
+who experience symptoms during this time.
+> Idiopathic intracranial hypertension: can worsen as weight
+increases. Acetazolamide is safe in pregnancy
+Red flags in a pregnant or postpartum patient

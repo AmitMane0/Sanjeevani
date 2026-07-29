@@ -1,0 +1,193 @@
+======================================================================
+  Topic: Primary care guidance
+======================================================================
+  Source Document: Integrated Management of Childhood Illness (ECU Edition)
+  Source: WHO
+  Document URL: https://knowledgehub.health.gov.za/system/files/elibdownloads/2023-05/2022%20IMCI%20chart%20booklet_final.pdf
+  Keywords: primary care, general practice, community health, outpatient, clinic, general practitioner, HWC, health centre, first line, initial management
+  Extracted: 2026-07-21 07:25:41
+======================================================================
+
+Prevent Low Blood Sugar… 11 Routine Treatments (Vitamin A and Mouth Ulcers 44
+Treat Low Blood Sugar 11 Deworming) 34 Thrush 44
+Give Oxygen 11 Treatments in Clinic Only Soothe the Throat, Relieve the Cough 44
+Keep the Infant or Child Warm 11 Eye Infection 44
+Prevent Low Blood Sugar 35
+Initiating ART in Children: Follow the 6 If Skin is Itching 61
+Communication Skills 16 Correct Volumes and Frequency of Steps 52 If Skin has Blisters/Sores/Pustules 62
+Support Mothers to Breastfeed 17 Feeds 20 Adapted WHO Clinical Staging 53 Non-itchy Skin Rash 63
+Successfully 17 Appetite Test 20 First-line ART Regimens for Children 53 Drug and Allergic Reactions 64
+Breastfeeding Assessment Feeding Assessment 21 Follow-up Care for Children on ART:
+CEFTRIAXONE INJECTION
+• Mother not on ART at delivery
+Give a single dose in the clinic AND
+HIGH RISK During breastfeeding:
+WEIGHT CEFTRIAXONE (250 mg in 1 ml) (during • Mother on ART with latest VL of >1000 copies/ ml Zidovudine (AZT) for 6 weeks
+000 units / kg into the lateral thigh Weight 6 - 8 kg 9 ml (90 mg) twice daily
+• D ilute 1.2 million units with 4 ml of sterile water
+to give in the clinic WEIGHT BENZATHINE BENZYLPENICILLIN INJECTION 300 000 units in 1 ml
+• Refer all babies if the mother is RPR positive and
+the baby presents with Low birth Weight OR Blisters 2.5 - < 3.5 kg 0.5 ml
+Teach the Caregiver to treat Local Infections at home
+• Explain how the treatment is given
+• Watch her as she does the first treatment in the clinic
+• She should return to the clinic if the infection worsens
+Treat for Thrush with Nystatin Treat for Skin Pustules or Umbilical Infection
+If there are thick plaques the caregiver should: The caregiver should:
+(CHILD MUST BE 6 MONTHS OLD OR ABOVE) PASS:
+Weight Sachets (Approx 90g) • A child who takes at least the amount shown in
+• The appetite test should be conducted in a separate quiet area of the clinic the table passes the appetite test
+4 - < 7 kg ¼ to
+• Explain to the caregiver the purpose of the appetite test and how it will be carried out FAIL:
+• Give Mebendazole or Albendazole
+MALNUTRITION, PERSISTENT
+• Give single dose (or first dose) in the clinic
+• Give Vitamin A routinely to all children from the age of DIARRHOEA, MEASLES OR
+• Record the dose in the child’s RTHB
+• Explain to the caregiver why the medicine is given
+• Determine the dose appropriate for the child’s weight (or age)
+IN THE CLINIC ONLY
+• Measure the dose accurately
+PREVENT LOW BLOOD SUGAR GIVE DIAZEPAM TO STOP CONVULSIONS
+--- Page 38 ---
+GIVE THESE TREATMENTS IN THE CLINIC ONLY
+GIVE OXYGEN GIVE NEBULIZED ADRENALINE FOR STRIDOR
+• Give oxygen to all young infants with: • Add 1 ml of 1:1000 adrenaline (one vial) to 1 ml of saline and administer using a nebulizer
+STRIDOR or for RECURRENT
+WHEEZE with severe Up to 2 years 4 tabs Nebulised salbutamol • Dilute 1ml in 3 ml saline
+classification > 8 kg (2.5 ml nebule) • Nebulise in the clinic
+2 - 5 years 6 tabs
+• Always use oxygen at flow rate of 6-8 litres
+• Advise the caregiver to store the medicines safely
+• Explain that the course of treatment must be finished, even if the child is better GIVE CIPROFLOXACIN FOR DYSENTERY
+• Check the caregiver’s understanding before she leaves the clinic
+• Give twice a day for 3 days
+CIPROFLOXACIN SUSPENSION CIPROFLOXACIN TABLET
+HIV-infected infants From 6 weeks of age Continue until 1 year of age, regardless of
+progress, and to provide medication
+(< 1 year of age) clinical stage and CD4 count
+ISONIAZID (INH) 100 mg tablet HIV-positive children 1-5 All symptomatic children: WHO Stop if clinically well on ART and CD4 ≥25%
+WEIGHT years of age. clinical stage 2, 3 or 4 or ≥500 cells/μl on ≥2 occasions 3-6
+Once daily
+OR months apart
+develops
+5 - <7.5 kg ¾ tab
+HIV-positive children ≥ 5 Start if CD4 <200 cell/μl Stop if clinically well on ART and CD4 ≥200
+7.5 - < 10 kg 1 tab years of age, adolescents OR cells/μl on ≥2 occasions 3-6 months apart.
+10 - < 15 kg 1½ tabs and adults. Clinical stage 3 or 4 disease Recommence if CD4 drops below 200 cells/
+(including TB) μl
+15 - < 20 kg 2 tabs
+• Follow the general instructions for all oral medicines to be given at home GIVE REGIMEN 3B FOR COMPLICATED TB
+• Also follow the instructions listed with the dosage table of each medicine
+• Do not change the regimen of children referred from hospital or a TB clinic without discussing • Use this regimen in children with all forms of severe TB (extensive pulmonary TB, spinal or
+this with an exvpert osteo-articular TB or abdominal TB) or retreatment cases
+• All children should receive four medicines during the intensive phase (Rifampicin/INH (RH),
+It is advisable to consult the provincial guidelines on a regular basis.
+Artemether + Lumefantrine (Co-Artem) GIVE PARACETAMOL
+• Watch the caregiver give the first dose of Co-Artem in the clinic and observe for one hour. If the child FOR FEVER 38°C OR ABOVE, OR FOR PAIN
+vomits within an hour repeat the dose
+• Give Co-Artem with fat-containing food/milk to ensure adequate absorption
+AND CONTINUE FEEDING
+PLAN A: TREAT FOR DIARRHOEA AT HOME PLAN B: TREAT FOR SOME DEHYDRATION WITH ORS
+Counsel the caregiver on the 4 Rules of Home Treatment: In the clinic: Give recommended amount of ORS over 4-hour period
+• DETERMINE AMOUNT OF ORS TO GIVE DURING FIRST 4 HOURS
+1. GIVE EXTRA FLUID (as much as the child will take)
+- It is especially important to give ORS at home when: - Counsel the mother to continue breastfeeding whenever the child wants
+• the child has been treated with Plan B or Plan C during this visit - If the child wants more ORS than shown, give more
+• the child cannot return to a clinic if the diarrhoea gets worse
+• AFTER 4 HOURS:
+• TEACH THE CAREGIVER HOW TO MIX AND GIVE SSS or ORS: - Reassess the child and classify the child for dehydration
+- To make SSS: - Select the appropriate plan to continue treatment
+1 litre boiled water + 8 level teaspoons sugar + half a level teaspoon salt - Begin feeding the child in clinic
+SSS is the solution to be used at home to prevent dehydration • IF CAREGIVER MUST LEAVE BEFORE COMPLETING TREATMENT, OR THE CLINIC IS CLOSING:
+NB The contents of the ORS sachet is mixed with clean water and administered to correct dehydration - Refer if possible. Otherwise:
+•Show her how to prepare ORS solution at home
+TEACH THE CAREGIVER TO TREAT LOCAL INFECTIONS
+FOR THRUSH SOOTHE THE THROAT,
+RELIEVE THE COUGH WITH A SAFE
+• If wheezing has not improved, refer • Assess the child for diarrhoea. See ASSESS & CLASSIFY (p. 26)
+• If no longer wheezing after 5 days, stop salbutamol. Advise caregiver to re-start salbutamol via spacer if wheezing starts Ask:
+again, and return to clinic immediately if child has not improved within 4 hours - Are there fewer stools?
+- Is there less blood in the stool?
+- Is there less fever?
+- Counsel on feeding recommendations - weight loss of more than 5% of body weight at any visit or for 2 consecutive visits
+• If the child has lost weight or you think feeding will not improve, refer. Otherwise review again after - static weight for 3 consecutive visits
+14 days: if child has still not gained weight, or has lost weight, refer - failure to reach the discharge criteria after 2 months of outpatient treatment.
+• Check if the child is accessing other additional care and support (e.g. Social security grants) - child fails the appetite test
+If there is no indication for referral:
+STEP 1: RECORD PATIENT DETAILS AND HISTORY - Any WHO stage 4 condition
+• If any of these are present, refer to next level of care for ART initiation
+Record the following information in the HIV clinical chart. • If none present, move to Step 5
+• Patient details.
+• Caregiver details: Details of primary and secondary caregiver.
+• TB screening and TB contacts (p. 33)
+• Developmental screening, school attendance and school performance
+STEP 2: DECIDE IF THE CHILD HAS • WHO clinical staging
+• Baseline laboratory investigations:
+CONFIRMED HIV INFECTION
+• Check that the caregiver is willing and able to administer ART • Remember to counsel the caregiver Lamivudine (3TC)
+Weight 2.5kg - < 20 kg
+• Complete psychosocial readiness and social record sections in the HIV clinical chart on how to give the drugs and possible Lopinavir/ritonavir (LPV/r)
+• The caregiver should ideally have disclosed the child’s HIV status to another adult who can assist with side-effects Abacavir (ABC)
+Weight 20 - < 35 kg
+--- Page 55 ---
+ADAPTED WHO CLINICAL STAGING
+• All children with CONFIRMED HIV INFECTION must be staged at diagnosis and as part of regular follow-up
+• Children are staged in order to monitor their progress on ART
+• Ask about adherence and how often, if ever, • Significant side-effects despite appropriate
+the child misses a dose management • Use every visit to educate and provide support to the caregiver
+• Record your assessment • Higher WHO stage than before (clinical • Key issues to discuss include: How the child is progressing, feeding, adherence, side-effects and
+deterioration)
+ASSESS DRUG RELATED SIDE-EFFECTS:
+the side-effects in the table on p. 59 or < 50 cells/mL • Ask about the health of the mother, father, and siblings. Remember that VL suppression is critical
+in all family members living with HIV
+ASSESS CLINICAL PROGRESS: (P. 53) • Viral load >1000 copies despite adherence
+• Assess the child’s stage of HIV infection counselling
+• Compare with the stage at previous visits • Total non-fasting cholesterol >3.5 mmol/L STEP 7: ARRANGE FOLLOW-UP CARE
+• TGs >5.6 mmol/L
+MONITOR BLOOD RESULTS: (P. 58) • Other abnormal clinical or lab findings
+• Record results of tests that have been sent. • If the child is well, make an appropriate follow-up date in 1-3 months time, taking into account
+Manage mild side-effects (p. 59)
+Send tests that are due (p. 58) repeat medication, blood results and clinical check ups
+• If there are any problems, follow-up more frequently
+ASSESS AND CLASSIFY THE SICK CHILADN ATIG-REE 2T RMOOVNIRTAHLS TUHPE TROA P5Y Y (EAARRTS) 57
+• If not virally suppressed, address adherence, - If <50: Return to routine monitoring as above
+repeat VL after 3 months and reassess - If 50 - 1 000: Continue step up adherence support and repeat VL after 6 months
+- If VL still >1000: Refer to doctor visiting the clinic or local hospital if no visiting doctor
+Hb or FBC • At initiation/ before change to 2nd line ART Creatinine and creatinine For children/ adolescents on tenofovir (TDF)
+• If less than 8 g/dl refer to next level of care clearance (Cr Cl) • At initiation
+--- Page 61 ---
+SWITCHING CHILDREN AND ADOLESCENTS
+BETWEEN FIRST LINE ART REGIMENS
+• If a child is taking an old ARV regimen, change to the corresponding new regimen once the child meets the criteria for switching
+• Make sure all the requirements for switching are met (age, weight, Viral Load (VL), renal function if switching to TDF)
+• If the child is taking a regimen with LPV/r, make sure this is a first line regimen. Do not switch if the child/adolescent is on a second line regimen
+• If the child did not have a VL in the last 6 months, do not do additional VL outside the routine monitoring. Wait for the result of the next routine VL before switching
+• For adolescent girls in childbearing age, provide information on risks and benefits of DTG (p. 55) to enable the girl/ caregiver to make an informed choice to either
+stay on EFV or switch to DTG
+• Dose according to the paediatric ART dosing chart
+TEST CURRENT first line NEW FIRST LINE REGIMEN REQUIREMENTS BEFORE SWITCHING
+regimen
+Infants >4 weeks of age and AZT + 3TC + NVP ABC + 3TC + LPV/r • VL is not required before switching
+• If VL >1000 copies/mL on 2 successive tests, refer to doctor
+• Estimated GFR >80 mL/min is required for starting TDF
+* Ensure that the patient is taking a first line regimen with LPV/r and not a second line regimen.
+IF SKIN IS ITCHING
+LOOK SIGNS CLASSIFY TREAT FEATURES IN HIV INFECTION
+• Itchy papules at different stages of PAPULAR • Trim finger nails and avoid scratching. • Is a clinical stage 2 defining case (p. 53)
+evolution. URTICARIA • Apply 1% hydrocortisone to new, inflamed lesions for five • Consider HIV infection in all cases.
+• Found on the arms and legs. days.
+• Scalp lesions may result in loss of • Wash and dry skin well before applying treatment. adequately to prevent recurrence of tinea
+hair. • Apply an imidazole (e.g. clotrimazole 1% cream) three infections of skin.
+times daily until two weeks after lesions have cleared. • Fungal nail infection is a clinical stage 2
+• For scalp infections (tinea capitis) give oral fluconazole defining disease (p. 53).
+6mg/kg once daily for 28 days.
+shooting pain. • Give paracetamol for pain relief (p. 40). • Rarely recurrent, disseminated or
+• They are uncommon in children except • Follow up in 7 days. multidermatomal.
+when they are immune-compromised. • Refer if disseminated disease, involvement of the eye, • A clinical stage 2 defining disease (p. 53).
+pneumonia or features meningtis.
+• Monitor for secondary bacterial infection.
+--- Page 66 ---
+CLINICAL REACTIONS TO MEDICINES
+LOOK SIGNS CLASSIFY TREAT FEATURES IN HIV
+INFECTION

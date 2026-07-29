@@ -1,0 +1,251 @@
+======================================================================
+  Topic: Maternal and child health
+======================================================================
+  Source Document: Standard Treatment Protocol of Emergency Health Service Package
+  Source: WHO
+  Document URL: https://cdn.who.int/media/docs/default-source/nepal-documents/hss_nepal/standard-treatment-protocol-of-emergency-health-service-package.pdf
+  Keywords: maternal, pregnancy, antenatal, postnatal, child, paediatric, neonatal, newborn, infant, IMCI, obstetric, gynecological, prenatal, perinatal
+  Extracted: 2026-07-21 07:25:10
+======================================================================
+
+ABCDE Approach in the Emergency Room 7
+Adult Basic Life Support 28
+Paediatric Basic Life Support 29
+Paediatric Cardiac Arrest Algorithm 30
+Adult Cardiac Arrest Algorithm 31
+Adult Tachycardia with a Pulse Algorithm 32
+4. Gastrointestinal Emergencies 101
+5. Genitourinary Emergencies 128
+6. Gynaecology and Obstetrical Emergencies 135
+7. Orthopedics and Trauma 152
+8. Metabolic Emergencies 168
+MV: Minute Ventilation
+NAC: N-acetyl Cysteine
+NICU: Neonatal Intensive Care Unit
+NIV: Non-invasive Ventilation
+NMA: Nepal Medical Association
+ORS: Oral Rehydration Solution
+PAD: Peripheral artery disease
+PALS: Paediatric Advanced Life Support
+PCI: Percutaneous Intervention
+PCR: Polymerase Chain Reaction
+PHCC: Primary Health Care Centre
+PHRD: Nepal Public Health Research and Development Center
+PICU: Paediatric Intensive Care Unit
+PIH: Pregnancy Induced Hypertension
+PNES: Psychogenic Non epileptic Seizure
+PO: Per Oral
+5. Genitourinary Emergencies: Renal Colic, Hematuria, Acute Retention of Urine,
+Testicular Torsion, Para phimosis
+6. Gynaecology and Obstetrical Emergencies: Ectopic pregnancy, Antepartum
+Haemorrhage, Ruptured uterus, Pregnancy Induced Hypertension (PIH), Obstructed
+labour, Postpartum Haemorrhage, Puerperal pyrexia, Hyperemesis gravidarum
+7. Orthopedics and Trauma: Head Injury, Abdominal and Pelvic Injuries, Chest
+Honey Poisoning, Dhatura Poisoning, Paracetamol Poisoning, Antidotes
+14. Snake Bite, Animal Bite-Rabies, Insect Bite.
+15. Paediatric Emergencies: Diarrhoea, Acute Respiratory Tract Infection-Acute
+epiglottitis, laryngitis and laryngotracheobronchitis, Pneumonia, Febrile
+Convulsions
+--- Page 47 ---
+STANDARD TREATMENT PROTOCOL OF EMERGENCY HEALTH SERVICE PACKAGE
+Paediatric Basic Life Support
+Stimulate and check responsiveness
+Open Airway
+--- Page 48 ---
+Paediatric Cardiac Arrest Algorithm
+1. Start CPR CPR Quality
+• Begin bag- mask ventilation and give oxygen
+Others Psychogenic
+Obesity
+Pregnancy
+Anemia
+Poisoning
+Disseminated malignancy
+Disorder of clotting mechanism
+Pregnancy/ postpartum
+Hormone replacement therapy
+Clinical Features
+Suspected aortic dissection Major surgery < 3 weeks
+n n
+Known cerebral vascular lesion Pregnancy
+Severe uncontrolled Oral anticoagulant therapy
+Appendicitis
+Diverticulitis (caecal) Left Lower quadrant pain
+n Ectopic pregnancy n Diverticulitis (sigmoid)
+n Endometriosis n Appendicitis
+n Inguinal hernia n Ectopic pregnancy
+n Ruptured ovarian cyst n Inguinal hernia
+n Meckel’s diverticulum n Ruptured ovarian cyst
+It should be intervened as soon as possible within 12-24 hours to prevent gangrene.
+Occurs in children and adolescent males
+Sudden onset of severe pain in the scrotum, groin, and lower abdomen
+Nausea, vomiting
+--- Page 153 ---
+GYNAECOLOGY AND OBSTETRICAL
+EMERGENCIES
+Ectopic Pregnancy
+An ectopic pregnancy is any pregnancy outside the uterine cavity.
+Commonest site: fallopian tube (91%)
+Clinical Features:
+CBC, RFT, RBS
+Blood grouping and cross matching
+Serum beta hCG/urine pregnancy test
+USG abdomen
+--- Page 154 ---
+Classic triad of ectopic pregnancy A: maintain airway
+B: oxygen supplementation (SpO
+>95%)
+Antepartum Haemorrhage
+Bleeding per vagina after 22 weeks of pregnancy but before the birth of the baby is
+known as APH.
+Ruptured Uterus
+Dissolution in the continuity of the uterine wall any time beyond 28 weeks of pregnancy
+is called rupture of uterus.
+Causes:
+Bleeding (intra-abdominal and/or vaginal)
+Severe abdominal pain (may decrease after rupture)
+Signs of shock (Rapid maternal pulse, hypotension)
+Abdominal distension
+Abnormal uterine contour
+--- Page 159 ---
+Pregnancy Induced Hypertension (PIH)
+PIH is defined as hypertension that develops as direct result of the gravid state.
+Pre-eclampsia Eclampsia
+CBC, RFT, uric acid, RBG
+Urine R/E
+Antenatal foetal monitoring
+--- Page 160 ---
+Mild pre-eclampsia Severe pre-eclampsia/eclampsia
+• Tab. Methyldopa 250mg PO
+Temperature, rapid and weak pulse,
+Disability affecting pelvic bone
+hypotension, increased respiration, maternal/
+Obstetric history: indication for previous fetal distress, FHS, signs of dehydration,
+C-section, still birth, duration of labour pain decreased urinary output
+Uterine contractions increased or stopped
+Hyperemesis Gravidarum
+Severe intractable form of vomiting in pregnancy affecting the wellbeing of both
+mother and foetus. It is usually seen at 8-12 weeks of gestation. It may lead to fluid and
+electrolyte imbalance, weight loss of 5% or greater; and nutritional deficiency requiring
+Urine acetone
+CBC, RFT, LFT, RBS
+USG abdomen to rule out molar pregnancy or multiple pregnancy
+--- Page 169 ---
+• Grasp with tweezer if affected nostril visible
+visible • Do not attempt in
+Live FB -Small children
+• Instill 2/3 drops oil in ear -Mentally disabled
+and remove if visible
+span of 16 hours.
+The rate of fluid administration should be titrated to effect using a target urine output of 0.5
+ml/kg/hr in adults or 1 ml/kg/hr in children who are hemodynamically normal. Boluses are
+reserved for unstable patients.
+4. Supportive Management
+Inj. Cloxacillin 500mg IV stat /QID
+Minor Burns Disposition Admission Criteria
+• Provide analgesics • 10-15% burn in children
+• Clean with water • > 20% burn in adult
+• Apply topical • Face, hand, feet,
+Snake bite
+Snake bite is a common life threatening medical emergency. It is an important
+occupational hazard affecting farmers, herders, fishermen and children.
+It is an important public health problem with an estimated 20,000 snake bites each
+year as per WHO.
+• Repeat as indicated by every 30 minutes till improvement
+bradycardia
+Child Inj. Atropine 0.02mg/kg • Inj. 0.025-0.04 mg/kg upto 0.6mg
+IV upto 0.6 mg IV or IM every 30 minutes till
+improvement.
+• Show the mother to mix and give ORS.
+• If diarrhoea persists, repeated vomiting, marked thirst, fever, or blood in stool, take
+the child to health center.
+Treatment plan B
+Age Less than 4-11 12-23 2-4 years 5-14 years ≥15 years
+ORS in ml 200-400 400-600 600-800 800-1200 1200-2200 >2200
+• Give 75 ml/kg ORS in first 4 hours.
+• Use child’s age only when weight is not known.
+• Reassess the child after 4 hours.
+If no signs of dehydration, shift to plan A
+If some signs of dehydration, continue plan B
+• Reassess and choose plan A, B, or C to continue
+Antimicrobial agents used for the treatment of specific causes of diarrhoea in
+children:
+Cause Antibiotics
+Cholera Tetracycline: 12.5 mg/kg/body wt. 4 times a day × 3 days, OR
+Noisy breathing
+Dyspnea, dysphagia, drooling of saliva
+Neck hyper extended with the child preferring to lean forward
+Note:
+Throat examination contraindicated unless provision of endotracheal intubation since
+Previous Revised classification
+classification and treatment
+And treatment Availability for childhood
+of childhood of new pneumonia at health
+pneumonia evidence facility
+Cough and Home care
+Home care pneumonia
+advice
+Child
+Fast Oral
+age 2–59 Fast Oral
+months breathing amoxicillin
+pneumonia and home
+with Child and/ and home
+care advice
+cough age 2–59 or chest care advice
+†General danger signs: not able to drink, persistent vomiting, convulsions, lethargic or
+unconscious, stridor in calm child or severe malnutrition.
+Table: Doses of amoxicillin for children 2–59 months of age with pneumonia
+Category of Age/Weight of Child Dosage of Amoxicillin Dispersible
+Pneumonia Tablets (250 mg)
+Fast 2 months up to 12 months (4–<10 kg) 1 tab twice a day x 5 days (10 tabs)
+Maintain airway
+- remove vomitus, secretions
+- turn child in semi-prone position
+Oxygen if required
+Secure IV access
+Criteria 3 Reduced BP after exposure to a KNOWN allergen for that patient (minutes to
+several hours)
+1. Infants and children: low SBP (age specific or greater than 30% decrease in
+SBP).
+2. Adults: SBP less than 90 mmHg or greater than 30% decrease from that
+exposure.
+Protocol for HIV PEP (Preferred Regimen):
+Adults and adolescents (>10years) Children <10years
+TDF + 3TC + DTG AZT + 3TC + LPV/r
+TDF: Tenofovir; 3TC: lamivudine; AZT: zidovudine; DTG: dolutegravir; LPV: lopinavir; r: ritonavir
+Hematuria Ruptured bladder
+Metabolic acidosis and alkalosis Others
+6 Reproductive Antepartum haemorrhage Pregnancy-induced
+health Eclampsia hypertension
+Ectopic rupture Puerperal sepsis
+insect bite/ Snake bite
+animal bite
+15 Paediatric Acute abdomen Obstructed or absent breathing
+Central cyanosis Severe respiratory distress
+Coma (or seriously reduced level of Shock (cold extremities with
+Diarrhoea with signs of and weak and fast pulse)
+dehydration Seizures
+Neonatal emergencies (e.g. Rashes (viral exanthems)
+trachaeo-oesophageal fistula, Others
+imperforated anus, pinhole
+meatus, neonatal sepsis)
+16 Common emergency health services
+Injuries and Dressing on injuries and wounds, necessary referral and counselling
+inhibitors)
+4. Pregabalin Tablet 75mg Anticonvulsant
+Drugs used for gynaecological and obstetric emergencies
+1. Oxytocin Injection Injection: 5 IU/ ml, 10 IU/ ml Uterotonics
+in 1 ml ampoule (Neuropeptide)
+9. Harrison’s Internal Medicine. 20th Edition
+10. Essential Pediatrics. 7th Edition. OP Ghai.
+11. Advanced Obstetric life support (ALSO). 2014
+12. Pocket Book of Hospital Care for Mothers. Guidelines for Management of Common
+Maternal Conditions. WHO SEARO. 2017.
+13. Emergency Neurological Life support (ENLS) 2019
+14. Highlights of the 2020 American Heart Association. Guidelines for Cardiopulmonary
+23. GINA (Global initiative for Asthma) guidelines 2019
+24. Signs and symptoms in clinical practice. First Edition. Devendra Richhariya
+25. Revised WHO classification and treatment of childhood pneumonias in health
+facilities 2014.
+26. Reproductive Health. Clinical protocol for medical officers. 2019. Government of

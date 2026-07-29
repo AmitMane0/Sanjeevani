@@ -1,0 +1,381 @@
+======================================================================
+  Topic: Home-care advice
+======================================================================
+  Source Document: Integrated Management of Childhood Illness (IMCI) Chart Booklet
+  Source: WHO
+  Document URL: https://cdn.who.int/media/docs/default-source/mca-documents/child/imci-integrated-management-of-childhood-illness/imci-in-service-training/imci-chart-booklet.pdf
+  Keywords: home care, self-care, home management, home remedy, oral rehydration, rest, monitoring, follow-up, home treatment, conservative management
+  Extracted: 2026-07-21 07:25:25
+======================================================================
+
+ASK THE MOTHER WHAT THE CHILD'S
+PROBLEMS ARE
+Determine if this is an initial or follow-up visit for this USE ALL BOXES THAT MATCH THE
+problem. CHILD'S SYMPTOMS AND PROBLEMS
+if follow-up visit, use the follow-up instructions TO CLASSIFY THE ILLNESS
+on TREAT THE CHILD chart.
+if initial visit, assess the child as follows:
+indrawing: assessment
+Give a trial of rapid acting Advise mother when to return immediately
+inhaled bronchodilator for up Follow-up in 3 days
+to three times 15-20 minutes
+No signs of pneumonia or Green: If wheezing (or disappeared after rapidly acting
+12 Months up to 5 years 40 breaths per minute or more assessment
+Advise mother when to return immediately
+Follow-up in 5 days if not improving
+*If pulse oximeter is available, determine oxygen saturation and refer if < 90%.
+** If referral is not possible, manage the child as described in the pneumonia section of the national referral guidelines or as in WHO Pocket Book for hospital care for children.
+unconscious? Classify DIARRHOEA
+Skin pinch goes back very Refer URGENTLY to hospital with mother
+Restless and irritable?
+slowly. giving frequent sips of ORS on the way
+Look for sunken eyes.
+Two of the following signs: Yellow: Give fluid, zinc supplements, and food for some
+thirsty?
+Restless, irritable SOME dehydration (Plan B)
+Pinch the skin of the
+Sunken eyes DEHYDRATION If child also has a severe classification:
+breastfeeding
+Not enough signs to classify Green: Give fluid, zinc supplements, and food to treat
+as some or severe NO DEHYDRATION diarrhoea at home (Plan A)
+dehydration. Advise mother when to return immediately
+Dehydration present. Pink: Treat dehydration before referral unless the child
+and if diarrhoea 14 SEVERE has another severe classification
+DIARRHOEA Give multivitamins and
+minerals (including zinc) for 14 days
+Follow-up in 5 days
+Blood in the stool. Yellow: Give ciprofloxacin for 3 days
+and if blood in stool
+DYSENTERY Follow-up in 3 days
+(cid:51)(cid:68)(cid:74)(cid:72)(cid:3)(cid:22)(cid:3)(cid:82)(cid:73)(cid:3)(cid:26)(cid:25)(cid:3)
+Do a malaria test***: If NO severe classification
+Follow-up in 3 days if fever persists
+In all fever cases if High malaria risk.
+If fever is present every day for more than 7 days, refer for
+cause of fever
+assessment
+Follow-up in 2 days if fever persists
+MOUTH tetracycline eye ointment
+COMPLICATIONS**** If mouth ulcers, treat with gentian violet
+Follow-up in 3 days
+Measles now or within the last 3 Green: Give Vitamin A treatment
+months. MEASLES
+the ear and discharge is ACUTE EAR Give paracetamol for pain
+reported for less than 14 INFECTION Dry the ear by wicking
+days, or Follow-up in 5 days
+Ear pain.
+Pus is seen draining from Yellow: Dry the ear by wicking
+the ear and discharge is CHRONIC EAR Treat with topical quinolone eardrops for 14 days
+reported for 14 days or INFECTION Follow-up in 5 days
+more.
+No ear pain and Green: No treatment
+problem? MUAC 115 up to 125 mm. Assess for possible TB infection.
+Follow-up in 30 days
+WFH/L - 2 z-scores or Green: If child is less than 2 years old, assess the
+more NO ACUTE child's feeding and counsel the mother on
+recommendations
+MUAC 125 mm or more.
+If feeding problem, follow-up in 7 days
+*WFH/L is Weight-for-Height or Weight-for-Length determined by using the WHO growth standards charts.
+** MUAC is Mid-Upper Arm Circumference measured using MUAC tape in all children 6 months or older.
+has not had a dose in the previous 6 months
+Follow-up in 14 days
+No palmar pallor Green: If child is less than 2 years old, assess the
+NO ANAEMIA child's feeding and counsel the mother according
+to the feeding recommendations
+If feeding problem, follow-up in 5 days
+*Assess for sickle cell anaemia if common in your area.
+**If child has severe acute malnutrition and is receiving RUTF, DO NOT give iron because there is already adequate amount of iron in RUTF.
+Has the mother or child had an HIV test? HIV Positive serological test in a counselling to the mother
+status
+IF YES: child 18 months or older Advise the mother on home care
+Decide HIV status: Asess or refer for TB assessment and INH
+Mother: POSITIVE or NEGATIVE preventive therapy
+Child: Follow-up regularly as per national guidelines
+Virological test POSITIVE or NEGATIVE Mother HIV-positive AND Yellow: Give cotrimoxazole prophylaxis
+Serological test POSITIVE or NEGATIVE negative virological test in HIV EXPOSED Start or continue ARV prophylaxis as
+unknown, ASK: ago (cid:36)(cid:86)(cid:86)(cid:72)(cid:86)(cid:86)(cid:3)(cid:87)(cid:75)(cid:72)(cid:3)(cid:70)(cid:75)(cid:76)(cid:79)(cid:71)(cid:182)(cid:86)(cid:3)(cid:73)(cid:72)(cid:72)(cid:71)(cid:76)(cid:81)(cid:74)(cid:3)(cid:68)(cid:81)(cid:71)(cid:3)(cid:83)(cid:85)(cid:82)(cid:89)(cid:76)(cid:71)(cid:72)(cid:3)(cid:68)(cid:83)(cid:83)(cid:85)(cid:82)(cid:83)(cid:85)(cid:76)(cid:68)(cid:87)(cid:72)
+Was the child breastfeeding at the time or 6 weeks before OR counselling to the mother
+the test? Mother HIV-positive, child Advise the mother on home care
+Is the child breastfeeding now? not yet tested Follow-up regularly as per national guidelines
+If breastfeeding ASK: Is the mother and child on ARV
+prophylaxis?
+Mother and child status unknown: TEST mother. old
+Mother HIV positive and child status unknown: TEST child.
+Negative HIV test in mother Green: Treat, counsel and follow-up existing infections
+or child HIV INFECTION
+UNLIKELY
+WEIGHT < 6 kg 6 - <10 kg 10 - <12 kg 12 - 19 kg
+AGE* Up to 4 4 months up to 12 12 months up to 2 2 years up to 5
+Counsel the mother on the 4 Rules of Home Treatment:
+months months years years
+1. Give Extra Fluid In ml 200 - 450 450 - 800 800 - 960 960 - 1600
+SHOW THE MOTHER HOW MUCH FLUID TO GIVE IN ADDITION TO THE USUAL FLUID Give her enough ORS packets to complete rehydration. Also give her 2 packets as recommended
+INTAKE: in Plan A.
+Up to 2 years 50 to 100 ml after each loose stool Explain the 4 Rules of Home Treatment:
+2 years or more 100 to 200 ml after each loose stool 1. GIVE EXTRA FLUID
+Tell the mother to: 2. GIVE ZINC (age 2 months up to 5 years)
+Caregiver not able: classify as CONFIRMED HIV INFECTION that are required. Do not wait for results. GO TO STEP 5
+but NOT ON ART. Counsel and support the
+caregiver. Follow-up regularly. Move to the step 3 once the
+caregiver is willing and able to give ART.
+STEP 5: START ON ART, COTRIMOXAZOLE PROPHYLAXIS AND ROUTINE TREATMENTS
+Give co-trimoxazole prophylaxis
+Give other routine treatments, including Vitamin A and immunizations
+Follow-up regularly as per national guidelines
+(cid:3490)
+(cid:51)(cid:68)(cid:74)(cid:72)(cid:3)(cid:21)(cid:21)(cid:3)(cid:82)(cid:73)(cid:3)(cid:26)(cid:25)(cid:3)
+If vomiting persists, the caregiver should bring the child to clinic for evaluation.
+If vomiting everything, or vomiting associated with severe abdominal pain or difficulty breathing, REFER URGENTLY.
+Diarrhoea Assess, classify, and treat using diarrhoea charts. Reassure mother that if due to ARV, it will improve in a few weeks. Follow-up as per chart booklet. If not
+improved after two weeks, call for advice or refer.
+Fever Assess, classify, and treat using feve chart.
+--- Page 32 ---
+FOLLOW-UP
+GIVE FOLLOW-UP CARE FOR ACUTE CONDITIONS
+DYSENTERY
+Care for the child who returns for follow-up using all the boxes that match the
+child's previous classifications. After 3 days:
+If the child has any new problem, assess, classify and treat the new problem as on Assess the child for diarrhoea. > See ASSESS & CLASSIFY chart.
+If breathing slower, no chest indrawing, less fever, and eating better, complete the 5 days of continue giving ciprofloxacin until finished.
+antibiotic.
+Ensure that mother understands the oral rehydration method fully and that she also understands
+the need for an extra meal each day for a week.
+PERSISTENT DIARRHOEA
+--- Page 33 ---
+EAR INFECTION
+After 5 days:
+Treatment: Acute ear infection:
+If the child has any general danger sign or stiff neck, treat as VERY SEVERE FEBRILE DISEASE. If ear pain or discharge persists, treat with 5 more days of the same antibiotic. Continue wicking
+to dry the ear. Follow-up in 5 days.
+If a child has a positive malaria test, give first-line oral antimalarial. Advise the mother to return in 3
+If no ear pain or discharge, praise the mother for her careful treatment. If she has not yet
+--- Page 34 ---
+UNCOMPLICATED SEVERE ACUTE MALNUTRITION
+After 14 days or during regular follow up:
+--- Page 35 ---
+GIVE FOLLOW-UP CARE FOR HIV EXPOSED AND INFECTED CHILD
+CONFIRMED HIV INFECTION NOT ON ART
+Follow up regularly as per national guidelines.
+HIV EXPOSED
+At each follow-up visit follow these instructions:
+Follow up regularly as per national guidelines. Ask the mother: Does the child have any problems?
+Do a full assessment including checking for mouth or gum problems, treat, counsel and follow up any
+new problem
+Ask the mother: Does the child have any problems?
+(cid:36)(cid:86)(cid:78)(cid:3)(cid:68)(cid:69)(cid:82)(cid:88)(cid:87)(cid:3)(cid:87)(cid:75)(cid:72)(cid:3)(cid:80)(cid:82)(cid:87)(cid:75)(cid:72)(cid:85)(cid:182)(cid:86)(cid:3)(cid:75)(cid:72)(cid:68)(cid:79)(cid:87)(cid:75)(cid:15)(cid:3)(cid:83)(cid:85)(cid:82)(cid:89)(cid:76)(cid:71)(cid:72)(cid:3)(cid:43)(cid:44)(cid:57)(cid:3)(cid:70)(cid:82)(cid:88)(cid:81)(cid:86)(cid:72)(cid:79)(cid:79)(cid:76)(cid:81)(cid:74)(cid:3)(cid:68)(cid:81)(cid:71)(cid:3)(cid:87)(cid:72)(cid:86)(cid:87)(cid:76)(cid:81)(cid:74)(cid:17)
+(cid:36)(cid:86)(cid:78)(cid:3)(cid:68)(cid:69)(cid:82)(cid:88)(cid:87)(cid:3)(cid:87)(cid:75)(cid:72)(cid:3)(cid:80)(cid:82)(cid:87)(cid:75)(cid:72)(cid:85)(cid:182)(cid:86)(cid:3)(cid:75)(cid:72)(cid:68)(cid:79)(cid:87)(cid:75)(cid:17)(cid:3)(cid:51)(cid:85)(cid:82)(cid:89)(cid:76)(cid:71)(cid:72)(cid:3)(cid:43)(cid:44)(cid:57)(cid:3)(cid:70)(cid:82)(cid:88)(cid:81)(cid:86)(cid:72)(cid:79)(cid:79)(cid:76)(cid:81)(cid:74)(cid:3)(cid:68)(cid:81)(cid:71)(cid:3)(cid:87)(cid:72)(cid:86)(cid:87)(cid:76)(cid:81)(cid:74)(cid:3)(cid:68)(cid:81)(cid:71)(cid:3)(cid:85)(cid:72)(cid:73)(cid:72)(cid:85)(cid:85)(cid:68)(cid:79)(cid:3)(cid:76)(cid:73)(cid:3)(cid:81)(cid:72)(cid:70)(cid:72)(cid:86)(cid:86)(cid:68)(cid:85)(cid:92)
+Home care:
+Plan for the next follow-up visit
+Counsel the mother about any new or continuing problems
+HIV testing:
+If new HIV test result became available since the last visit, reclassify the child for HIV according to the Advise the mother about hygiene in the home, in particular when preparing food
+test result.
+(cid:53)(cid:72)(cid:70)(cid:75)(cid:72)(cid:70)(cid:78)(cid:3)(cid:70)(cid:75)(cid:76)(cid:79)(cid:71)(cid:182)(cid:86)(cid:3)(cid:43)(cid:44)(cid:57)(cid:3)(cid:86)(cid:87)(cid:68)(cid:87)(cid:88)(cid:86)(cid:3)(cid:86)(cid:76)(cid:91)(cid:3)(cid:90)(cid:72)(cid:72)(cid:78)(cid:86)(cid:3)(cid:68)(cid:73)(cid:87)(cid:72)(cid:85)(cid:3)(cid:70)(cid:72)(cid:86)(cid:86)(cid:68)(cid:87)(cid:76)(cid:82)(cid:81)(cid:3)(cid:82)(cid:73)(cid:3)(cid:69)(cid:85)(cid:72)(cid:68)(cid:86)(cid:87)(cid:73)(cid:72)(cid:72)(cid:71)(cid:76)(cid:81)(cid:74)(cid:17)(cid:3)(cid:53)(cid:72)(cid:70)(cid:79)(cid:68)(cid:86)(cid:86)(cid:76)(cid:73)(cid:92)(cid:3)(cid:87)(cid:75)(cid:72)(cid:3)(cid:70)(cid:75)(cid:76)(cid:79)(cid:71)(cid:3)(cid:68)(cid:70)(cid:70)(cid:82)(cid:85)(cid:71)(cid:76)(cid:81)(cid:74)
+to the test result.
+If child is confirmed HIV infected
+Start on ART and enrol in chronic HIV care.
+Continue follow-up as for CONFIRMED HIV INFECTION ON ART
+If child is confirmed uninfected
+Continue with co-trimoxazole prophylaxis if breastfeeding or stop if the test resuls are after 6 weeks
+--- Page 36 ---
+CONFIRMED HIV INFECTION ON ART: THE FOUR STEPS OF
+FOLLOW-UP CARE
+STEP 1: ASSESS AND CLASSIFY STEP 2: MONITOR PROGRESS ON ART
+family members are receiving the care that
+they need
+Set a follow-up visit: if well, follow-up as per
+nastional guidelines. If problems, follow-up as
+indicated.
+(cid:51)(cid:68)(cid:74)(cid:72)(cid:3)(cid:22)(cid:21)(cid:3)(cid:82)(cid:73)(cid:3)(cid:26)(cid:25)(cid:3)
+All children aged 6 months or more with SEVERE ACUTE MALNUTRITION (oedema of both feet or WFH/L less than -3 z-scores or MUAC less than 115 mm) and no medical
+complication should be assessed for appetite.
+Appetite is assessed on the initial visit and at each follow-up visit to the health facility. Arrange a quiet corner where the child and mother can take their time to get accustomed to eating the
+RUTF. Usually the child eats the RUTF portion in 30 minutes.
+Explain to the mother:
+WHEN TO RETURN
+Advise the Mother When to Return to Health Worker
+FOLLOW-UP VISIT: Advise the mother to come for follow-up at the earliest time listed for the child's
+problems.
+If the child has: Return for
+follow-up in:
+PNEUMONIA 3 days
+PROBLEMS ARE USE ALL BOXES THAT MATCH THE
+INFANT'S SYMPTOMS AND
+Determine if this is an initial or follow-up visit for this
+PROBLEMS TO CLASSIFY THE
+problem.
+ILLNESS
+if follow-up visit, use the follow-up instructions.
+(cid:51)(cid:68)(cid:74)(cid:72)(cid:3)(cid:23)(cid:19)(cid:3)(cid:82)(cid:73)(cid:3)(cid:26)(cid:25)(cid:3)
+Skin pustules LOCAL Teach the mother to treat local infections at home
+movements.
+BACTERIAL Advise mother to give home care for the young
+If infant is sleeping, ask
+INFECTION infant
+Follow up in 2 days
+him/her.
+Does the infant move None of the signs of very Green: Advise mother to give home care.
+on his/her own? severe disease or local SEVERE DISEASE
+If the young infant is not bacterial infection OR LOCAL
+palms and soles. Are they
+yellow?
+Jaundice appearing after 24 Yellow: Advise the mother to give home care for the
+hours of age and JAUNDICE young infant
+Palms and soles not yellow Advise mother to return immediately if palms and
+If the young infant is older than 14 days, refer to a
+hospital for assessment
+Follow-up in 1 day
+No jaundice Green: Advise the mother to give home care for the
+NO JAUNDICE young infant
+THEN ASK: Does the young infant have diarrhoea*?
+Does the infant not move at all? slowly. mother giving frequent sips of ORS on
+the way
+Is the infant restless and irritable?
+Advise the mother to continue
+Pinch the skin of the abdomen. Does it go back:
+Very slowly (longer than 2 seconds)? Two of the following signs: Yellow: Give fluid and breast milk for some dehydration
+or slowly? Restless and irritable SOME (Plan B)
+Sunken eyes DEHYDRATION If infant has any severe classification:
+Skin pinch goes back Refer URGENTLY to hospital with
+Follow-up in 2 days if not improving
+Not enough signs to classify Green: Give fluids to treat diarrhoea at home and
+as some or severe NO DEHYDRATION continue breastfeeding (Plan A)
+* What is diarrhoea in a young infant?
+A young infant has diarrhoea if the stools have changed from usual pattern and are many and watery (more water than faecal matter).
+ASK young infant CONFIRMED HIV weeks
+Classify INFECTION Give HIV ART and care
+Has the mother and/or young infant had an HIV test? HIV Advise the mother on home care
+IF YES: Mother HIV positive AND Yellow: Give cotrimoxazole prophylaxis from age 4-6
+What is the mother's HIV status?: negative virological test HIV EXPOSED weeks
+Virological test POSITIVE or NEGATIVE only stopped less than 6 Do virological test at age 4-6 weeks or repeat 6
+Serological test POSITIVE or NEGATIVE weeks ago. weeks after the child stops breastfeeding
+OR Advise the mother on home care
+If mother is HIV positive and NO positive virological test Mother HIV positive, young Follow-up regularly as per national guidelines
+in child ASK: infant not yet tested
+Is the young infant breastfeeding now? OR
+or before it? young infant
+Is the mother and young infant on PMTCT ARV
+prophylaxis?*
+or young infant HIV INFECTION
+weight infant warm at home
+If thrush, teach the mother to treat thrush at home
+Advise mother to give home care for the young
+infant
+Follow-up any feeding problem or thrush in 2 days
+Follow-up low weight for age in 14 days
+Not low weight for age and Green: Advise mother to give home care for the young
+no other signs of inadequate NO FEEDING infant
+feeding. PROBLEM Praise the mother for feeding the infant well
+milk? If thrush, teach the mother to treat thrush at home
+mixing breast and other
+Let mother demonstrate or Advise mother to give home care for the young
+feeds before 6 months or
+explain how a feed is infant
+prepared, and how it is Using a feeding bottle or Follow-up any feeding problem or thrush in 2 days
+given to the infant. Low weight for age or
+Are you giving any breast Thrush (ulcers or white
+milk at all? patches in mouth).
+What foods and fluids in Not low weight for age and Green: Advise mother to give home care for the young
+addition to replacement no other signs of inadequate NO FEEDING infant
+feeds is given? feeding. PROBLEM Praise the mother for feeding the infant well
+Hold the infant semi-upright on the lap.
+Put a measured amount of milk in the cup.
+Hold the cup so that it rests lightly on the infant's lower lip.
+Tip the cup so that the milk just reaches the infant's lips.
+Allow the infant to take the milk himself. DO NOT pour the milk into the infant's mouth.
+--- Page 55 ---
+COUNSEL THE MOTHER
+ADVISE THE MOTHER TO GIVE HOME CARE FOR THE YOUNG
+INFANT
+1. EXCLUSIVELY BREASTFEED THE YOUNG INFANT
+3. WHEN TO RETURN:
+Follow up visit
+If the infant has: Return for first follow-up in:
+JAUNDICE 1 day
+LOCAL BACTERIAL INFECTION 2 days
+--- Page 56 ---
+GIVE FOLLOW-UP CARE FOR THE YOUNG INFANT
+ASSESS EVERY YOUNG INFANT FOR "VERY SEVERE DISEASE" DURING FOLLOW-UP VISIT
+LOCAL BACTERIAL INFECTION
+After 2 days:
+--- Page 57 ---
+JAUNDICE
+After 1 day:
+Treatment:
+If palms and soles are yellow, refer to hospital.
+If palms and soles are not yellow, but jaundice has not decreased, advise the mother home care and ask her to return for follow up in 1 day.
+If jaundice has started decreasing, reassure the mother and ask her to continue home care. Ask her to return for follow up at 2 weeks of age. If jaundice continues beyond two weeks of age, refer
+the young infant to a hospital for further assessment.
+FEEDING PROBLEM
+Counsel the mother about any new or continuing feeding problems. If you counsel the mother to make significant
+changes in feeding, ask her to bring the young infant back again.
+If the young infant is low weight for age, ask the mother to return 14 days of this follow up visit. Continue follow-up until the infant is gaining weight well.
+Exception:
+If you do not think that feeding will improve, or if the young infant has lost weight, refer the child.
+--- Page 58 ---
+THRUSH
+If thrush is the same or better, and if the infant is feeding well, continue half-stregth gentian violet for a total of 7 days.
+CONFIRMED HIV INFECTION OR HIV EXPOSED
+A young infant classified as CONFIRMED HIV INFECTION or HIV EXPOSED should return for follow-up visits regularly as per national guidelines.
+Follow the instructions for follow-up care for child aged 2 months up to 5 years.
+(cid:51)(cid:68)(cid:74)(cid:72)(cid:3)(cid:24)(cid:23)(cid:3)(cid:82)(cid:73)(cid:3)(cid:26)(cid:25)(cid:3)
+on one side of ZOSTER If eye involved give acyclovir 20 mg /kg 4 times daily for 5 days Haemorrhagic vesicles,
+body with intense pain Give pain relief necrotic
+or scars Follow-up in 7 days ulceration
+plus shooting pain. Rarely recurrent, disseminated
+Herpes zoster is or multi-dermatomal
+MANAGEMENT OF THE SICK CHILD AGED 2 MONTHS UP TO 5 YEARS
+Name: Age: Weight (kg): Height/Length (cm): (cid:55)(cid:72)(cid:80)(cid:83)(cid:72)(cid:85)(cid:68)(cid:87)(cid:88)(cid:85)(cid:72)(cid:3)(cid:11)(cid:131)(cid:38)(cid:12)(cid:29)
+Ask: What are the child's problems? Initial Visit? Follow-up Visit?
+ASSESS (Circle all signs present) CLASSIFY
+CHECK FOR GENERAL DANGER SIGN General danger sign
+DOES THE CHILD HAVE DIARRHOEA? Yes __ No __
+For how long? ___ Days Look at the childs general condition. Is the child:
+Is there blood in the stool? Lethargic or unconscious? Restless and irritable?
+Offer the child fluid. Is the child:
+TREAT
+Remember to refer any child who has a danger sign and no other severe classification
+Return for follow-up in ... days. Advise mother when to return immediately. Give any immunization and feeding advice needed today.
+(cid:51)(cid:68)(cid:74)(cid:72)(cid:3)(cid:25)(cid:20)(cid:3)(cid:82)(cid:73)(cid:3)(cid:26)(cid:25)(cid:3)
+recommended first-line
+3. ____________________________________________________________
+PROVIDE FOLLOW-UP CARE Follow-up according to national guidelines NEXT
+DATE:
+_______
+--- Page 68 ---
+FOLLOW-UP CARE FOR CONFIRMED HIV INFECTION ON ART: SIX STEPS
+Name: Age: Weight (kg): Height/legth (cm): (cid:55)(cid:72)(cid:80)(cid:83)(cid:72)(cid:85)(cid:68)(cid:87)(cid:88)(cid:85)(cid:72)(cid:3)(cid:11)(cid:131)(cid:38)(cid:12)(cid:29) Date:
+Circle all findings
+Severe skin rash
+Yellow eyes
+Assess, classify, treat, and follow-up main symptoms according to IMCI guidelines.
+Difficulty breathing and severe abdominal pain Refer if necessary.
+Fever, vomiting, rash (only if on Abacavir)
+MANAGEMENT OF THE SICK YOUNG INFANT AGED UP TO 2 MONTHS
+Name: Age: Weight (kg): (cid:55)(cid:72)(cid:80)(cid:83)(cid:72)(cid:85)(cid:68)(cid:87)(cid:88)(cid:85)(cid:72)(cid:3)(cid:11)(cid:131)(cid:38)(cid:12)(cid:29)
+Ask: What are the infant's problems?: Initial Visit? Follow-up Visit?
+CHECK FOR SEVERE DISEASE AND LOCAL BACTERIAL INFECTION
+DIARRHOEA? move only when stimulated?
+not move even when stimulated?
+--- Page 71 ---
+(cid:51)(cid:68)(cid:74)(cid:72)(cid:3)(cid:25)(cid:26)(cid:3)(cid:82)(cid:73)(cid:3)(cid:26)(cid:25)(cid:3)
+--- Page 78 ---
+GIVE GOOD HOME CARE FOR YOUR CHILD
+._-
+FOA ANY SICK Ctll.O .
+• Cough or difficulty breathing, indicates initiation of specific
+• Diarrhoea. outpatient treatment.
+• Fever, and • "GREEN" indicates supportive home care,
+• Ear infection.
+• In young infants, the main symptoms include: IMCI management procedUl'es use a limited
+at An essential component of IMCI is the
+€) Then in addition, all sick children are routinely
+counselling of caregivers regarding home care:
+checked for:
+• Appropriate feeding and fluids,
+• When to return to the clinic immediately, and
+• HIV status in high HIV settings, and
+• When to return for follow-up
+• Other potential pl'Oblems.
+(cid:51)(cid:68)(cid:74)(cid:72)(cid:3)(cid:26)(cid:24)(cid:3)(cid:82)(cid:73)(cid:3)(cid:26)(cid:25)(cid:3)

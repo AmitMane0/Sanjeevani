@@ -1,0 +1,165 @@
+======================================================================
+  Topic: Headache
+======================================================================
+  Source Document: National Treatment Guidelines for Antimicrobial Use in Infectious Diseases
+  Source: NCDC
+  Document URL: https://ncdc.mohfw.gov.in/uploads/resource/1769332642_File622.pdf
+  Keywords: headache, migraine, tension headache, intracranial, meningitis, encephalitis
+  Extracted: 2026-07-21 07:23:44
+======================================================================
+
+SPONTANEOUS BACTERIAL PERITONITIS ........................................................................................................................................... 59
+ACUTE PANCREATITIS ............................................................................................................................................................................. 59
+ACUTE BACTERIAL MENINGITIS ........................................................................................................................................................... 60
+BRAIN ABSCESS ......................................................................................................................................................................................... 60
+INFECTIVE ENDOCARDITIS ..................................................................................................................................................................... 60
+Empirical Therapy si justified in patients with life threatening infections, in ICU settings and while awaiting results of culture.
+The timing of initial therapy should be guided by the patient’s condition and urgency of the situation. In critically ill patients
+e.g. patients in septic shock or bacterial meningitis therapy should be initiated immediately after or concurrently with
+collection of diagnostic specimens. In other conditions wehere patient is stable, antimicrobial therapy should be deliberately
+withheld until appropriate specimens have been collected and submitted to the microbiology laboratory e.g when treating a
+in bacteria. However, some antimicrobials are bactericidal against certain organisms may act as bacteriostatic against others
+and vice versa. Unfortunately such distinction is not significant in vivo. Bactericidal agents are preferred in the case of serious
+infections to achieve rapid cure (e.g in cases of meningitis and endocarditis).
+There are few conditions where combination antimicrobial therapy is contemplated. These include conditions where
+synergism of antimicrobials established or cases of infection withspecific microbes, where monotherapy is not generally
+Organisms (presumptive antibiotics) antibiotics
+Acute bacterial S. pneumoniae, Ceftriaxone Chloramphenicol if Antibiotics should be
+Meningitis H.influenzae, 2 g IV 12hourly/ Cefotaxime patient is allergic to started as soon as the
+Neisseria 2 g IV 4-6hourly penicillin possibility of bacterial
+meningititidis meningitis becomes
+evident, ideally within
+10-14 days treatment 30 minutes. Do not
+susceptibilities are
+known.
+Meningitis-Post- Staphylococcus Meropenem 2gm IV 8 May need intra
+neurosurgeryor epidermidis, hourly ventricular therapy in
+Penetratinghead Staphylococcus AND severe cases
+Acinetobacter
+baumanii
+Meningitis with basilar S.pneumoniae, Ceftriaxone 2gm IV 12 Dexamethasone
+skull fractures H. influenzae hourly 0.15mg/kg IV 6
+For 14 days hourlyfor 2-4days (1st
+Meropenem+ 20 mg/kg/dose 12 hly 8hly IV 2-3 weeks
+Vancomycin 15 mg/kg/dose 12 hly 8hly
+ Treat bacterial meningitis due to Gram-negative bacilli or Staphyloccocus sp for at least 21 days.
+For 2 months and above –
+Inj Ceftriaxone (100mg/kg/day-2 divided dosage) for 10 -14 days
+weeks.
+ With confirmed meningococcal disease, treat with intravenous Ceftriaxone for 7 days
+ H influenzae type b meningitis is treated with intravenous Ceftriaxone for 10 days
+ S pneumoniae meningitis is treated with intravenous Ceftriaxone for 14 days
+ Bacterial meningitis due to Staphyloccocus sp is treated for at least 21 days.
+Chemoprophylaxis for Meningococcal Disease Contacts (including non-vaccinated Hospital Staff): To be effective in
+preventing secondary cases, chemoprophylaxis must be initiated as soon as possible (i.e. not later than 48 hours after diagnosis
+b. Children with CAP (acute pneumonia like presentation with radiological evidence of patchy or lobar
+consolidation) who also have or develop extrapulmonary manifestations like myocarditis, hemolytic
+anemias, glomeruonephritis, aseptic arthritis, CNS problems (aseptic meningitis, encephalitis, ataxia), etc.
+c. Non response to first line antibiotics in children who are immunized with Hib/PCV and have no suppurative
+complications of CAP.
+And
+Inj. Gentamicin 5-7.5 mg/kg/dose 24 hrly 24hrly IV 7-10
+o In cases with severe sepsis (Sclerema/ Shock / suspicion of meningitis) Inj Cefotaxime 200 mg/kg/day IV in 4 div doses)
++ Amikacin (15mg/kg/d) is recommended
+o If sepsis is suspected to be health care associated or if there is no response in 48-72 hours of initial therapy or if there is
+Amikacin.
+o Vancomycin can be added to the regime if staphylococcus is suspected.
+b. NEONATAL MENINGITIS
+Antibiotic Dose Frequency Route Duration
+< 7 days > 7 days (Weeks)
+regarding the nature of disease. The treating doctor may not have difficulty in choosing the appropriate antibiotic to treat a
+disease caused by a single microorganisms e.g scarlet fever, typhoid, anthrax, as microbiological diagnosis is implicit in
+clinical diagnosis. However, diseases such as pneumonia, meningitis and urinary tract infection can be caused by spectrum
+of bacterial species and doctor may be wrong if he has to guess which antimicrobial agent to use. In such instances one
+should seek a bacteriological diagnosis.
+1. Empiric or proven TB as a part of ATT (4 drug regimen)
+Rifampicin should not be prescribed in our country for any treatment other than for Mycobacteria and for
+chemoprophylaxis of meningoccal meningitis in clinically indicated population
+Rifampicin should not be prescribed alone as an anti-bacterial.
+The following criteria has been proposed for initiating Aminoglycosides –
+ Second line agent in neutropenic patients with septicaemia or pneumonia
+ Empiric therapy of CAPD associated peritonitis (not children), 1g IV stat then 125mg/litre in each bag
+ Empiric therapy of post operative, post traumatic or shunt associated meningitis
+ Empiric therapy of infective exacerbation of cystic fibrosis
+3. PIPERACILLIN - TAZOBACTAM
+--- Page 47 ---
+ Bacterial meningitis,
+ Pyelonephritis in children,
+ Empiric therapy of septicaemia in children,
+ Prosthetic valve endocarditis
+8. TEICOPLANIN
+Teicoplanin is a suitable alternative to vancomycin for all indications for Vancomycin except meningitis:
+ patients receiving out-patient/home parenteral therapy with glycopeptidesafter loading dosages
+ inability to tolerate vancomycin
+200mg/kg/day in 4
+divided doses for
+meningitis
+Ceftazidime Hypersensitivity reaction, dizziness, rash, Intravenous 75-100mg/kg/day in 1-2g q 8-12 hourly (IV)
+diarrhea, colitis, exfoliative dermatitis, 3 divided doses
+thrombocytopenia Intramuscular 100mg/kg/day in
+meningitis (IV)
+Ceftriaxone Gall bladder sludging , transient elevation Intravenous 50-100 mg/kg/day in 1-2gm q 12-24 hourly
+of liver enzymes, renal toxicity 2 divided doses
+Meningitis
+100mg/kg/day in 2
+divided doses
+Pneumocystis
+jirovecii pneumonia
+Ertapenem Diarrhoea, nausea, vomiting, headache, Intravenous 3-12 years: 13 years and above
+hallucination, seizures, arrhythmia, 15mg/kg/day twice 1gm IV infusion/ IM
+pseudomembranous colitis, dose Intramuscular daily. (not to exceed once daily in 3-5 ml of
+Erythromycin Arrhythmia Jaundice Oral 40on 4 divided doses 250-500mg q 6 hourly
+Furazolidine Avoid alcohol, tyramine containing food, Oral 100mg 3-4 times a 100mg 3-4 times a day
+Mao inhibitors, Nausea headache, day 5mg/kg in 3-4
+dizziness, fall in BP, urticarial, safety in divides doses (not
+pregnancy unknown below one year)
+Meropenem Hypotension, transient elevation of liver Intravenous 7.5 mg/kg/day/dose 1.5-3gm/day in 3
+enzymes, renal modification in renal Oral (IV) divided doses in divided doses 6gm/day
+failure meningitis in meningitis
+Metronidazole Nausea, metallic taste, disulfuran like Intravenous 7.5 mg/kg/day dose 3 500-700 q 8 hourly
+reaction with alcohol, peripheral Oral times/day
+National Vector Borne Disease Control Programme (NVBDCP):
+NVBDCP Is an umbrella programme for prevention and control of vector borne diseases viz. Malaria, Japanese
+Encephalitis (JE), Dengue, Chikungunya, Kala-azar and Lymphatic Filariasis. Out of these six diseases, two diseases
+--- Page 58 ---
+namely Kala-azar and Lymphatic Filariasis have been targeted for elimination by 2015. Malaria, Filaria, Japanese
+Encephalitis, Dengue and Chikungunya are transmitted by mosquitoes whereas Kala-azar is transmitted by sand-flies.
+The transmission of vector borne diseases depends on prevalence of infective vectors and human vector contact,
+which is further influenced by various factors such as climate, sleeping habits of human, density and biting of vectors
+http://nlep.nic.in/pdf/Guidelines%20for%20Primary,%20Secondary%20and%20TLC%20(Atul%20Shah%2
+0247.2012.pdf
+Guidelines on clinical management of acute encephalitis syndrome including Japanese encephalitis 2009
+http://nvbdcp.gov.in/Doc/Revised%20guidelines%20on%20AES_JE.pdf
+Guidelines on Filariasis Control in India & Its Elimination
+ENTERIC FEVER
+Acute non-complicated disease: Acute typhoid fever is characterized by prolonged fever, altered bowel function (constipation
+in adults, diarrhea in children), headache, malaise and anorexia. Bronchitic cough and exanthem (rose spots on chest ,
+abdomen, and trunk) may be seen in the early disease.
+Complicated disease: Severe disease can have abdominal pain, occult blood in stools, malena, perforation peritonitis,
+In patients with infected necrosis, antibiotics known to penetrate pancreatic necrosis, such as carbapenems, quinolones, and
+metronidazole, may be useful in delaying or sometimes totally avoiding intervention, thus decreasing morbidity and mortality.
+ACUTE BACTERIAL MENINGITIS
+Acute bacterial meningitis (ABM) is a potentially life-threatening neurological emergency.
+Patients generally presents with short history of high-grade fever with prominent headache, neck stiffness, photophobia,
+nausea, vomiting and altered mental status (lethargy to coma). Infants, elderly, and immunocompromised patients may show
+only mild behavioural changes with low-grade fever and little clinical evidence of meningeal inflammation.
+glucose (<40% of serum glucose) and marked pleocytosis (100-10,000 white blood cells/μl, (normal <5) with 60% or greater
+polymorphonuclear leucocytes.
+Pyogenic meningitis should be differentiated from tubercular meningitis, which has relatively longer history of low to high
+grade of fever, constitutional symptoms, and CSF shows lymphocytic predominance, normal to mildly reduced sugar and
+raised proteins.
+vascularized capsule. The most important investigation to diagnose brain abscesses is cranial imaging, either cranial
+tomography (CT) or magnetic resonance imaging (MRI).
+Headache is the most common presenting symptom of brain abscess. Fever is generally present but its absence does not rule
+out the diagnosis. Mostly patients have a focal neurologic deficit such as hemiparesis, apahasia, visual field defects depending
+on the location of abscess.
+2. Fever defined as temperature >38°C
+3. Vascular phenomena (including those detected by imaging only): major arterial emboli, septic pulmonary infarcts,
+infectious (mycotic) aneurysm, intracranial haemorrhage, conjunctival haemorrhages, and Janeway’s lesions
+4. Immunological phenomena: glomerulonephritis. Osler’s nodes, Roth’s spots, and rheumatoid factor
+5. Microbiological evidence: positive blood culture but does not meet a major criterion as noted above or serological
+--- Page 62 ---
+Sudden onset of fever, productive cough, chest pain, shortness of breath and (in some cases) pleuritic chest pain; systemic
+symptoms like headache, bodyache and delirium are more severe with atypical pneumonia.
+For assessment of the severity of pneumonia “CURB- 65” severity score can be used-
+Confusion,

@@ -1,0 +1,25 @@
+======================================================================
+  Topic: Headache
+======================================================================
+  Source Document: Emergency and Injury Care at District Hospitals (NITI/AIIMS Study)
+  Source: AIIMS
+  Document URL: https://www.niti.gov.in/sites/default/files/2023-02/AIIMS_STUDY_2_0.pdf
+  Keywords: headache, migraine, tension headache, intracranial, meningitis, encephalitis
+  Extracted: 2026-07-21 07:22:27
+======================================================================
+
+• Alcohol
+L 5. Pallor/ Known Anaemia for Transfusion L • Anticoagulant
+6. Fever with Headache/ chest Pain / Jaundice
+• LOC and vomiting
+7. Fever in patient on chemotherapy / HIV Patients /
+8. Drug overdose, Poisoning with stable vital signs
+O 9. Painful swelling / wound O
+10. Headache, dizziness
+W 11. Unable to pass stool W
+12.Unable to pass urine
+emergency care. District hospitals often lack trained staff, adequate infrastructure, and supply of
+consumables.(14)Triage is rarely practiced. As a result, impressive but non-life-threatening extremity
+trauma may take precedence over bacterial meningitis or myocardial infarction.
+There are no dedicated trauma surgeons and very few designated trauma centres in India.
+Orthopedic surgeons lead the trauma response in 50% of facilities.(15) In the remainder; the

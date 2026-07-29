@@ -1,0 +1,53 @@
+======================================================================
+  Topic: Common infectious diseases
+======================================================================
+  Source Document: Intrapartum Care for Women with Medical Conditions (NG121)
+  Source: NICE
+  Document URL: https://www.ncbi.nlm.nih.gov/books/NBK576723/bin/bm1.pdf
+  Keywords: infectious, infection, bacterial, viral, antimicrobial, antibiotic, epidemic, outbreak, sepsis, dengue, malaria, typhoid, cholera
+  Extracted: 2026-07-21 07:24:23
+======================================================================
+
+o fetal blood sampling
+o use of anti-pyretics
+ Intrapartum care for women with sepsis:
+o mode of birth
+o anaesthesia and analgesia
+Supplement 1: Methods
+o fetal monitoring
+o antimicrobial therapy
+o management for the woman immediately after the birth
+ Intrapartum care for women with intrapartum haemorrhage:
+woman or the baby?
+[M] Intrapartum Mode of birth What is the optimal mode of Intervention
+care for women birth for women with sepsis?
+with sepsis
+[M] Intrapartum Anaesthesia and What are the most effective Intervention
+care for women analgesia and safe methods of
+with sepsis anaesthesia for women with
+sepsis in labour?
+care for women analgesia and safe methods of analgesia
+with sepsis for women with sepsis in
+labour?
+[M] Intrapartum Fetal monitoring How should fetal monitoring be Intervention and
+care for women managed for women with diagnostic
+with sepsis sepsis who present in labour?
+[M] Intrapartum Antimicrobial What is the most clinical and Intervention
+care for women therapy cost effective antimicrobial
+with sepsis therapy for women with sepsis
+in labour?
+[M] Intrapartum Management for What is the most appropriate Intervention
+care for women the woman management for women with
+with sepsis immediately after sepsis in the first 24 hours after
+the birth the birth?
+[N] Intrapartum Management of What is the optimal Intervention
+databases with an economic search filter applied: Medline, CCTR and Embase. A
+specific health economic search was undertaken for the review question about
+antimicrobial therapy for women with sepsis as the full title of the question contained
+the phrase ‘cost effectiveness’. For this question the NHS EED and HTA databases
+were searched as well as the Medline, CCTR and Embase databases, where an
+guideline
+ a search tailored specifically to the review question about clinical and cost
+effectiveness of antimicrobial therapy for women in labour with sepsis.
+Titles and abstracts of articles identified through the economic literature searches
+were independently assessed for inclusion using the predefined eligibility criteria

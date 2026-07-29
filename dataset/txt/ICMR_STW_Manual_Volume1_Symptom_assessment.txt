@@ -1,0 +1,1674 @@
+======================================================================
+  Topic: Symptom assessment
+======================================================================
+  Source Document: STW Manual Volume 1 - Standard Treatment Workflows
+  Source: ICMR
+  Document URL: https://www.icmr.gov.in/icmrobject/custom_data/pdf/downloadable-books/STW_Manual_v1.pdf
+  Keywords: symptom, assessment, evaluation, clinical signs, history, examination, presentation, complaint, clinical assessment, diagnostic
+  Extracted: 2026-07-21 07:23:32
+======================================================================
+
+ATRIAL FIBRILLATION
+ICD-10-I48.91
+SYMPTOMS
+LOOK FOR PRECIPITATING CATEGORIZE AF
+- Rapid rate palpitations with or without
+instability combination
+CONVERSION TO NSR
+Uncontrolled symptoms despite HR Unacceptable rate control drug side
+Hemodynamic instability Patients’ preference
+control effects
+AT PHC/ CHC: BASIC INVESTIGATIONS:
+• Ventricular rate
+• Detailed clinical evaluation • Chamber enlargement
+• Hemograms
+• Basic investigations • Pre-excitation
+• Blood sugar, Creatinine
+• Careful ECG evaluation • Prior MI
+• Electrolytes
+• Start OAC if indicated (based on Stroke risk) • Bundle branch block
+• Plain X-ray chest
+• Immediate cardioversion after heparinization,if
+• Thyroid evaluation
+hemodynamic instability CHF
+• Liver function test
+• Consider RFA in select patient
+MANAGEMENT ALGORITHM
+Sign/ symptoms suugestive of AF
+Confirm by 12 channel rhythm strip
+Hemodynamic Instability
+Yes
+Yes No
+Drug version CHF Symptomatic
+Successful Yes No Yes No
+HR control
+Ministry of Health and Family Welfare, Government of India
+Standard Treatment Workflow (STW) for the Management of
+BRADYARRTHYMIAS IN SYMPTOMATIC PATIENTS
+ICD-10-R00.1
+Syncope/ presyncope/ dizziness
+any of the Lethargy/ fatigue
+following
+symptoms,
+AND a pulse
+rate < 50bpm:
+Breathlessness/ chest pain on
+exertion
+BASIC EVALUATION
+HISTORY EXAMINATION TESTS TO BE DONE
+• Syncope/ presyncope: frequency, associated fall/ injury/ incontinence • Drowsiness/ impaired Patient presenting to PHC/CHC:
+• Exertional angina or known coronary artery disease consciousness • 12-lead ECG
+• Patient with an implanted pacemaker or other device • Blood sugar
+• Yellow oleander poisoning
+EVALUATION AND TREATMENT OF UNSTABLE PATIENTS EVALUATION AND MANAGEMENT OF STABLE PATIENTS
+1. TREATMENT OF ASSOCIATED CONDITIONS Findings on 12-lead ECG
+- Hyperkalemia
+ii. iv insulin (1 U/kg bolus followed by 0.5 U/kg/h) with glucose monitoring(or) iv • Other conduction disorders with 1:1 AV
+glucagon if available conduction
+2. TEMPORARY PACEMAKER INSERTION • Non-diagnostic ECG
+(iv dopamine or adrenaline may be given till the time TPI can be placed)
+INDICATIONS FOR URGENT TREATMENT/REFERRAL GENERAL APPROACH TO PATIENTS WITH SYMPTOMATIC BRADYCARDIA
+• Hypotension (SBP <90 mmHg), impaired consciousness or 1. Rule out associated conditions
+ongoing chest pain - Renal dysfunction, hyperkalemia
+• Recurrent or ongoing syncope/presyncope - Drug toxicity (BB, CCB, clonidine, Lithium)
+• Associated headache with or without neurologic deficit (suspect - Sleep apnea (clinical scoring systems such as Epworth
+intracranial event) Sleepiness Scale may be used for initial assessment)
+• Patient with a pre-existing device
+• If ECG available, evidence of any of the following 2. Transthoracic echocardiography
+AV NODAL DISEASE SINUS NODE DYSFUNCTION OTHER CONDUCTION DISORDERS WITH 1:1 AV
+CONDUCTION
+• Complete heart block, advanced AV block, • Symptomatic patients with sinus
+or Mobitz Type II block pauses > 3 s long with symptom
+• Symptomatic patients with HV ≥100 ms on EPS
+• Symptomatic patients with AV block other correlation
+• Others (alternating BBB, infiltrative/ neuromuscular
+than above • Asymptomatic patients with sinus
+disease)
+• Associated neuromuscular disease pauses > 6 s long
+1. SND with intact AV conduction 1. Advanced imaging (cMRI) may be needed if infiltrative disease
+- Atrial-based single or dual chamber pacing is suspected
+- VVI pacing is reasonable if symptoms are 2. Ambulatory ECG may be needed
+infrequent - In patients with first or second degree AV block for
+2. AV node disease symptom correlation
+- VVI/Dual chamber pacing in patients with - In patients with suspected sinus node disease for
+LVEF >50% detection of pauses and symptom correlation
+- CRT (or HBP) in patients with LVEF - In symptomatic patients with LBBB or bifascicular block
+36-50% and requiring ventricular pacing 3. Implantable Loop Recorder and EPS (consult published society
+>40% of the time guidelines)
+ICD-10-I50.9
+ADDITIONAL INFORMATION
+SYMPTOMS Raised JVP • Prior history of respiratory illness like
+asthma or COPD
+1. Dyspnea/ orthopnea/ PND Pulmonary Cardiomegaly • Known patient of CHF/ similar illness in
+2. Pink frothy sputum Oedema past with response to therapy
+3. Dependent pedal edema • Prior history of RHD, CAD, pregnancy,
+4. Recent weight gain cancer chemotherapy
+5. Easy fatiguability Pleural • Risk factors: HT, DM, smoking,
+a. ICD: In selected patients (Ref Arrhythmia STW)
+• CHF uncontrolled,
+b. BiV: Consider in NYHA class II/ III Symptomatic patient ,
+• Unstable hemodynamics
+EF <35%, QRS >150msec in sinus rhythm with LBBB
+• Hemogram, ESR X RAY • Pathological Q wave • Prolonged ECG monitoring
+• Blood sugar • Conduction abnormalities, • 2D Echocardiography • Coronary angiography
+• Urine examination • Cardiomegaly especially LBBB • BNP/NT pro-BNP • Radionuclide imaging
+• Urea/ Creatinine • Pulmonary venous • Chamber enlargement • Troponin • CT scan
+• Sodium/ Potassium congestion • Atrial fibrillation • Lipid profile • MRI
+• Dose 20-80 mg daily PO • Dose 3.125 to 25 mg twice daily PO • Dose 2.5 to 10 mg twice daily PO
+• Intravenous 10-40 mg SOS in acute stage • Start after decongestion with low dose • Start with low dose with BP >100
+• Change to oral when symptoms subside with BP > 100 mmHg and HR >60/ min mmHg, normal electrolyte and
+• Monitor serum electrolytes, creatinine and uric acid • Uptitrate dose 1-2 weekly till maximum creatinine less than 2.5 mg/dl
+on therapy tolerable dose • Uptitrate dose 1-2 weekly till maximum
+• Keep watch on BP, heart rate and tolerable dose
+SPIRONOLACTONE recipitation of CHF symptoms • Keep watch on BP and electrolytes
+• Dose 25-50 mg once daily PO • Increase diuretics and reduce carvedilol before every increment and on
+• Keep watch on serum potassium and creatinine to manage reappearance of CHF follow-up
+• Consider atypical
+For management: refer to STEMI/ NSTEMI STW
+presentation: Exertional
+fatigue or breathlessness
+or profuse sweating or
+1. Control angina : 2. Echocardiography for LV function or structural heart uncontrolled choose from trimetazidine,
+Metoprolol disease nicorandil ranolazine and ivabid
+Add nitrates if symptoms 3. Risk stratify by exercise treadmill test in low, intermediate 2. Risk stratify with exercise treadmill test if not
+not controlled or high risk (DUKE risk score) for cardio-vascular events , if already done
+2. ECG for Q waves, ST - T patient is ambulatory and ECG is interpretable 3. Stress imaging if following:
+centre therapy indicated
+3. Refer to tertiary centre when - High risk on non-invasive testing 5. Stress on continuing dual anti-platelets
+change in symptomatic status - Cardiac arrest survivor or documented VT (aspirin and clopidogrel) after PCI
+This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are
+based on expert opinions and available scientific evidence. There may be variations in the management of an individual patient based on his/her specific condition, as decided by the
+• Easily reproduced with post-meal exertion
+3. New onset effort angina of less than 1 month in CCS class II/
+• Consider atypical presentation: Exertional
+fatigue or breathlessness or profuse III
+sweating or epigastric discomfort/ syncope 4. Post infarction angina
+2. Radial route preferred B. If Transfer to PCI capable hospital not feasible
+3. Preferably within 90 minutes THROMBOLYSE
+1. Within 12 hours of symptom onset, if no contra-indication
+DURING PROCEDURE 2. Preferably with fibrin specific agent Tenecteplase/ TPA/ Reteplase or Streptokinase,
+if fibrin-specific are unavailable
+LOOK FOR OTHER Unequal or absent peripheral pulses Dissection of Aorta
+CAUSES OF CHEST
+Respiratory evaluation Pleuritis/ Pneumonitis/ embolism/ pneumothorax
+PAIN (ONGOING OR
+Pericardial rub
+Oral beta-blocker if LVEF is less than 40% 1.5 million units IV over 60 min 3-24 hours
+*The time point the diagnosis is
+confirmed with patient history &
+ECG ideally within 10mins from
+Coronary
+• Associated with sweating CCS class III
+• Easily reproduced with post-meal exertion 3.New onset effort angina of less than 1 month in
+• Consider atypical presentation: Exertional CCS class II/ III
+fatigue or breathlessness or profuse sweating 4.Post infarction angina
+or epigastric discomfort
+Refer as emergency to nearest Primary PCI/Thrombolysis capable centre
+SIGNS
+Rest pain beyond 24hrs or without above features may be referred early for further evaluation
+Dissection of aorta Respiratory Evaluation:
+LOOK FOR OTHER Pericardial Neuralgia or
+CAUSES OF PROLONGED (unequal/ absent peripheral Pleuritis/ pneumonitis/ rub herpes
+PCI capable centre 5.Add nitrates if needed
+- Refer Low risk for further 6.Management for different Revascularization:
+evaluation to DH risk categories: 1. Discuss pros & cons of re-vascularization and prolonged dual anti-platelet therapy
+4. Refer to PCI capable centre if: -Very high,High or 2. Revascularize if anatomy is suitable
+- Acute LVF Intermediate risk 3. Prefer CABG over PCI in DM with multivessel disease or left main disease
+High risk: same-day transfer
+ESSENTIAL INVESTIGATIONS Intermediate risk: transfer for PCI withing 72 h Non-invasive
+1. Hemogram Low risk: transfer if pursuing invasive Invasive evaluation ischaemic testing
+2. Creatinine treatment
+3. Sugar, HbA1C
+RELATED CLINICAL SCENARIOS
+Recurrent acute sinusitis is episodes of acute sinusitis interspersed
+with symptom free intervals of more than 3 months in duration.
+WHEN TO SUSPECT?
+Symptoms with duration less than 7 days are treated as viral
+Usually a sequela of viral
+upper respiratory infection.
+nasal blockage/ nasal
+discharge and facial pain/
+hyposmia beyond 7 days Invasive fungal sinusitis is suspected if in addition to above symptoms
+(maximum upto 3 months) the following are present: facial hyposthesia, facial skin/palatal/ turbinate
+discoloration and proptosis/ diplopia/ reduced or loss of vision
+Children may present with acute febrile illness/cough
+associated with these symptoms.
+ALTERNATIVE CLINICAL SCENARIOS
+∙ Consider alternate diagnosis if: Unilateral symptoms/ Bleeding/ Crusting/ Cacosmia (foul smell)
+∙ Rule out other contributory factors: Allergy/ upper alveolar dental caries/ DNS/ LPR/ smoking.
+∙ Rhinorrhoea and nasal congestion in second trimester of pregnancy is considered hormonal in etiology and is to be managed with
+∙ Non-resolution with oral antibiotics for ten days
+∙ Pointers of invasive fungal sinusitis (Facial hypoesthesia, facial skin/palatal/turbinate discoloration)
+CLINICAL EXAMINATION LABORATORY INVESTIGATIONS
+PRELIMINARY Desirable in non-resolving/worsening cases despite antibiotic
+therapy
+∙ Anterior rhinoscopy: Discharge, bleeding, crusting, polyposis
+∙ Oral examination: Dental caries, post nasal drip, palatal discolouration
+∙ Assess for contributory factors listed above ∙ Endoscopy- for guided nasal swabs/ KOH smear
+∙ CT PNS (for suspected complications / non-resolving cases on
+opted for patients intolerant/ sensitive to penicillins. ∙ Orbital/ intracranial
+∙ Topical budesonide/ mometasone nasal spray once/twice a day for 2 weeks provides earlier complications
+symptomatic relief. ∙ Non-resolution of symptoms
+∙ Normal saline nasal washes help in clearing secretions and improved effect of topical with atleast 7 days of oral
+medications
+antibiotics
+∙ Topical/ oral decongestant (Oxymetazline/ pseudoephedrine) for 3-5 days relieves symptoms.
+∙ Worsening of symptoms while
+∙ Adequate hydration and steam inhation.
+on oral antibiotics
+WHEN TO SUSPECT? laryngopharyngeal swelling complications
+a. Fever with headache
+If symptoms persist for reflux, smoking
+b. Neck stiffness
+more than 12 weeks: • Adenoid hypertrophy,
+nasal obstruction/
+smoking in children e. Vomiting
+nasal discharge and • Medications and RED Orbital symptoms
+facial pain/ reduced hormones associated a. Periorbital edema/ erythema
+sense of smell FLAG b. Displaced globe
+TREATMENT OF CRS
+IN ALL PATIENTS,
+• Mild/ moderate symptoms (no significant congestion/ discharge/
+ESPECIALLY IN THE
+polypi/complications)
+Fluticasone furoate/ Mometasone) after discussing risk - benefit - 4. Consider AIT if indicated.
+cost issues with patient regarding steroid sprays
+If no symptomatic relief to above treatment, perform nasal endoscopy
+and consider NCCT of paranasal sinuses
+In presence of nasal purulent discharge
+complete
+resolution of
+symptoms.
+ABBREVIATIONS
+CT: Computerized Tomogram AIT: Allergen Immuno Therapy DNS: Deviated Nasal Septum
+ICD-10-R04.0
+Acute bleeding from the
+ESSENTIAL CLINICAL EXAMINATION
+nose after physical
+trauma/ barotrauma/ nose
+picking/ physical exertion.
+ESSENTIAL
+• Local examination by anterior rhinoscopy/ endoscopy to look for
+source of bleeding (scanty/moderate).
+hematological disorders.
+• Congested nasal mucosa as in URTI
+• General physical examination to evaluate other systems
+(Cardiovascular/Lower Respiratory/Neurological) clinically.
+SYSTEMIC ASSESSMENT
+nose without any obvious
+. Nasal obstruction
+1. Hemoglobin level
+.Visual/orbital symptoms
+2. Coagulation profile Altered blood counts/ coagulation
+. Obvious mass lesion
+malignant lesion
+RED FLAG SIGNS
+FOLLOW UP SERVICES QUALITY ASSESSMENT PARAMETERS
+1. Continued nasal lubrication for 2 weeks with liquid 1. Recurrence of episodes
+paraffin 2. Improvement in hemoglobin level over a period of
+1. Parental concern about delayed speech, language, and
+developmental delay (refer to red flags) • Community based hearing screening:
+2. Family history of Hearing Loss (HL). i. May be co-ordinated with
+3. Exposure to ototoxic drugs/ hyperbilirubinemia requiring immunization schedule
+exchange transfusion/ Neonatal ICU stay for > 3days. ii. By primary health care workers.
+5. Syndromes (NF) Or neurodegenerative disorders (Hunter
+syndrome, FA) associated with HL. • All children who fail preliminary
+6. Post-natal infection known to cause HL (Meningitis) screen to undergo detailed evaluation
+7. Head Trauma at health care facility.
+8. Recurrent/ persistent (>/=3 months) middle ear disease
+9. Chemo/ Radiotherapy to head and neck
+EVALUATION
+COMMON CAUSES OF HL
+1. Impacted wax
+1. Clinical examination to look for ear canal deformities, tympanic membrane and 2. Middle ear fluid assciated with
+middle ear status by otoscopy/ otoendoscopy. adenoid hypertrophy/ cold climate
+2. Age appropriate audiological/ behavioral observation tests in a soundproof room by 3. Tympanic membrane perforation
+audiologist/ ENT specialist. 4. Sensorineural Hearing loss (SNHL) due
+3. Tympanic membrane mobility test/ tympanometry. to various causes as indicated earlier
+RED FLAGS POINTING FOR URGENT HEARING EVALUATION
+- 6months- no head turning to the side of calling
+- 1yr- no babbling/ speech like sound production
+be planned for tympanic speech and language delay pediatrician/
+membrane perforation psychologist
+Periodic evaluation
+For non-surgical condidates/ delayed for hearing aid users
+surgical management, amplification for mould fitting
+DIVISION OF RESPONSIBILITIES
+PHC LEVEL DH LEVEL
+1. Audiometric evaluation by Audiologist/ Otolaryngologist
+• Suspect HL 2. Hearing aid dispensing (mould fitting and HA programming)
+• Initial evaluation 3. Rehabilitation by speech therapist
+• Referral if initial evaluation is suggestive of HL 4. Appropriate surgery for CHL
+• Follow up of rehabilitated/ treated patients with HL 5. Training programme for parents of hearing impaired children
+• Prevention of HL to enhance pre-school language development
+QUALITY ASSESSMENT PARAMETERS
+TERTIARY LEVEL
+• Short term: Quality of amplification using
+1. Home visits by Health Worker/ASHA to ensure utilization of assistive devices and support parents to enhance language development.
+2. School visits to educate teachers and normally hearing children to include their peers with hearing disability in the school environment
+3. Home/ school visit by social worker for evaluation of social/ educational/ livelihood/ justice and empowerment domains of the child
+KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES
+ADIP : Assistance to disabled BAHA : Bone Anchored Hearing Aid FA : Friedreich Ataxia
+aids and appliances CMV : Cyto Megalo Virus OME : Otitis Media with Effusion
+REFERENCES
+• Indian Council of Medical Research. Audiological evaluation protocols. Task force project on prevalence and etiology of hearing impairment, New Delhi. 2015
+• Ramesh A, Jagdish C, Suman Rao PN et al. Low cost calibrated mechanical noisemaker for hearing screening in resource constrained settings. Indian Journal of Medical Research. 2012, 135: 170 - 176.
+• Rathna.B.Shetty. Manual for training parents of hearing impaired children (Kannada : Kivudu makkalige kalisuva vidhana). Parents association of deaf children. Mysore.
+Rapidly progressive bacterial infections which spread along facial planes and spaces of head and neck region. They may be fatal unless
+emergently treated. Most of these infections are secondary to dental infection.
+The typical presentation is with acute onset of pain and swelling in the neck with fever,
+malaise, trismus and dysphagia.
+Extension along spaces to involve multiple deep neck spaces is frequent and may
+Tubercular cold abscess involves the same anatomical spaces but would not
+display inflammatory signs or rapid progression.
+Screen for diabetes mellitus, HIV infection, agranulocytosis and immunosuppressive therapy or chemotherapy.
+Signs of inflammation may be less marked and disease course may be more rapidly progressive in immunocompromised patients.
+CLINICAL EXAMINATION
+• Airway assessment to rule out stridor or respiratory compromise
+RED FLAGS FOR REFERRAL TO DISTRICT HOSPITAL
+• Look for signs of dehydration
+of sepsis/ septic shock.
+• Trismus
+• Oral cavity examination to check jaw opening, condition of teeth
+• Torticollis/ neck stiffness
+and floor of mouth
+• Subcutaneous crepitus and skin discolouration
+• Oropharyngeal examination to check for inflammed medially
+or blisters suggest necrotizing fibrofascitis.
+displaced tonsil & uvula and bulge in lateral pharyngeal wall
+subcutaneous crepitus
+• Facial puffiness suggestive of venous
+• Cranial nerve examination to rule out lower cranial nerve palsies
+thrombosis
+• Mediastinal extension
+INVESTIGATIONS
+ESSENTIAL INVESTIGATIONS
+1. Contrast enhanced CT scan of head and neck is the standard in evaluation of neck space infections. If CT Scan facility is not available, following
+should be done:-
+a. Lateral x-ray neck: Prevertebral soft tissue thickening >7 mm at the level of C2 or > 2/3rd of the width of the vertebral body at C6 is highly
+hospital with facility for 5. Incision and drainage: Peritonsillar abscess is drained intraorally. All • Vascular complication like venous
+surgical drainage other abscesses are drained via an external approach thrombosis
+QUALITY ASSESSMENT PARAMETERS FOLLOW UP SERVICES
+Complete resolution of infection and follow up to ensure no recurrence; Consider cold tonsillectomy for patients with history of multiple
+treatment of initial cause of infection in tooth or tonsil. episodes of tonsillar abscess
+Neoplasia
+• Watery otorrhoea (may be associated with trauma) : CSF Otorrhoea
+CLINICAL EXAMINATIONS INVESTIGATIONS RED FLAGS FOR REFERRAL TO DISTRICT LEVEL
+• Otoscopy as a part of Complete • Pure tone audiometry
+• Periaural abscess or cellulitis
+ENT examination by primary • Routine hemogram including blood • High grade fever, dizziness and toxic appearance
+physician (Tele-otoscopy sugar (fasting and postprandial) • Severe headache with neck stiffness/ vomiting /
+interpreted by physician) • CT/ MRI in suspected complications altered sensorium.
+• Hearing evaluation by (refer to red flags) • Facial palsy/ Neurological defecits
+conversation/ whisper/ Tuning • Soft tissue x ray nasopharynx (To • Diabetic with severe deep seated ear pain / neural
+forks tests examine adenoid enlargement in defecits (Skull base osteomyelitis)
+• General and systemic clinical children)
+(suspected CSF leak)
+examination • Culture & sensitivity of aural secretions.
+• Suspected tuberculosis/ neoplasm
+MANAGEMENT
+Streptococcal (GABHS) pharyngitis is the commonest cause of bacterial pharyngitis
+Rhinitis, conjunctivitis, skin or mucosal rashes point towards a viral etiology.
+Pharyngitis and sore throat may be the initial symptoms in epidemics of flu
+CLINICAL SCENARIOS
+Sore throat followed by high grade fever, cough, drooling, lymphadenopathy,
+Mononucleosis (IM)
+Smoking and GERD are common causes of non-infective pharyngitis
+PRELIMINARY
+DESIRABLE RED FLAGS
+• Check for vitals/ signs of dehydration due to compromised oral intake due to odynophagia
+Assess • Generalized
+• Complete oral and oropharyngeal examination with tongue depressor
+Centor lymphadenopathy
+• Palpate for cervical and generalized lymphadenopathy
+2. Ensure vitals/ hydration of the patient
+Management of
+3. Saltwater gargle, warm liquids, and rest may be helpful in relieving symptoms
+complication
+4. Ibuprofen or Paracetamol is recommended for analgesia
+ACUTE KIDNEY INJURY
+ICD-10-N17.9
+SYMPTOMS PRELIMINARY ACTIONS
+• Monitor urine volume & body weight
+• Reduced urine output
+• Ultrasound of KUB region
+Increase in Serum • Pregnancy-related
+• Assessment for infection
+creatinine by >0.3 complications
+• Laboratory investigation for specific cause
+• Systemic disease - refer for investigations
+• Kidney transplant recipient - refer to
+PRINCIPLES OF ASSESSMENT
+nephrologist
+• Determine whether pre-renal,
+PRIMARY CARE SECONDARY CARE TERTIARY CARE
+• Detailed history and physical • Detailed history and physical • Detailed history and physical examination
+examination examination • Identify and correct volume deficit
+• Identify and correct volume deficit • Identify and correct volume deficit • Stop nephrotoxic agents
+• Stop nephrotoxic agents • Stop nephrotoxic agents • Identify and correct urinary tract obstruction (USG, CT
+• Timely referral after stabilisation • Dialysis (PD or HD) • Dialysis (PD or HD)
+RED FLAGS FOR URGENT INDICATIONS FOR DIALYSIS FOLLOW-UP OF AKI
+REFERRAL • Fluid overload • UO > 1L, stable or falling creatinine, no symptoms: stop
+• Pericarditis dialysis
+• Hyperkalemia • Not resolving for >2 weeks: CECT to exclude cortical
+ICD-10-N18.3
+WHEN TO LOOK FOR CKD BP CONTROL
+• History of long-standing nocturia, or constitutional symptoms ( TARGET <130/80,
+• Edema, hematuria, proteinuria or renal stones
+120/80 IF PROTEINURIA)
+• Long-term intake of painkillers or herbal medicines
+• Restrict dietary salt to < 5 g/day
+• Family history of kidney disease
+• Use any anti-HT available in local
+• Growth retardation, rickets, or proximal myopathy
+ml/min: do not use potassium
+sparing agents
+EVALUATION OF NEWLY DIAGNOSED PATIENT • ACEI/ARB preferred* for
+proteinuric patients (> 1 g/d)
+WITH CKD
+months, with vaccination schedule
+implications for health
+INITIAL ASSESSMENT FOR
+• Confirmation of CKD diagnosis (repeat tests after
+ANEMIA MANAGEMENT
+PRIMARY CARE INDICATIONS FOR REFERRAL
+• Detailed history and physical examination • Initial evaluation of all newly diagnosed cases
+• Identify and correct reversible factors • Rapid disease progression
+• Stop nephrotoxic agents • New complication
+• Referral after stabilization • Discussion for Renal Replacement Therapy (RRT)
+ADMISSION CRITERIA DISTRICT HOSPITAL
+• Initial evaluation or when patient presents with specific • Detailed history and physical examination
+problems – like acute worsening, development of a new • Investigate to ascertain cause of CKD
+complication • Tailor treatment to cause
+• Vascular access creation or PD Catheter insertion
+TERTIARY CARE • Send patient back to community with treatment plan
+• Detailed history and physical examination
+• Investigate to ascertain cause of CKD
+(imaging/biopsy/genetic studies) PREPARATION FOR RENAL REPLACEMENT THERAPY
+• Identify and manage complications • eGFR < 30 : discuss RRT options.
+• Vaccination • eGFR < 15 : May need dialysis soon, counsel for AV fistula, list for transplant
+• Counseling: nutrition, lifestyle, pregnancy in • Dialysis start : depends on symptoms or eGFR <5 ml/min
+women of child-bearing age • Look for contraindications to HD or PD : discuss choice in those suitable for either
+• Discussion regarding RRT
+ICD-10-N05.9
+IDENTIFY THE PRESENTING
+EVALUATION OF A PATIENT WITH GN
+CLINICAL SYNDROME
+• Full history and clinical examination
+• Urinalysis: urine routine exam, microscopy
+Acute nephritic • proteinuria quantitation: 24 h UP; ACR/PCR for follow up
+not strictly a single Nephrotic syndrome:
+disease, its proteinuria (>3.5 • Age <1 y or >12 y
+presentation depends g/1.73m2/d; 50 mg/kg/d in • Steroid resistant state
+on the specific children), edema, • Family history of kidney disease
+disease entity. It may hypoalbuminemia, • Features suggestive of systemic disease
+present as hyperlipidemia • Diagnosis unclear, therapeutic uncertainty
+symptomatic urinary • Doubling of serum creatinine over days-weeks
+abnormalities/
+Asymptomatic urinary
+nephrotic syndrome/
+abnormalities: proteinuria, SEROLOGY
+• Look for latent TB (Mantoux test, Chest X-ray) followed by 1.5 • Therapeutic choices include
+• Start 6 months INH therapy (5mg/kg day) if mg/kg A/D x 6w • Corticosteroid (Prednisolone, IV
+asymptomatic Mantoux +ve methylprednisolone)
+• Be on the lookout for common infections (e.g. • In case of relapse- • CNIs (cyclosporine/tacrolimus)
+peritonitis, pneumonia and skin infections) Prednisolone 2 • Cyclophosphamide
+PHC/CHC INDICATIONS FOR REFERRAL DISTRICT HOSPITALS
+• Detailed history and • All cases >12 years old and less than 1 year old • Detailed history and clinical examination
+clinical examination • In children: • 24-hr urinary protein estimation
+• Serum creatinine, electrolytes, serum albumin, lipid profile
+• Urine dipstick test • Frequent relapses (=>3 per year)
+• Start or treatment • Can treat
+antihypertensives • Pregnancy • Uncomplicated NS in 1-12 y old
+and diuretics if • Persistent asymptomatic urinary abnormalities • Infrequent relapses
+needed (>6 months) • Prepare treatment plan and refer back to primary care
+ADMISSION CRITERIA: Initial evaluation, kidney biopsy, or management of complications
+TERTIARY CARE HOSPITALS Cold Peripheries Accelerated hypertension
+• Detailed history and clinical examination
+• 24-hr urinary protein estimation DO NOT USE DIURETICS
+ICD-10-N39.0
+DETERMINE UTI TYPE MANAGEMENT PRIMARY/ SECONDARY LEVEL
+SIMPLE CYSTITIS/ LOWER UTI PRIMARY CARE INITIAL ASSESSMENT
+• Dysuria, urgency, frequency • History and Examination • History
+• Look for red flag signs and • Symptoms
+PYELONEPHRITIS/ UPPER UTI refer • Recurrent UTI
+WHAT IS UTI? • Fever • Refer special groups • Diabetes
+At least 3 Symptoms • Chills and rigors • Treatment in primary care • Congenital
+(dysuria, frequency, • Loin pain, pelvic pain • Acute cystitis females malformations
+urgency, suprapubic • Renal angle tenderness • Acute cystitis males • Stones
+pain) • Toxic and sick appearance • Treatment • Immunosuppression
+OR • Nitrofurantoin • Examination
+Dipstick +ve for COMPLICATED UTI • Trimethoprim • Temperature, renal
+leucocyte esterase and • History of stones, congenital sulphamethoxazole angle tenderness,
+nitrite if <3 symptoms anomalies, obstruction • Symptomatic relief genital exam
+OR • Diabetes
+• CUE >10 WBC/HPF in • Immunosuppression MALE UTI
+• Empirical RX (only
+• Urine culture • Rx Men for 7 days
+WHEN TO DO URINE CULTURE? symptoms no tests
+• Nitrofurantoin* 100 mg PO BD x 7d
+>105 CFU of single • Complicated UTI needed)
+• Catheter associated UTI
+*Avoid if GFR <45,caution in elderly
+SYMPTOMATIC TREATMENT
+Plenty of Urine alkalinizer recommended eg citrate Phenazopyridine Local Estrogen creams for recurrent Paracetamol Cranberry
+water - Avoid if patient on nitrofurantoin 200mg tid for 2 days UTI in post menopausal women for pain can be used
+• Urology services if obstruction complicated UTI UTI prostatitis UTI UTI
+PYELONEPHRITIS PREGNANCY UTI CATHETER UTI MALES WITH PROSTATITIS RECURRENT UTI
+Empiric Outpatient: • Urine culture at 1st • Rx of asymptomatic • UTI symptoms+ pelvic • Uncomplicated
+• Urine c/s antenatal visit CAUTI NOT pain/ fever RUTI
+• Consider initial dose of a parenteral • For asymptomatic recommended • Refer - post coital voiding
+agent bacteriuria/acute cystitis: • Urinary catheters • Urine culture & MSU and post coital
+- Ceftriaxone 1-2 g IV/IM x 1 - Nitrofurantoin 100 mg PO should be removed as • Digital rectal exam- antibiotic
+- Cefuroxime 500 mg PO BD x10-14d - TMP/SMX 1 DS tab PO BD x the catheter is ciproflox 500 mg BD septran x 6
+- Amoxy clav x10-14 days 5-7 d (avoid in 1st trimester & recommended - Avoid nitrofurantoin months
+- TMP-SMX 1 DS BD x 7-10 days near term; supplement with • Symptomatic CAUTI • Young males- - Or norflox 200mg,
+Empiric Inpatient : multivitamin containing - (Fever, back pain, new - Doxy 100mg bd /azithro 1 ciproflox200mg ,
+• Ceftriaxone 1-2 g IV once daily+ /-AMP folic acid) onset delirium, rigors) gm / oflox 300mg BD for cephalexin 250mg
+response in 3 days imaging
+CHILDREN
+ASYMPTOMATIC BACTERIURIA
+• No symptoms
+• Bacteria in urine culture SYMPTOMS
+• Neonates and Infants < 1yr FIRST URINARY TRACT INFECTION*
+>105CFU/ml
+Upper UTI(PN), infants UTI, recurrent UTI
+• Hypertension
+detailed evaluation with
+• CKD PREVENTION
+ultrasonography DMSA scan and MCU
+APPROACH TO ACUTE PARALYSIS
+ICD 10 G82, G83
+PRESENTATION WITH ACUTE ONSET (WITHIN HOURS TO DAYS) PARAPLEGIA OR QUADRIPLEGIA
+Are There Any Signs Of Upper Motor Neuron (UMN)
+Involvement?
+• No single test will definitively diagnose dementia
+• The clinical features if present, should be a change from baseline normal functioning in a middle aged to old person
+• Assessment should aim at gathering information about changed behaviours, functional capacity, psychosocial support and medical
+comorbidities
+• History should be taken from a close caregiver, staying with the patient for a longer duration than the appearance of symptoms
+EVALUATION OF DEMENTIA
+No dementia
+Cognitive decline in
+History and
+more than one
+examination
+domain
+ASHA
+No Neuropsychiatry
+Functional decline Follow up and Re-evaluation
+testing
+REFERRAL
+PSYCHIATRIST)
+• Diagnose dementia after detailed history
+• Not responding to
+• Screening for:
+adequate dose and
+• Careful evaluation of all the referral patients of dementia
+- Treatable causes of dementia - thyroid disorders, B-12
+duration of
+brief jerks tongue bite, drooling (usually<5 mins) MEDICAL EMERGENCY
+PRIMARY HEALTH CENTRE (MEDICAL OFFICER) REASONS FOR REFERRAL DISTRICT HOSPITALS
+• Clinical diagnosis of epilepsy: detailed history from an eyewitness (centres with specialists like • Careful evaluation of all
+• Differentiate between provoked seizures and epilepsy (provoked due to fever, paediatrician, referral patients, provide
+acute CNS insult, antibiotics, and metabolic causes) neurologist) specialized management
+• Progressive problems, rapid of management
+- Treat the patient if patient has epilepsy (2 or more episodes of unprovoked
+appearance of new symptoms • Maintain communication,
+seizures)
+• Recent injury ongoing clinical support
+- Treat a single seizure if risk of recurrence is high as in patients with focal
+• Symptoms appearing after and supervision of MOs at
+seizures,mentally retarded, neurological deficits having family history of
+alcohol binge PHC
+seizures abnormalEEG, neuroimaging
+CHRONIC TENSION HEADACHE Start Amitriptyline Brain imaging
+Continuous bilateral headache for many years with (10mg HS) and if atypical
+significant insomnia and psychosomatic complaints. advice on lifestyle features exist
+MIGRAINE Frequency > 2 /month -
+Side Start prophylaxis trial for 2 months
+nausea, • Antiemetics ( Prochlorperazine 10mg). atypical
+Headache
+relieved by Life style changes symptoms
+sleep or • Good sleep at least 6 hrs, food habit
+analgesics modification, avoiding triggers of migraine.
+INDICATIONS FOR ADMISSION CRITERIA FOR DISCHARGE FOLLOW UP OF HEADACHE PATIENTS
+• Patient with unrelenting • Primary headache disorders- CAUSES OF HEADACHE TREATMENT OF HEADACHE
+headache symptomatically improved severe
+Intra cerebral hemorrhage Good control of blood pressure
+• Immunosuppressed patients episode of headache due to primary
+• Progressive headache with secondary headache disorders with
+other systemic disease essential work up, diagnosis and Give prophylaxis for
+• Severe symptomatic primary treatment as per individual case can Migraine adequate duration of time
+headache disorders be discharged and taper after remission
+1. Hainer BL, Matheson EM. Approach to acute headache in adults. American family physician. 2013 May 15;87(10).
+2. https://www.uptodate.com/contents/evaluation-of-headache-in-adults
+CSF: Cerobrospinal Fluid, UFH: Unfractionated Heparin, LMWH: Low Molecular Weight Heparin
+Vascular-ischemic/hemorrhagic
+stroke
+Infections
+Alteration in sensorium
+500 mg.
+Add Inj Ampicillin 2 g if older than 50 years /
+Stomach wash/activated charcoal administration-if history or suspicion of drug overdose/
+immunocompromised along with Inj
+non corrosive poison intake
+Dexamethasone 8 mg
+• Fundus examination,CSF study to rule out
+Start treatment for cerebral malaria-first dose of IV Artesunate 2.4 mg/kg OR
+meningoencephalitis-if imaging rules out any
+STROKE
+ICD-10-I63, I64
+WARNING SIGNS (BEFAST)
+• Numbness or weakness, especially on one side of
+• Establish IV access • CT Scan head • CTA • MRI/MRA
+• Determine blood glucose and treat accordingly • ECG • Echocardiogram • Holter monitoring
+• Determine time of symptom onset or last known normal, and obtain family • Blood Sugar
+contact information, preferably a cell phone • Lipids
+• Triage and RAPID TRANSFER of patient to nearest district hospital with CT • Renal parameter
+ISCHEMIC: * HAEMORRHAGIC:
+IV tPA (0-4.5 hrs) or • Dysphagia assessment,
+STROKE ONSET TIME: <4.5 HOURS endovascular treatment • Blood pressure/blood sugar monitoring and IV fluids.
+according to eligibility • Prevention of Pneumonia
+and availability • Prophylaxis for deep venous thrombosis etc, monitor and record ECG
+* RECOMMENDED DIAGNOSTIC STUDIES
+ALL PATIENTS SELECTED PATIENTS
+• Noncontrast brain CT or brain MRI • TT and/or ECT if it is suspected the patient is taking direct thrombin
+• FLP and carotid doppler (ischemic stroke) scan is negative for blood)
+• Electroencephalogram (if seizures are suspected)
+Rapid Assessment, CODE Stroke, Blood pressure and Blood Sugar monitoring, NIHSS, Intravenous lines
+STROKE ONSET TIME: >4.5 HOURS Endovascular treatment with Mechanical thrombectomy using stent retriever (4.5 hrs to 24hrs) according to
+eligibility
+month and 6th month
+STROKE UNIT MANAGEMENT
+· Medical and Nursing staff : control of blood pressure; control of diabetes; swallow assessment; DVT prophylaxis; antiplatelet drugs
+· Rehabilitation staff:
+» Acute phase: basic bed mobility, transfer techniques, communication training, prevention of complications
+• Age • Height, weight ESSENTIAL TESTS • UPT if in doubt
+• LMP • Calculate BMI • Hemoglobin • Fill up MCH
+• Parity & obstetric history • Pallor, Jaundice, Pedal edema • Urine R & M protection card or
+• Any complaints especially excessive • Pulse, BP, RR, temperature • ABO & Rh grouping ANC card, make entry
+nausea & vomiting/ bleeding PV • Thyroid DESIRABLE TESTS on RCH portal &
+• H/o medical illness : diabetes, • Breast • VDRL/ RPR generate RCH
+hypertension, cardiac problem, • Respiratory and CVS exam- • HIV number (in public
+epilepsy or any other chronic illness ination • HBsAg sector)
+• Consanguinity, multiple pregnancy • P/A examination, P/S and P/V • WHO OGTT/ DIPSI test for diagnosis of • Give filled MCH
+• H/o blood transfusion and H/o prior examination GDM protection card & safe
+surgical intervention # If woman presents with • TSH in high risk cases (BOH, goiter, obesity motherhood booklet
+• Personal history : tobacco/ alcohol bleeding per vaginum do P/A or residing in iodine deficiency prone to woman
+intake & P/S to confirm amount of areas) • Give Tab Folic Acid
+• Family history : diabetes, hypertension, bleeding & rule out local OPTIONAL TESTS* daily
+genetic disorders/ congenital causes. All such cases to be Aneuploidy screen* by USG & double • Give first dose of
+problems, multiple pregnancy, referred to CHC or higher marker tetanus toxoid
+• Adherence to • P/A
+elapsed after 1st test • Ensure compliance for investigations and
+medications examination
+OPTIONAL TESTS* treatment
+for fundal
+delivered at district
+• Passing lesser amounts of urine and/ or burning sensation during
+• Malpresentation at term
+hospital/medical college
+micturition
+Birth preparedness
+∙ Early & exclusive breastfeeding for six months • Blood donors (if required in emergency)
+ASSESSMENT OF FUNDAL HEIGHT & ITS CORRELATION WITH
+GESTATIONAL AGE
+At 12 th week : Just palpable above the symphysis pubis
+with procedure related complications, if any.
+• Endometrial aspiration biopsy is usually done as an outpatient procedure in non pregnant cases.
+ALL TISSUE REMOVED MUST BE SENT FOR HISTOPATHOLOGICAL EXAMINATION
+PRE- OPERATIVE REQUISITES
+Presence of a valid indication General medical fitness & no contraindication A written informed consent
+• Observe the patient for minimum two • Excessive bleeding • Evacuation of urinary bladder • Over abduction of legs
+hours after the procedure for haemorrhage • Cervical laceration before procedure. • No sounding in cases
+or any other symptoms or signs of • Perforation of the uterus • Safety checklist of pregnant uterus.
+complications prior to discharge • Injury to bowel and • Dorsal/lithotomy position • No forceful insertion of
+• Patient can be discharged as soon as she is bladder • Bimanual pelvic examination any instrument
+comfortable and alert. • Pelvic infection prior to the procedure • Abandon the
+• Most common side effect is abdominal • Post-operative intra • Sounding to measure procedure in case of
+ICD-10-H90.5
+TO DO AT ALL LEVELS
+HISTORY EXAMINATION SUPPORTIVE TREATMENT
+• General
+• Age
+• Parity
+Calculate BMI
+• Detailed menstrual history including irregularities • Reassurance
+• Other medical illness: thyroid disorder, • Hematinics
+• Systemic
+• IUCD use heavy bleeding
+• Lactation
+• Local examination (where indicated and
+• Drug intake
+feasible) P/S and P/V
+MANAGEMENT OF HMB AT PRIMARY LEVEL
+HISTORY AND EXAMINATION
+Abnormality No Abnormality
+Adolescents Women of Reproductive Age Age > 40 years
+INVESTIGATIONS Any Refer to higher
+Supportive
+Speculum examination
+Abnormality centre
+• Hemoglobin Treatment Pelvic examination
+• Complete Blood
+Count (CBC) with No abnormality
+** Amongst progestogens Norethisterone provides the best hemostasis
+MANAGEMENT OF HMB AT SECONDARY LEVEL (CHC)
+Post Menopausal
+Adolescents Married <40 years Married >40 years
+ET>12mm or Do endometrial sampling and send
+Endometrial thickness
+High Risk for endometrial for histopathological examination
+-Tranexamic acid < 12 mm
+cancer*
+October/
+HISTORY, EXAMINATION AND ULTRASONOGRAPHY
+OPINION FROM A QUALIFIED GYNAECOLOGIST
+HYSTERECTOMY TO BE CONSIDERED ONLY WHEN CHILD BEARING IS COMPLETED & RARELY IN YOUNGER PATIENTS
+• Symptomatic fibroids especially if not responding to medical
+management
+• Asymptomatic fibroids greater than or equal to 14 weeks
+LEIOMYOMA
+uterine size
+White discharge Non specific or
+Cervicitis utero vaginal less than or equal to
+per vaginum abdominal or pelvic Asymptomatic
+prolapse 5 cm
+pain (less than12 weeks size
+• Review for histopathology report
+• Bleeding (primary/ reactionary/ secondary)
+• Report if there is fever, bleeding or any other symptoms
+• Injury to bladder/ bowel/ ureter
+• Avoid lifting heavy weight for 8 weeks
+RED FLAG SIGN:
+SUPPORTIVE MANAGEMENT
+• Rapid Initial Assessment - evaluate vital signs: PR, BP, RR and Temperature
+∙ PR > 120/min • Establish two IV lines with wide bore cannula (16-18 gauge) • Monitoring of vitals
+∙ Systolic BP < 100 mm Hg • Draw blood for grouping and cross matching • Measurement of
+ICD-10-D25 & N84
+Heavy menstrual/ irregular
+EXAMINATION
+bleeding
+GPE: Specially check for pallor
+Abdominal examination: Check for any
+Urinary pressure symptoms
+suprapubic mass or lump
+P/S: Inspect cervix for local abnormalities
+abdomen, dysmenorrhoea
+and/or irregular uterus)
+SYMPTOMS:
+Mass in lower abdomen
+Complete blood count
+Thyroid function test
+Asymptomatic
+USG
+ASYMPTOMATIC FIBROIDS <5CM DO NOT NEED TO BE TREATED
+Endometrial polyps / sub Fibroids
+Fibroid Polyps
+Small Fibroids
+(<5cm)
+Hysteroscopic removal Asymptomatic Symptomatic
+• Endometrial polyps Medical
+• Select appropriate Management : Large Fibroids
+ACUTE ENCEPHALITIS SYNDROME (AES) IN CHILDREN
+ICD-10-G04
+ADDITIONAL INFORMATION (HISTORY OF)
+Fever, headache, vomiting,
+lethargy, unconsciousness
+Acute onset of fever • Rash, vesicles, past history of chicken pox
+( </= 5-7 days) with • Residence of child: rural/urban, endemic for cerebral malaria, any
+altered sensorium epidemic of AES in neighborhood
+• Pre-morbid developmental/ neurological status of the child
+Paucity of limb movements
+VITAL SIGNS GENERAL EXAMINATION NEUROLOGICAL EXAMINATION
+• Level of consciousness by Glasgow Coma Scale (GCS)
+• Temperature • Pallor • Abnormal posturing: decerebrate, decorticate
+ESSENTIAL DESIRABLE OPTIONAL
+CBC, LFT, KFT, blood sugar, CECT Brain, MRI Brain, CSF PCR for Herpes CSF Neurovirology panel, anti-NMDA receptor antibody
+CSF examination* (cytology, biochemistry, culture, simplex encephalitis, JE testing, PCR viral testing of other samples (throat swab,
+AFB staining, Gene Xpert), peripheral smear for serology, EEG, Dengue nasopharyngeal aspirates, stool etc), Blood Tandem Mass
+malarial parasite, Rapid Malarial Antigen Test serology and NS1 testing, HIV Spectrometry and urine gas chromatography, antinuclear
+• Glasgow Coma Scale < 8 • Abnormal breathing pattern • Shock not responding to fluid bolus • Decerebrate or decorticate posturing
+• Seizures persisting despite benzodiazepine and phenytoin
+Step II: History, Examination and Investigations as given above
+Step I: Rapid assessment and stabilization
+• Establish and maintain airway: Intubate if GCS<8,
+impaired airway reflexes, abnormal respiratory pattern,
+• Physiotherapy, posture change, prevent bed sores and • Maintain euglycemia, hydration and control fever
+exposure keratitis • Treat raised intracranial pressure#, mild head-end elevation–15-30°
+• Complications: aspiration pneumonia, nosocomial • Treat seizures##; Give anticonvulsant if: history of seizures / GCS <8 /
+infections, coagulation disturbances child has features of raised ICP
+• Nutrition: early feeding • Steroids: Pulse steroids (methylprednisolone) to be given in children with
+2. National Program for Prevention and Control of Japanese Encephalitis/Acute Encephalitis Syndrome 2014. Government of India Ministry of Health & Family Welfare Directorate General of Health Services National Vector
+Borne Disease Control Programme.
+3. Sharma S, Mishra D, Aneja S, Kumar R, Jain A, Vashishtha VM. Consensus guidelines on evaluation and management of suspected acute viral encephalitis in children in India. Indian Pediatr. Nov 2012;49(11):897-910.
+4. Sankhyan N, Vykunta Raju KN, Sharma S, Gulati S. Management of raised intracranial pressure. Indian J Pediatr. 2010 Dec;77(12):1409-16.
+• Pinch the skin for one second and then dehydration
+>14 days
+EXAMINATION release it. Look to see if the skin pinch • Persistent diarrhea with serious
+• Dysentery – blood
+• General condition of child
+DYSENTERY
+drinks.
+• Treat dehydration according to assessment.
+• Zinc for 14 days
+• Ciprofloxacin 15mg/kg twice a day and reassess
+DENGUE FEVER
+ICD-10-A90
+SYMPTOMS WARNING SIGNS
+Fever and two of the following
+• Abdominal pain or tenderness
+8. Hemorrhagic manifestations
+Dengue without Dengue with Severe
+ASSESSMENT
+warning signs warning signs dengue
+TREATMENT OF PROBABLE DENGUE SEVERE REASONS FOR REFERRAL
+• Fluid accumulation with
+• Acute abdominal pain
+• Symptomatic ambulatory
+respiratory distress
+• Decreased urine output
+(tachypnea, tachycardia, normotensive) (tachypnea, tachycardia, hypotension, peripheral pulses not palpable)
+Ringer’s Lactate/ NS 10 ml/kg/hr 20 ml/ kg crystalloid or colloid in 15 minutes
+Assess after every hour by checking HR, Assessment of Shock
+RR, BP, CVP and PCV
+(monitor HR, RR, BP, PCV and CVP)
+PCV Increased PCV Decreased
+infusion rate
+Assessment at second hour
+10ml/kg/hr 1-2 hr
+Further Improvement
+RL 3-5ml/kg/hr
+RL 15ml/kg/hr 3ml/kg for 2-4 hrs
+Assessment Stop at 48 hours
+Continue IV fluids till
+Assessment at third hour stable for 24 hours
+No Improvement Improvement
+Colloids 10ml/kg/hr
+ICD-10-R50
+FEVER IS Core (rectal) temperature ≥ 38.0ºC (100.4ºF) or axillary temperature > 37.5ºC (100.4ºF).
+EXAMINATION CLUES TO A SPECIFIC DIAGNOSIS
+Vital signs: Temp, HR, RR, BP, CFT Fever + respiratory symptoms:
+Fever duration • Cough, runny nose: URTI
+• Membrane over tonsils/pharynx:
+Appearance: Sick, toxic, lethargic, irritable, • Paroxysmal cough: Pertussis like illness
+inconsolable, dehydrated • Barking cough:
+Localizing symptoms of: RTI, UTI, GI
+Laryngotracheobronchitis/ croup
+tract infection, CNS infection
+General Examination:
+• Ear, nose, throat Fever + rash
+• Red maculopapular rash: Measles,
+• Rash (petechieae, macules, papules, vesicles,
+WHAT Rash, joint symptoms, skin/ soft Rubella, Dengue.
+nodules, polymorphic)
+• Fine generalized maculopapular rash
+drug/ toxin exposure • Genitalia (for erythema, tenderness, edema)
+• Bones
+Fever + other symptoms:
+• Parotid gland swelling: Mumps
+Family/ neighbourhood • Arthritis: Consider Chikungunya, acute
+rheumatic fever, JIA
+history of similar illness Systemic Examination
+• Strawberry red tongue, skin peeling,
+• Chest auscultation, abdominal palpation,
+<7 DAYS AND LOCALIZING <7 DAYS AND NON >7 DAYS AND FEVER ALONE >7 DAYS AND LOCALIZING
+<7 DAYS FEVER ALONE
+SYMPTOMS PRESENT SPECIFIC SYMPTOMS OR WITHOUT LOCALIZING SYMPTOMS PRESENT
+ESSENTIAL: ESSENTIAL: As given in the ESSENTIAL: As given before ESSENTIAL: All mentioned in ESSENTIAL: All investigations
+If fever <72 hours and first box Essential & Desirable list in the mentioned in the prior
+or lung abscess, Bone
+antigen test for malaria, OPTIONAL: As given in the chest, pericardium, joint(s),
+marrow examination, ANA
+NS1 antigen and dengue first box + consider: abscess, lymph node clusters,
+IgM antibody, blood ultrasonography, throat/ OPTIONAL: As given before parotid gland etc, for profile, HIV serology, PET
+STEP1 STEP2 STEP3 STEP4 STEP5
+INITIAL ASSESSMENT AND CONSIDER HOSPITALIZATION CONSIDER REFERRAL TO
+STABILIZATION FOR OBSERVATION/ TERTIARY CARE CENTRE EMPIRIC MANAGEMENT CONSIDER DISCHARGE WHEN
+MANAGEMENT IN
+temperature with appearance. initial management) : sickness status, and defervescence
+Paracetamol (15mg/kg • Severe malnutrition, toxic • Need for intensive care availability of • Feeding well
+by any route) and/or appearance, inability to • Complex multi-system investigation facilities. • Presenting symptoms (in
+hydrotherapy. feed, lethargy, irritability, disease. • Empiric treatment addition to fever)
+• Manage any dehydration, etc. • Confirmed should be tailored resolved/resolving
+1. World Health Organization. Integrated Management of Childhood Illness: distance learning course.
+http://apps.who.int/iris/bitstream/handle/10665/104772/9789241506823_Module-5_eng.pdf;jsessionid=942F89F89671BA396EC7F46C9B5C1158?sequence=7
+2. Mahajan P, et al. Consensus Guidelines on Evaluation and Management of the Febrile Child Presenting to the Emergency Department in India. Indian Pediatr 2017; 54: 652-60.
+3. World Health Organization 2015. Government of India National Guidelines for Clinical Management of Dengue Fever.
+4. Kliegman RM (ed). Nelson Textbook of Pediatrics 20th edition, 2016.
+SEPSIS AND SEPTIC SHOCK IN CHILDREN
+ICD-A41.9, R65.21
+WHEN TO SUSPECT (2-59 MONTHS)? CHECK FOR HISTORY OF
+Sepsis
+to be suspected: Decreased Prior treatment
+Immunization (age appropriate)
+dysfunction
+GENERAL PHYSICAL EXAMINATION VITAL SIGNS SYSTEMIC EXAMINATION
+Lethargy Petechial rash Pulse volume (High volume as Heart rate and Respiratory: Signs of respiratory
+well as low volume/feeble respiratory rate distress – retraction, nasal flaring,
+SIGNS OF SEVERE DEHYDRATION
+Diarrhoea plus any two of these: Lethargy or unconscious, not able to drink or drinks poorly, Sunken eyes, skin pinch goes back very slowly
+INVESTIGATIONS- (Based on symptoms and available facility)
+Essential – Complete blood counts, peripheral blood Desirable - Blood culture, blood gas, relevant cultures (based on Optional- PCT , USG
+film, urine routine, blood sugar, CRP, serum symptoms), chest X-ray, specific illness- Malaria – rapid malarial to guide the fluids
+electrolytes, renal function test, liver function test antigen test, Dengue- dengue NS1, IgM, CSF study
+DIAGNOSTIC ALGORITHM
+CHILD (2-59 MONTHS OF AGE WITH FEBRILE ILLNESS (WITH WARNING SIGNS)
+GOOD PERIPHERAL PERFUSION POOR PERIPHERAL PERFUSION**
+ventilation, 24 hour monitoring (if required)
+**If there is improvement after 1st bolus and
+history of diarrhea present then:
+Start O with face mask @ 4-6 lit/min, or hood @8-10
+Give 70 ml/kg over 5 hours in infants and 2
+#For suspected Dengue follow Dengue Fever STW
+When to refer When to Suspect Cardiac Failure Complications
+• Shock does not improve after 2nd • History of underlying heart disease • Respiratory failure ( excessive increase in the respiratory
+fluid bolus • History of forehead sweating/ suck rest suck cycle rates and inability to maintain saturation> 94% with
+• Signs of fluid overload • Murmur oxygen) -non-invasive (CPAP/BIPAP) or invasive
+• No facility for continuous • Hepatomegaly or basilar crept ventilation
+SEVERE ACUTE MALNUTRITION WITH COMPLICATIONS
+ICD-10-E43
+COMMON PRESENTATION DIAGNOSTIC CRITERIA FOR EXAMINE FOR
+• Faulty feeding SAM & MAM • Vital signs: PR, RR, CRT
+• Not exclusively breastfed • Lethargy/ irritability
+WHEN TO
+Home based treatment + oral amoxicillin
+Additional symptoms of >5 years
+SUSPECT? 50 mg/kg/dose twice a day for 7-10 days
+complications • Consider SAM if BMI ≤ 3SD
+Cough, cold, with or without
+CHECK FOR HISTORY OF
+fever, difficulty in breathing
+(that includes fast breathing
+Similar illness in past, if
+than 2 weeks duration.
+yes, history of
+improvement with
+nebulized medications to
+PRESENTING GENERAL DANGER SIGNS
+Not able to drink, persistent
+vomiting, convulsions, lethargic
+/WHEN TO
+Sudden onset choking and Pneumococcus,
+breathlessness. Influenza).
+EXAMINATION FOR VITAL SIGNS NUTRITIONAL AUSCULTATION OF
+FOLLOWING SIGNS STATUS CHEST
+Respiratory rates, heart
+alertness, cyanosis, clubbing, refill time, pulse oximetry. Severe Acute Malnutrition rhonchi.
+stridor, grunting. (SAM).
+DIAGNOSTIC ALGORITHM Child age 2–59 months RED FLAG SIGNS
+with cough and/or Irregular or gasping respiration,
+difficult breathing. cold extremities, altered
+ESSENTIAL: OXYGEN INHALATION: by mask (1-2 L/min) or hood (4-6 L/Minute) to
+Hemogram, random maintain oxygen saturation> 95%. NON RESPONDERS: persistence
+blood sugar, CRP, IV ANTIBIOTICS: of symptoms and/or signs
+chest X-ray. • For children 2-59 months: Ampicillin 100-200mg/kg in four divided doses + 48-72 hours after initiation of
+DESIRABLE: Blood Gentamicin + 5-7.5 mg/kg as single dose daily. appropriate
+culture, pleural tap, • For children >5 years: Ampicillin/Amoxicillin, add macrolide treatment-change
+serum electrolytes, (Azythromycin/Erythromycin) if atypical pneumonia is suspected. antimicrobials.
+renal and liver • If suspected Staphylococcal pneumonia in any age (Pneumatocele on PLEURAL EFFUSION: diagnostic
+function tests. CXR, post measles, infected scabies or pyoderma) add Cloxacillin/ aspiration.
+OPTIONAL: ABG, lung Amoxiclavulanic acid. EMPYEMA: drainage with ICD.
+VIRUS?
+Facilities (as described A child below 2 years of A child of age >3 years Child has any of the
+above) for treatment or Child with cold, cough, age fulfilling case with history of recurrent following: severe
+complications (if fever with similar illness definition of first episode cough, cold, wheezing malnutrition, clubbing,
+develops) are not in any family members, of severe pneumonia with or without fever with feeding difficulty, family
+available, suspecting consider H1N1 infection. with predominant good response to history of sibling death due
+chronic respiratory Start Oseltamivir (as per finding of wheezing on bronchodilator and to pneumonia, multi site
+problems. national guideline). auscultation. personal or family history infections (diarrhea, ear
+of asthma. discharge oral thrush).
+Discharge when child is switched to oral medications, accepting oral for 24 to 48 hours
+ALCOHOL USE DISORDERS
+ICD10-F10
+ASSESSMENT (DETAILED HISTORY)
+Special attention to:
+(AUDIT can be used • Age at initiation, quantity, frequency and progression (daily use and/or morning drinking)
+• Binge drinking ( men: 5 drinks over 2 hours; women: 4 drinks over 2 hours)
+• Withdrawal state: insomnia, restlessness, anxiety, tremors. Use of alcohol (or
+benzodiazepines) to relieve or avoid withdrawal symptoms.
+H/ o head injury
+• Tolerance: increased doses of alcohol taken to achieve effects produced by earlier intake
+consumption • Psychosocial - loss of work, fights at home, financial, legal problems
+Drinking in large
+quantities
+(men: 5 or more VITALS WITHDRAWAL SIGNS SIGNS OF HEPATIC DYSFUNCTION NEUROLOGICAL SIGNS
+3) Withdrawal state when alcohol use has stopped or been reduced or use of the alcohol (or
+influence of alcohol
+benzodiazepines) to relieve or avoid withdrawal symptoms
+4) Evidence of tolerance
+• It should have resulted in harmful
+SECONDARY CARE
+attempts at treatment
+• Treatment of withdrawal symptoms
+• Managment of withdrawal seizure
+• Inpatient management with benzodiazepines (diazepam or lorazepam)
+uncontrolled negative
+thoughts
+Unexplained physical symptoms
+like chest pain, abdominal pain,
+muscular tension, headache,
+DIAGNOSIS
+Panic Disorder: Recurrent unexpected
+attacks of intense fear/ anxiety along with ASSESSMENT
+Generalized Anxiety Disorder physical symptoms (palpitations, feelings of
+(GAD): Chronic feeling of tension, “choking”, trembling, chest pain feeling • Duration of anxiety
+apprehension, anxiety or worrying dizzy/faint etc.)
+routine life circumstances (e.g., work,
+Social Phobia: Marked fear and avoidance of
+• Symptoms of
+school, health, finance, household
+social situations (e.g., interaction with
+Psychoeducation HOSPITAL)
+• Reassurance • Review diagnosis and treatment
+• Explain symptoms are of anxiety/ fear and mimic history if there is no improvement • Evaluate reasons for treatment resistance like
+symptoms of physical illnesses (e.g., heart attack) with a trial of Escitalopram. • Wrong diagnosis
+• Do not investigate excessively. Few investigations • Check whether the patient has • Inadequate drug treatment,
+like ECG, ECHO maybe necessary in some patients taken medication at prescribed • Poor adherence to treatment
+• Demanding, stubborn, throws tantrums when
+demands are not met
+• Symptoms are present
+and persistent over
+CONDUCT DISORDER
+CLINICAL
+ATTENTION DEFICIT HYPERACTIVITY DISORDER (ADHD)
+PRESENTATION
+• Restless, always on the move / running, can’t sit in a
+CAUTION
+Poor or erratic school performance and / or
+the relevant STW)
+complaints about behaviour from school
+ASSESSMENT (History From Multiple Sources)
+PARENT INTERVIEW FAMILY SITUATION SCHOOLING CHILD INTERVIEW
+• Symptoms- onset, duration, • Health (including mental health) and • Attendance • Develop rapport( discuss neutral topics; avoid direct
+type(ODD, Conduct, ADHD-as wellbeing of family members • Performance tackling of misbehaviors)
+above) and severity • Cohesion, mutual understanding and • Learning • Observe:
+• In children with ADHD, develop clear daily routines, supervise activities and appreciate - Response - : 4 weeks trial, then refer
+on completion of taks - Monitor adverse effects: weight gain,
+• Limit screen time/ monitor use of electronic devices extra-pyramidal symptoms (EPS)
+[if EPS : add I mg Trihexyphenidyl OD morning]
+• Dos • Don’ts
+– Encourage age appropriate responsibilities – Yielding to unreasonable demands
+REASONS FOR REFERRAL
+Severe, complicated presentation Lack of response to treatment Severe aggression Highly dysfunctional family Alcohol and substance abuse
+SECONDARY CARE (DISTRICT HOSPITAL) TERTIARY CARE (MEDICAL COLLEGE / REGIONAL REFERRAL CENTRE)
+• Review and reassess diagnosis (clinical evaluation • Evaluate and manage severe behavior disorders – severe ADHD, ODD, and CD, if necessary on
+using Rutter’s multi-axial system) and all the short-term inpatient basis
+pointers given above • Multi-modal management with clear individualized plan
+• World Health Organization. mhGAP intervention Guide–Version 2.0 for mental, neurological and substance user disorders in non-specialized health settings. Geneva: WHO. 2016.
+• Pliszka S, AACAP Work Group on Quality Issues. Practice parameter for the assessment and treatment of children and adolescents with attention-deficit/hyperactivity disorder. Journal of the American
+Academy of Child & Adolescent Psychiatry. 2007 Jul 1;46(7):894-921.
+• Steiner H, Remsing L. Practice parameter for the assessment and treatment of children and adolescents with oppositional defiant disorder. Journal of the American Academy of Child & Adolescent Psychiatry.
+2007 Jan 1;46(1):126-41.
+CHILDHOOD EMOTIONAL DISORDERS
+SOMATIC (PHYSICALLY UNEXPLAINED) SYMPTOMS
+• Weakness and tiredness
+• Persistent symptoms of
+• Aches and pains
+emotional disturbance
+• Hyperventilation- often triggered by stress or distress • Unexplained by medical
+condition such as
+SYMPTOMS OF DEPRESSION hypothyroidism
+• Loss of interest in usual activities • Depression and anxiety
+• Recent deterioration in school performance symptoms can co-occur
+• Depression more
+• Wanting to be alone, withdrawn, not interacting
+CLINICAL adolescents, may have
+• Looks unhappy, “off mood”, crying for trivial or no
+PRESENTATION - features similar to adult
+reason, irritable, sensitive to any criticism
+Recent Onset onset depression
+self-cutting) or suicidal attempt
+• Assessment of suicidal risk
+SYMPTOMS OF ANXIETY
+and a plan of action is
+• Always worrying, tense
+• Physical conditions can
+• Clinging to mother, scared of being separated from
+cause similar symptoms
+mother
+(anemia and thyroid
+disturbance)
+PARENT INTERVIEW AND HISTORY TAKING CHILD INTERVIEW PHYSICAL EXAMINATION
+• Onset, duration, severity and full range of • Develop rapport (Rule out)
+• Ask subjective distress (low mood, irritability, sadness, lack of
+symptoms
+enjoyment of activities, worries, fears, tensions, autonomic • Post-viral syndrome
+• Home environment, family life and
+symptoms) • Recurrent attacks of
+relationships, parenting practices and
+• Stressful events (loss, death in the family, separation, frightening malaria
+• Counsel about suicidal risk in depression and to be comforting thoughts of school (e.g. initially for a few
+alert to pointers to suicidality • Counsel the child to confide any distressing thoughts, minutes in school compound,
+• Evaluation and management of the mental health including thoughts of death and dying later for 1 period in school and
+issues in parents • Encourage the child to gradually return to the usual moving on to longer duration
+• Discuss about specific steps to reduce undue stress life and activities in a step-by step manner with
+such as self-cutting
+• Inform adverse effects: behavioral activation (marked restlessness and REASONS FOR
+• Severe symptoms
+irritability), onset of hypomanic symptoms, and worsening of suicidal ideas. REFERRAL
+• Complicated picture, or features of
+Stop drug if they are troublesome
+severe anxiety attacks or panic attacks - Clonazepam 0.25- 1 mg /day)
+SECONDARY CARE (DISTRICT HOSPITAL) TERTIARY CARE (MEDICAL COLLEGE / REGIONAL REFERRAL
+• Review and reassess diagnosis through detailed clinical examination using Rutter’s CENTRE)
+multi-axial system • Thorough diagnostic evaluation
+• Review the treatment received and plan multi-modal treatment. • Manage severe mental disorders – psychoses, recurrent
+• Reconsider medications, and augmentation strategies mood disorders, adolescents with severe depression, &
+verbal and non-verbal social
+and adaptive skills
+PRESENTATION self-care, learning interactions (being solitary or
+and memory
+“in his own world”, poor
+and start intervention
+adequate schooling)
+DETAILED DEVELOPMENTAL PHYSICAL EXAMINATION: BEHAVIOURAL PROBLEMS: OTHERS:
+ASSESSMENT: • Height and weight, • Hyperactive • Family situation
+• Assess if child is lagging behind • Head circumference, • Impulsive behaviors • Parents’ awareness of
+in developmental attainments • Vision and hearing • Sleeping and feeding problems the child’s problems
+• Ascertain if delay is global (all weakness of limbs, unsteady gait) • Excessive crying • Past consultations and
+milestones) or restricted to one • Any other problems (heart murmurs, • Irritability treatment
+area (motor or speech) organomegaly) • Shyness and fears educational history
+PSYCHO-EDUCATION OF PARENTS EARLY INTERVENTION / SENSORY-MOTOR STIMULATION FOR HOME-BASED PARENT MEDIATED SKILLS TRAINING
+problems
+emotional problems
+• History of regression ( loss of acquired
+REASONS
+• Suspected case of ASD
+skills)
+FOR • Suspected SLD
+• Definite family history of
+REFERRAL • Genetic counselling
+developmental problems (h/o similar
+• Manage treatable disorders (like hypothyroidism and inherited metabolic disorders)
+• Manage comorbid physical health problems (like epilepsy, visual /hearing impairment, locomotor/ orthopaedic problems)
+• Assessment and management for SLD – psychoeducation of the child and parents, liaison with school, teaching basic remediation techniques to
+parents, helping parents access relevant organizations, issue of exemption certificates, and decisions about further schooling such as open
+schooling
+• World Health Organization. mhGAP intervention Guide–Version 2.0 for mental, neurological and substance user disorders in non-specialized health settings. Geneva: WHO.
+2016.
+• Szymanski L, King BH. Practice parameters for the assessment and treatment of children, adolescents, and adults with mental retardation and comorbid mental disorders.
+Journal of the American Academy of Child & Adolescent Psychiatry. 1999 Dec 1;38(12):5S-31S.
+• Girimaji SC.(2008) Clinical Practice Guidelines for the Diagnosis and Management of Children With Mental Retardation. Retrieved from
+DEPRESSION
+ICD10-F45
+CORE SYMPTOMS CLINICAL ASSESSMENT
+Assessment
+Depressed Loss of Easy Cognition
+11 21 31 of
+enjoyment activity
+Assess
+ADDITIONAL SYMPTOMS
+Assessment of Suicide Risk friend
+• Reduced concentration and attention • Suicidal thoughts and
+• Reduced self-esteem and self-confidence • Suicidal idea family
+To make a diagnosis of depression,
+• Thyroid function tests
+symptoms must present for at least 2 weeks.
+• Electro Cardiogram
+Severity of Core Additional • Electrolytes (Sodium)
+depression symptoms symptoms • Rule out secondary medical cause of depression
+Mild
+2 2 or more
+• Tab. Clonazepam 0.25mg – 0.5mg /day for
+• Focusing on your value categories – make time for your family / friends / set clear goals at work / contribute
+sleep disturbance / anxiety symptoms
+to community
+and consider taper and stop after 2
+REFERRAL TO SECONDARY CARE BROAD MANAGEMENT PLANS AT SECONDARY CARE
+• Difficulty in making diagnosis • Selective Serotonin Reuptake Inhibiters (SSRI) are • Confirm Diagnosis and Suicide risk
+• No improvement after 4 to 6 usually first choice (watch for GI bleed and drug assessment
+interaction) • Assess for other Medical
+weeks of treatment with first
+episode (Venlafaxine 75 – 150 mg, Mirtazapine
+Children / Adolescents • Restart SSRI , In case of resurgence and recurrence 30 mg) or TCA (Amitriptyline 75 -
+• Comorbid medical illness / of depressive symptoms 225mg / Imipramine 75 -225mg)
+Substance use • Observe for switch / activation with Antidepressants • Cognitive Behavioral Therapy /
+• Suicidal risk assessment • Watch for risk of overdose with TCA (Amitriptyline / Problem Solving Therapy
+Imipramine) and Mirtazapine • Add on Yoga Therapy / Meditation
+REFERRAL TO TERTIARY CARE SPECIAL POPULATION AT TERTIARY CARE
+anticholinergic side effects) Therapy / Problem Solving Therapy
+• Adolescents- Cap. Fluoxetine • Add on low dose antipsychotic treatment (Risperidone 2 -4
+20 -40 mg /day ( observe for mg / Tab. Olanzapine 5 – 10 mg) for psychotic symptoms
+switch / activation/ suicidality)
+WELLNESS CENTERS PHC
+Identify, educate and refer to PHC INITIATE TREATMENT: FOLLOW UP: REASONS FOR REFERRAL TO TALUK / DISTRICT LEVEL:
+If immediate threat to self/ others, • T. Risperidone • 2 weeks after initial contact: Check for changes • Diagnostic confusion / suspicion of
+refer to Taluk / District center 2mg HSx1 week f/b in symptoms and adverse effects (excess sleep, organic condition
+3 – 4 mg HS + extrapyramidal symptoms (EPS), tiredness) • Substantial risk of harm to self or others
+FOLLOW-UP AND REHABILITATION: Trihexyphenidyl adjust the dose of risperidone and THP and catatonic symptoms
+• Monitor & manage challenges in (THP) 2mg(morning) accordingly; address questions if any; advise • Comorbid substance use,
+treatment continuation • Psychoeducation: gradual return to work/school; give specific depression/anxiety, intellectual disability
+• If unsatisfactory outcome despite - medical model of follow-up date; liaise with wellness center for • Poor symptom-control or functioning
+regular treatment: psychosis ensuring continuity of care despite regular treatment or poor
+- Liaise with higher centers for - address • Once in 1 – 2 months: Check for symptoms, treatment adherence
+optimal outcome misconceptions & functioning and adverse effects (EPS, • Significant adverse effects: weight-gain,
+- Liaise with social welfare build hope weight-gain, menstrual/sexual dysfunction); metabolic adverse effects, tardive
+SECONDARY CARE (TALUK/DISTRICT HOSPITALS) #
+INDICATION Intolerance Poor
+Diagnostic Poor response Comorbid Challenging Rehabilitation
+FOR REFERRAL confusion to Risperidone to adherence to conditions situations needs Pregnancy
+FROM PHC Risperidone treatment
+MANAGEMENT Clarify Positive symptoms: Follow • Assessment • Depression/ • Suicidality: • Assess disability & counsel • Proactively
+diagnosis; Follow algorithm algorithm of factors anxiety: -Inpatient about welfare benefits address
+#Encourage
+if organicity is Negative adherence & psychological -Crisis • Rehabilitation endocrine
+primary care
+suspected symptoms: specific intervention; management, counseling problems
+after
+• Rule out or manage manage- consider SSRIs* -Management - Family intervention for when
+and extrapyramidal • Consider use: comorbidity; attitudes & behaviors • Educate
+* Watch for
+symptoms; depot anti- Detoxification -Consider ECT interfering with about risk of
+adverse
+• Family counseling if psychotics and brief functioning obstetric
+Family therapy High family expressed emotions; family discord
+Cognitive remediation Poor neuro and social cognitive functions
+1. Diagnostic confusion:
+Depression, anxiety, obsessions, persistent
+Cognitive behavior therapy
+Inpatient observation for clarification
+psychotic symptoms
+of history, thorough neurological /
+Social skills training Poor social skills
+mental status examination,
+diagnostic psychometry, brain CT Vocational rehabilitation and Poor occupational functioning, challenges in
+Scan or MRI, neurology consultation supported education studying or getting / pursuing gainful occupation
+and urine toxicology screen Day care with interventions including Negative symptoms, poor socio-occupational
+vocational training, recreational functioning, combination of other symptoms
+activities, living-skill training, etc. listed in the table
+2. Poor outcome:
+CHALLENGES FACED BY THE DOCTOR
+Repeated subjective experience
+of physical symptoms which are
+not explained by any
+∙ Repeated request for
+investigations – despite negative
+findings and reassurance
+Bodily complaints are often
+∙ Doctor shopping and not
+the most common reason for
+MEDICALLY
+UNEXPLAINED
+Pain at Fatigue and Significant distress and
+multiple sites exhaustion impairment
+TO A
+DOCTOR
+Functional disturbance of Focus of patient is on symptom relief
+different organ systems rather than cause of illness
+DIAGNOSTIC CRITERIA
+INITIAL ASSESSMENT PSYCHOSOCIAL ASSESSMENT
+∙ Detailed clinical examination – to rule out any medical illnesses ∙ Encourage to talk about psychosocial stressors if any
+which might explain the symptoms ∙ Individual factors – poor copying skills, anxiety, life events, health anxiety,
+∙ Complete history of the onset of all symptoms, exacerbating and medical illnesses
+relieving factors ∙ Family related factors – Substance use in family, interpersonal relationship
+∙ Assessment for any other psychiatric illness such as depression or with family, financial status
+anxiety disorders ∙ Environmental factors – support system, peer relationship, work environment
+A. One or more somatic symptoms that are distressing or result in significant disruption of
+Following list include the commonest
+daily life.
+B. Excessive thoughts, feelings, or behaviours related to the somatic symptoms or associated 1. Pain symptoms at multiple sites (such as
+health concerns as manifested by at least one of the following: abdominal, back, chest, dysmenorrhea,
+1. Disproportionate and persistent thoughts about the seriousness of one’s symptoms dysuria, extremity, head, joint, rectal) is often
+2. Persistently high level of anxiety about health or symptoms present
+3. Excessive time and energy devoted to these symptoms or health concerns 2. Gastrointestinal sensations (pain, belching,
+C. Although only one somatic symptom may not be continuously present, the state of regurgitation, vomiting, nausea)
+being symptomatic is persistent (typically more than 6 months) 3. Abnormal skin sensations (itching, burning,
+A persistent course is characterized by severe symptoms, marked impairment, and long tingling, numbness, soreness) and
+duration (more than 6 months) blotchiness
+Severity: 4. Sexual and menstrual complaints
+Mild – only one of the symptoms specified in criterion B is fulfilled (ejaculatory or erectile dysfunction,
+Moderate – Two or more of the symptoms specified in criterion B is fulfilled hyperemesis of pregnancy, irregular menses,
+menorrhagia, sexual indifference) are also
+Severe – Two or more of the symptoms specified in criterion B are fulfilled, plus there are multiple
+common
+somatic symptoms (or one very severe somatic symptom)
+PRIMARY CARE 1. Difficulty in making diagnosis
+∙ Detailed physical examination 2. No improvement after 4 weeks of
+REFER TO
+∙ Management of anemia and nutritional deficiencies treatment with first line medications
+mg (max) night dose 5. Comorbid psychiatric illness
+∙ Explain that onset of medication effect will take 2-3 weeks
+∙ Validate the somatic symptoms
+∙ Advise to engage in routine activities, physical exercise and relaxation SECONDARY CARE
+techniques like deep breathing ∙ Investigations – to rule out any medical illnesses that
+∙ Discuss with family members that the symptom, distress and might explain the symptoms
+disability are genuine ∙ Complete history with behavioural observation
+∙ Strengthen supports ∙ Use 2nd line medications – SSRIs (Escitalopram 10-20 mg,
+∙ Regular follow up Sertraline 50-100 mg, Fluoxetine 20 mg) and SNRIs
+∙ Inpatient care if needed ∙ Brief counselling
+∙ Combination of two psychotropic medications (when required) ∙ Psycho education – focusing on relationship between
+∙ Add on second and third line medications – Duloxetine, Mirtazapine, stress and physical symptoms
+anticonvulsants ( Lamotrigine, Pregabalin). Use of Gabapentin, ∙ Relaxation training, regular exercise, yoga and meditation
+Carbamazepine if chronic pain symptom predominates
+∙ Structured Cognitive Behavioural Therapy, Cognitive restructuring,
+1. No improvement in 2nd line
+∙ Physical therapies – guided exercise and physiotherapy
+∙ Desai G & Chaturvedi SK. Medically Unexplained Somatic Symptoms & Chronic Pain – assessment & management. A primer for Healthcare professionals. 1st Edition 2017. Paras medical publisher, Hyderabad,
+India.
+∙ World Health Organization. ((cid:31)2017)(cid:31). mhGAP training manuals for the mhGAP intervention guide for mental, neurological and substance use disorders in non-specialized health settings - version 2.0 ((cid:31)for field
+testing)(cid:31). World Health Organization. http://www.who.int/iris/handle/10665/259161.
+∙ Agarwal V, Srivastava C & Sitholey P. Clinical Practice Guidelines for the Management of Paediatric Somatoform disorders. Indian Psychiatric Society – Practice guidelines 2018.
+∙ Guidance for health professionals on medically unexplained symptoms (MUS) - https://www.rcpsych.ac.uk/pdf/CHECKED%20MUS%20Guidance_A4_4pp_6.pdf
+∙ Jacob KS. A simple protocol to manage patients with unexplained somatic symptoms in medical practice. Natl. Med. J. India. 2004; 17: 326-8
+NOITANIMAXE
+ICD-10-J09-J18; J00-06; J40
+PROCEED FOR FURTHER ASSESSMENT
+PATHWAYS BASED ON INITIAL ASSESSMENT FINDINGS
+PATHWAY 1: ACUTE URI (RESPIRATORY CATARRH) PATHWAY 2: ACUTE BRONCHITIS PATHWAY 3: COMMUNITY ACQUIRED PNEUMONIA
+SEVERITY ASSESSMENT
+LABORATORY INVESTIGATION: LABORATORY INVESTIGATION:
+• X-ray
+• Total and differential count in suspected flu. • Total and differential count if sputum is
+• Use CRB-65* score for mortality risk assessment in primary care
+TREATMENT purulent,
+• Symptomatic treatment for fever, myalgia • X-ray chest PA view
+CRB-65 SCORE
+(Paracetamol or other NSAID), TREATMENT
+• Rest, Oral fluids (plenty) • Symptomatic treatment for fever SCORE RISK CLASS SITE OF CARE
+• Oral antihistamines (Tab. CPM 4mg BD) for (Paracetamol or other NSAID), Oral fluids
+Low Risk OP
+Suspect epidemic flu • In penicillin sensitive individuals:
+Give 1 point for each of the following Prognostic features:
+H/ o recent travel, symptoms of upper Erythromycin estolate 250mg q 6 hrly
+• Confusion
+respiratory infection, diarrhoea, myalgia, X5 days with food
+PAST
+HISTORY
+• Cough with
+yellow/rusty sputum
+arthralgia
+• Extra pulmonary
+• TB
+• Pneumonia
+Temperature,
+2. Systemic
+Oxygen saturation examination:
+a. Upper respiratory
+tract: nose & paranasal
+sinuses (frontal and
+maxillary sinus tenderness), throat
+examination ( pharynx and tonsils)
+b. Lower respiratory tract: breath
+sounds (type, intensity), added
+suffusion of eyes, rhinitis, hoarse • Respiratory system exam: Wheeze • Respiratory system exam: Crackles/ bronchial
+voice * Consider acute exacerbation of breath sounds
+• Respiratory system asthma/ COPD if there is a history of * Consider acute exacerbation of asthma/ COPD
+examination: Normal any of these 2 illnesses is there is a history of any of these 2 illnesses
+INVESTIGATIONS TREATMENT
+Preliminary 1. Targeted towards Streptococcus pneumoniae
+REFERRAL TO A HIGHER CENTRE : CLINICAL CRITERIA
+1. Frank hemoptysis and /or Signs of respiratory failure [listed
+under in the history and evaluation sections]
+2. CRB-65 score > 1
+3. Oxygen saturation by pulse oximetry ≤ 92% (patients ≤ 50
+ASTHMA
+ICD-10-J45
+Classic symptoms
+TRY AND RULE OUT APPROACH TO DIAGNOSIS
+• Recurrent/ episodic wheezing
+• Other obstructive airway • Clinical assessment is
+• Breathlessness
+disorders – see Table 1 for the mainstay
+features that favour asthma • Airway obstruction, and
+over COPD bronchodilator
+SYMPTOMS Supportive features • Other mimics – presence of reversibility, on
+• History of atopy, family history fever, constitutional symptoms, spirometry (if available)
+of asthma, presence of triggers, purulent sputum, hemoptysis, may support diagnosis
+presence of rhonchi on chest focal chest signs on physical • Refer patients for further
+auscultation examination, foreign body work-up if diagnosis is in
+• No alternative explanation for aspiration, abnormal chest doubt
+these symptoms radiograph, etc.
+INITIATION AND MODULATION OF TABLE 1. DIFFERENTIATING BETWEEN ASTHMA AND CHRONIC OBSTRUCTIVE
+ASTHMA PHARMACOTHERAPY AIRWAY DISEASE (COPD)
+Intermittent
+Salbutamol Smoking, other exposures Uncommon Common
+(100 ug),
+Nasal Symptoms, Atopy Common Rare
+2 puffs sos
+Family History Often Uncommon
+Poor Good Triggers Often Identified None
+Control Control
+Regular universal present
+(100µg) 2 puffs
+Symptoms
+BD plus
+(<2 per week TABLE 2. LEVEL OF CURRENT ASTHMA CONTROL (OVER THE
+Poor Good (any one)
+Regular Formoterol/ Daytime symptoms
+More than twice a Twice or less in a
+Symptoms (>2 Budesonide or use of rescue week week
+medication
+per week) or (6/ 200µg) as a
+exacerbation single inhaler
+Night-time
+in past one 2 puffs BD symptoms/ None
+Any
+year and sos awakening
+GUIDING PRINCIPLES
+• Mainstay of pharmacotherapy: Inhaled drugs
+Refer Poor • Frequency of symptoms determine treatment initiation (see figure 1 for details)
+Control
+• Reassess at 3-4 weeks – good response: in favour of asthma diagnosis
+• Step-up or step-down treatment as per level of asthma control (see figure 1)
+• Follow up three-monthly and modulate treatment as needed
+• Refer for further evaluation and management if asthma remains poorly controlled
+DISEASE EXACERBATION
+SEVERE ACUTE ASTHMA (PATIENT TO BE ADMITTED)
+WHEN TO SUSPECT EXACERBATION
+• Inability to complete sentences, agitation, use of accessory muscles, respiratory
+• Suspect if acute symptomatic worsening, or reduction in
+rate >30/ min, heart rate >110/ min, pulsus paradoxus >25 mm Hg, silent chest,
+PEF to below 80% of personal best, while on continued
+• Take two additional puffs of the inhaler used if
+• Oxygen supplementation to maintain spO2 92-95%
+symptoms persist, and repeat if needed
+• Nebulized levosalbutamol/ ipratropium (1.25 mg/ 0.5 mg) three doses at
+• If no response after 24 hours, or symptomatic worsening,
+20-minute interval, then 4-6 hourly or as needed
+or further reduction in PEF, contact physician
+accordingly
+• Refer if no improvement
+• Discharge only when symptoms improve, wheezing absent or significantly
+reduced, heart rate <100 bpm, respiratory rate <30/ min, room air sPo2 >94%
+• Schedule follow-up outpatient visit at one week
+ICD-10-J44.9
+TRY AND RULE OUT
+Symptoms – chronic
+cough, progressively
+Other obstructive airway
+Pulmonary tuberculosis –
+sputum AFB examination in case
+SUSPECT? Supportive features: Barrel
+shaped chest, hyperresonant of cough ( >2 weeks)
+focal chest signs on physical
+No other alternative
+examination, abnormal chest
+explanation for these
+symptoms radiograph, etc.
+Airway obstruction should be documented on
+DIAGNOSIS Assess severity based on spirometry, severity
+presence of complications (see Table 2)
+airflow obstruction
+TREATMENT
+• Advice smoking cessation and
+• Treatment based on severity
+Mild COPD Moderate Severe COPD
+assessment (See adjacent figure)
+COPD
+• Follow up: Mild to moderate
+inhaler technique at each visit.
+• If uncotrolled/ complications
+develop, refer to higher center Persistent Symptoms Persistent Symptoms Persistent Symptoms
+Add Tiotropium (9 µg) Add low dose Add Tiotropium (9 µg) 2 puffs OD
+Three cardinal symptoms:
+2 puffs OD methylxanthines and/or low dose methylxanthines
+• Increase in dyspnea
+repeated as needed at
+20-minute interval RED FLAG SIGNS FOR PEOPLE HAVING EXCERBATION ADMISSION CRITERIA
+• Amoxycillin 500 mg TDS/ • Altered sensorium 1. Severe symptoms; sudden worsening of
+resting dyspnea,
+Azithromycin 500 mg OD/ • spO2 <88% despite therapy
+RESPIRATORY FAILURE
+ICD 10 : J96.0
+SYMPTOMS Cough 1 Shortness of 1 Wheezing 1 Chest
+breath tightness
+Tachycardia Restlessness Anxiety 1 Confusion
+HYPOXIA (SPO2 <90%)
+HEART FAILURE PNEUMONIA/ LRTI PULMONARY EMBOLISM
+SYMPTOMS SIGNS SYMPTOMS SIGNS SYMPTOMS SIGNS
+• Dyspnea or • Tachycardia • Cough with or • Tachypnea • Sudden Shortness • Syncope
+exertion or rest • Pulsus Alterans without Sputum • Tachycardia of Breath • Arrhythmia
+AIRWAY DISEASE
+ACUTE ASTHMA AE OF COPD BRONCHIOLITIS
+• Wheeze • Tachypnea • Worsening of • Tachypnea • Cough • Cyanosis
+• Shortness of • Tachycardia Dyspnea • Hypoxemia • Shortness of • Nasal Flares
+ACUTE URINARY RETENTION IN MEN (AUR)
+ICD-10-R33.9
+• Nature and duration of urinary symptoms prior to AUR
+• Associated symptoms like fever, weight loss, sensory loss or weakness
+of lower limbs
+• Past history of retentions
+HISTORY • Rule out precipitating causes like diabetes mellitus, alcohol
+DEFINITION: consumption, recent surgery, UTI, constipation, cold exposure,
+Emergency prolonged travel and neurological conditions
+condition • Medication history
+characterized • Look for risk factors
+by a sudden and
+• Phimosis, meatal stenosis, urethral induration, stone, urethral
+discharge
+EXAMINATION • DRE for estimating prostatic size, consistency, tenderness ; exclude
+fecal impaction
+• Focused neurological examination-anal tone, perianal sensation
+and bulbocavernous reflex
+RISK FACTORS OF SPONTANEOUS AUR DUE TO BPH RISK FACTORS OF PRECIPITATED AUR
+• Old age
+• Surgical procedure with general or
+• Severe lower urinary tract symptoms (LUTS)
+loco-regional anaesthesia
+• Low peak flow rate
+• High serum PSA
+anticholinergic effects, diuretics, alcohol intake
+• Symptom worsening
+• Feacal impaction
+• Increasing PVR during medical therapy
+DETRUSOR transverse myelitis, stroke, head injury anti-histaminics, anti-diarrhoeals, flavoxate
+As AUR is an acute emergency, no investigation is required before catheterization to relieve symptoms. The volume of urine
+drained should be documented.
+DESIRABLE OPTIONAL (ONLY BY SPECIALISTS)
+CATHETERIZATION
+Drugs
+No prior history
+Diabetes • Post obstructive diuresis with
+No prior history of
+Neurological disturbances dys-electrolytemia
+r/c acute retention
+Fecal impaction • Urethral injury during
+urinary tract
+Urinary/ peri anal Infection symptoms T.W.O.C catheterization
+Treat the cause Surgery
+Succeeds Fails INDICATIONS FOR HOSPITALIZATION
+BPH: Benign Prostatic IPSS: International Prostate TWOC: Trial Without Catheter WW: Watchful waiting
+Hyperplasia Symptom Score
+GROSS HAEMATURIA
+ICD-10-R31.0
+PERFORM THOROUGH CLINICAL EVALUATION
+• Blood in urine - red coloured or dark coloured
+• May be associated with pain:
+• Pulse, blood pressure
+• Per abdomen
+• Acute retention of urine due to clots
+examination: Palpable
+• Haematuria associated with clots (severe)
+bladder, flank mass
+• Digital rectal
+examination: Enlarged
+prostate, hard nodular/
+smooth surfaced
+prostate
+• Rule out vaginal causes
+of bleeding
+RED URINE BUT NOT
+Even single episode of
+haematuria warrants
+complete evaluation
+MAKE A CLINICAL
+HOW TO INVESTIGATE OPTIONAL
+DIAGNOSIS: IS HAEMATURIA • Urine culture
+ESSENTIAL • Urine for active
+• Urine examination - routine, microscopy sediments(if
+• Hemoglobin estimation nephrotic/
+INITIAL
+HOW TO TREAT
+GENERAL SPECIFIC
+• Haematuria should be considered as a symptom of genitourinary malignancy in patients >40years old until
+• Start intravenous fluids proven otherwise
+if required (primary • Suspected nephrotic/nephritic syndrome: cola coloured urine, proteinuria, anasarca, hypertension - Refer to
+level) nephrologist (tertiary level)
+• If Anaemia - may trans- • Suspect urinary tract infection : presents with dysuria, increased frequency of voiding and other irritative lower
+fuse blood as required urinary tract symptoms with/ without fever- treat with broad spectrum oral antibiotics (primary level)
+(primary level)
+• Manage clot colic /
+• If Acute urinary reten-
+tion - catheterise with Flank pain Flank mass Haematuria Dysuria
+20/22Fr 3 way Foley and Symptoms Ureteric colic Flank pain Urinary retention Frequency
+may start continuous Recurrent urinary tract infection Haematuria Nocturia
+irrigation with normal Haemturia Haematuria
+Urine cytology
+tiary level) Computed tomography Intravenous pyelography or
+• If basic evaluation and
+Computed tomography
+management facilities
+Mostly surgical Mostly surgical Oral Antitubercular treat-
+are unavailable - refer >5mm or symptomatic -
+Treatment treatment - refer treatment - refer to ment - 6months, refer to a
+(tertiary level) refer to urologist
+ICD-10-N46.9
+HOW TO PROCEED?
+AIM HISTORY
+• To ascertain contributory male • Age of partners and duration of
+Both partners factor infertility.
+intercourse. frequent • H/o Chemotherapy, Radiotherapy
+timed • Congenital anomalies,
+Evaluation earlier intercourse cryptorchidism, hypospadias,
+than one year if with the PHYSICAL EXAMINATION Chordee
+• Testicular torsion, drug history,
+female age is >35yrs, knowledge of • Body habitus (obesity, trauma and swelling
+family history of ovulatary cycle. Klinefelter’s). Secondary sexual • H/o past surgeries( hernia repair,
+infertility or very characters, gynecomastia orchiopexy, retroperitoneal
+anxious couples. • Penis: hypospadias, surgery)
+Infertility Incidence is * epispadiasis, chordee, • Family history
+Male factor is an under • Testes: volume, consistency, (infertility,consanguinity,genetic
+10-15%. Male factor- recognised problem and the masses, contours disorders),
+evaluated once the female beaded non cotton undergarments, laptops
+has been examined • Cords-presence of varicocele. & mobile)
+thoroughly and this delays Inguinal or scrotal scar. • Partner history: Any menstrual
+the treatment . Greater the • Rectal examination: cyst, dilated abnormality, infertility evaluation
+duration of infertility lesser
+the chance of success. seminal vesicles. till date
+• WHO 2010 criteria for normal report. Volume: >1.5, ml, Sperm conc.: >15 million/ ml, Sperm motility: >40% , Progressive > 32%, Sperm morphology: >4% normal
+forms, Leukocyte density: <1 million/mL
+DIAGNOSTIC CATEGORIES ACCORDING TO SEMEN ANALYSIS REPORT
+Normal Semen Analysis: Low volume semen: Incomplete • Azoospermia: • Oligo-astheno-teratospermia: Isolated Asthenospermia:
+Rule out sexual Collection, Retrograde Obstructive Antisperm antibodies, Sperm structural defect, Hypogonadism
+Note: If a patient is unable to produce semen consider retrograde
+orchitis, Cryptorchidism, Chemicals: heavy metals, herbicides, organic solvents, fungicides,
+ejaculation and anejaculation. Need further evaluation.
+Idiopathic) pesticides)
+OPTIONAL INVESTIGATIONS
+PHC/CHC
+DISTRICT HOSPITAL
+• History and Physical examination( PE)
+• Hormonal assay and Testicular biopsy
+• Proper Semen analysis
+surgeon available.
+techniques, Cryopreservation and sperm banking
+• For further evaluation refer to district/ tertiary hospital.
+• Advanced ART: IVF-ET/IVF ICSI
+TREATMENT ALGORITHM
+(Normal volume, Fructose +ve)
+(Low volume, ↓pH, Fructose -ve)
+Retrograde Clinical Examination & FSH
+ejaculation ruled out
+Examine Vas Obstructive Equivocal P.T.F.
+ICD N20.0
+HOW WILL YOUR PATIENT PRESENT AND WHAT TO SUSPECT
+History of site & type of
+pain, associated
+symptoms hint towards
+possible site of stones.
+Remember to take past
+history of stone diseases,
+medications, family
+history etc
+NAME ADVANTAGES AND DISADVANTAGES TIPS FOR ORDERING INVESTIGATIONS
+Readily available, inexpensive, minimal radiation but needs preparation hence may
+CT Scan
+detect other causes of flank pain, but risks higher radiation and cost treatment
+METABOLIC EVALUATION
+To be done in recurrent stone former, stone in
+children, bilateral stones, family history of stone,
+history of gut surgery, solitary kidney and cysteine
+stones. Typically to be done at 3-4 weeks after stone
+clearance
+Should include initial metabolic evaluation plus 24-hour
+urinary levels of calcium,uric acid, and creatinine.
+Preferable to do urinary oxalate and citrate levels too.
+stone
+and radiating to front
+SYMPTOMS Renal Pelvic
+Stone
+Colicky pain starting
+INVESTIGATION
+RADIOLOGY
+Initial biochemical evaluation
+in all stone formers
+Extended
+Evaluation
+Urine analysis, serum creatinine,
+electrolytes namely calcium,
+• Scrotal Elevation/support under asceptic precautions in select cases and/or ‘abnormal semen parameters
+REFER present’
+• Non responders REFER if not trained to do the surgery • Rest all cases be given symptomatic
+• Huge size treatment

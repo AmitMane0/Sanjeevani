@@ -1,0 +1,14 @@
+{
+  "id": "8bc31301",
+  "timestamp": "2026-07-21T21:57:49.783426",
+  "triage_level": "routine",
+  "symptoms": [
+    "No, I have an L4 to speak."
+  ],
+  "emergency_flags": [],
+  "recommendation_summary": "ROUTINE: Your symptoms (No, I have an L4 to speak.) do not appear to require immediate emergency care.\n\nRECOMMENDED ACTION:\n1. Rest and stay hydrated\n2. Monitor your symptoms over the next 24-48 hours",
+  "evidence_sources": [],
+  "num_nodes": 4,
+  "num_edges": 3,
+  "visualization_path": "knowledge_graph_data/triage_graph_8bc31301.html"
+}

@@ -1,0 +1,26 @@
+======================================================================
+  Topic: Fever
+======================================================================
+  Source Document: Intrapartum Care for Women with Medical Conditions (NG121)
+  Source: NICE
+  Document URL: https://www.ncbi.nlm.nih.gov/books/NBK576723/bin/bm1.pdf
+  Keywords: fever, pyrexia, hyperthermia, temperature, febrile, febrile child, fever management
+  Extracted: 2026-07-21 07:24:23
+======================================================================
+
+ Information provision
+ Risk assessment
+ Intrapartum care for women with pyrexia:
+o fetal blood sampling
+o use of anti-pyretics
+[L] Intrapartum Fetal blood Does the use of fetal blood Intervention and
+care for women sampling sampling (in conjunction with diagnostic
+with pyrexia electronic fetal monitoring) for
+women with pyrexia in labour
+improve outcomes for the
+baby?
+[L] Intrapartum Use of anti-pyretics Does the use of anti-pyretics in Intervention
+care for women women with pyrexia in labour
+with pyrexia improve outcomes for the
+woman or the baby?
+[M] Intrapartum Mode of birth What is the optimal mode of Intervention

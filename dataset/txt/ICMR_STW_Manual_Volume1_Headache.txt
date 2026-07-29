@@ -1,0 +1,271 @@
+======================================================================
+  Topic: Headache
+======================================================================
+  Source Document: STW Manual Volume 1 - Standard Treatment Workflows
+  Source: ICMR
+  Document URL: https://www.icmr.gov.in/icmrobject/custom_data/pdf/downloadable-books/STW_Manual_v1.pdf
+  Keywords: headache, migraine, tension headache, intracranial, meningitis, encephalitis
+  Extracted: 2026-07-21 07:23:32
+======================================================================
+
+DEMENTIA
+EPILEPSY
+HEADACHE
+NEUROINFECTIONS
+STROKE
+UTERINE FIBROIDS AND POLYPS
+PAEDIATRICS
+ACUTE ENCEPHALITIS SYNDROME
+ACUTE DIARRHEA
+DENGUE FEVER
+ongoing chest pain - Renal dysfunction, hyperkalemia
+• Recurrent or ongoing syncope/presyncope - Drug toxicity (BB, CCB, clonidine, Lithium)
+• Associated headache with or without neurologic deficit (suspect - Sleep apnea (clinical scoring systems such as Epworth
+intracranial event) Sleepiness Scale may be used for initial assessment)
+• Patient with a pre-existing device
+• If ECG available, evidence of any of the following 2. Transthoracic echocardiography
+∙ Known diabetic/ immunocompromised
+∙ Suspicion of complications viz. (A) Orbital involvement (Periorbital edema/ erythema, displaced globe,
+ophthalmoplegia, visual disturbance); (B) Meningitis/ altered sensorium; (C) Frontal fullness.
+∙ Non-resolution with oral antibiotics for ten days
+∙ Pointers of invasive fungal sinusitis (Facial hypoesthesia, facial skin/palatal/turbinate discoloration)
+ANTIBIOTIC THERAPY
+∙ Oral antibiotics- Amoxycillin/ Co-amoxyclav for 7-10 days. Levofloxacin and Azithromycin can be
+opted for patients intolerant/ sensitive to penicillins. ∙ Orbital/ intracranial
+∙ Topical budesonide/ mometasone nasal spray once/twice a day for 2 weeks provides earlier complications
+symptomatic relief. ∙ Non-resolution of symptoms
+to irritants/ pollutants
+(refer to hyperlink)
+Signs of meningitis/
+• Allergic rhinitis, aspirin
+sensitivity, asthma, Frontal intracranial
+WHEN TO SUSPECT? laryngopharyngeal swelling complications
+a. Fever with headache
+If symptoms persist for reflux, smoking
+b. Neck stiffness
+5. Syndromes (NF) Or neurodegenerative disorders (Hunter
+syndrome, FA) associated with HL. • All children who fail preliminary
+6. Post-natal infection known to cause HL (Meningitis) screen to undergo detailed evaluation
+7. Head Trauma at health care facility.
+8. Recurrent/ persistent (>/=3 months) middle ear disease
+• Periaural abscess or cellulitis
+ENT examination by primary • Routine hemogram including blood • High grade fever, dizziness and toxic appearance
+physician (Tele-otoscopy sugar (fasting and postprandial) • Severe headache with neck stiffness/ vomiting /
+interpreted by physician) • CT/ MRI in suspected complications altered sensorium.
+• Hearing evaluation by (refer to red flags) • Facial palsy/ Neurological defecits
+• AOM / Resolving AOM: Oral amoxicillin / Erythromycin / Clarithromycin for 10 days. With no response in 3 co-morbidities such as diabetes,
+days start Amoxycillin clavulanic acid combination for 10 days. Refer to DH if no resolution tuberculosis, meningismus/
+• Inactive CSOM: Referral to DH for surgery. meningitis
+• Active CSOM: Ciprofloxacin ear drops with dry mopping & referral to DH for surgery. A course of oral
+antibiotics maybe prescribed in ase of persistant otorrhoea after topical antibiotics TERTIARY LEVEL
+• Traumatic perforation: Topical antibiotics for otorrhoea if any and maintain ear dry till healing complete Surgical management particularly
+• In case of suspicion of complications start intravenous Amoxycillin clavulanic acid combination and refer to of intracranial complications
+DH including neurosurgical
+interventions
+- Depression.
+medications
+hypothyroidism, chronic meningitis
+- Vascular risk factors
+• Presence of red flags
+counselling health
+STC centre
+• Headache
+• Basic management of co-morbidities (behaviour, cognition, reproductive health, services for persons with
+• Vomiting
+Maintenance dose: 400-1200
+situations
+Starting dose: 150mg BD Sedation, dizziness, ataxia, headache,
+Oxcarbazepine
+Maintenance dose: 600 to 1800 hyponateremia, skin rash
+Standard Treatment Workflow (STW) for the Management of
+ICD-10-G43-44
+CONTINUOUS HEADACHES • CT with CT
+• Progressive headache of acute or subacute Referred Angiogram/ MRI
+onset persisting more than 1 week to with MR angiogram
+• Possibilities: Cerebral Venous Thrombosis, higher • Lumbar puncture
+Intra Cranial Space Occupying Lesion, centre • Refer to tertiary care
+Meningitis, Brain abscess centre
+CHRONIC TENSION HEADACHE Start Amitriptyline Brain imaging
+Continuous bilateral headache for many years with (10mg HS) and if atypical
+significant insomnia and psychosomatic complaints. advice on lifestyle features exist
+MIGRAINE Frequency > 2 /month -
+Side Start prophylaxis trial for 2 months
+TREATMENT FLOWCHART
+Type of
+nausea, • Antiemetics ( Prochlorperazine 10mg). atypical
+Headache
+relieved by Life style changes symptoms
+sleep or • Good sleep at least 6 hrs, food habit
+analgesics modification, avoiding triggers of migraine.
+Management
+at PHC
+ATYPICAL MIGRAINE Analgesics for pain • CT/ MRI with MR angiogram or CT
+Management at Hemiplegia, visual Refer to higher angiogram if required
+district hospital impairment, centre with • Migraine prophylaxis after ruling out
+vertigo imaging facility stroke and other diseases
+TRIGEMINAL AUTONOMIC CEPHALGIAS Indomethacin Refer to
+Rapid onset peri orbital and temporal (25mg TID) for tertiary care
+pain with autonomic features 7 days centre
+CLUSTER HEADACHE, PAROXYSMAL HEMICRANIAS, SHORT Refer to Refer to
+LASTING UNILATERAL NEURALGIFORM PAIN WITH tertiary tertiary
+CONJUNCTIVAL INJECTION AND TEARING SYNDOME (SUNCT) care centre care centre
+• First or worst • Headache with fever, change in • Rapid onset with strenuous exercise REASONS FOR REFERRAL
+headache of the personality, mental status, level of • Sudden onset (maximal intensity
+patient’s life consciousness occurs within seconds to minutes, • Non responding
+• Focal neurologic signs • Fever, neck stiffness or meningism thunderclap headache) headaches
+(not typical aura) • New onset of severe headache in • New headache type in a patient • Headaches with danger
+• Severe headache pregnancy or postpartum or while with malignancy or signs should be
+awakening from sleep on hormone treatment immunosuppression immediately referred and
+investigated for
+potentially dangerous
+RED FLAG SIGNS conditions
+TREATMENT OF MAJOR CATASTROPHIC HEADACHES AT TERTIARY CENTRE
+Headache with fever, Progressive
+Sudden Severe headache, Progressive personality change, headache with
+First or Worst headache of life headache altered sensorium, seizure or focal
+neck stifffness deficit
+CT with CT Angiogram/ MR venogram CT scan followed CT/MRI with
+CEREBRAL VENOUS
+SUBARACHNOID INTRACEREBRAL
+THROMBOSIS MENINGIOENCEPHALITIS BRAIN TUMORS
+HEMORRHAGE HEMORRHAGE
+Folic Acid 5 mg/day to be added along with AEDs in all women of child bearing age. Polytherapy and valproate to be avoided in women with epilepsy
+hemorrhage
+with herniation
+INDICATIONS FOR ADMISSION CRITERIA FOR DISCHARGE FOLLOW UP OF HEADACHE PATIENTS
+• Patient with unrelenting • Primary headache disorders- CAUSES OF HEADACHE TREATMENT OF HEADACHE
+headache symptomatically improved severe
+Intra cerebral hemorrhage Good control of blood pressure
+• Immunosuppressed patients episode of headache due to primary
+with continuous headache, headache disorder can be discharged
+Seizures Antiepileptic medications
+• First ever headache with
+worsening intensity, • Secondary headache disorders- Cerebral venous sinus thrombosis Follow up of anticoagulation
+• Progressive headache with secondary headache disorders with
+other systemic disease essential work up, diagnosis and Give prophylaxis for
+• Severe symptomatic primary treatment as per individual case can Migraine adequate duration of time
+headache disorders be discharged and taper after remission
+KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES
+REFERENCES
+1. Hainer BL, Matheson EM. Approach to acute headache in adults. American family physician. 2013 May 15;87(10).
+2. https://www.uptodate.com/contents/evaluation-of-headache-in-adults
+ABBREVIATIONS
+CSF: Cerobrospinal Fluid, UFH: Unfractionated Heparin, LMWH: Low Molecular Weight Heparin
+October/
+This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are
+based on expert opinions and available scientific evidence. There may be variations in the management of an individual patient based on his/her specific condition, as decided by the
+Seizures/postictal state
+With/ without fever/
+headache/vomiting/seizures
+Intoxications-drugs/toxins
+AT PRIMARY CARE LEVEL
+respiratory pattern, signs of raised ICP, oxygen saturation <92% despite high flow oxygen, • Blood cultures aerobic/anaerobic
+and fluid refractory shock • First dose of empirical treatment of pyogenic
+meningitis-Inj Ceftriaxone 2 g + Inj Vancomycin
+Inj Thiamine 100 mg IV
+500 mg.
+• Fundus examination,CSF study to rule out
+Start treatment for cerebral malaria-first dose of IV Artesunate 2.4 mg/kg OR
+meningoencephalitis-if imaging rules out any
+Quinine 20 mg/kg bolus
+mass lesions/herniations.
+• CSF analysis-biocehmistry/cytology/gram staining/culture-bacterial , AFB and fungal/viral PCR/TB-PCR/fungal antigen
+Empirical antibiotic (within 30 minutes of arrival) Viral-Herpes Cerebral malaria
+• If suspecting pyogenic meningitis-Inj Ceftriaxone 2 g+ Inj simplex/Zoster Inj Artesunate 2.4 mg/kg IM or IV 3 doses
+Vancomycin 500 mg+ Inj Ampicillin 2 g if older than 50 years or 12 hours apart and then OD /
+immunocompromised+ Inj Dexamethasone 8 mg IV • Inj Acyclovir Inj Quinine 20 mg/kg IV stat followed by 10mg/kg
+• Paralysis of any part of the body, including face
+• TIME : Act fast
+• Sudden, severe headache with no known cause
+• Sudden new onset of headache or loss of
+• Neck pain
+consciousness
+• Leaking of watery fluid per vaginum (P/V)
+• GDM/ overt DM
+• Severe headache/ blurring of vision/ convulsion * High risk pregnancy to be
+• Multiple pregnancy
+delivered at district
+Ministry of Health and Family Welfare, Government of India
+ACUTE ENCEPHALITIS SYNDROME (AES) IN CHILDREN
+ICD-10-G04
+SYMPTOMS
+ADDITIONAL INFORMATION (HISTORY OF)
+Fever, headache, vomiting,
+lethargy, unconsciousness
+Acute onset of fever • Rash, vesicles, past history of chicken pox
+ESSENTIAL DESIRABLE OPTIONAL
+CBC, LFT, KFT, blood sugar, CECT Brain, MRI Brain, CSF PCR for Herpes CSF Neurovirology panel, anti-NMDA receptor antibody
+CSF examination* (cytology, biochemistry, culture, simplex encephalitis, JE testing, PCR viral testing of other samples (throat swab,
+AFB staining, Gene Xpert), peripheral smear for serology, EEG, Dengue nasopharyngeal aspirates, stool etc), Blood Tandem Mass
+malarial parasite, Rapid Malarial Antigen Test serology and NS1 testing, HIV Spectrometry and urine gas chromatography, antinuclear
+• Establish and maintain airway: Intubate if GCS<8,
+impaired airway reflexes, abnormal respiratory pattern,
+signs of raised intracranial pressure, SpO2 <92% despite
+Step III: Empirical Treatment (must be started if CSF cannot be
+high flow oxygen and fluid refractory shock
+• Ceftriaxone: 100 mg/kg/day in 2 divided doses X 10-14 days
+• Circulation: Establish IV access, take samples for
+• Acyclovir (use in all suspected sporadic viral encephalitis):
+relevant investigations, fluid bolus if in circulatory failure
+3 mo to 12 y: 500mg/m2 8 hourly (min 21 days)
+**If therapy was started empirically stop acyclovir, in case an alternative diagnosis is
+confirmed, or HSV PCR of CSF is negative on two occasions (24-48 h apart) and MRI
+imaging not suggestive of Herpes Simplex Encephalitis
+Step V: Prevention/treatment of complications and
+rehabilitation Step IV: Supportive care and treatment
+• Physiotherapy, posture change, prevent bed sores and • Maintain euglycemia, hydration and control fever
+exposure keratitis • Treat raised intracranial pressure#, mild head-end elevation–15-30°
+• Complications: aspiration pneumonia, nosocomial • Treat seizures##; Give anticonvulsant if: history of seizures / GCS <8 /
+infections, coagulation disturbances child has features of raised ICP
+• Nutrition: early feeding • Steroids: Pulse steroids (methylprednisolone) to be given in children with
+• Psychological support to patient and family suspected acute disseminated encephalomyelitis or autoimmune
+encephalitis
+#Management of raised intracranial pressure ##Treatment of seizures
+• Intubate if: GCS <8 / evidence of herniation / irregular respirations and inability to 1st Line: IV Lorazepam 0.1mg/kg or Midazolam 0.2 mg/kg
+maintain airway orDiazepam 0.3 mg/kg).
+1. World Health Oraganisation. Acute Encephalitis Syndrome. Japanese encephalitis surveillance standards.January 2006. From WHO-recommended standards for surveillance of selected vaccine-preventable diseases.
+WHO/V&B/03.01. Available from: http://www. who. int/vaccines-documents/ DocsPDF06/843.pdf
+2. National Program for Prevention and Control of Japanese Encephalitis/Acute Encephalitis Syndrome 2014. Government of India Ministry of Health & Family Welfare Directorate General of Health Services National Vector
+Borne Disease Control Programme.
+3. Sharma S, Mishra D, Aneja S, Kumar R, Jain A, Vashishtha VM. Consensus guidelines on evaluation and management of suspected acute viral encephalitis in children in India. Indian Pediatr. Nov 2012;49(11):897-910.
+4. Sankhyan N, Vykunta Raju KN, Sharma S, Gulati S. Management of raised intracranial pressure. Indian J Pediatr. 2010 Dec;77(12):1409-16.
+SUSPECT? 4. Myalgia endemic
+• Liver enlargement > 2 cms
+5. Headache area
+• Shock (DSS) – weak rapid pulse, pulse
+6. Retro orbital pain
+Brucella, CMV, Herpes,
+parasite & platelet count chest Xray, CSF analysis dengue IgM antibody, OPTIONAL: As given before.
+Japanese encephalitis. CT
+blood culture, serology Additionally consider:
+scan in deep seated abscess
+• Consider first dose diagnosis. primary illness subsequently available further care can be
+antibiotic in suspected • Any reason deemed by investigation reports & continued on
+meningitis, severe the treating physician. local antimicrobial ambulatory basis
+pneumonia, or severe sensitivity. • Duration of i.v antibiotic
+malnutrition. • Anti tuberculosis therapy is completed
+Capillary refilling time > 3 Pulse oximetry
+Per abdomen: Abdominal distension
+Pallor Chest in drawing seconds (saturation <95%) CNS: *AVPU scale, signs of meningitis,
+>1 year child if seizures
+Cyanosis Cold peripheries Blood pressure*
+potentially serious reaction with even small
+• Advice regarding the harms associated with continued within 7 to 10 days
+amounts of alcohol (flushing, headache, vomiting,
+use • Thiamine 100 mg OD
+reduction of blood pressure, arrhythmias)
+Unexplained physical symptoms
+like chest pain, abdominal pain,
+muscular tension, headache,
+nausea
+Episodes of palpitations, difficulty in
+• Aches and pains
+emotional disturbance
+• Headache for several weeks,
+• Non-epileptic attacks of fainting significantly affecting
+• Chest pain and stomach pain the child’s life
+SIGNS
+Seizure Cyanosis Asterexis 1 Arrhythmia
+Look for underlying causes in hypercapnia, headache, bounding pulse, tremor/flap, papilloedema, coma.
+HYPOXIA (SPO2 <90%)
+HEART FAILURE PNEUMONIA/ LRTI PULMONARY EMBOLISM

@@ -1,0 +1,279 @@
+======================================================================
+  Topic: Diarrhea
+======================================================================
+  Source Document: Early Warning Alert and Response in Emergencies (EWAR)
+  Source: WHO
+  Document URL: https://applications.emro.who.int/docs/EMRPUB_2018_20364_EN.pdf
+  Keywords: diarrhea, diarrhoea, dysentery, dehydration, ORS, oral rehydration, gastroenteritis, watery stool
+  Extracted: 2026-07-21 07:24:53
+======================================================================
+
+IGO licence (CC BY-NC-SA 3.0 IGO; https://creativecommons.org/licenses/by-nc-sa/3.0/igo).
+Under the terms of this licence, you may copy, redistribute and adapt the work for non-commercial purposes, provided
+the work is appropriately cited. In any use of this work, there should be no suggestion that WHO endorses any specific
+organ-ization, products or services. The use of the WHO logo is not permitted. If you adapt the work, then you must
+license your work under the same or equivalent Creative Commons licence. If you create a translation of this work, you
+country, territory, city or area or of its authorities, or concerning the delimitation of its frontiers or boundaries. Dotted lines
+on maps represent approximate border lines for which there may not yet be full agreement.
+The mention of specific companies or of certain manufacturers’ products does not imply that they are endorsed or recom-
+mended by the World Health Organization in preference to others of a similar nature that are not mentioned. Errors and
+omissions excepted, the names of proprietary products are distinguished by initial capital letters.
+All reasonable precautions have been taken by the World Health Organization to verify the information contained in this
+Alert logbook review 131
+Supplementary questions 137
+Key monitoring indicators 145
+Remote evaluation 149
+Administration and logistics 153
+• Ms Greta Isac, WHO Regional Office for the Eastern Mediterranean
+• Ms Lubna Al Araqi, WHO Regional Office for the Eastern Mediterranean
+1 The findings and conclusions in this report are those of the authors and do not necessarily represent the official position of the
+funding agencies.
+provide recommendations and practical measures for improvement. The evaluation will
+ideally examine the whole life of the system, focusing on the preceding three to six months
+of system implementation, and will be a joint assessment conducted by external evaluators
+and local counterparts.
+Evaluation methodology
+common challenges faced by the implementation, operations, and termination of the EWARN
+system as the crisis comes to an end, as well as the challenges faced by the evaluation itself.
+Standard templates and indicators are provided (see Appendices 1–3), but these should be
+adapted based on the settings and context of the evaluation. Special consideration has been
+given to conducting remote evaluations as security and physical access to participating
+--- Page 14 ---
+Evaluation team
+A formal evaluation should be a joint assessment conducted by external evaluators and
+corresponding local counterparts. The size of the evaluation team will depend on the
+extent and scope of the evaluation, but should consist of a minimum of three people
+evaluation should be planned for a maximum of 2 weeks in-country, although remote data
+collection and analysis may take longer. While this guidance has been developed for the
+purpose of a comprehensive external evaluation, the methods and indicators may be useful
+for internal periodic monitoring of the system. See Appendix 4 for minimum monitoring
+indicators.
+Process
+This evaluation is based on a qualitative and quantitative review of the system. This guidance
+staff are physically inaccessible be conducted via phone or internet and
+due to security concerns or copies of documents should be obtained
+other factors electronically for review
+Additional field staff with access may
+be trained to conduct interviews and
+onset, cause and type of emergency
+security conditions
+distribution and characteristics of displaced persons, including any relevant factors
+that may affect access to health care
+health system and infrastructure, including population served
+§ time to implement from emergency onset
+§ time to establish/roll-out
+§ motivators and barriers to implement including:
+- selection of priority conditions and consensus process
+- selection of sites, referral laboratory and criteria used
+§ software or data management program used
+§ quality control procedures
+§ analytic methods and indicators
+public health actions and responses taken
+feedback products and system outputs
+below should be entered into a data entry software program (Excel, Epi Info, etc.) for analysis
+(see data analysis and example calculations in Appendix 7). Based on the findings for each
+attribute, one overall rank based on the indicators, such as a Likert score (e.g. good, mixed,
+poor, etc.), should be given to each attribute. Definitions of attributes can be found in the
+Glossary of terms at the end of this guide.
+§ length of trainings (initial and refresher)
+§ most common/primary training topics
+§ primary training facilitators
+supervision and feedback:
+§ health facilities which received feedback in previous 4 weeks; in previous 8
+evolution of the system, strategy for integration into/harmonization with existing
+systems and programmes and transition to a routine surveillance system) and/or
+continued monitoring of the system. Key indicators for monitoring EWARN are outlined
+in Appendix 4. For ease of understanding the findings of the evaluation presented in the
+report, each attribute should be ranked as a Likert score, such as good, fair or poor.
+· adherence to implementation guidelines;
+· insights into differences between intended and actual function.
+Indicators that may be calculated from responses are provided next to the question in the
+“Indicator” column. See Appendix 7 for example calculations.
+Name/ID number of technical lead:
+acceptability)
+e. Other (specify):
+In your opinion, how could these delay factors be addressed when
+implementing future EWARN systems in crisis?
+Percentage of
+b. Detect outbreaks early likes (acceptability,
+usefulness)
+c. Provide information to donors
+d. Share information with partners
+e. Know what is going on in various geographic areas
+· data flow;
+Name of agency/organization:
+c. nongovernmental organizations
+d. Non-EWARN health professionals
+e. Donors
+f. Laboratory facilities
+g. Other partners
+a. Monitor health trends
+b. Detect outbreaks early
+· linkages to existing surveillance systems;
+· data flow and responsible parties for each component of data flow.
+Name of state/province/district:
+f. Other (specify):
+20. Do you have regular meetings with Ministry of Health/WHO Percentage of
+EWARN central administrators? YES/NO surveillance officers
+with regular
+If no, why not? à skip to Q21 meetings with
+ministry of health /
+If yes, how often? WHO administrators
+(acceptability)
+a. Daily
+conditions (data
+quality)
+b. Acute watery diarrhoea
+Average number
+c. Acute bloody diarrhoea
+of immediately
+reportable
+Most common
+method of
+dissemination
+f. Laboratory facilities (acceptability)
+· how the system maintains and improves data quality;
+· linkages to existing surveillance systems.
+a. Monitoring health trends
+b. Detecting outbreaks early
+c. Providing information to donors
+d. Sharing information with partners
+e. Knowing what is going on in various geographic areas
+is to understand the:
+· alert notification, verification, and outbreak investigation processes.
+· indicators that may be calculated from responses are provided next to the question in
+the “Indicator” column. See Appendix 7 for example calculations.
+Reporting site staff questionnaire
+The reporting site staff questionnaire should be used to interview staff at facilities that
+support and provide data to EWARN (i.e., clinic managers, clinicians, administrators). The
+purpose of this questionnaire is to understand:
+· amount of time devoted to EWARN,
+· familiarity with EWARN components and content,
+· familiarity with EWARN overlap with other reporting requirements.
+most recent training
+b. Date:
+Primary facilitators of
+c. Duration: (days) most recent training
+Most common topics
+a. Suspected cholera
+b. Acute bloody diarrhoea of immediately
+c. Suspected measles
+xidneppA
+Clinician questionnaire
+The clinician questionnaire should be used to interview health care providers (e.g. doctors,
+nurses, medical assistants) at reporting sites that support and provide data to EWARN. The
+· the role of clinicians in EWARN;
+· their familiarity with EWARN components and content.
+c. Date:
+d. Duration: (days)
+b. Acute bloody diarrhoea
+condition is tested regularly, then choose a second condition
+that requires more than one case to trigger an alert (e.g.
+suspected shigellosis or bloody diarrhoea). For each test, how
+many specimens received on the date of
+(yesterday’s date) met the following criteria?
+VII. Diagnostics (see the Excel spreadsheet “Lab Worksheet EWARN EMRO”, which can be accessed
+at www.emro.who.int/pandemic-epidemic-diseases/information-resources/index.html. The
+following indicators are in the spreadsheet: diagnostic tests for which SOPs are available (data
+quality) and diagnostic tests for which quality control is performed.)
+96 Evaluation Protocol
+VII. Diagnostics (See the Introduction sheet in the Excel spreadsheet “Lab Worksheet EWARN
+EMRO” for explanation of requested information. This can be accessed at www.emro.who.int/
+pandemic-epidemic-diseases/information-resources/index.html . The following indicators are in
+the spreadsheet: diagnostic tests for which SOPs are available (data quality) and diagnostic tests for
+which quality control is performed.)
+logical exami-
+nation of urine
+Diarrhoeal diseases
+Rapid diag-
+nostic test for
+Health partner (supporting EWARN) questionnaire
+The health partner questionnaire should be used to interview staff of partner organizations
+supporting health facilities that participate in EWARN (e.g. medical coordinators, project
+officers, etc.). The purpose of this questionnaire is to understand if partners find EWARN
+simple, acceptable and useful.
+II. Feedback and training
+11. a. Do you have regular meetings with Ministry of Health /WHO Percentage of
+EWARN central administrators? regular meetings
+YES/NO with EWARN staff
+If no, why not? à skip to Q12
+Average duration of
+b. Date: most recent training
+c. Duration: (days) Primary facilitators of
+d. Provided by:
+· community health workers’ familiarity with EWARN components and content;
+· EWARN’s overlap with other reporting requirements.
+all immediately
+c. Acute bloody diarrhoea quality)
+d. Suspected measles
+EWARN in nearby areas;
+· their role in outbreak investigation and response.
+data based on the number of data fields.
+No. of blank data fields Total No. of data fields Percent missing data
+(No. of indicators × No. of
+observations)
+G2. Completeness: Review 5 selected epi weeks in the database for missing reporting sites.
+The following tables include supplemental questions, used in previous surveillance
+evaluation tools14, which may be asked during the evaluation if additional information
+beyond the core questions and indicators is desired. They are organized by the attributes
+to which they apply, the appropriate respondent(s), appropriate indicators, and whether
+they meet the outbreak detection and response (ODR) and/or weekly surveillance (WS)
+component of the surveillance system. If a question applies to more than one attribute, the
+--- Page 140 ---
+· stakeholders – additional agencies/partners supporting EWARN or utilizing EWARN data
+including, but not limited to, UN agencies and donors;
+· technical lead – technical lead(s) involved in system design and implementation.
+Table A3.1. Simplicity
+Evaluation Protocol 145
+Appendix 4. Key monitoring indicators
+System information may be collected on a routine (e.g. monthly) basis for continued
+monitoring of the system. Key indicators for early warning surveillance systems include:
+· percentage of sites submitting reports on time (i.e. by the weekly deadline);
+· percentage of reported alerts verified within 48 hours;
+Appendix 7. Data analysis and example calculations
+The following indicators should be calculated during data analysis; see below for example
+calculations.
+Key informant interviews
+testing.
+Example calculations
+These calculations provide examples of how the data are analysed for selected indicators.
+The remaining indicators should be computed similarly.
+1. Percentage of surveillance officers trained in EWARN within previous 6 months
+· Example: Evaluators interviewed 30 surveillance officers; 27 surveillance officers
+were able to provide information on EWARN training they had received within
+the past 6 months. % surveillance officers trained within previous 6 months =
+3. Percentage of missing data in database (i.e. number of cases, epi week, dates,
+locations, etc.)
+· Example: Evaluators reviewed 10 arbitrarily selected weeks in the database. There are
+20 data fields for each observation. For each week selected there are 38 reporting units.
+There were 175 data fields missing information.
+4. Case number concordance between patient register, weekly reporting form and
+database
+· Example: Evaluators selected two priority conditions, suspected cholera and suspected
+measles, and reviewed data from 10 arbitrarily selected weeks. They counted the total
+number of cases for each condition in the patient registers and the weekly reports
+There is an 8% difference in the case counts between reporting forms and the database.
+5. Percentage of sentinel sites reporting regularly
+· Example: Evaluators reviewed 10 arbitrarily selected epi weeks in the central database
+and check for missing reporting units. There are 54 total reporting units. 32 units reported
+10 times. 12 units reported 7-9 times. 2 units reported 4-6 times. 8 units reported 3 times
+Human resources
+Describe system attributes for weekly surveillance and outbreak response (see
+Appendix 6 for key indicators for analysis)
+Is it timely?
+Are the data valid, accurate and reliable?
+III. Post-evaluation conclusions and recommendations
+Evaluation component YES NO
+Analysis of indicators
+Results and conclusions for weekly surveillance objective
+Results and conclusions for outbreak detection and response objective
+integrated and adapted, as necessary.
+Formal source Disease occurrence information originating from the health system.
+Indicators Variables that measure change over time
+Informal source Disease occurrence information originating outside the health system,
+including from members of the public and the media.
+Stability Reliability (i.e. the ability to collect, manage and provide data properly without
+failure) and availability (the ability to be operational when it is needed) of the system. This
+includes commitment from government and/or donors.
+Surveillance reporter Health worker at a community or at facility level who reports alerts
+or regular surveillance data.

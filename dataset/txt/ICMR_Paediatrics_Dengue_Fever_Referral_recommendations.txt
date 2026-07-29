@@ -1,0 +1,20 @@
+======================================================================
+  Topic: Referral recommendations
+======================================================================
+  Source Document: Paediatrics STWs - Dengue Fever
+  Source: ICMR
+  Document URL: https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952338_paediatrics_dengue_fever.pdf
+  Keywords: referral, transfer, specialist, hospital, secondary care, tertiary care, higher centre, consultation, escalation, admission
+  Extracted: 2026-07-21 07:22:34
+======================================================================
+
+ASSESSMENT
+warning signs warning signs dengue
+TREATMENT OF PROBABLE DENGUE SEVERE REASONS FOR REFERRAL
+DENGUE
+WITHOUT WARNING SIGNS
+Look for anemia, acidosis,
+myocardial dysfunction and
+In case of shock, start bolus and arrange for urgent referral with continuous monitoring by a
+treat accordingly
+health professional to facilities with a PICU.

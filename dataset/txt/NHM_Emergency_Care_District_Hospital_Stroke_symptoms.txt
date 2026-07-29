@@ -1,0 +1,209 @@
+======================================================================
+  Topic: Stroke symptoms
+======================================================================
+  Source Document: Operational and Technical Guidelines on Emergency Care Services at District Hospital
+  Source: NHM
+  Document URL: https://nhsrcindia.org/sites/default/files/OT_emergency%20services%20at%20DH_inside_dt%2003%20march%202023_revised.pdf
+  Keywords: stroke, CVA, cerebrovascular, FAST, hemiplegia, paralysis, aphasia, ischaemic, haemorrhagic, transient ischaemic
+  Extracted: 2026-07-21 07:23:56
+======================================================================
+
+7. Algorithm for the Management of Shock in Adults ................................................................54
+8. Algorithm for the management of Seizure in adults ..............................................................56
+9. Algorithm for the management of Suspected Stroke ...........................................................57
+10. Algorithm for the management of Shortness of Breath ........................................................60
+11. Algorithm for the management of Acute Severe Asthma in Adults ...................................61
+AMI Acute Myocardial Infarction
+ARDS Acute Respiratory Distress Syndrome
+ASA American Stroke Association
+ASV Anti Snake Venom
+ATLS, Advanced Trauma Life Support
+CSSD Central Sterile Supply Department
+CT Computed tomography
+CVA Cerebrovascular Accident
+CXR Chest X-Ray
+DALY Disability Adjusted Life Years
+xiixiiii
+Abbreviations
+FAST Facial drooping, Arm weakness
+FBNC Facility-based newborn care
+FIMNCI Facility- Integrated Management of Neonatal and Childhood Illness
+NIBP Non-Invasive Blood Pressure
+NICU Neonatal Intensive Care Unit
+NIHSS National Institute of Health Stroke Scale
+NITI National Institution for Transforming India
+NIV Non- Invasive Ventilation
+dysfunction of bodily organs.”
+Patients present at the Emergency Department of a hospital, with a wide range of illnesses
+that include Medical emergencies (e.g. Cardiac arrest, Respiratory failure, Stroke, Bites, Burns,
+Poisoning, etc.),Surgical emergencies (such as Acute abdominal pain, Appendicitis, Perforation
+Peritonitis, Gangrene, etc.), Trauma-related emergencies (including Road Traffic crash and other
+lanoitarepO
+9 Proportion of poisoning cases for whom gastric lavage was performed.
+9 Proportion of stroke cases for whom CT scan was performed
+9 Proportions of head injury cases for whom CT scan was performed
+9 Proportion of chest pain patient received thrombolysis
+2. Triaging & Resuscitation
+Responsibility: Triage Nurse, Medical Officer. Even the guards and attendants posted in
+Emergency should be oriented to move the cases faster with emergency signs, so that urgent
+attention to critical and seriously ill patients is not missed.
+Protocol:
+y Acute Coronary y Acute Dyspnoea y Bleeding PR/Malena Emergencies
+Syndrome/MI y Acute Respiratory y Acute Abdomen y Sudden Onset
+y Acute Chest Pain Distress Syndrome y Acute Appendicitis Paralysis- Paraplegia/
+y Arrhythmias (ARDS) y Acute Cholecystitis Hemiplegia
+y Congestive y Acute asthmatic y Severe Jaundice y TIA/Syncope
+Heart Failure attack/Acute y Hematemesis y Severe Headache
+8. Seizure
+23. Asthma in children less than 12 yrs
+9. Suspected acute stroke
+24. Children with cough or difficult breathing 10. Shortness of breath
+25. Acute asthma in older children (5-12 yrs) 11. Acute severe asthma in adults
+districts and the critical cases should be referred directly from the lower-level facility to
+these mapped facilities.
+y For time dependent conditions like STEMI, Stroke, Sepsis, Accidents, Trauma and Snake
+bite, immediate management at lower facilities should be to recognize, resuscitate and
+refer to the mapped facilities.
+Carotid Pulse CPR
+Present
+Assess and manage ABCDE, check RBS Follow Stroke
+(correct if needed) protocol, if stroke
+Get NCCT Head urgently if stroke suspected suspected
+GCS≤ 8
+GCS z Ensure patency/
+hour in a 60 kg patient). Monitor hourly capillary blood glucose. Aim a reduction of 50mg/dl
+every hour. Increase rate by 0.5 ml/hour if inadequate response.
+z Look for and address precipitating factors: Noncompliance, infection, MI, stroke etc.
+Check KFT every 2-4 ho urs till patient improves
+Switch to subcutaneous insulin when sensorium better,
+Annexure
+III
+9. Algorithm for the management of Suspected Stroke
+Suspected Stroke
+Sudden onset
+Reconsider
+YES
+of arrival)
+Suspect stroke, shift to Red Area
+z Decision to CT within
+10 min
+NO Stop anti-platelets/
+Possible Ischemic Stroke Hemorrhage anticoagulants if patient
+on CT scan already taking
+If NIHSS 4-24 Specialist Help
+dna
+NATIONAL INSTITUTES OF HEALTH STROKE SCALE
+(NIHSS)*
+Item Title Responses and Scores
+2- severe sensory loss
+9 Language 0- normal
+1- mild aphasia
+2- severe aphasia
+3- mute or global aphasia
+--- Page 77 ---
+1- mild loss ( 1 sensory modality lost)
+2- severe loss ( 2 sensory modalities lost)
+Score Stroke Severity
+0 No stroke symptoms Scoring range is 0-42 points.
+1-4 Minor stroke
+The higher the number, the greater
+5-15 Moderate stroke
+the severity.
+16-20 Moderate to severe stroke
+21-42 Severe stroke
+Blood Pressure management in Acute Stroke
+Before starting thrombolysis if, Labetalol 10-20 mg IV over 1-2 mins,
+SBP>185 or diastolic > 110 mmHg Nicardipine 5mg/hr, titrate up by 2.5 mg/hr at
+CDE Chest X-Ray, Pelvic X- Ray-
+immunoglobulin
+AP View, e-FAST, NCCT
+z Wound Care z A- airway with Cervical spine HEAD & C-spine
+immobilization before Shifting
+prevention or nasal prong
+z Bleeding control
+Adjunct: POCUS, e-FAST, Chest
+X Ray, Pelvic X-Ray- AP View, z Splinting
+consider OG-tube and per urethral z Wound Care
+Specialist
+Discharge/Admit/
+e-FAST- Extended Focused Assessment with
+Treatment as Needed
+Sonography for Trauma
+beyond 2 doses (max dose is 20 vials, 2 doses 1 hr apart) cannot reverse it since regeneration is
+a natural process and may take 4-5 days. Both ASV and AN injection should be stopped when the
+initial syndrome of pharyngeal muscle paralysis over.
+Pediatric cases: ASV diluted in 5-10 ml per Kg wt of normal saline (limit dilution volume up to
+2000 ml to avoid fluid overload).
+A child with cold extremities with CRT > 3 seconds and weak and fast pulse
+z Give oxygen to keep SpO > 94%
+z Weigh the child (estimate weight if child cannot be weighed)
+30min (upto 2 bolus)**
+No improvements
+*Give fast over 15-30minutes in hypovolemic shock, slow over 60min if the child had moderate
+malnutrition or severe pallor or fever. ** Give 20ml/Kg IV fluid in case of hypovolemic shock
+#signs of improvement: good volume and slowing pulse rate and faster capillary refill. If
+deterioration (increase in RR> 5 and HR> 15) stop fluid, consider cardiogenic or septic shock
+)egats
+salbutamol
+Seek specialist
+consultation Fast Fast breathing with
+breathing*** abnormal other systemic
+z No fast breathing
++ &/or chest examination & no other
+indrawing + respiratory sign & z No chest indrawing
+**Fever with cough or loss of smell/taste or difficulty in breathing of less than 10 days or history of
+contact with COVID in last two weeks
+***Fast breathing: ≥60 breaths/min in a child aged <2months; ≥50 breaths/min in a child aged from
+2months up to 12months; ≥40breath/min in a child aged from 1 year up to 5 years
+7 No. of live saving cases treated for snake
+bite, COMA/unresponsive, cardiac arrest,
+poisoning, RTA, shock, seizure, stroke, dog
+bite cases
+8 No. of emergency surgeries done
+7. Snake / Scorpion bite 6. Two or more long bone fracture 6. Steering wheel injury
+E 8. Burn >20% BSA (Burn of special areas) E 7. Pelvic fracture 7. Prolonged extrication time from
+9. Hanging /Drowning / Electrocution / Heat Stroke 8. Visible neck swelling vehicle
+D D 9. Suspected sexual assault 8. Roll over vehicle
+10. Flail chest with paradoxical respiration 9. Stuck between 2 heavy vehicles
+CFT>3sec
+Poisoning
+Weak and fast pulse
+Severe pain
+Child not responding to voice
+seconds and (cid:31) Make sure child is warm
+Circulation
+(cid:31) Weak, and fast puls e Check for (cid:31) If no sever acute malnutritio n
+severe acute (cid:31) Insert IV line and begin giving
+malnutrition fluids rapidly
+Known structural cerebral vascular lesion (e.g., arteriovenous malformation)
+Known intracranial neoplasm
+Ischemic stroke within 3 months except within last 4.5 hours
+Active internal bleeding (excluding menses)
+Suspected aortic dissection or pericarditis
+Severe uncontrolled blood pressure (>180/100 mm Hg)
+History of chronic, severe, poorly controlled hypertension
+History of prior ischemic stroke >3 mo. or known intracranial pathology not covered in
+contraindications
+Current use of anticoagulants with known INR >2–3
+American Heart Association (AHA)/American Stroke Association
+(ASA) 2013 Inclusion/Exclusion Criteria for IV Recombinant Tissue
+Plasminogen Activator (rtPA) in Acute Ischemic Stroke
+Exclusion Criterion
+Significant head trauma or prior stroke in previous 3 mo.
+Symptoms suggested sub Arachnoid haemorrhage
+Arterial puncture at non-compressible site ≤7d ago
+hemisphere)
+Relative Exclusion Criterion
+Only minor or rapidly improving stroke symptoms Some patients may have a lower NIHSS
+stroke symptoms (clearing spontaneously) score but have a potentially disabling
+conditions (e.g. aphasia, hernianopia). Some
+studies have shown poor outcomes for
+untreated minor strokes.
+Pregnancy No randomised control trials have been
+published regarding safety or efficacy of
+rtPA for ischemic stroke in pregnancy. Case
+series have reported mixed results.
+Seizure at onset with postictal residual neurological rtPA can be given if the residual impairment
+impairments are thought to be secondary to the stroke as
+opposed to the seizure
+Major surgery or serious trauma within preceding 14 d

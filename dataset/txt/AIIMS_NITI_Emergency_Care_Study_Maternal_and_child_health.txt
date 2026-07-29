@@ -1,0 +1,220 @@
+======================================================================
+  Topic: Maternal and child health
+======================================================================
+  Source Document: Emergency and Injury Care at District Hospitals (NITI/AIIMS Study)
+  Source: AIIMS
+  Document URL: https://www.niti.gov.in/sites/default/files/2023-02/AIIMS_STUDY_2_0.pdf
+  Keywords: maternal, pregnancy, antenatal, postnatal, child, paediatric, neonatal, newborn, infant, IMCI, obstetric, gynecological, prenatal, perinatal
+  Extracted: 2026-07-21 07:22:27
+======================================================================
+
+MESSAGE
+Emergency conditions such as Acute coronary syndrome, stroke, respiratory diseases,
+maternal and pediatric emergencies and injuries are the leading causes of death and
+disabilities in India. Trauma is the leading cause of death among young, who often are
+the sole bread earner of the family.
+12. Traumatic Amputation
+Y 1. Post-seizure stage Y 1. Minor Head Injury 1. Suspected abuse
+2.Open or closed fractures of hand & feet (Child/Women/Elderly)
+2. Pain abdomen / Loose motions (>3episodes)
+3.Isolated long bone fracture 2. Significant assault
+in India. RTIs alone contribute to 1.5 Lakh deaths annually. Approximately 2 persons died of
+heart attack every hour in 2015-16. Currently, Non Communicable Diseases alone account for
+~62% of deaths in India and Communicable infections, Maternal, New born account for ~27%
+of deaths. Most of these deaths present as emergency conditions. In fact, as per one estimate
+more than 50% of deaths and 40% of total burden of disease in Low Middle Income Countries
+were the most common spectrum of cases encountered at the EDs:
+ Adult patients (n=1312): Fever (29%), Pain Abdomen (22%), Trauma and road-
+traffic injuries (18%), Respiratory Distress (9%), Chest Pain (8%), Pregnancy-related
+(7%), altered mental status (6%), Stroke (5%), Snake bite (5%) and Poisoning (3%).
+ Pediatric patients (n=250): Diarrhoea (6%), Trauma and road traffic injuries (5%),
+Definitive Emergency Specialized Care
+ Amongst study of definitive care services, availability of emergency operative care
+services (for trauma, non-trauma, orthopedic, neurosurgical, obstetric care) varied
+between 6-41% depending on the type of services.
+ Similarly, critical care services (involving intensive care services such as ICU, HDU,
+CLINICAL OR
+All around the world, acutely ill and injured people seek care every day. O P P R E O R T A O T C IO O N L A S L INPATIENT
+Frontline providers manage children and adults with injuries and infec-
+tions, heart attacks and strokes, asthma and acute complications of
+pregnancy. An integrated approach to early recognition and manage-
+ment saves lives. This visual summary illustrates the essential functions
+of a responsive emergency care system, and the key human resources,
+It is thus challenging to define the burden of disease addressed by emergency medical systems.
+Emergency medical system is a set of diseases encompasses of communicable infections, non-
+communicable conditions, obstetrics and injuries. Patients with all these conditions may present
+to the emergency medical system either in the acute stages (such as diabetic hypoglycaemia,
+septicaemia, premature labour or asthma) or may present with conditions that are acute in their
+Despite tremendous improvement in health care delivery in the SEAR over recent decades, high
+rates of injuries and cardiovascular emergencies, now among the leading causes of death, co-exist
+with persistent high rates of infectious disease and maternal and infant mortality in some areas.
+Timely, quality emergency care prevents death and disability from all of these conditions, but
+ECS are still under-developed in many SEAR countries. 90% of deaths and 84% of DALYs were
+--- Page 37 ---
+REVIEW OF LITERATURE
+maternal, perinatal and nutritional causes from 25.2% to 16.1%. However, there is a projected
+rise in deaths due to non-communicable diseases (NCD) from 63.5% in 2015 to 72.5% in 2030,
+(4)
+GHE 2012 cause category Deaths % Total Deaths % Total
+All Causes 14851 100 18595 100
+I. Communicable, maternal, perinatal 3748 25.2 2998 16.1
+and nutritional conditions
+II. Non-communicable diseases 9428 63.5 13472 72.5
+Hospitals in India
+BURDEN IN INDIA
+The top five individual causes of disease burden in India were Communicable, maternal, perinatal
+and nutritional conditions in 1990, whereas in 2016, three of the top five causes were Non-
+communicable diseases (NCDs), showing a shift toward NCDs (Table 2). From 1990 to 2016
+GHE 2012 cause category Total (%)
+All Causes 100
+I. Communicable, maternal, perinatal and nutritional conditions 27.5
+II. Non-communicable diseases 61.8
+A. Cardiovascular diseases 28.1
+was observed in the age groups of younger than 5 years and 45 years or older. The age group
+of younger than 5 years group constituted 8.5% of the population and had 17.6% of the DALYs.
+The highest proportion of DALYs were in children younger than 5 years (83·4%) attributed to
+Communicable, maternal, perinatal and nutritional conditions%), and the lowest was in the
+50–54 years age group (14·7%).The proportion of DALYs due to Non-communicable diseases
+was highest at 78·8% in the 65–69 years group and exceeded 50% in the 30–34 years group
+emergencies in a community within a high trauma burden(17,18). In hospitals, most in-service
+training for emergency care professionals is designed to address particular problems, such as
+severe injuries, pediatric emergencies or obstetric emergencies. Yet because of the resource
+constraints of low-income countries, the same personnel will be confronted with all of these
+(19, 20)
+countries, and it is clearly inappropriate for settings where most patients are not seen by doctors.
+In a tertiary hospital in Trinidad and Tobago, mortality from injury fell by 50% after doctors
+attended this course(21).Training in life-saving obstetric skills was found to contribute towards
+reducing maternal deaths in Kebbistate, Nigeria, and in other sites where the intervention was
+implemented(22,23).
+Emergency Triage Assessment and Treatment (ETAT) training, part of WHO’s Integrated Management
+of Childhood Illnesses strategy, has been used in many countries to improve pediatric emergency
+care(24). Other examples of training courses are Primary Trauma Care(25), devised by the World
+Federation of Societies of Anaesthesiologists, and Advanced Life Support in Obstetrics, devised
+(26)
+by the American Academy of Family Physicians .The above courses are used to standardize
+are not deterred from using emergency services and that they do not get tipped into extreme
+poverty by having to meet costs entirely out of their own pocket Community loan funds to cover
+transportation and other requirements for emergencies, especially for obstetrics, have been used
+in various setting, especially in Africa.(33,34)
+In district hospitals (>300 beds), it was observed that 33% hospitals had emergency operative
+services for trauma patients, 53% hospitals had emergency operative services for non-trauma
+patients, 47% hospitals had emergency operative services for obstetrics patients, 40% hospitals
+had emergency operative services for orthopedic patients, and only 13% hospitals had emergency
+operative services for neurosurgical patients (table 13 and figure 11).
+For Trauma patients 5 7 3 1 7 11
+For Non Trauma patients 8 5 2 2 7 10
+For Obstetrics patients 7 5 3 7 9 3
+For Orthopedics patients 6 4 4 4 6 8
+For Neurosurgical patients 2 2 9 0 2 16
+In district hospitals (<300 beds), it was observed that only 5% hospital had emergency operative
+services for trauma patients, 10% hospitals had emergency operative services for non-trauma
+patients, 37% hospitals had emergency operative services for obstetrics patients, 20% hospitals
+had emergency operative services for orthopedic patients, and none of the hospitals had emergency
+operative services for neurosurgical patients.
+In district hospitals (>300 beds), it was observed that 47% district hospitals had common ICU,
+27% district hospitals had common HDU (High Dependency Unit), only 7% district hospital
+had pediatric ICU (PICU), 20% district hospital have neonatal ICU (NICU), 20% district hospital
+have neuro-ICU and 20% district hospital have cardiac ICU as shown in table 14 and figure 12.
+Table 14: Summary of Critical Care Services at District Hospitals
+Common HDU 4 2 8 0 1 18
+Pediatric ICU 1 4 9 0 2 17
+Neonatal ICU 3 4 7 4 4 11
+Neuro ICU 3 0 10 0 0 18
+Cardiac ICU 3 1 9 0 0 18
+In district hospitals (<300 beds), it was observed that only 5% district hospital had common ICU,
+none of the district hospital had common HDU (High Dependency Unit), no district hospital had
+pediatric ICU (PICU), 20% district hospital had neonatal ICU (NICU), none of the district hospital
+had neuro-ICU and no district hospital had cardiac ICU as shown in table 14 and figure 12.
+Figure 12: Representation of Hospital Critical Care Services at District Hospitals
+Suggestions:
+1. District hospitals >300 beds should have trauma, non-trauma operative services, general
+ICU (Intensive Care Unit), HDU (High Dependency Unit), NICU (Neonatal ICU) and
+PICU (Pediatric ICU).
+2. District hospitals <300 beds should have general operative services, general ICU
+(Intensive Care Unit) / HDU (High Dependency Unit) and NICU (Neonatal ICU).
+3. District hospitals may be upgraded into multi-speciality hospitals to improve the quality
+of care.
+Point of care lab for ED was observed in only 2 hospitals out of all 34 district hospitals. It was
+observed that in ~40-60% hospitals performed hemogram, random blood sugar, electrolytes,
+blood urea & serum creatinine, urinary ketones, pregnancy test for ED, while the rest of the tests
+were performed only in few hospitals ED.
+Point of care lab for hospitals did not perform the entire listed test of annexure-4 of study
+Serum Osmolality 1 27 3 28
+Urine Osmolality 0 28 6 25
+Pregnancy test 18 11 30 2
+Thromboelastogram (TEG) 0 27 1 29
+Peak Expiratory Flowmeter 0 28 3 28
+1-25 2-80
+5 [5] 2 [0]
+Pregnancy related 32 4.6% 12 2.3%
+2-10 1-5
+*n: number of hospitals, N: total number of patients recorded in 24 hours from district hospitals, IQR: Interquartile range
+ general ICU (Intensive Care Unit),
+ HDU (High Dependency Unit),
+ NICU (Neonatal ICU) and PICU (Pediatric ICU).
+Hospital Definitive Care
+Services District hospitals <300 beds should have
+ general operative services,
+ general ICU (Intensive Care Unit) / HDU (High Dependency Unit) and
+NICU (Neonatal ICU).
+District hospitals may be upgraded into multi-speciality hospitals to improve
+the quality of care
+20. Sethi D, Kwan I, Kelly AM, Roberts I, Bunn F. Advanced trauma life support training for
+ambulance crews. Issue 2. Oxford: Update Software; 2003 (Cochrane Review).
+21. Black RS, Brocklehurst P. A systematic review of training in acute obstetric emergencies.
+International Journal of Gynaecology and Obstetrics 2003; 110:837-41.
+22. Ali J, Adam R, Butler AK, Chang H, Howard M, Gonsalves D, et al. Trauma outcome
+improves following Advanced Trauma Life Support (ATLS) program in a developing
+country. Journal of Trauma 1993; 34:890-9.
+23. Prevention of Maternal Mortality Network. Situation analysis of emergency obstetric
+care: examples from eleven operations research projects in West Africa. Social Science
+and Medicine 1995; 40:657-67.
+24. Oyesola R, Shehu D, Ikeh AT, Maru I. Improving emergency obstetric care at a state
+referral hospital, Kebbi state, Nigeria. International Journal of Gynaecology and Obstetrics
+1997;59 Suppl 2:S75-81
+25. World Health Organization. Management of the child with a serious infection or severe
+malnutrition: guidelines for care at the first-referral level in developing countries. Geneva:
+WHO, Department of Child and Adolescent Health and Development; 2000.
+--- Page 149 ---
+26. Wilkinson DA, Skinner MW. Primary trauma care manual: a manual for trauma
+management in district and remote locations. Oxford: Primary Trauma Care Foundation;
+27. American Academy of Family Physicians CME Center. Advanced life support in obstetrics,
+2000. Available from: http://www.aafp.org/also
+28. Joshipura MK, Shah HS, Patel PR, Divatia PA, Desai PM. Trauma care systems in India.
+emergency transport in rural Africa. Social Science and Medicine1999; 49:1473-87.
+33. Ande B, Chiwuzie J, Akpala W, Oronsaye A, Okojie O, Okolocha C, et al. Improving
+obstetric care at the district hospital, Ekpoma, Nigeria. International Journal of
+Gynaecology and Obstetrics 1997; 59Suppl 2:S47-53.
+34. Essien E, Ifenne D, Sabitu K, Musa A, Alti-Mu’azu M, Adidu V, et al. Community loan
+funds and transport services for obstetric emergencies in northern Nigeria. International
+Journal of Gynaecology and Obstetrics1997; 59Suppl 2:S237-44.
+35. Shehu D, Ikeh AT, Kuna MJ. Mobilising transport for obstetric emergencies in north
+western Nigeria. International Journal of Gynaecology and Obstetrics1997;59 Suppl
+2:S173-80.
+Emergency operative services for Admin interview / 24 hours
+3. SCORE
+Obstetrics patients available facility/OT Register
+Elective Operative services for Admin interview / OT
+4. SCORE
+Facility Register
+Admin interview / facility/
+9. Neonatal ICU SCORE
+Gynecology&
+4. Consultant
+Obstetrics
+Resident
+5. Orthopedics Consultant
+Artery forceps?
+11. Do you have transport ventilator? Score Remarks
+12. Do you have AMBU Bag for adult and Paediatric? Score Remarks
+13. Do you have suprapubic catheter? Score Remarks
+14. Do you have light source to ensure visibility (lamp and flash light)? Score Remarks
+14. Serum osmolality Score Score Remarks
+15. Urine osmolality Score Score Remarks
+16. Pregnancy test Score Score Remarks
+17. Thromboelastogram (TEG) Score Score Remarks
+18. Peak expiratory Flowmeter Score Score Remarks
+Adult Patients
+(Please tick one check box for one patient)
+10. Pregnancy Related
+--- Page 194 ---

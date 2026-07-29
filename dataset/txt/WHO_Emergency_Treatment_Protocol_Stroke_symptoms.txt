@@ -1,0 +1,271 @@
+======================================================================
+  Topic: Stroke symptoms
+======================================================================
+  Source Document: Standard Treatment Protocol of Emergency Health Service Package
+  Source: WHO
+  Document URL: https://cdn.who.int/media/docs/default-source/nepal-documents/hss_nepal/standard-treatment-protocol-of-emergency-health-service-package.pdf
+  Keywords: stroke, CVA, cerebrovascular, FAST, hemiplegia, paralysis, aphasia, ischaemic, haemorrhagic, transient ischaemic
+  Extracted: 2026-07-21 07:25:10
+======================================================================
+
+Figure 15 Acute anterior wall myocardial infarction 68
+Figure 16 Acute inferior wall myocardial infarction 68
+Figure 17 Atrial fibrillation with fast ventricular rate 76
+Figure 18 Supraventricular tachycardia 78
+Figure 19 Complete heart block 82
+CTVS: Cardiothoracic and Vascular Surgery
+CURB: Confusion, Urea, Respiratory rate, Blood pressure
+CVA: Cerebrovascular Accident
+CVS: Cardiovascular System
+CXR: Chest X-ray
+FMC: First Medical Contact
+FSH: Follicle Stimulating Hormone
+FVR: Fast Ventricular Rate
+GA: General Anaesthesia
+GBS: Guillain-Barre syndrome
+--- Page 23 ---
+STANDARD TREATMENT PROTOCOL OF EMERGENCY HEALTH SERVICE PACKAGE
+3. Neurological Emergencies: Coma, Seizures, Acute CNS Infections, Cerebrovascular
+Accidents, Guillain-Barre Syndrome (GBS), Raised Intracranial Pressure
+4. Gastrointestinal Emergencies: Abdominal pain, Acute Gastritis, Acute
+Look, feel, listen infections - take blood for
+Signs of shock cross match and
+(fast pulse, low BP, poor capillary investigations
+return) - give IV fluids
+- monitor urine output
+• Management of Hypoxaemia (HFNC, NRB)
+• Hypovolemia (Fluid, Noradrenaline)
+Paralysis with induction
+• Induction: Ketamine @ 1 to 2 mg/kg
+• Paralysis: Succinylcholine: 2mg/kg maximum 150 mg
+• or Rocuronium: 0.6 mg/kg or Vecuronium 0.08-0.1 mg/kg
+Positioning
+• Monitor Oxygen Saturation, Blood Pressure, Pulse and Respiratory rate
+• Maintain Sedation with Midazolam 1 mg/hour
+• Paralysis with Vecuronium 0.01-0.015 mg/kg Or Rocuronium 0.1-0.2 mg/kg intermittent dosing
+• Analgesia with Morphine 1 mg/hour
+• Check tubes, Urobag and IV lines
+Look, feel, listen - chest cannulas
+Signs of shock - abdomen - take blood for
+(fast pulse, low B.P. , poor capillary - pelvis cross match and
+return) - long bones investigations
+- give IV fluids
+- Push hard (≥1/2 of anteroposterior diameter
+• Attach monitor/defibrillator
+of chest) and fast (100-120/min) and allow
+complete chest recoil.
+- Minimize interruption in compressions.
+1. Start CPR CPR Quality
+• Give oxygen
+- Push hard (at least 2 inches or 5cm) and fast
+• Start monitor/defibrillator
+(100-120/min) and allow complete chest recoil.
+Cardiac tamponade
+Heart failure
+Neurological Acute stroke
+Neuromuscular disease
+Upper airway Foreign body
+Dizziness, syncope
+Easy fatigability
+Embolic episodes (stroke)
+ECG Findings
+Irregularly irregular rhythm
+--- Page 93 ---
+Figure 17. Atrial fibrillation with fast ventricular rate
+Rate Control
+Target HR< 110 bpm
+3. Age ≥ 75 years 2
+4. Diabetes 1
+5. Stroke/ TIA/ Thromboembolism 2
+6. Vascular disease (prior MI, PAD) 1
+7. Age 65- 74 years 1
+Light headedness Pulmonary congestion
+n n
+Dizziness Embolic events (stroke)
+Syncope
+commands or physical stimuli.
+Causes
+1. CNS causes: CVA, infections, space occupying lesions.
+2. Metabolic: DKA, hypoglycaemia, hepatic/uremic encephalopathy
+3. Head injury
+--- Page 113 ---
+Cerebrovascular accident (CVA)
+CVA is defined as rapid onset of neurological deficit due to sudden impairment of
+circulation to a specific region of the brain.
+Types:
+1. Ischemic stroke 80%
+2. Haemorrhagic stroke 20%
+3. TIA (transient ischemic attack) – focal deficit with complete recovery in 24 hours.
+Clinical Features:
+Ischemic Haemorrhagic
+Traditional Symptoms (SUDDEN) Sudden loss of consciousness with
+Numbness or weakness of face, arm, focal deficit
+or leg—especially unilateral Headache, vomiting, seizures.
+Aphasia or dysarthria Pontine haemorrhage- pinpoint
+Memory deficit or spatial orientation pupil, hyperpyrexia
+known cause
+Investigations
+CT-head: to confirm diagnosis and distinguish ischemic from haemorrhagic stroke.
+ECG
+RBG, RFT
+Management
+i. Maintain ABC
+ii. Ischemic stroke
+Reperfusion therapy if eligible
+Medical management
+iii. Haemorrhagic stroke
+Consider surgery if indicated.
+Atrial fibrillation
+Hypertension:
+In Ischemic Stroke: Treat if SBP >220 mmHg, DBP >120 mmHg (Target: 10%
+reduction in 1-2 hours and another 15-20% in 6 hours)
+In hemorrhagic stroke, target blood pressure of 160/90 mmHg.
+Control seizures
+Treat raised ICP
+on dual antiplatelet therapy (Aspirin and Clopidogrel) for 21 days. Needs completion of
+investigations in the next 48 hours.
+If there is MRI evidence of minor stroke then dual antiplatelet therapy should be
+continued for 90 days.
+--- Page 115 ---
+CVA
+- Maintain ABC
+- Secure airway, clear
+- Refer after stabilisation
+CT- head
+Control BP
+- Inj. Labetalol 20 mg
+History of respiratory infection or gastrointestinal upset 1-4 weeks prior to onset of
+weakness.
+Respiratory muscle paralysis- life threatening.
+Investigations:
+CSF analysis: Increased protein, normal cell count (Albuminocytological dissociation)
+1. Immediate management
+Resuscitation: Maintain ABC
+Watch for signs of respiratory muscle paralysis:
+- Tachypnea
+- Single breath count
+Guillain Barre Syndrome (GBS)
+A: Maintain Airway
+B: Breathing fast or
+decreased saturation:
+Resuscitation Oxygen supplementation,
+If patient is severely dehydrated,
+• Open 2 wide bore cannula
+• Inj. Ringer’s lactate 1 liter IV fast, reassess and repeat
+• Inotropic support if still in shock after fluid resuscitation
+• Measure urine output (0.5 ml/kg/hr)
+Phimosis and para phimosis
+Carcinoma bladder or prostate
+Neuropathic Trauma, mass lesion, stroke, diabetes, multiple sclerosis
+Medications Antipsychotics, antidepressants
+Fainting attacks /syncope
+Nausea , vomiting
+Investigations - Open 16-18G 2 wide bore cannula
+Blood grouping - if bleeding heavily or in shock
+USG abdomen o Inj. NS 1 litre IV fast, reassess
+and repeat
+o Foley catheterisation
+Circulation:
+- IV access
+- If any signs of shock, Inj. NS 1000ml IV fast and reassess
+- Foley catheterisation
+- Monitor urine output
+IV access
+If any signs of shock, Inj. NS 1000ml IV fast and reassess
+Foley catheterisation
+Monitor urine output
+Resuscitation (16G) IV cannula
+Send investigations
+Inj. NS 1000 ml IV fast
+Foley catheter
+Feel the uterus by abdominal palpation n Monitor vitals, urine
+- If in shock, Inj. NS
+1000ml IV fast and
+reassess
+Symptomatic management
+CBC, RFT, LFT, blood grouping
+CXR, C- spine, X-ray pelvis
+eFAST (extended focussed assessment with sonography in trauma)
+(If patient unstable but with negative eFAST, repeat after 10 min)
+CT scan (DO NOT shift a patient with unstable vitals for CT scan)
+Paresthesia
+Pallor
+Paralysis
+Pulselessness (late sign)
+5. Pseudohyperkalemia: hemolyzed sample
+Clinical Features
+Muscle weakness, tingling, flaccid paralysis
+Abdominal distension, ileus
+Collapse / syncope – Cardiac arrhythmias
+Serum cortisol assay
+Fasting blood sugar
+CBC, RFT
+USG abdomen
+Neurological
+Seizure, coma
+Transient paralysis
+Renal
+Acute Renal Failure
+symptom disorder.
+Clinical features:
+Paralysis, blindness
+Motor symptoms: Abnormal movement, gait disturbances, weakness
+Sensory symptoms: Unilateral or bilateral paresthesia
+Nicotinic Effects:
+• Muscle twitching/ fasciculation
+• Hyperreflexia: flaccid paralysis, decreased tendon reflexes
+CNS Effects
+• Headache, dizziness, confusion, drowsiness, fits
+2) OPIDN (Opioid induced delayed neuropathy)
+- Develops 1-3 weeks after poisoning
+- Muscle cramps, numbness, fasciculation, flaccid paralysis
+- Management: Physiotherapy
+1) Airway • Early airway management since the patient deteriorates very
+Breathing fast.
+• Oropharyngeal airway
+• Assisted ventilation
+Syndrome 1 Syndrome 2 Syndrome 4 Syndrome 5
+Local swelling Nocturnal bite and Marked swelling Marked swelling
+or other paralysis with no or (sometimes on bitten limb
+features of local minimal local signs of blister and often with blisters
+envenoming envenoming, KRAIT necrosis) with (sometimes with
+with paralysis Syndrome 3 incoagulable severe pain)
+with NO features Neurotoxicity with blood, without bleeding
+of bleeding dark brown urine, neurotoxicity, or clotting
+• Hallucinations
+• Hydrophobia (furious rabies)
+• Paralysis and coma (Paralytic rabies)
+• Followed by death
+WHO Classification of Exposures and PEP (Post exposure prophylaxis)
+Diminished air entry, crepitations
+Chest indrawing, grunting, cyanosis
+Cut-off of fast breathing for the diagnosis of pneumonia:
+Age group Respiratory rate/min
+<2 months 60 or more
+advice
+Child
+Fast Oral
+age 2–59 Fast Oral
+breathing: amoxicillin
+months breathing amoxicillin
+Category of Age/Weight of Child Dosage of Amoxicillin Dispersible
+Pneumonia Tablets (250 mg)
+Fast 2 months up to 12 months (4–<10 kg) 1 tab twice a day x 5 days (10 tabs)
+breathing
+pneumonia 12 months up to 5 years (10–19 kg) 2 tabs twice a day x 5 days (20 tabs)
+and chest 12 months up to 3 years (10–<14 kg) 2 tabs twice a day x 5 days (20 tabs)
+2 Cardiology Atrial fibrillation Heart block
+Cardiac arrhythmias (e.g. Infective endocarditis
+ventricular tachycardia, ventricular Ischaemic heart diseases (e.g.
+arrhythmias) angina pectoris, myocardial
+Cardiac tamponade infarction)
+Pericarditis
+Others
+3 Brain and Cerebrovascular Accident (CVA) Epilepsy
+neurology Coma of any cause Guillain-Barré Syndrome
+Encephalitis High-altitude Cerebral Oedema
+Coma (or seriously reduced level of Shock (cold extremities with
+consciousness) capillary refill time >3 seconds
+Diarrhoea with signs of and weak and fast pulse)
+dehydration Seizures
+Neonatal emergencies (e.g. Rashes (viral exanthems)

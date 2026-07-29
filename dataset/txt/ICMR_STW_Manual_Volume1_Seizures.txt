@@ -1,0 +1,290 @@
+======================================================================
+  Topic: Seizures
+======================================================================
+  Source Document: STW Manual Volume 1 - Standard Treatment Workflows
+  Source: ICMR
+  Document URL: https://www.icmr.gov.in/icmrobject/custom_data/pdf/downloadable-books/STW_Manual_v1.pdf
+  Keywords: seizure, convulsion, epilepsy, status epilepticus, febrile seizure, tonic-clonic
+  Extracted: 2026-07-21 07:23:32
+======================================================================
+
+APPROACH TO ACUTE PARALYSIS
+DEMENTIA
+EPILEPSY
+HEADACHE
+NEUROINFECTIONS
+• 24-hr urinary protein estimation DO NOT USE DIURETICS
+• Serum creatinine, electrolytes, serum albumin, lipid profile
+ALBUMIN can be given in Seizures
+• Imaging of kidneys
+severe Hypoalbuminemia
+presents to a DH
+• Encourage healthy lifestyle
+• Seizures
+• Upward referral linkages with tertiary care and
+• Assess for palliative care
+KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES
+October/
+Folic Acid 5 mg/day to be added along with AEDs in all women of child bearing age. Polytherapy and valproate to be avoided in women with epilepsy
+This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are
+based on expert opinions and available scientific evidence. There may be variations in the management of an individual patient based on his/her specific condition, as decided by the
+Ministry of Health and Family Welfare, Government of India
+Standard Treatment Workflow (STW) for the Management of
+ICD 10 - G40
+Abnormal jerky Loss of Episodes could be single
+secs-mins staring
+awareness recurrence. Prolonged
+motor convulsion of > 5
+CLINICAL
+mins with loss of
+brief jerks tongue bite, drooling (usually<5 mins) MEDICAL EMERGENCY
+PRIMARY HEALTH CENTRE (MEDICAL OFFICER) REASONS FOR REFERRAL DISTRICT HOSPITALS
+• Clinical diagnosis of epilepsy: detailed history from an eyewitness (centres with specialists like • Careful evaluation of all
+• Differentiate between provoked seizures and epilepsy (provoked due to fever, paediatrician, referral patients, provide
+acute CNS insult, antibiotics, and metabolic causes) neurologist) specialized management
+• Laboratory investigations: CBC, liver function tests, routine biochemistry,
+• Initiation of treatment:
+• Progressive problems, rapid of management
+- Treat the patient if patient has epilepsy (2 or more episodes of unprovoked
+appearance of new symptoms • Maintain communication,
+seizures)
+• Recent injury ongoing clinical support
+- Treat a single seizure if risk of recurrence is high as in patients with focal
+• Symptoms appearing after and supervision of MOs at
+seizures,mentally retarded, neurological deficits having family history of
+alcohol binge PHC
+seizures abnormalEEG, neuroimaging
+• Status epilepticus after • Laboratory investigation
+- Anti Epileptic Drug (AED broad spectrum, low dose, start low go slow, except
+status epilepticus) stabilization - CBC, liver function
+- Emergency medical care of status epilepticus • Non response to adequate tests, antiepileptic drug
+• Treatment counselling: side effects/toxicities of drugs, red flags, importance of dose and duration of levels, routine
+adherence, maintaining treatment diary medication biochemistry,
+• Advice on prevention of seizures: regular medication, sleep 7-8 hrs, avoid excess • Serious side effects hemogram, lipid profile,
+TV/mobile/ photic stimulation, regular diet, lifestyle choices(avoid alcohol) • Neuroimaging vit D levels, TFT, CT
+• Evaluate any possibility of superimposed non-epileptic seizure
+brain (when necesary)
+• Training of MLP/ANM/ASHA on epilepsy
+• Monitor side effects of
+• For excessive alcohol use, refer to ANM/MLP where psychosocial interventions are RED FLAG SIGNS
+• Basic management of co-morbidities (behaviour, cognition, reproductive health, services for persons with
+• Vomiting
+bone health) epilepsy or upon referral
+• Altered Sensorium
+• Alert to signs of abuse and neglect from PHC/UPHC
+• Maintain upward referrals with paediatrician/physician at DH
+• Loss of function of body
+AED– BROAD SPECTRUM (GENERALIZED SEIZURES) DOSE (MAINTENANCE: MG/D) ADVERSE EFFECTS
+Sodium Valproate (avoid in women of child Starting dose :200mg TDS Anorexia, wt gain, nausea, vomiting, tremors,
+bearing age unless non responsive to other drugs) Maintenance Dose: 600-2400 hair loss, PCOS, thrombocytopenia
+weight loss, word finding difficulty, renal
+Maintenance Dose: 100-400
+stones, seizure worsening
+AED (focal seizures)
+Sedation, dizziness, ataxia, skin rash, SJS,
+Starting dose: 100mg BD
+Carbamazepine hyponatremia, seizure worsening in some
+Maintenance dose: 400-1200
+situations
+Maintenance dose:200-400
+problems, osteomalacia & bone loss, skin rash
+IMPENDING SE ESTABLISHED SE REFRACTORY SE
+5 MIN 30 MIN 60 MIN 2 IV drugs fail (Benzo + IV AED)
+FIRST ABCS TO BE DONE FROM WHEN YOU SEE PATIENT SIMULTANEOUSLY WITH MEDICATION
+Out of Hospital/home : Buccal/Intranasal IMDZ with acute repititive seizures/status (0.3-0.5 mg/kg) ICU
+IV Midazolam loading 0.2 mg/kg
+EMERGENCY ROOM
+(can go up to 2 mg/kg/hr)
+IV Lorazepam up to 0.1 mg/kg @ 2mg/min
+Taper gradually after seizure stops
+(preferably as evidenced by EEG)
+IV Midazolam 0.1-0.2 mg/kg bolus or 0.05-0.5 mg/kg/hr in CIV
+Thiopental 5-7 mg/kg IV bolus
+IV Diazepam upto 0.25-0.4 mg/kg over 2-3 min
+further 50 mg until seizures controlled
+3-5 mg/kg/hr for only 48 hours
+• Phenytoin @50 mg/min 20 mg/kg repeat
+OR Propofol IV loading 2-5 mg/kg
+plus 10 mg/kg if seizures do not stop in 15-20 min
+CIV 1-15 MG/KG/HR
+• If seizures not controlled or contra indiction (CI) to PHT
+OR Pentobarbital IV upto 10 mg/kg
+Intravenous Valproate 25-40 mg/kg @3-6 mg/kg/min
+Headache with fever, Progressive
+Sudden Severe headache, Progressive personality change, headache with
+First or Worst headache of life headache altered sensorium, seizure or focal
+neck stifffness deficit
+CT with CT Angiogram/ MR venogram CT scan followed CT/MRI with
+THROMBOSIS MENINGIOENCEPHALITIS BRAIN TUMORS
+HEMORRHAGE HEMORRHAGE
+Angiogram, Stroke unit Intravenous UFH /
+Surgery,
+• Immunosuppressed patients episode of headache due to primary
+with continuous headache, headache disorder can be discharged
+Seizures Antiepileptic medications
+• First ever headache with
+worsening intensity, • Secondary headache disorders- Cerebral venous sinus thrombosis Follow up of anticoagulation
+meningoencephalits/brain abscess
+Metabolic encephalopathies
+Seizures/postictal state
+With/ without fever/
+headache/vomiting/seizures
+Intoxications-drugs/toxins
+AT PRIMARY CARE LEVEL
+Check Airway/Breathing/Circulation
+• Stomach wash
+Rule out circulatory shock, ongoing convulsions and hyperthermia/hyperpyrexia(core temperature > 40.5°C • Inj Mannitol
+or hypothermia(< 36.5°C) • Inj Steroids
+Establish IV access-urgent blood for hemogram/sugar/electrolytes/malaria testing-peripheral smear/rapid CRITERIA FOR
+Altered
+Correct hypoglycemia (blood sugar 50 mg/dl) with IV 100ml of 25% dextrose solution
+sensorium/seizures
+/focal
+If seizing- IV/IM Lorazepam 0.1 mg/kg followed by loading with Phenytoin 20 mg/kg weight at a rate of deficits/hemodyna
+Emergency CT/referral to centre with 24 hour CT facilities care facilities
+CRITERIA FOR REFERRAL
+• Altered sensorium/seizures/focal deficits/hemodynamic instability –where imaging and ICU management are required.
+• If no definite diagnosis achieved after preliminary investigations
+AT TERTIARY CARE HOSPITALS-SELECTED DISTRICT HOSPITALS/MEDICAL COLLEGES
+*If uncomplicated-back referral to Secondary care centre for completing treatment regimen/monitoring.
+CRITERIA FOR DISCHARGE
+Afebrile,hemodynamically stable,seizure Diagnosis and treatment plan made and Continuation of treatment with monitoring can
+free >48 hours initiated. be ensured for the prescribed duration.
+• ECG • Lumbar puncture (if subarachnoid hemorrhage is suspected and CT
+• FLP and carotid doppler (ischemic stroke) scan is negative for blood)
+• Electroencephalogram (if seizures are suspected)
+Rapid Assessment, CODE Stroke, Blood pressure and Blood Sugar monitoring, NIHSS, Intravenous lines
+STROKE ONSET TIME: >4.5 HOURS Endovascular treatment with Mechanical thrombectomy using stent retriever (4.5 hrs to 24hrs) according to
+• H/o medical illness : diabetes, • Breast • VDRL/ RPR generate RCH
+hypertension, cardiac problem, • Respiratory and CVS exam- • HIV number (in public
+epilepsy or any other chronic illness ination • HBsAg sector)
+• Consanguinity, multiple pregnancy • P/A examination, P/S and P/V • WHO OGTT/ DIPSI test for diagnosis of • Give filled MCH
+• H/o blood transfusion and H/o prior examination GDM protection card & safe
+• Leaking of watery fluid per vaginum (P/V)
+• GDM/ overt DM
+• Severe headache/ blurring of vision/ convulsion * High risk pregnancy to be
+• Multiple pregnancy
+delivered at district
+( </= 5-7 days) with • Residence of child: rural/urban, endemic for cerebral malaria, any
+altered sensorium epidemic of AES in neighborhood
+Seizures
+and/or new onset of • Animal contact, insect bite, dog bite
+seizures • Drug or toxin exposure: enquire for presence of any drugs at home
+(excluding simple • Recent travel
+febrile seizures) • Trauma
+Abnormal posturing
+• Recent immunizations
+• Level of consciousness by Glasgow Coma Scale (GCS)
+• Temperature • Pallor • Abnormal posturing: decerebrate, decorticate
+• Pulse rate • Petechieae • Active seizures
+• Respiratory rate • Rash • Cranial nerves: pupil size and reaction, doll’s eye movements, squint, facial deviation
+• Blood pressure • Icterus • Focal neurological deficits
+If any of the following signs are present, the child should be referred to tertiary care facility with PICU and facilities for mechanical ventilation:
+• Glasgow Coma Scale < 8 • Abnormal breathing pattern • Shock not responding to fluid bolus • Decerebrate or decorticate posturing
+• Seizures persisting despite benzodiazepine and phenytoin
+Step II: History, Examination and Investigations as given above
+Step I: Rapid assessment and stabilization
+• Temperature: treat fever and hypothermia
+negative) : 3mg/kg in child <20 kg, and 2.4mg/kg in child > 20kg IV/IM at 0,12
+• Treat ongoing seizures- Benzodiazepine, followed by
+and 24 hours, followed by once daily parental/oral X 3-7 days
+phenytoin loading
+• Physiotherapy, posture change, prevent bed sores and • Maintain euglycemia, hydration and control fever
+exposure keratitis • Treat raised intracranial pressure#, mild head-end elevation–15-30°
+• Complications: aspiration pneumonia, nosocomial • Treat seizures##; Give anticonvulsant if: history of seizures / GCS <8 /
+infections, coagulation disturbances child has features of raised ICP
+• Nutrition: early feeding • Steroids: Pulse steroids (methylprednisolone) to be given in children with
+• Psychological support to patient and family suspected acute disseminated encephalomyelitis or autoimmune
+encephalitis
+#Management of raised intracranial pressure ##Treatment of seizures
+• Intubate if: GCS <8 / evidence of herniation / irregular respirations and inability to 1st Line: IV Lorazepam 0.1mg/kg or Midazolam 0.2 mg/kg
+maintain airway orDiazepam 0.3 mg/kg).
+30-35 mmHg 2nd Line: Inj. Phenytoin 20 mg/kg (in Normal saline
+• Initial bolus of Mannitol(0.25 g/kg), then 0.25 g/kg q 6 h as per requirement, up to 48 1mg/kg/min)
+hours. If seizures still persist:
+• In the presence of hypotension, hypovolemia, and renal failure: hypertonic (3%) saline Refractory status: Transfer to PICU -> midazolam infusion
+(preferable to mannitol) 0.1–1 mL/kg/hr by infusion; serum sodium to be targeted to (1-18 microgram/kg/min)
+DISCHARGE CRITERIA
+Parents have been explained the
+Hemodynamically Improvement in Has started eating Seizures have
+Afebrile supportive care and physiotherapy
+stable consciousness and drinking orally subsided
+diarrhoea) and they Chronic systemic illness
+are at risk of life Excessive Decreased (congenital or acquired)
+threatening organ Convulsions Stiff neck
+vomiting urine output
+Immunization (age appropriate)
+Per abdomen: Abdominal distension
+Pallor Chest in drawing seconds (saturation <95%) CNS: *AVPU scale, signs of meningitis,
+>1 year child if seizures
+Cyanosis Cold peripheries Blood pressure*
+systolic BP < 70+ Age Skin: Rashes
+• Jaundice SAM + COMPLICATIONS/ POOR APPETITE/ FAILED
+• Consider MAM if BMI ≤ 2 SD
+• Seizures HOME TREATMENT
+(thinness)
+Hospitalize
+Not able to drink, persistent
+SYMPTOMS
+vomiting, convulsions, lethargic
+/WHEN TO
+or unconscious, stridor in a
+years>40; >5 years >20 ) general danger signs (not able to drink, persistent
+no breathing
+and/or chest indrawing vomiting, convulsions, lethargic or unconscious,
+difficulty.
+oxygen saturation>92%. stridor in a calm child or severe malnutrition).
+6) Alcohol use persisting despite clear evidence of harmful consequences
+INVESTIGATIONS
+CBC Liver function test Blood sugar Electrolytes CT head (in case of seizure/ delirium tremens)
+MANAGEMENT
+PRIMARY CARE
+• H/ o withdrawal
+and motivate for treatment using Brief
+seizures/
+intervention*
+hallucinations REFER TO
+attempts at treatment
+• Treatment of withdrawal symptoms
+• Managment of withdrawal seizure
+• Inpatient management with benzodiazepines (diazepam or lorazepam)
+• Frequent titration of medication. Higher dosage may be required.
+• R/ o other causes of delirium
+• H/ o delirium
+tremens • Manage on similar lines as withdrawal seizures
+REFER TO
+• Major medical • Management in ICU setting when indicated
+• Develop strategies to deal with them effectively
+INDICATIONS FOR ADMISSION
+H/o withdrawal seizures/ delirium Co-morbid significant medical
+Failure of outpatient treatment
+tremens illness and/or psychiatric illness Poly-substance use
+pheochromocytoma, vestibular diseases,
+• Paroxetine upto 50 mg/day,
+seizures, arrhythmias, etc.).
+• Fluvoxamine upto 300 mg/day
+Pharmacological treatment
+simple terms, and suggest ways by which school can help) • Appropriate psycho-social steps if there is abuse,
+• Recognize and manage less common problems such as obsessive compulsive maltreatment or neglect
+disorder, psychoses and bipolar disorders • Neurology referral in suspected cases of epilepsy and
+• Manage adolescents with mild / moderate suicidal risk organicity
+• Treatment of associated problems vegetables. • Tell and show how to do things (modelling),
+(vitamin or mineral deficiency or • Parallel vocalization to improve utterances (making make the tasks simpler, break activities in simple
+epilepsy, ADHD, vision/ hearing the same sound as the child immediately). steps and teach one step at a time, notice and
+issues,) – refer to appropriate STW • Improve conceptual skills by classifying, arranging, praise even minor efforts and improvements
+• Avoid overprotection, sorting, and recognizing and naming activities (for (rewarding or reinforcing), using hand-on-hand
+• Investigate for the cause – review tests already done; imaging, genetic tests, metabolic tests (as per requirement) ;arrange for genetic counselling
+• Manage treatable disorders (like hypothyroidism and inherited metabolic disorders)
+• Manage comorbid physical health problems (like epilepsy, visual /hearing impairment, locomotor/ orthopaedic problems)
+• Assessment and management for SLD – psychoeducation of the child and parents, liaison with school, teaching basic remediation techniques to
+parents, helping parents access relevant organizations, issue of exemption certificates, and decisions about further schooling such as open
+depression 3 4 or more Ethambutol)/ Anabolic Steroids/ Propanolol
+• Rule out associated comorbid medical condition –
+Diabetes, Stroke, Epilepsy, Cancer, Coronary Artery
+Rule out Bipolar Disorder / Grief / Adjustment
+Disorder Disease and Auto Immune disorder
+Tachycardia Restlessness Anxiety 1 Confusion
+SIGNS
+Seizure Cyanosis Asterexis 1 Arrhythmia
+Look for underlying causes in hypercapnia, headache, bounding pulse, tremor/flap, papilloedema, coma.
+HYPOXIA (SPO2 <90%)

@@ -1,0 +1,4570 @@
+======================================================================
+  Sanjeevani Health Dataset - Document Text Extract
+======================================================================
+  Source: WHO
+  Title: Integrated Management of Childhood Illness (ECU Edition)
+  URL: https://knowledgehub.health.gov.za/system/files/elibdownloads/2023-05/2022%20IMCI%20chart%20booklet_final.pdf
+  Topics: Maternal and child health, Symptom assessment, Referral recommendations, Emergency warning signs (red flags)
+  Extracted: 2026-07-21 07:25:41
+======================================================================
+
+--- Page 1 ---
+Integrated Management of
+Childhood Illness 2022
+
+--- Page 3 ---
+IMCI PROCESS FOR ALL YOUNG INFANTS (Birth up to two months) 1
+STNETNOC
+YOUNG INFANT CHILD (AGE 2 MONTHS UP TO 5YEARS)
+(BIRTH UP TO 2 MONTHS)
+IMCI process for all Young Infants 2 Assess, Classify and Identify Treatment Cotrimoxazole 38 Ear Infection 49
+TB Treatment 39 Possible Streptococcal Infection 49
+General Danger Signs 24
+Assess, Classify and Identify Treatment Cough or Difficult Breathing 25 Antimalarials 40 Measles 49
+Possible Bacterial Infection 3 Wheezing 25 Salbutamol for Wheeze 40 HIV Infection not on ART 50
+Jaundice 3 Diarrhoea 26 Paracetamol 40 Ongoing HIV Exposure 50
+Diarrhoea 4 Fever 27 Iron 41 HIV-exposed 50
+Congenital Problems 5
+Measles 28 Ready to Use Therapeutic Food (RUTF). 20&41 Suspected Symptomatic HIV infection 50
+Risk Factors 6
+HIV Infection 7 Ear Problem 29 Multivitamins 41 Confirmed or Probable TB 51
+Feeding and Growth (Breastfed) 8 Sore Throat 29 Zinc 41 TB Exposure or Infection 51
+Nutritional Status 30
+Feeding and Growth (Non-breastfed) 9 Plan A: Treat for Diarrhoea at Home 42 Palliative Care for Children 51
+Anaemia 31
+Immunisation Status 10 HIV Infection 32 Plan B: Treat for Some Dehydration with ORS. 42
+Other Problems 10 TB 33 Plan C: Treat Severe Dehydration 43
+Caregiver’s Health 10
+Immunisation Status 34
+Maternal Danger Signs 10 Treat for Local Infections
+Other Problems 34
+Treat the Young Infant Caregiver’s Health 34 Dry the Ear by Wicking 44
+Prevent Low Blood Sugar… 11 Routine Treatments (Vitamin A and Mouth Ulcers 44
+Treat Low Blood Sugar 11 Deworming) 34 Thrush 44
+Give Oxygen 11 Treatments in Clinic Only Soothe the Throat, Relieve the Cough 44
+Keep the Infant or Child Warm 11 Eye Infection 44
+Prevent Low Blood Sugar 35
+Ceftriaxone 11
+Penicillin 12 Treat Low Blood Sugar 35 Counsel the Caregiver
+Diazepam 35
+Cephalexin 12 Advise Caregiver to Give Home Care 45-46
+Ceftriaxone 35
+Give ARV Prophylaxis: Nevirapine (NVP) 12 When to Return 45
+Stabilising Feed (F-75) 35
+Give ARV Prophylaxis: Zidovudine (AZT). 12
+Oxygen 36 Give Follow-up Care
+Diarrhoea 12
+Local Infections 12 Nebulised Adrenaline 36 Pneumonia 47
+Salbutamol for Wheeze & Severe 36
+Wheeze 47
+Counsel the Caregiver Classification 36 Diarrhoea 47
+Prednisone for Stridor or Recurrent Wheeze 36
+Advise Caregiver to Give Home Care 14 Penicillin Persistent Diarrhoea 47
+When to Return 14
+Dysentery 47
+Give Follow-up Care Oral Medicines Not Growing Well 48
+Local Bacterial Infection 15 Amoxicillin 37 Feeding Problem 48
+Jaundice 15 Azithromycin 37 Anaemia 48
+Feeding Problems 15 Ciprofloxacin 37 Acute Malnutrition 48
+Poor Growth 15 Penicillin 37 Fever - Other Cause 49
+Thrush 15 INH 38 Malaria or Suspected Malaria 49
+COUNSEL THE MOTHER OR CAREGIVER ON ANTI-RETROVIRAL SKIN
+INFANT AND YOUNG CHILD FEEDING THERAPY (ART) PROBLEMS
+(BIRTH UP TO 2 MONTHS)
+Initiating ART in Children: Follow the 6 If Skin is Itching 61
+Communication Skills 16 Correct Volumes and Frequency of Steps 52 If Skin has Blisters/Sores/Pustules 62
+Support Mothers to Breastfeed 17 Feeds 20 Adapted WHO Clinical Staging 53 Non-itchy Skin Rash 63
+Successfully 17 Appetite Test 20 First-line ART Regimens for Children 53 Drug and Allergic Reactions 64
+Breastfeeding Assessment Feeding Assessment 21 Follow-up Care for Children on ART:
+Support on Expressing Breastmilk and 18 Counsel the Caregiver about Follow the 7 Steps 54- 56
+Cup Feeding Feeding Problems 22 Routine Laboratory Tests 58
+Counsel the Caregiver about Giving 19 Feeding Recommendations from Side-effects of ART 60
+Replacement Feeds 6 months 23
+
+--- Page 4 ---
+IMCI PROCESS FOR
+ALL YOUNG INFANTS
+(Birth up to two months)
+• Provide Emergency Newborn Care
+HAS THE INFANT • Resuscitate using the Helping Babies Breathe (HBB) approach
+• Keep baby warm (p. 11)
+JUST BEEN YES
+• ASSESS and CLASSIFY for POSSIBLE SERIOUS BACTERIAL INFECTION and provide any treatments (p. 3)
+• Support mother to initiate breastfeeding (p. 17 - 18)
+DELIVERED?
+• Refer to maternity unit/hospital
+• GREET THE CAREGIVER
+• ASK: Why the caregiver has brought the child to the health facility today?
+• DETERMINE IF THIS IS AN INITIAL, FOLLOW UP or ROUTINE VISIT
+• Ensure that an infant who has come for an INITIAL VISIT (i.e. because they are sick) is fast-tracked
+• Measure the infant’s weight and temperature
+IF THE INFANT BEEN BROUGHT TO THE FACILITY IF THIS IS A FOLLOW-UP VISIT: IF THE YOUNG INFANT HAS BEEN BROUGHT FOR
+BECAUSE S/HE IS SICK (INITIAL VISIT): • Complete the YOUNG INFANT assessment A ROUTINE POST-NATAL OR WELL CHILD VISIT:
+• URGENTLY ASSESS and CLASSIFY for POSSIBLE including ASSESS and CLASSIFY for POSSIBLE • Complete the YOUNG INFANT assessment
+SERIOUS BACTERIAL INFECTION (p. 3) SERIOUS BACTERIAL INFECTION (p. 3) including ASSESS and CLASSIFY for POSSIBLE
+• Then complete the YOUNG INFANT assessment (p. 4 - 10) • Provide FOLLOW-UP CARE (p. 15) SERIOUS BACTERIAL INFECTION (p. 3)
+• Provide treatment (including pre-referral treatment and • Counsel the caregiver on Home Care for the • TREAT (if necessary)
+referral if required) Young Infant and When to Return (p. 14) • Counsel the caregiver on Home Care for the
+• Counsel the caregiver on Home Care for the Young Infant • Assess breastfeeding and support the mother Young Infant and When to Return (p.14)
+and When to Return (p. 14) to successfully breastfeed the infant • Assess breastfeeding and support the mother to
+• Assess breastfeeding and support the mother to success- (p. 17 - 18) successfully breastfeed the infant (p. 17 - 18)
+fully breastfeed the infant (p. 17 - 18)
+2 IMCI PROCESS FOR ALL YOUNG INFANTS (Birth up to two months)
+
+--- Page 5 ---
+CHECK FOR POSSIBLE
+BACTERIAL INFECTION AND JAUNDICE
+Any of these:
+LOOK, LISTEN, • Convulsions with this illness
+ASK
+FEEL • Apnoea or breathing < 30 per minute
+• Fast breathing (> 60 per minute), severe chest indrawing,
+nasal flaring or grunting
+• Has the • Is the infant • Bulging fontanelle
+infant had convulsing now?
+• Fever (37.5°C or above or feels hot) or low body
+convulsions? • Count the breaths in one temperature (less than 35.5°C or feels cold)
+• Has the minute • Only moves when stimulated
+infant had Repeat the count if elevated
+• Abundant pus/purulent discharge from eyes, or swollen
+any attacks • Look for severe chest eyelids
+where indrawing • Umbilical redness extending to the skin and/or draining pus he stops • Look for nasal flaring • Many or severe skin pustules.
+breathing, • Listen for grunting
+or becomes • Look and feel for bulging
+stiff or blue fontanelle
+(apnoea)?
+• Measure temperature (or
+feel for fever or low body
+temperature)
+• Look at the young infant’s
+movements. Does he/ she
+only move when stimulated?
+• Look for discharge from the
+eyes. Is there a purulent or
+sticky discharge? Is there
+abundant pus? Are the
+eyelids swollen?
+• Look at the umbilicus.
+Is it red or draining pus? Does
+the redness extend
+to the skin?
+• Look for skin pustules.
+Are there many or severe
+pustules?
+IMCI PROCESS FOR ALL YOUNG INFANTS (Birth up to two months) 3
+SUOIRES
+ELBISSOP
+NOITCEFNI
+LAIRETCAB
+• Give diazepam rectally if convulsing at present (p. 35)
+• Give oxygen if indicated (p. 11)
+• Give first dose of ceftriaxone IM (p. 12)
+• If fast breathing, chest indrawing or grunting, give
+cotrimoxazole 2.5 ml if older than 1 month (p. 38)
+• If there is abundant pus or purulent discharge or eyelids are
+swollen, irrigate with normal saline immediately. Repeat
+hourly until referral
+• Test for low blood sugar, and treat or prevent (p. 11)
+• Breastfeed if possible
+• Keep the infant warm on the way (p. 11) • Refer URGENTLY
+• Purulent (small amount) or sticky discharge of eyes
+• Red umbilicus
+• Skin pustules
+LAIRETCAB
+LACOL
+NOITCEFNI
+• Treat skin pustules and a red umbilicus with cephalexin or
+flucloxacillin (p. 12)
+• Give chloramphenicol eye ointment if sticky or purulent
+discharge of eyes is present (p. 13)
+• If the discharge is purulent, give one dose of Ceftriaxone (p.
+12). Follow-up after one day (p. 15).
+• Teach the caregiver to treat local infections at home (p. 13)
+and counsel on home care for the young infant (p. 14)
+• Follow-up in 2 days (p. 15)
+• None of the above signs ON
+LAIRETCAB NOITCEFNI
+• Counsel the caregiver on home care for the young infant (p.
+14)
+• Any jaundice if age less than 24 hours
+• Yellow palms and soles
+EREVES
+ECIDNUAJ
+• Test for low blood sugar, and treat or prevent (p. 11)
+• Keep the infant warm (p. 11)
+• Refer URGENTLY
+• Jaundice appearing after 24 hours of age
+AND
+• Palms and soles not yellow
+ECIDNUAJ • Advise the caregiver to return immediately if palms and soles
+appear yellow (p. 15)
+• Follow-up in 1 day (p. 15)
+• If the young infant is older than 14 days, refer for assessment
+• No jaundice ON
+ECIDNUAJ
+ASSESS AND CLASSIFY
+THE YOUNG INFANT
+(BIRTH UP TO
+2 MONTHS)
+CLASSIFY
+ALL YOUNG
+INFANTS
+Young infant must be calm
+• Look for jaundice (yellow eyes
+or skin) CLASSIFY
+• Look at the young infant’s ALL YOUNG
+palms and soles. Are they INFANTS
+• Counsel the caregiver on home care for the young infant (p. yellow?
+14)
+
+--- Page 6 ---
+DOES THE
+Two of the following signs:
+YOUNG
+• Lethargic or unconscious
+INFANT HAVE • Sunken eyes
+• Skin pinch goes back very slowly
+• Young infant less than one month
+DIARRHOEA? of age
+LOOK, FOR
+DEHYDRATION
+ASK LISTEN,
+FEEL
+• For how long? • Look at the young
+• Is there blood infant’s general
+in the stool? condition. Is the
+infant:
+• Lethargic or
+unconscious?
+• Restless and irritable?
+• Look for sunken eyes
+• Pinch the skin of the
+abdomen. Does it go
+AND back:
+DIARRHOEA
+• Very slowly
+14 DAYS OR
+(> 2 seconds)? MORE
+• Slowly?
+A YOUNG INFANT HAS
+DIARRHOEA IF THE
+STOOLS HAVE CHANGED AND IF
+FROM THE USUAL BLOOD IN
+PATTERN, AND ARE STOOL
+MANY AND WATERY
+(MORE WATER THAN
+FAECAL MATTER)
+4 IMCI PROCESS FOR ALL YOUNG INFANTS (Birth up to two months)
+EREVES
+NOITARDYHED
+• Start intravenous infusion (Plan C, p. 43)
+• Give first dose of ceftriaxone IM (p. 12)
+• Breastfeed or give frequent sips of ORS if possible
+• Keep the infant warm on the way to hospital (p. 11)
+• Refer URGENTLY
+• Restless, irritable
+• Sunken eyes
+• Skin pinch goes back slowly
+EMOS
+NOITARDYHED
+• If other severe classification, refer with breastfeeding or
+ORS sips on the way
+• Give fluid for some dehydration Plan B (p. 42)
+• Advise mother to continue breastfeeding
+• Give zinc for 14 days (p. 41)
+• Follow-up in 2 days (p. 15)
+• Counsel the caregiver on home care for the young infant
+(p. 14)
+• Not enough signs to classify as
+some or severe dehydration
+ELBISIV
+NOITARDYHED • Give fluids to treat for diarrhoea at Home (Plan A p. 42)
+• If exclusively breastfed, do not give other fluids except SSS
+• Give zinc for 14 days (p. 41)
+• Counsel the caregiver on home care for the young infant
+(p. 14)
+• Follow-up in 2 days (p. 15)
+• Diarrhoea lasting 14 days or more
+EREVES
+TNETSISREP AEOHRRAID
+• Start treatment for dehydration if present
+• Refer urgently
+• Keep the infant warm on the way to hospital (p. 11)
+• Blood in the stool
+SUOIRES
+LANIMODBA
+MELBORP
+CLASSIFY
+DIARRHOEA
+• Refer URGENTLY
+• Keep the infant warm on the way to hospital (p. 11)
+
+--- Page 7 ---
+WAS THE YOUNG
+IF NO, ASSESS FOR
+INFANT EXAMINED BY
+A HEALTH WORKERS
+CONGENITAL PROBLEMS
+AFTER BIRTH?
+Any one of the PRIORITY SIGNS:
+ASK LOOK AND FEEL
+• Ask the mother • Measure head circumference • Cleft palate or lip
+if she has any LOOK FOR PRIORITY SIGNS • Imperforate anus concerns • Cleft lip or palate
+• Ask for any • Imperforate anus • Nose not patent
+identified birth • Nose not patent • Macrocephaly
+defects or • Macrocephaly (birth head circumference more than 39cm) • Ambiguous genitalia
+other problems • Ambiguous Genitalia • Abdominal distention
+• Was the • Abdominal distention • Very low birth weight (≤ 2kg)
+mother’s RPR
+• Very low birth weight (≤ 2kg)
+tested in
+pregnancy?
+LOOK FOR OTHER
+• If yes, was
+it positive or ABNORMAL SIGNS
+negative?
+• If positive, did
+HEAD AND NECK
+she receive
+• Microcephaly (Birth head circumference less than 32 cm)
+treatment?
+• Fontanelle or sutures abnormal
+• If yes, how
+• Swelling of scalp, abnormal shape
+many doses?
+• Neck swelling or webbing • How long
+before delivery • Face, eyes, mouth or nose abnormal
+did she receive • Unusual appearance
+the last dose? LIMBS AND TRUNK
+• Abnormal position of limbs
+• Club foot
+• Abnormal fingers and toes, palms
+• Abnormal chest, back and abdomen
+• Undescended testis or hernia
+SIGNS OF CONGENITAL SYPHILIS
+• Oedema
+• Pallor or jaundice
+• Reduced movements or irregular, jerky movements
+• Full fontanelle
+• Large lymph nodes
+• Large liver and/ or spleen
+• Respiratory distress
+• Small red or purple spots on the skin (petechiae)
+• Blisters on hands and feet
+IMCI PROCESS FOR ALL YOUNG INFANTS (Birth up to two months) 5
+ROJAM
+YTILAMRONBA
+SSENLLI
+SUOIRES
+• Give diazepam rectally if convulsing at present (p. 35)
+• Give oxygen if indicated (p. 11)
+• Give first dose of ceftriaxone IM (p. 12)
+• If fast breathing, chest indrawing or grunting, give cotrimoxazole 2.5 ml if older than 1 month (p. 38)
+• If there is abundant pus or purulent discharge or eyelids
+are swollen, irrigate with normal saline immediately.
+Repeat hourly until referral.
+• Test for low blood sugar, and treat or prevent (p. 11)
+• Breastfeed if possible
+• Keep the infant warm on the way (p. 11)
+• Refer URGENTLY
+• One or more abnormal signs
+HTRIB
+YTILAMRONBA
+• Keep warm, skin to skin (p. 11)
+• Assess breastfeeding (p. 20)
+• Address any feeding problems and support mother to
+breastfeed successfully (p. 20-21)
+• Refer for assessment
+• If not able to breastfeed, give EBM 3ml/kg per hour on the
+way
+• Mother’s RPR positive and she
+- Untreated
+- Partially treated (fewer than three
+doses)
+- Treatment completed less than 1
+month before delivery
+• Mother’s RPR is not known,
+and it is not possible to get the
+result now
+ELBISSOP
+SILIHPYS
+LATINEGNOC
+• Check for signs of congenital syphilis and if present refer
+to hospital • If no signs of congenital syphilis, give intramuscular
+penicillin (p. 12)
+• Ask about the caregiver’s health, and treat as necessary
+(p. 10)
+• Ensure that the mother receives full treatment for positive
+RPR
+• No risks nor abnormal signs
+HTRIB
+SEITILAMRONBA
+CLASSIFY YOUNG
+INFANT
+• Counsel the caregiver on home care for the young infant
+(p. 14)
+
+--- Page 8 ---
+THEN CONSIDER
+RISK FACTORS IN ALL YOUNG INFANTS
+• Mother on TB treatment for
+LOOK AT THE less than 2 months before CLASSIFY
+CHILD’S ROAD TO ALL YOUNG delivery
+AND
+HEALTH BOOKLET INFANTS
+• Infant has one or more
+AND/OR ASK: symptoms/ signs of
+congenital TB
+• Has the mother or a close contact had
+TB or been on TB treatment in the last
+6 months? If yes:
+• Did the mother start TB treatment
+more than 2 months before delivery?
+• Assess the infant for symptoms and
+signs of congenital TB (box below)
+• How much did the infant weigh at
+birth?
+• Was the infant admitted to hospital
+after birth? If so, for how many days?
+• Who is the child’s caregiver?
+• How old is the mother/caregiver?
+• Is the infant exclusively breastfed?
+CHECK FOR SIGNS
+AND SYMPTOMS OF
+CONGENITAL TB
+Congenital TB may be asymptomatic.
+Symptoms suggestive of TB:
+• Low birth weight
+• Poor feeding
+• Poor weight gain
+• Fever
+• Lethargy/ irritability
+• Fast breathing/ shortness of breath
+• Enlarged lymph nodes
+• Enlarged liver and/ or spleen
+6 IMCI PROCESS FOR ALL YOUNG INFANTS (Birth up to two months)
+ELBISSOP
+LATINEGNOC • Refer to hospital for investigations. If diagnosed with TB the baby will need a full course of TB
+treatment (p. 39)
+• Give BCG on completion of INH or TB treatment
+• Ask about the caregiver’s health, and treat as necessary (p. 10)
+• Provide follow-up (p. 51)
+• Mother on TB treatment for
+more than 2 months before
+delivery
+AND
+• Infant has no symptoms/
+signs of congenital TB
+DESOPXE
+• Give INH for 6 months if mother has received TB treatment for more than 2 months before
+delivery (p. 38)
+• Give BCG on completion of INH or TB treatment
+• Consider HIV infection in the infant (p. 7)
+• Ask about the caregiver’s health, and treat as necessary (p. 10)
+• Provide follow-up (p. 51)
+• Infant weighed less than 2 kg
+at birth
+• Admitted to hospital for more
+than three days after delivery
+• Known neurological or
+congenital problem
+KSIR
+TNAFNI
+• Monitor growth and health more frequently
+• Assess feeding and encourage breastfeeding (p. 21 - 23)
+• Conduct home visits to assess feeding and growth
+• Encourage mother to attend follow-up appointments and refer to other services if indicated
+(further medical assessment, social worker, support group)
+• Make sure that the birth has been registered and that the child is receiving a child support grant
+if eligible
+• Mother has died or is ill
+• Infant not breastfed
+• Teenage caregiver
+• Social deprivation
+LAICOS
+ELBISSOP
+MELBORP
+• Assess breastfeeding and support mother to breastfeed successfully (p. 21 - 23)
+• If not breastfeeding, counsel and explain safe replacement feeding (p. 20, 24 - 25)
+• Monitor growth and health more frequently
+• Conduct home visits to assess feeding and growth
+• Make sure that the birth has been registered and that the child is receiving a child support grant
+if eligible.
+• Refer to other available services if indicated (social worker, community based organisations)
+• No risk factors
+• Counsel the caregiver on home care for the young infant (p. 14)
+• No risk factors
+KSIR
+SROTCAF
+• Counsel the caregiver on home care for the young infant (p. 14)
+
+--- Page 9 ---
+THEN CONSIDER HIV INFECTION
+HAS THE INFANT BEEN TESTED
+FOR HIV INFECTION?
+IN ALL YOUNG INFANTS
+IF YES, AND THE RESULT
+• Infant has positive HIV PCR test
+IS AVAILABLE, ASK:
+• What was the result of the test?
+• Was the infant breastfeeding when the test
+was done, or had the infant breastfed less
+than 6 weeks before the test was done?
+• Is the infant currently taking ARV prophylaxis?
+HIV testing in infants 0 - 2 months:
+• All HIV-exposed infants should have been
+tested at birth. Ensure you obtain the result
+• If the test was negative, re-test:
+-At 10 weeks of age (all HIV-exposed)
+-At 6 months of age (all HIV-exposed)
+-If the infant is ill or has features of HIV
+infection
+-6 weeks after stopping breastfeeding.
+• Universal HIV rapid test at 18 months for all
+infants, regardless of HIV exposure.
+Below 18 months of age, use an HIV PCR test to
+determine the child’s HIV status. Do not use an antibody
+test to determine HIV status in this age group. If HIV PCR
+positive, do a second HIV PCR test to confirm the child’s
+status
+CLASSIFY
+CHILD
+ACCORDING
+MOTHER’S
+HIV STATUS
+IMCI PROCESS FOR ALL YOUNG INFANTS (Birth up to two months) 7
+VIH
+NOITCEFNI
+• Follow the six steps for initiation of ART (p. 52)
+• Give cotrimoxazole prophylaxis from 6 weeks (p. 38)
+• Assess feeding and counsel appropriately (p. 16 - 22)
+• Ask about the caregiver’s health, and ensure that she is receiving the necessary care and
+treatment.
+• Provide long term follow-up (p. 57)
+• Infant is receiving ARV prophylaxis
+:DESOPXE-VIH
+VRA
+SIXALYHPORP • Complete appropriate ARV prophylaxis (p. 12)
+• Give cotrimoxazole prophylaxis from 6 weeks (p. 38)
+• Assess feeding and counsel appropriately (p. 16 - 22)
+• Repeat HIV PCR test according to testing schedule. Reclassify on the basis of the test result.
+• Ask about the caregiver’s health, and ensure that she is receiving the necessary care and treatment.
+• Provide follow-up care (p. 50)
+• Infant has completed ARV
+prophylaxis
+AND
+• Infant has negative HIV PCR test
+AND
+• Infant still breastfeeding or stopped
+breastfeeding < 6 weeks before the
+test
+VIH
+GNIOGNO
+ERUSOPXE
+• Give cotrimoxazole prophylaxis from 6 weeks (p. 38)
+• Repeat HIV PCR test according to testing schedule. Reclassify on the basis of the test result.
+• Assess feeding and counsel appropriately (p. 16 - 22)
+• Ask about the caregiver’s health, and ensure that she is receiving the necessary care and
+treatment.
+• Check the mother’s VL at delivery and if suppressed repeat VL every 6 months while breastfeeding.
+• Provide follow-up care (p. 50)
+• Infant has a negative HIV PCR test
+AND
+• Infant is not breastfeeding and was
+not breastfed for six weeks
+-VIH
+EVITAGEN
+• Stop cotrimoxazole prophylaxis
+• Counsel the caregiver on home care for the young infant (p. 14)
+• Mother is HIV-positive -VIH
+DESOPXE
+• Do a HIV PCR test immediately. Reclassify the child on the basis of the result
+• Give infant ART prophylaxis (p. 12)
+• Give cotrimoxazole prophylaxis from 6 weeks (p. 38)
+• Assess feeding and provide counselling (p. 16 - 22) • Ask about the caregiver’s health, and ensure that she is receiving the necessary care and treatment.
+- If mother not on ART: start ART immediately
+- If mother on ART: check the mother’s VL at delivery and if suppressed repeat VL every 6 months while
+breastfeeding
+• Provide long term follow-up (p. 50)
+• No HIV test done on mother
+• HIV test result not available
+VIH
+NWONKNU
+• If the mother is available: counsel, offer HIV testing and reclassify based on the result
+• If the mother is not available: do an HIV antibody (rapid) test to determine if the infant was HIV exposed
+If the antibody test is positive, immediately do an HIV PCR to determine if the infant is HIV–infected and
+manage accordingly
+• Mother HIV-negative
+VIH
+YLEKILNU
+CLASSIFY
+FOR HIV
+STATUS
+IF NO TEST RESULT
+FOR INFANT, CLASSIFY
+ACCORDING TO
+MOTHER’S STATUS
+ASK
+• Was the mother tested for HIV during
+pregnancy or since the child was born?
+• If YES, was the test negative or positive?
+• Counsel the caregiver on home care for the young infant (p. 14)
+• Retest the mother at the 10 week visit, 6 month visit and every 3 months while breastfeeding
+
+--- Page 10 ---
+THEN CHECK FOR
+Breastfed infants
+FEEDING AND GROWTH
+LOOK, LISTEN, CLASSIFY
+ASK FEEDING IN FEEL ALL YOUNG • Not able to feed
+INFANTS OR
+• How is feeding going? • Plot the weight on the RTHB to • No attachment at all
+• How many times do you breastfeed in 24 hours? determine the weight for age OR
+• Does your baby get any other food or drink? • Look at the shape of the • Not suckling at all
+• If yes, how often? curve. Is the child growing
+• What do you use to feed your baby? well?
+• If the child is less than 10
+days old: Has the child lost
+more than expected body
+weight?
+• Has the child regained birth
+weight at 10 days?
+• Is the child gaining sufficient
+weight?
+• Look for ulcers or white
+patches in the mouth (thrush)
+IF THE BABY:
+• Has any difficulty feeding, or
+• Is breastfeeding less than 8 times in 24 hours, or
+• Is taking any other foods or drinks, or
+• Is low weight for age, or
+• Is not gaining weight
+AND
+• Has no indications to refer urgently to hospital:
+THEN ASSESS BREASTFEEDING:
+• Has the baby breastfed in the previous hour?
+• If baby has not fed in the last hour, ask mother to put baby to the breast. Observe the
+breastfeed for 4 minutes. (If baby was fed during the last hour, ask mother if she can
+wait and tell you when the infant is willing to feed again)
+• Is baby able to attach?
+not at all OR poor attachment OR good attachment
+• Is the baby suckling well (that is, slow deep sucks, sometimes pausing)?
+not at all OR not suckling well OR suckling well
+• Clear a blocked nose if it interferes with breastfeeding
+NOTE:
+• Young infants may lose up to 10% of their birth weight in the first few days after birth,
+but should regain their birth weight by ten days of age
+• Thereafter minimum weight gain should be: Preterm: 10g/kg/day or Term: 20g/kg/day
+10% OF BIRTH WEIGHT = BIRTH WEIGHT divided by 10
+8 IMCI PROCESS FOR ALL YOUNG INFANTS (Birth up to two months)
+DEEF
+ELBA
+TON
+• Treat as possible serious bacterial infection (p. 3)
+• Give first dose of ceftriaxone IM (p. 12)
+• Test for low blood sugar, and treat or prevent (p.
+11)
+• Refer URGENTLY to hospital—make sure that the
+baby is kept warm (p. 11)
+• Not well attached to breast
+• Not suckling effectively
+• Less than 8 breastfeeds in 24
+hours
+• Infant is taking foods or drinks
+other than breastmilk
+• Thrush
+MELBORP
+GNIDEEF
+• Advise the mother to breastfeed as often and for
+as long as the infant wants, day and night
+• If not well attached or not suckling effectively,
+teach correct positioning and attachment (p. 17)
+• If breastfeeding less than 8 times in 24 hours,
+advise to increase frequency of feeding
+• If mother has a breastfeeding problem see advice
+for common breastfeeding problems (p. 17-18,22)
+• If receiving other foods or drinks, counsel mother
+on exclusive breastfeeding, and the importance of
+stopping other foods or drinks (p. 17-18,22)
+• If thrush, treat and teach the mother to treat for
+thrush at home (p. 13)
+• Follow-up in 2 days (p. 15)
+• More than 10% weight loss in
+the first week of life
+OR • Weight less than birth weight
+at or after 2 week visit
+• Low weight for age. or
+• Weight gain is unsatisfactory
+• Weight loss following
+discharge of LBW infant
+HTWORG
+ROOP
+• Advise the mother to breastfeed as often and for
+as long as the infant wants, day and night
+• If less than 2 weeks old follow-up in 2 days (p. 15)
+• If more than 2 weeks old follow-up in 7 days (p.
+15)
+• Not low weight for age and
+no other signs of inadequate
+feeding
+• Less than 10% weight loss in
+the first week of life
+DNA
+GNIDEEF
+LLEW
+GNIWORG
+• Praise the mother for feeding the infant well
+• Counsel the caregiver on home care for the young
+infant (p. 14)
+
+--- Page 11 ---
+THEN CHECK FOR
+FEEDING AND GROWTH
+LOOK, LISTEN, CLASSIFY
+ASK
+FEEDING
+FEEL
+AND • Not able to feed
+GROWTH
+• How is feeding going? • Plot the weight on the RTHB to IN ALL
+• Not sucking at all
+• What milk are you giving? determine the weight for age YOUNG
+• How many times during the day and night? • Look at the shape of the INFANTS
+• How much is given at each feed? curve. Is the child growing
+• How are you preparing the milk? well?
+• Let caregiver demonstrate or explain how • If the child is less than 10
+a feed is prepared, and how it is given to days old: Has the child lost
+the baby more than expected body
+• Are you giving any breastmilk at all? weight?
+• What foods and fluids in addition to • Has the child regained birth
+replacement milk is being given? weight at 10 days?
+• How is the milk being given? Cup or • Is the child gaining sufficient
+bottle? weight?
+• How are you cleaning the utensils? • Look for ulcers or white
+patches in the mouth (thrush)
+NOTE:
+• Young infants may lose up to 10% of their birth weight in the first week after
+birth, then from day 7-10 regain birth weight loss
+• Thereafter minimum weight gain should be: Preterm: 10g/kg/day OR Term:
+20g/kg/day
+10% OF BIRTH WEIGHT = BIRTH WEIGHT divided by 10
+IMCI PROCESS FOR ALL YOUNG INFANTS (Birth up to two months) 9
+DEEF
+ELBA
+TON
+• Treat as possible serious bacterial infection (p. 3)
+• Give first dose of ceftriaxone IM (p. 12)
+• Test for low blood sugar, and treat or prevent (p. 11)
+• Refer URGENTLY —make sure that the baby is kept warm
+• Milk incorrectly or
+unhygienically prepared
+• Giving inappropriate
+replacement milk or other
+foods/fluids
+• Giving insufficient
+replacement feeds
+• Using a feeding bottle
+• Thrush
+MELBORP
+GNIDEEF
+• Counsel about feeding and explain the guidelines for safe
+replacement feeding (p. 19 - 20)
+• Identify concerns of caregiver and family about feeding
+• If caregiver is using a bottle, teach cup feeding (p. 18)
+• If thrush, treat and teach the caregiver to treat it at home
+(p. 13)
+• Follow-up in 2 days (p. 15)
+• More than 10% weight loss in
+the first week of life
+• Weight less than birth weight
+at or after 10 days of age
+• Weight gain is unsatisfactory
+• Weight loss following
+discharge of LBW infant
+HTWORG
+ROOP
+• Check for feeding problem (p. 21)
+• Counsel about feeding (p. 19 - 20)
+• If less than 2 weeks old follow-up in 2 days (p. 15)
+• If more than 2 weeks old follow-up in 7 days (p. 15)
+• Not low weight for age and
+no other signs of inadequate
+feeding
+• Less than 10% weight loss in
+the first week of life
+DNA
+GNIDEEF
+LLEW
+GNIWORG
+Non-breastfed infants
+• Counsel the caregiver on home care for the young infant
+emphasising the need for good hygiene (p. 14)
+• Praise the caregiver
+
+--- Page 12 ---
+THEN CHECK THE YOUNG INFANT’S IMMUNISATION
+STATUS AND IMMUNISE IF NEEDED
+• Give all missed doses on this visit
+IMMUNISATION SCHEDULE:
+• Preterm infants should be immunised at six and ten weeks: do not delay their
+immunisations. If they received OPV0 less than four weeks before they reached
+Birth BCG OPV0 six weeks of age, give all the other immunisations as usual (OPV1 can be given
+four weeks after OPV0 or with the ten week doses)
+6 weeks Hexavalent1 OPV1 PCV1 RV1
+• Include sick babies and those without a RTHB
+(DaPT-IPV-HB-Hib1)
+• If the child has no RTHB, issue a new one today
+10 weeks Hexavalent2 • Advise the caregiver when to return for the next immunisation
+(DaPT-IPV-HB-Hib2) • Refer to the EPI Vaccinator’s Manual for more information
+ASSESS THE CAREGIVER’S HEALTH
+• Check for maternal danger signs and refer urgently if present MATERNAL DANGER SIGNS
+• Check that mother has received post-natal care according to Maternity Guidelines • Excessive vaginal bleeding
+• Check for anaemia and breast problems • Foul smelling vaginal discharge
+• Ask mother about contraceptive usage, and counsel/ offer family planning • Severe abdominal pain
+• Check HIV status and assess for ART if eligible • Fever
+• If already on ART, ask about the mother’s last VL • Excessive tiredness or breathlessness
+• Screen for TB and manage appropriately • Swelling of the hands and face
+• Check RPR results and complete treatment if positive • Severe headache or blurred vision
+• Ask about any other problems • Convulsion or impaired consciousness
+ASSESS AND MANAGE OTHER PROBLEMS
+10 IMCI PROCESS FOR ALL YOUNG INFANTS (Birth up to two months)
+
+--- Page 13 ---
+TREAT THE
+YOUNG INFANT
+Explain to the caregiver why the treatment is being given
+Prevent low blood sugar in young infants (hypoglycaemia) Give oxygen
+If the young infant is able to swallow: • Give oxygen to all young infants with:
+• If breastfed: ask the mother to breastfeed the child - Convulsions
+• If the baby is too sick to feed, give 3ml/kg per hour of expressed breastmilk on - Apnoea or breathing < 30 breaths per minute
+the way to hospital - Fast breathing, severe chest indrawing, nasal flaring or grunting
+• If baby has severe lethargy and cannot swallow, give the milk by nasogastric tube • Use nasal prongs or a nasal cannula
+Nasal prongs
+If feeding is contraindicated:
+• Place the prongs just below the baby’s nostrils. Use 1mm prongs for small babies and 2mm
+• Put up intravenous (IV) line and give 10% Neonatalyte by slow IV infusion at 3ml/
+prongs for term babies
+kg/hour (3 drops per kg/hour)
+• Secure the prongs with tape
+• Use a dial-a-flow to monitor the flow rate
+• Oxygen should flow at one litre per minute
+• Example: If the baby weighs 4 kg then give 12 ml/hour
+Nasal cannula
+• This method delivers a higher concentration of oxygen
+• Insert a FG5 or FG6 nasogastric tube 2 cm into the nostril
+• Secure with tape
+• Turn on oxygen to flow of half a litre per minute
+Treat for low blood sugar (hypoglycaemia) Keep the infant or child warm
+• Suspect low blood sugar in any infant or child that: • Use Skin to skin to keep the baby warm, unless the mother is too ill, or if the baby is too ill and requires
+- is convulsing, unconscious or lethargic OR observation. (If this is the case, then nurse the infant in a transport incubator or wrap in blankets.)
+- has a temperature below 35ºC
+Skin-to-Skin
+• Confirm low blood sugar using blood glucose testing strips
+• Dress the baby with a cap, booties and nappy
+• Keep the baby warm at all times
+• Place the baby skin to skin between the mother’s breasts
+Low blood sugar (< 2.5 mmol/L) in a young infant • Cover the baby
+• Breastfeed or feed expressed breastmilk • Secure the baby to the mother
+• If breastfeeding is not possible, give 10mg/kg of replacement milk feed • Cover both mother and baby with a blanket or jacket if the room is cold
+• Repeat the blood glucose in 15 minutes while awaiting transport to hospital
+• If the blood sugar remains low, treat for severe hypoglycaemia (see below)
+• If the blood glucose is normal, give milk feeds and check the blood glucose 2-3 hourly
+Low blood sugar < 1.4 mmol/L in a young infant
+• Give a bolus of 10% dextrose infusion (Neonatalyte) at 2ml/kg
+• Then continue with the 10% dextrose infusion at 3ml/kg/hour
+• Repeat the blood glucose in 15 minutes
+• If still low repeat the bolus of 2ml/kg and continue IV infusion
+• Refer URGENTLY and continue feeds during transfer
+• If neonatalyte not available add 1 part 50% dextrose water to 4 parts water to make 10% solution
+IMCI PROCESS FOR ALL YOUNG INFANTS (Birth up to two months) 11
+
+--- Page 14 ---
+TREAT THE YOUNG INFANT
+Treat for POSSIBLE SERIOUS BACTERIAL Give ARV Prophylaxis
+INFECTION with Intramuscular Ceftriaxone
+Risk category Scenario Infant ART prophylaxis
+• Give first dose of ceftriaxone IM
+LOW RISK Newborn infant of mother on ART with a VL result of <1000 cop- Nevirapine (NVP) for 6 weeks
+• The dose of ceftriaxone is 50 mg per kilogram
+(at birth) ies/ ml at delivery
+• Dilute a 250 mg vial with 1 ml of sterile water
+• Also give one dose of ceftriaxone if the infant has LOCAL HIGH RISK At birth: Nevirapine (NVP) for at least 12 weeks, until
+BACTERIAL INFECTION with a purulent discharge of eyes (at birth) • Mother on ART with a VL of >1000 copies/ ml at delivery or no mother’s VL is <1000 copies/ ml or until 1
+HIV VL available at birth/ within the last 12 weeks before birth week after cessation of all breastfeeding
+CEFTRIAXONE INJECTION
+• Mother not on ART at delivery
+Give a single dose in the clinic AND
+HIGH RISK During breastfeeding:
+WEIGHT CEFTRIAXONE (250 mg in 1 ml) (during • Mother on ART with latest VL of >1000 copies/ ml Zidovudine (AZT) for 6 weeks
+>2 - 2.5 kg 0.75 ml breastfeeding) • Mother not on ART
+>2.5-3.5 kg 0.9 ml HIGH RISK Exclusively formula fed infant of: Nevirapine (NVP) for 6 weeks
+(exclusive formula • Mother not on ART at delivery
+>3.5-5.5 kg 1.25 ml feeding) • Mother on ART with VL >1000 copies/ ml at delivery or no HIV AND
+VL at birth/ with the last 12 weeks before birth
+Zidovudine (AZT) for 6 weeks
+Treat Skin pustules or red umbilicus with • If at any stage the infant’s HIV PCR test is positive, stop prophylaxis and initiate ART according to the six steps p 52.
+Cephalexin or Flucloxacillin • Obtain expert advice on dosing of NVP and AZT for:
+- Premature infants <35 weeks gestation and <2.0 kg.
+• Give cephalexin OR flucloxacillin for 7 days - Infants underweight for age (with WFA z-score < -3).
+• If child has penicillin allergy, refer AGE/WEIGHT NEVIRAPINE (NVP) SOLUTION (10mg/ml) Once daily
+CEPHALEXIN OR FLUCLOXACILLIN
+Birth to 6 weeks Weight 2.0 - < 2.5 kg 1 ml (10mg) daily
+Give four times a day for seven days
+Weight 2.5 kg or more 1.5 ml (15mg) daily
+WEIGHT Cephalexin syrup Flucloxacillin syrup
+125 mg in 5 ml 125 mg in 5 ml 6 weeks up to 6 months 2 ml (20mg) daily
+Up to 5 kg 2.5 ml 2.5 ml 6 months up to 9 months 3 ml (30mg) daily
+≥ 5kg 5 ml 5 ml 9 months until 1 week after breastfeeding stops 4 ml (40mg) daily
+AGE/WEIGHT ZIDOVUDINE (AZT) SOLUTION (10mg/ml) Twice daily
+Give Intramuscular Penicillin for
+Birth to 6 weeks Weight 2.0 - < 2.5kg kg 1 ml (10 mg) twice daily
+POSSIBLE CONGENITAL SYPHILIS
+Weight 2.5 kg 1.5 ml (15 mg) twice daily
+Give once only
+> 6 weeks Weight 3.0 - < 6 kg 6 ml (60 mg) twice daily
+• Give Benzathine Benzylpenicillin IM (injection) 50
+000 units / kg into the lateral thigh Weight 6 - 8 kg 9 ml (90 mg) twice daily
+• D ilute 1.2 million units with 4 ml of sterile water
+to give in the clinic WEIGHT BENZATHINE BENZYLPENICILLIN INJECTION 300 000 units in 1 ml
+• Refer all babies if the mother is RPR positive and
+the baby presents with Low birth Weight OR Blisters 2.5 - < 3.5 kg 0.5 ml
+on hands and feet OR Pallor OR petechiae OR 3.5 - < 5 kg 0.75ml
+hepatosplenomegaly OR if you are unsure
+> 5 kg 1 ml
+12 IMCI PROCESS FOR ALL YOUNG INFANTS (Birth up to two months)
+
+--- Page 15 ---
+TREAT THE
+YOUNG INFANT
+Treat for Diarrhoea (p. 42- 43)
+• If there is DIARRHOEA WITH SEVERE DEHYDRATION or DIARRHOEA WITH SOME DEHYDRATION (p.42 – 43)
+• Explain how the treatment is given
+• If there is SEVERE DEHYDRATION commence intravenous rehydration, give the first dose of ceftriaxone IM (p. 12) and REFER
+URGENTLY
+Teach the Caregiver to treat Local Infections at home
+• Explain how the treatment is given
+• Watch her as she does the first treatment in the clinic
+• She should return to the clinic if the infection worsens
+Treat for Thrush with Nystatin Treat for Skin Pustules or Umbilical Infection
+If there are thick plaques the caregiver should: The caregiver should:
+• Wash her hands with soap and water • Wash hands with soap and water
+• Wet a clean soft cloth with chlorhexidine 0.2% or salt water, wrap this around the little finger, • Gently wash off pus and crusts with soap and water
+then gently wipe away the plaques • Dry the area
+• Wash hands again • Apply povidone iodine cream (5%) or ointment (10%) three times daily
+• Wash hands again
+For all infants with thrush
+• Give cephalexin or flucloxacillin (p. 12) for 7 days
+• Give nystatin 1 ml after feeds for 7 days
+• If breastfed, check mother’s breasts for thrush. If present treat mother’s breasts with nystatin
+• Advise mother to wash nipples and areolae after feeds
+• If bottle fed, change to cup and make sure that caregiver knows how to clean utensils used to
+prepare and administer the milk (p. 23 - 25)
+Treat for purulent or sticky discharge of eyes
+The caregiver should:
+• Wash hands with soap and water
+• Gently wash off discharge and clean the eye with saline or cooled boiled water at least 4 times
+a day. Continue until the discharge disappears
+• Apply chloramphenicol ointment 4 times a day for seven days
+• Wash hands again after washing the eye
+IMCI PROCESS FOR ALL YOUNG INFANTS (Birth up to two months) 13
+
+--- Page 16 ---
+COUNSEL THE MOTHER OR CAREGIVER
+ON HOME CARE FOR THE YOUNG INFANT
+1. FLUIDS AND FEEDING
+• Ensure good communication with the mother to promote early and exclusive breastfeeding (p. 17—18)
+• Counsel the mother to breastfeed frequently, as often and for as long as the infant wants, day or night, during sickness and health (p. 18 - 20)
+2. MAKE SURE THAT THE YOUNG INFANT IS KEPT WARM AT ALL TIMES
+• Encourage mother to keep infant warm using skin-to-skin contact (p. 11)
+• In cool weather, cover the infant’s head and feet and dress the infant with extra clothing
+3. MAINTAIN A HYGIENIC ENVIRONMENT
+• Advise the caregiver to wash her hands with soap and water after going to the toilet, changing the infant’s nappy and before each feed
+4. SUPPORT THE FAMILY TO CARE FOR THE INFANT
+• Help the mother, family and caregiver to ensure the young infant’s needs are met
+• Assess any needs of the family and provide or refer for management
+5. WHEN TO RETURN
+FOLLOW-UP VISITS nt has:up in: WHEN TO RETURN IMMEDIATELY:
+If the infant has: Follow-up in: Advise caregiver to return immediately if the young infant has any of these signs:
+JAUNDICE 1 day • Breastfeeding poorly or drinking poorly
+LOCAL BACTERIAL INFECTION: Purulent discharge of eye • Irritable or lethargic
+• Vomits everything
+LOCAL BACTERIAL INFECTION 2 days
+• Convulsions
+THRUSH
+• Fast breathing
+SOME DEHYDRATION
+• Difficult breathing
+FEEDING PROBLEM
+• Blood in stool
+POOR GROWTH AND INFANT LESS THAN 2 WEEKS
+POOR GROWTH and infant more than two weeks 7 days
+HIV INFECTION At least once a
+ONGOING HIV EXPOSURE month
+HIV EXPOSED
+TB EXPOSED
+AT RISK INFANT As needed
+POSSIBLE SOCIAL PROBLEM
+14 IMCI PROCESS FOR ALL YOUNG INFANTS (Birth up to two months)
+
+--- Page 17 ---
+GIVE FOLLOW-UP CARE FOR
+If there is a new problem, assess, classify and
+treat the new problem using the ASSESS AND
+THE SICK YOUNG INFANT
+CLASSIFY charts (p. 3 - 10)
+LOCAL BACTERIAL INFECTION FEEDING PROBLEM
+After 1 or 2 days: After 2 days:
+• Discharge of eyes: has the discharge improved? Are the lids swollen? • Ask about any feeding problems found on the initial visit and reassess feeding (p. 8 or 9)
+• Red umbilicus: Is it red or draining pus? Does redness extend to the skin? • Counsel the caregiver about any new or continuing feeding problems. If you counsel the caregiver to make significant
+• Skin pustules: Are there many or severe pustules? changes in feeding, ask her to bring the young infant back again after 5 days
+• If the young infant has POOR GROWTH (low weight for age or has poor weight gain), ask the caregiver to return again
+Treatment: after 5 days to measure the young infant’s weight gain. Continue follow-up until the weight gain is satisfactory
+• If condition remains the same or is worse, refer • If the young infant has lost weight, refer
+• If condition is improved, tell the caregiver to continue giving the antibiotic and
+continue treating for the local infection at home (p. 13) EXCEPTION:
+If the young infant has lost weight or you do not think that feeding will improve, refer
+JAUNDICE POOR GROWTH
+After 1 day: After 2 days in infant less than 2 weeks or 7 days in infant more than 2 weeks:
+• Look for jaundice (yellow eyes or skin) • Reassess feeding (p. 8 or 9)
+• Look at the young infant’s palms and soles. Are they yellow? • Check for possible serious bacterial infection and treat if present (p. 3)
+• Reassess feeding • Weigh the young infant. Determine weight gain
+• If palms and soles yellow, refer • If the infant is no longer low weight for age, praise the caregiver and encourage her to continue
+• If palms and soles not yellow and infant feeding well, counsel mother to • If the infant is still low weight for age, but is gaining weight, praise the caregiver. Ask her to have her infant weighed
+continue breastfeeding and to provide home care again within 14 days or when she returns for immunisation, whichever is the earlier
+• If you are concerned about the jaundice, ask the mother to return after one or
+two days or if the jaundice becomes worse EXCEPTION:
+If you do not think that feeding will improve, or if the young infant has lost weight, refer
+THRUSH
+After 2 days in infant less than 2 weeks or 7 days in infant more than 2 weeks:
+• Look for thrush in the mouth
+• Reassess feeding. (p. 8 or 9)
+Treatment:
+• If thrush is worse check that treatment is being given correctly, and that the mother has been treated for thrush, if she is
+breastfeeding. Also consider HIV INFECTION (p. 7)
+• If the infant has problems with attachment or feeding, refer
+• If thrush is the same or better, and the baby is feeding well, continue with nystatin for a total of 7 days
+IMCI PROCESS FOR ALL YOUNG INFANTS (Birth up to two months) 15
+
+--- Page 18 ---
+COUNSEL THE MOTHER OR
+CAREGIVER ON INFANT AND
+YOUNG CHILD FEEDING
+COMMUNICATION SKILLS
+Listening and Learning skills
+• Use helpful non-verbal behaviour
+• Ask open-ended questions
+• Be respectful and understanding
+• Use responses and gestures that show interest
+• Listen to the family’s concerns and encourage them
+• Reflect back what the caregiver says
+to ask questions and express their emotions
+• Avoid judging words
+• Use simple and clear language
+• Ensure that the family understands any instructions Confidence Building skills
+and give them written information
+• If a baby needs to be referred, explain the reason for • Accept what the caregiver says, how she thinks and
+the referral and how the baby will be referred feels
+• Respect the family’s right to privacy and • Recognise and praise what the caregiver is doing right.
+confidentiality • Give practical help
+• Give relevant information according to the caregiver’s
+• Respect the family’s cultural beliefs and customs, and
+needs and check her understanding
+accommodate the family’s needs as much as possible
+• Use simple language
+• Remember that health care providers may feel anger,
+• Make suggestions rather than giving commands
+guilt, sorrow, pain and frustration
+• Reach an agreement with the caregiver about the way
+• Obtain informed consent before doing any procedures forward
+16 COUNSEL THE MOTHER OR CAREGIVER ON INFANT AND YOUNG CHILD FEEDING
+
+--- Page 19 ---
+SUPPORT MOTHERS TO BREASTFEED SUCCESSFULLY
+BREASTFEEDING ASSESSMENT TEACH CORRECT POSITIONING AND ATTACHMENT
+• Has the baby breastfed in the previous hour? • Seat the mother comfortably
+• If baby has not fed in the last hour, ask mother to put baby to the breast. Observe the • Show the mother how to hold her infant:
+breastfeed for 4 minutes. (If baby was fed during the last hour, ask mother if she can wait - with the infant’s head and body straight
+and tell you when the infant is willing to feed again) - facing her breast, with infant’s nose opposite her nipple
+• Is baby able to attach? - with infant’s body close to her body
+not at all poor attachment good attachment - supporting infant’s whole body, not just neck and shoulders.
+• Is the baby suckling well (that is, slow deep sucks, sometimes pausing)? • Show her how to help the infant attach. She should:
+not at all not suckling well suckling well - touch her infant’s lips with her nipple
+• Clear a blocked nose if it interferes with breastfeeding - wait until her infant’s mouth is opening wide
+- move her infant quickly onto her breast, aiming the infant’s lower lip well below the nipple
+• Look for signs of good attachment and effective suckling. If the attachment or suckling is not good, try again
+• Most of the common breastfeeding problems expressed by mother are related to poor positioning and
+attachment
+Signs of good attachment Signs of poor attachment
+• More areola visible above than below baby’s mouth • Baby sucking on the nipple, not the areola
+• Mouth wide open • Rapid shallow sucks
+• Lower lip turned outwards • Smacking or clicking sounds
+• Chin touching breast • Cheeks drawn in
+• Slow, deep sucks and swallowing sounds • Chin not touching breast
+TIPS TO HELP A MOTHER BREASTFEED HER BABY
+• Express a few drops of milk on the baby’s lip to help the baby start breastfeeding
+• For low birth weight baby give short rests during a breastfeed
+• If the baby coughs, gags, or spits up when starting to breastfeed, the milk may be letting down too fast for the baby.
+Teach the mother to take the baby off the breast if this happens
+• Hold the baby against her chest until the baby can breathe well again then put it back to the breast after the letdown of milk has passed
+• If the mother will be away from the baby for some time, teach the mother to express breastmilk (p. 18)
+• Make sure that the person who will feed the baby has been taught to cupfeed correctly (p. 18)
+COUNSEL THE MOTHER OR CAREGIVER ON INFANT AND YOUNG CHILD 17
+
+--- Page 20 ---
+SUPPORT ON EXPRESSING BREASTMILK AND
+CUPFEEDING SUCCESSFULLY
+EXPRESSING BREASTMILK
+• Wash hands with soap and water
+• Make sure mother is sitting comfortably – a little forward
+• Show her how to cup the breast just behind her areola
+• Squeeze the breast gently, using thumb and the rest of fingers in a C shape. This shouldn’t hurt (don’t squeeze the nipple
+directly as you’ll make it sore and difficult to express). Release the pressure then repeat, building up a rhythm. Try not to slide
+the fingers over the skin
+• At first, only drops will appear, but if she keeps going this will help build up her milk supply. With practice and a little time, milk
+may flow freely
+• When no more drops come out, let her move her fingers round and try a different section of the breast
+• When the flow slows down, swop to the other breast. Keep changing breasts until the milk drips very slowly or stops altogether
+• If the milk doesn’t flow, let her try moving her fingers slightly towards the nipple or further away, or give the breast a gentle
+massage
+• Hold a clean (boiled) cup or container below the breast to catch the milk as it flows
+STORING AND USING EXPRESSED CUP FEEDING (FOR GIVING
+BREASTMILK EXPRESSED BREASTMILK OR
+REPLACEMENT FEEDS)
+• Fresh breastmilk has the highest quality
+• If breastmilk must be stored, advise the mother and family to:
+• Hold the baby sitting upright or semi-upright on your lap
+- Use either a glass or hard plastic container with a large opening and a
+• Hold a small cup of milk to the baby’s mouth
+tight lid to store the breastmilk
+• Tip the cup so that the milk just reaches the baby’s lips
+- Boil the container and lid for 10 minutes before use to sterilise them
+• The cup rests lightly on the baby’s lower lip and the edge
+- If the mother is literate, teach her to write the time and date the milk was
+of the cup touches the outer part of the baby’s upper lip
+expressed (or morning, afternoon, evening) on the container before storing
+• The baby will become alert
+- Defrost frozen breastmilk in a fridge or at room temperature over 12 hours or by
+• Do not pour milk into the baby’s mouth
+letting the container with frozen breastmilk stand in cold water to defrost
+• A low birth weight baby starts to take milk with the tongue
+• Make sure that the person who will feed the baby has been taught to cupfeed
+correctly (see next box) • A bigger/older baby sucks the milk, spilling some of it
+• When finished the baby closes the mouth and will not take
+any more
+How long can breast milk be stored
+• If the baby has not had the required amount, wait and
+Temperature Duration then offer the cup again, or offer more frequent feeds
+• Room temperature • Up to 8 hours • Give volumes as per guideline (p. 20)
+• Fridge • Up to 6 days
+• Ice box freezer (-18°C) • 3-6 months
+18 COUNSEL THE MOTHER OR CAREGIVER ON INFANT AND YOUNG CHILD FEEDING
+
+--- Page 21 ---
+COUNSEL THE CAREGIVER ABOUT
+GIVING REPLACEMENT FEEDS
+BENEFITS OF BREASTFEEDING
+• Breastfeeding is the perfect food for the baby. It contains many antibodies and substances that fight infection, mature the gut and body, and promote optimal growth, development and health for the baby
+• The risk of not breastfeeding is a much higher chance of the baby becoming ill with, or even dying from, diarrhoea, pneumonia or malnutrition
+• If the mother is HIV positive, with ART prophylaxis the risk of HIV transmission is much less than in the past
+REQUIREMENTS FOR
+REPLACEMENT FEEDS
+SAFE REPLACEMENT FEEDING
+• Ensure that the mother understands the benefits of breastfeeding and risks of not breastfeeding
+• The mother or caregiver must purchase all the formula herself, and be prepared to do this for • If the mother (or caregiver) nevertheless chooses not to breastfeed, ensure that she understands the
+12 months requirements for safe replacement feeding and knows how to prepare replacements feeds safely
+• She must safely prepare milk before EACH of 6 – 8 feeds a day • Infants who are on replacement feeds should receive no other foods or drinks until six months of age
+• Running water in the house and electricity and a kettle are advisable for safe preparation of • Young infants require to be fed at least 8 times in 24 hours
+6 – 8 feeds a day
+• Prepare correct strength and amount of replacement feeds before use (p. 20)
+• She must be able to clean and sterilise the equipment after each feed
+• Cup feeding is safer than bottle feeding. Use a cup which can be kept clean i.e. not one with a spout (p.18)
+• She should use a cup to feed the baby as it is safer than a bottle (p. 18)
+• Pasteurised full cream milk may be introduced to the non-breastfed infant’s diet from 12 months of age.
+Avoid coffee, tea, creamers and condensed milk
+• Where infant formula is not available, children over six months may temporarily receive undiluted
+pasteurised full cream milk (boiled), provided that iron supplements or iron-fortified foods are consumed
+and the amount of fluid in the overall diet is adequate
+SAFE PREPARATION OF REPLACEMENT FEEDS
+• Wash your hands with soap and water before preparing a feed Cleaning of equipment used for preparation and giving of feeds.
+• Boil the water. If you are boiling the water in a pot, it must boil for three minutes. Cover the pot • If the infant is being cup fed:
+with the lid while the water cools down. If using an automatic kettle, lift the lid of the kettle and - Wash all containers and utensils used for feeding and preparation thoroughly in hot soapy water. Make
+let it boil for three minutes sure that all remaining feed is removed. Rinse with clean water, allow to dry or dry with a clean cloth
+• The water must still be hot when you mix the feed to kill germs that might be in the powder and store in a clean place
+• Carefully pour the amount of water that will be needed in the marked cup. Check if the water - If possible, all containers and utensils should be sterilised once a day as described below
+level is correct before adding the powder. Measure the powder according to the instructions on • If the caregiver is using bottles to feed the infant:
+the tin using the scoop provided. Only use the scoop that was supplied with the formula - Wash all containers and utensils used for feeding and preparation thoroughly in hot soapy water. Make
+• Mix by stirring with a clean spoon sure that all remaining feed is removed using a bottle brush. Rinse with clean water
+- The bottles and other equipment must be sterilised after each use as described below
+• Cool the feed to body temperature under a running tap or in a container with cold water. Pour
+• Sterilisation should be done as follows:
+the mixed formula into a cup to feed the baby
+- fill a large pot with water and completely submerge all washed feeding and preparation equipment,
+• Only make enough formula for one feed at a time
+ensuring there are no trapped air bubbles
+• Feed the baby using a cup (p. 18) and discard any leftover milk within two hours - cover the pot with a lid and bring to a rolling boil, making sure the pot does not boil dry
+- keep the pot covered until the feeding and preparation equipment is needed
+COUNSEL THE MOTHER OR CAREGIVER ON INFANT AND YOUNG CHILD 19
+
+--- Page 22 ---
+COUNSEL THE CAREGIVER
+WHEN TO GIVE RUTF
+CORRECT VOLUMES AND FREQUENCY OF
+EXPRESSED BREASTMILK OR FORMULA FEEDS (CHILD MUST BE 6 MONTHS OLD OR ABOVE)
+• RUTF is for children with severe acute malnutrition (SAM). It should not be shared with other household
+member
+Approximate Approximate
+• Not all children with moderate acute malnutrition should receive RUTF
+Age Weight amount of Feed no. of feeds per
+• However it may be provided in the following situations:
+needed in 24 hours day.
+- In areas with a high prevalence (new and old cases) of moderate acute malnutrition
+Birth 3 kg 400ml 8 X 50ml - To children from food-insecure households
+2 weeks 3 kg 400ml 8 X 50ml • For this group of children special attention to nutrition counselling, interventions to address food security
+and follow-up care to assess response is crucial
+6 weeks 4 kg 600ml 7 X 75ml
+• The provision of RUTF for children who are stunted is not recommended
+10 weeks 5 kg 750ml 6 X 125ml
+14 weeks 6.5 kg 900ml 6 X 150ml HOW MUCH RUTF TO GIVE (REFER TO PAGE 41)
+4 months 7 kg 1050ml 6 X 175 ml
+Sick children often do not like to eat. Give small regular portions of RUTF and encourage the child to eat food
+5 months 7 kg 1050ml 6 X 175 ml
+often, every 3-4 hours (up to 8 meals per day)
+6 months 8 kg 1200ml 6 X 200ml
+7 to 12 months 8 - 9 kg 1000ml 4 x 250 ml HOW TO GIVE RUTF
+NOTE: For formula feeding preparations, advise the caregiver to always use the • Give amounts according to the guidelines (p 41)
+correct amount of water and formula according to the product instructions. Over-
+• Offer plenty of clean water to drink with RUTF
+dilution may lead to undernutrition and under-dilution may lead to overweight and
+• Wash the child’s hands and face with soap and water before feeding
+cause constipation. Always add the water to the bottle before adding formula powder.
+• Keep food clean and covered
+HOW TO DO THE APPETITE TEST?
+The result of the appetite test
+(CHILD MUST BE 6 MONTHS OLD OR ABOVE) PASS:
+Weight Sachets (Approx 90g) • A child who takes at least the amount shown in
+• The appetite test should be conducted in a separate quiet area of the clinic the table passes the appetite test
+4 - < 7 kg ¼ to
+• Explain to the caregiver the purpose of the appetite test and how it will be carried out FAIL:
+• The caregiver should wash her hands 7 - < 10 kg to ½ • A child who does not take at least the amount of
+• The caregiver should sit comfortably with the child on her/his lap and either offer the RUTF 10 - < 15 kg ½ to ¾ RUTF shown in the table should be referred for
+from the packet or put a small amount on her/his finger and give it to the child inpatient care
+• The caregiver should offer the child the RUTF gently, encouraging the child all the time. If 15 - < 30 kg ¾ to 1 • If the appetite is good during the appetite test
+the child refuses then the caregiver should continue to quietly encourage the child and take >30kg > 1 and the rate of weight gain at home is poor then
+time over the test a home visit should be arranged
+• The test usually takes a short time but may take up to one hour • The MINIMUM amount of RUTF sachets that
+• The child must not be forced to take the RUTF should be taken is shown in the table
+• The child needs to be offered plenty of water to drink from a cup as he/she is taking the
+RUTF
+20 COUNSEL THE MOTHER OR CAREGIVER ON INFANT AND YOUNG CHILD FEEDING
+
+--- Page 23 ---
+FEEDING ASSESSMENT
+ASSESS THE CHILD’S FEEDING IF THE CHILD IS: RECOMMENDED PHYSICAL
+ACTIVITY BABIES
+Classified as:
+• NOT GROWING WELL (BIRTH TO 1 YEAR OLD)
+• ANAEMIA
+• Under 2 years of age Moving
+Ask questions about the child’s usual feeding and feeding during this illness. Compare the • Being physically active several times a day in a variety of ways through interactive floor-based play,
+mother/caregiver’s answers to the Feeding Recommendations for the child’s age including crawling. For babies not yet mobile, this includes at least 30 minutes of tummy time spread
+(p. 17-23) throughout the day while awake, and other movements such as reaching and grasping
+Sitting
+ASK:
+• Engaging in stimulating activities with a caregiver, such as playing with safe objects and toys, having baby
+conversations, singing, and storytelling. Babies should NOT be strapped in and unable to move for more
+• How are you feeding your child? than 1 hour at a time (e.g., in a pram, high chair, or on a caregiver’s back or chest) while awake. Screen
+• Are you breastfeeding? time is NOT recommended
+- How many times during the day?
+- Do you also breastfeed at night?
+TODDLERS (1 AND 2 YEARS OLD)
+• Are you giving any other milk?
+- What type of milk is it?
+- What do you use to give the milk? Moving
+- How many times in 24 hours? • At least 180 minutes spent in a variety of physical activities including energetic play, spread throughout the
+- How much milk each time? day; more is better
+- How is the milk prepared? Sitting
+- How are you cleaning the utensils? • Engaging in activities that promote development such as reading, singing, games with blocks, puzzles,
+• What other food or fluids are you giving the child? and storytelling with a caregiver. Toddlers should NOT be strapped in and unable to move for more than 1
+- How often do you feed him/her? hour at a time (e.g., in a pram, high chair or strapped on a caregiver’s back or chest), and should not sit for
+- What do you use to give other fluids? extended periods. For toddlers younger than 2 years, screen time is NOT recommended. For toddlers aged
+2 years, screen time should be no more than 1 hour; less is better
+• How has the feeding changed during this illness?
+• If the child is not growing well, ASK:
+- How large are the servings?
+PRE-SCHOOLERS (3, 4 AND 5 YEARS OLD)
+- Does the child receive his/her own serving?
+- Who feeds the child and how?
+Moving
+• At least 180 minutes spent in a variety of physical activities, of which at least 60 minutes is energetic
+play that raises their heart rate and makes them ‘huff and puff’ (e.g. running, jumping, dancing), spread
+throughout the day; more is better
+Sitting
+• Engaging in activities such as reading, singing, puzzles, arts and crafts, and story-telling with a caregiver
+and other children. Pre-schoolers should NOT be strapped in and unable to move for more than 1 hour at a
+time and should not sit for extended periods. Screen time should be no more than 1 hour per day; less is
+better
+COUNSEL THE MOTHER OR CAREGIVER ON INFANT AND YOUNG CHILD 21
+
+--- Page 24 ---
+COUNSEL THE CAREGIVER
+If the child is not being fed according to the
+Feeding Recommendations (p. 17) counsel the
+ABOUT FEEDING PROBLEMS
+caregiver accordingly. In addition:
+If mother reports difficulty with breastfeeding, assess If the child above 6 months has poor appetite, or
+breastfeeding (p. 8 or 20): is not feeding well during this illness, counsel the
+caregiver to:
+• Identify the reason for the mother’s concern and manage any breast condition
+• If needed, show recommended positioning and attachment (p. 17)
+• Breastfeed more frequently and for longer if possible
+• Build the mother’s confidence
+• Use soft, varied, favourite foods to encourage the child to eat as much as possible
+• Advise her that frequent feeds improve lactation
+• Give foods of a suitable consistency, not too thick or dry
+• Avoid buying sweets, chips and other snacks that replace healthy food
+• Offer small, frequent feeds. Try when the child is alert and happy, and give more food if he/she
+If the child is less than 6 months old, and:
+shows interest
+• Clear a blocked nose if it interferes with feeding
+• the child is taking foods or fluids other than breastmilk: • Offer soft foods that don’t burn the mouth, if the child has mouth ulcers / sores e.g. eggs,
+- Build mother’s confidence that she can produce all the breastmilk that the child needs. Water and other mashed potatoes, sweet potatoes, pumpkin or avocado
+milk are not necessary • Ensure that the spoon is the right size, food is within reach, child is actively fed, e.g. sits on
+- If she has stopped breastfeeding, refer her to a breastfeeding counsellor to help with relactation caregiver’s lap while eating
+- Suggest giving more frequent, longer breastfeeds, day or night, and gradually reducing other milk or foods • Expect the appetite to improve as the child gets better
+• the mother or infant are not able to breastfeed due to medical reasons, counsel the mother to:
+- Make sure she uses an appropriate infant formula
+- Prepare formula correctly and hygienically, and give adequate amounts (p. 19- 20) If there is no food available in the house:
+- Discard any feed that remains after two hours
+• Help caregiver to get a Child Support Grant for any of her children who are eligible
+• Put her in touch with a Social Worker and local organisations that may assist
+If the caregiver is using a bottle to feed the child
+• Encourage the caregiver to have or participate in a vegetable garden
+• Supply milk and enriched (energy dense) porridge from the Food Supplementation programme
+• Recommend a cup instead of a bottle. Show the caregiver how to feed the child with a cup (p. 18) • Give caregiver appropriate local recipes for enriched (energy dense) porridge
+If the child is not being fed actively, counsel the caregiver to:
+COUNSEL THE CAREGIVER OF CHILDREN
+WHO ARE OVERWEIGHT / OBESE :
+• Sit with the child and encourage eating
+• Give the child an adequate serving in a separate plate or bowl
+• Avoid giving your child unhealthy foods like chips, sweets, sugar, and fizzy drinks
+• Give appropriate amount of food and milk (p. 20,23)
+• Encourage on physical activity (p. 21)
+22 COUNSEL THE MOTHER OR CAREGIVER ON INFANT AND YOUNG CHILD FEEDING
+
+--- Page 25 ---
+COUNSEL THE MOTHER OR CAREGIVER ON INFANT AND YOUNG CHILD 23
+
+--- Page 26 ---
+AGE 2 MONTHS UP TO 5 YEARS
+ASSESS AND CLASSIFY THE SICK CHILD
+• Do a rapid appraisal of all waiting children
+• Greet the caregiver
+• ASK THE CAREGIVER WHAT THE CHILD’S PROBLEMS ARE
+• Determine if this is an initial or follow-up visit for this problem
+• If follow-up visit, use the follow-up instructions on pages 47 - 51
+• If initial visit, assess the child as follows:
+ASSESS CLASSIFY TREATMENT
+CHECK FOR GENERAL DANGER SIGNS
+ASK LOOK CLASSIFY • If child is unconscious or lethargic, give oxygen (p. 36)
+ALL
+• Give diazepam if convulsing now (p. 35)
+CHILDREN
+• Is the child able to drink or • Is the child lethargic Any general VERY SEVERE • Test for low blood sugar, then treat or prevent (p. 35)
+breastfeed? or unconscious? • Give any pre-referral treatment immediately
+danger sign DISEASE
+• Does the child vomit • Is the child • Quickly complete the assessment
+everything? convulsing now? • Keep the child warm
+• Has the child had convulsions • Refer urgently
+during this illness?
+A CHILD WITH ANY GENERAL DANGER SIGN NEEDS URGENT ATTENTION AND REFERRAL:
+Quickly complete the assessment, give pre-referral treatment immediately and refer as soon as possible
+24 ASSESS AND CLASSIFY THE SICK CHILD AGE 2 MONTHS UP TO 5 YEARS
+
+--- Page 27 ---
+THEN ASK ABOUT MAIN SYMPTOMS
+IF YES, LOOK, LISTEN, CLASSIFY
+COUGH OR • Any general danger sign
+ASK: FEEL:
+DIFFICULT OR
+BREATHING • Chest indrawing
+• For how long? • Count the breaths in one OR
+minute • Stridor in calm child
+• Look for chest indrawing OR
+• Look and listen for stridor or • Oxygen saturation less than 90% in room air
+wheeze
+• If the pulse oximeter is
+available then determine
+oxygen saturation
+AND IF WHEEZE, ASK:
+• Has the child had a wheeze before this illness?
+AND IF
+• Does the child frequently cough at night?
+WHEEZE
+• Has the child had a wheeze for more than 7 CLASSIFY
+days?
+• Is the child on treatment for asthma at present?
+ASSESS AND CLASSIFY THE SICK CHILD AGE 2 MONTHS UP TO 5 YEARS 25
+EREVES
+AINOMUENP
+YREV
+ESAESID
+EREVES
+• Give oxygen (p. 36)
+• If wheezing, give salbutamol by inhaler or nebuliser (p. 36).
+Reassess after 15 minutes, and reclassify for COUGH OR DIFFICULT
+BREATHING.
+• If stridor: give nebulised adrenaline and prednisone (p. 36)
+• Give first dose of ceftriaxone IM (p. 35)
+• Give first dose cotrimoxazole (p. 38)
+• Test for low blood sugar, then treat or prevent (p. 35)
+• Keep child warm (p.11), and refer URGENTLY
+• Fast breathing
+AINOMUENP
+• If wheezing, give salbutamol by inhaler or nebuliser (p. 36). Reassess
+after 15 minutes, and reclassify for COUGH OR DIFFICULT BREATHING
+• Give amoxicillin for 5 days (p. 37)
+• If coughing for more than 14 days, assess for TB (p. 33)
+• Soothe the throat and relieve the cough (p. 44)
+• Advise caregiver when to return immediately (p. 45)
+• Follow-up in 2 days (p. 47)
+• No signs of pneumonia or very severe disease
+HGUOC DLOC
+• If coughing for more than 14 days, assess for TB (p. 33)
+• Soothe the throat and relieve cough (p. 44)
+• Advise caregiver when to return immediately (p. 45)
+• Follow up in 5 days if not improving (p. 47)
+• Yes to any question
+TNERRUCER
+EZEEHW
+• Give salbutamol and prednisone if referring for a severe classification
+(p. 36)
+• Give salbutamol via spacer for 5 days
+• All other children with wheeze
+EZEEHW
+)EDOSIPE
+TSRIF(
+DOES THE CHILD
+HAVE A COUGH OR
+DIFFICULT BREATHING?
+Child must
+be calm
+• Give salbutamol if referring for a severe classification (p. 36)
+FAST BREATHING
+• Give salbutamol via spacer for 5 days (p. 40)
+• Follow-up in 5 days if still wheezing (p. 47)
+If the child is: Fast breathing is:
+• 2 months up to 12 months • 50 or more breaths per minute
+• 12 months up to 5 years • 40 or more breaths per minute
+
+--- Page 28 ---
+Two of the following signs:
+• Lethargic or unconscious
+• Sunken eyes
+• Not able to drink or drinking poorly
+DOES THE
+• Skin pinch goes back very slowly
+CHILD HAVE
+FOR
+DIARRHOEA? DEHYDRATION
+LOOK,
+ASK
+LISTEN, FEEL
+• For how long? • Look at the child’s
+• Is there blood general condition. Is
+in the stool? the child:
+• Lethargic or
+unconscious?
+• Restless and irritable?
+• Look for sunken eyes AND
+• Offer the child fluid. Is DIARRHOEA
+the child: 14 DAYS OR
+• Not able to drink, or MORE
+drinking poorly?
+• Drinking eagerly, thirsty?
+• Pinch the skin of the
+abdomen. Does it go
+back:
+• Very slowly
+(> 2 seconds)?
+• Slowly?
+AND IF
+BLOOD IN
+STOOL
+26 ASSESS AND CLASSIFY THE SICK CHILD AGE 2 MONTHS UP TO 5 YEARS
+EREVES
+NOITARDYHED • Start treatment for severe dehydration (Plan C, p. 43)
+• Refer URGENTLY
+• Test for low blood sugar, then treat and prevent (p. 35)
+• Give frequent sips of ORS on the way
+• Advise the caregiver to continue breastfeeding when
+possible
+Two of the following signs:
+• Restless, irritable
+• Sunken eyes
+• Drinks eagerly, thirsty
+• Skin pinch goes back slowly
+EMOS
+NOITARDYHED
+• Give fluids to treat for some dehydration (Plan B, p. 42)
+• Advise caregiver to continue breastfeeding and feeding
+• Give zinc for 2 weeks (p. 41)
+• Follow-up in 2 days (p. 47)
+• Advise the caregiver when to return immediately (p. 45)
+• Not enough signs to classify as
+severe or some dehydration
+ELBISIV
+NOITARDYHED
+• Give fluid and food for diarrhoea at home (Plan A, p. 42)
+• Advise caregiver when to return immediately (p. 45)
+• Give zinc for 2 weeks (p. 41)
+• Follow up in 5 days if not improving (p. 47)
+• Dehydration present
+• Losing weight
+EREVES
+TNETSISREP AEOHRRAID
+• Start treatment for dehydration
+• Refer URGENTLY
+• Give frequent sips of ORS on the way
+• Give additional dose of Vitamin A (p. 34)
+• No visible dehydration
+TNETSISREP AEOHRRAID • Counsel the caregiver about feeding (p. 18 - 24)
+• Give additional dose of Vitamin A (p. 34)
+• Give zinc for 2 weeks (p. 41)
+• Follow-up in 5 days (p. 47)
+• Advise the caregiver when to return immediately (p. 45)
+• Dehydration present
+• Age less than 12 months
+EREVES
+YRETNESYD
+• Refer URGENTLY
+• Keep child warm (p. 11)
+• Test for low blood glucose, and then prevent or treat (p.
+35)
+• Age 12 months or more
+AND
+• No dehydration
+YRETNESYD
+CLASSIFY
+DIARRHOEA
+• Treat for 3 days with ciprofloxacin (p. 37)
+• Advise when to return immediately (p. 45)
+• Follow-up in 2 days (p. 47)
+
+--- Page 29 ---
+DOES THE CHILD HAVE FEVER?
+By history, by feel, or axillary temp is
+37.5° C or above
+LOOK
+ASK: • Any general danger sign
+AND FEEL: OR
+• Stiff neck or bulging fontanelle
+• For how long? • stiff neck FOR
+• bulging SUSPECTED
+MENINGITIS
+fontanelle
+IF YES, DECIDE THE
+CLASSIFY
+CHILD’S MALARIA RISK FEVER
+• Malaria Risk means: Lives in malaria zone
+or visited a malaria zone during the past 4
+weeks. If in doubt, classify for malaria risk
+AND IF MALARIA RISK
+• Do a rapid malaria test
+IF MALARIA TEST NOT
+AVAILABLE
+• Look for a cold with runny nose
+AND IF
+• Look for another adequate cause of fever MALARIA
+RISK
+CONSIDER MEASLES IF
+• Generalized rash with any of the following:
+• Runny nose, OR
+• Red eyes, OR
+• Cough
+Use the Measles chart (p. 28)
+ASSESS AND CLASSIFY THE SICK CHILD AGE 2 MONTHS UP TO 5 YEARS 27
+DETCEPSUS SITIGNINEM • Give first dose of ceftriaxone IM (p. 35)
+• Test for low blood sugar, then treat or prevent (p. 35)
+• Give one dose of paracetamol for fever 38°C or above (p.
+40)
+• Refer URGENTLY
+• None of the above signs
+REVEF
+ESUAC
+REHTO
+• Give paracetamol for fever 38°C or above (p. 40)
+• If fever present for more than 7 days, consider TB (p. 33)
+• Treat for other causes
+• Advise caregiver when to return immediately (p. 45)
+• Follow-up in 2 days if fever persists (p. 49)
+• Any general danger sign
+• Stiff neck or bulging fontanelle
+DETCEPSUS
+EREVES
+AIRALAM
+• If Malaria test positive and child older then 12 months,
+treat for Malaria (p. 40)
+• Treat for SUSPECTED MENINGITIS
+• Test for low blood sugar, then treat or prevent (p. 35)
+• Give one dose of paracetamol for fever 38°C or above (p.
+40)
+• Refer URGENTLY
+• Malaria test positive
+AIRALAM
+• If age less than 12 months, refer URGENTLY
+• If older than 12 months, treat for malaria (p. 40)
+• Give paracetamol for fever 38°C or above (p. 40)
+• Advise caregiver when to return immediately (p. 45)
+• Notify confirmed malaria cases
+• Follow-up in 2 days if fever persists (p. 49)
+• Malaria test not done and PNEUMONIA
+• Malaria test not done and no other
+adequate cause of fever found
+DETCEPSUS
+AIRALAM
+• Refer child to facility where Malaria Rapid Test can be done
+• Give paracetamol for fever 38°C or above (p. 40)
+• If fever present for more than 7 days, assess for TB (p. 33)
+• Malaria test negative
+• Malaria test not done and a cold with
+runny nose, or other adequate cause of
+fever found
+REVEF
+ESUAC
+REHTO
+• Give paracetamol for fever 38°C or above (p. 40)
+• If fever present for more than 7 days, assess for TB (p. 33)
+• Treat for other causes
+• Advise caregiver when to return immediately (p. 45)
+• Follow-up in 2 days if fever persists (p. 49)
+
+--- Page 30 ---
+MEASLES Use this chart if the child has Fever and Generalised rash
+WITH Runny nose or Cough or Red eyes
+ASK: LOOK: CLASSIFY • Any general danger sign
+FOR OR
+• PNEUMONIA MEASLES
+• Has the child been in • Look for mouth ulcers OR
+contact with anyone -Are they deep and extensive? • Symptomatic HIV infection
+with measles? • Look for pus draining from the eye OR
+• Look for clouding of the cornea • Clouding of cornea
+TEST FOR MEASLES • Deep or extensive mouth ulcers.
+• Take 5 mls of blood for serology and a throat swab for viral
+isolation
+• Send blood specimen on ice—consult EPI co-ordinator or EPI
+guidelines for details
+• Send the throat swab in a packed labeled viral transport tube
+ensuring that the swab is immersed in the sponge containing
+the viral transport medium
+• Specimens should be collected as soon after onset of rash as
+possible
+NOTE:
+IF FEVER IS STILL PRESENT AFTER THE THIRD DAY OF THE RASH,
+A COMPLICATION SHOULD BE SUSPECTED
+28 ASSESS AND CLASSIFY THE SICK CHILD AGE 2 MONTHS UP TO 5 YEARS
+DETCEPSUS
+DETACILPMOC
+SELSAEM
+• Give additional dose Vitamin A (p. 34)
+• If clouding of the cornea or pus draining from the eye,
+apply chloramphenicol eye ointment (p. 44)
+• Give first dose of amoxicillin (p. 37) unless child is
+receiving IM ceftriaxone for another reason
+• REFER URGENTLY
+• Immunise all close contacts within 72 hours of exposure
+(a close contact is defined as who has been in the same
+room or vehicle as the child with measles)
+• Measles symptoms present
+AND
+• Measles test positive
+SELSAEM
+• Give additional doses Vitamin A (p. 34)
+• If pus draining from the eye, treat eye infection with
+chloramphenicol eye ointment for 7 days (p. 44)
+• If mouth ulcers, treat with chlorhexidine (p. 44)
+• Notify EPI coordinator, and complete necessary forms
+• Isolate the child from other children for 5 days
+• Immunise all close contacts within 72 hours of exposure (a
+close contact is defined as who has been in the same room
+or vehicle as the child with measles)
+• Follow up in 2 days (p. 49)
+• Measles test results not available
+AND
+• Measles symptoms present
+DETCEPSUS
+SELSAEM
+• Give additional doses Vitamin A (p. 34)
+• Notify EPI coordinator, and complete necessary forms
+• Take specimens as advised by EPI coordinator, and send
+these to the NICD
+• Isolate the child from other children for 5 days
+• Immunise all close contacts within 72 hours of exposure (a
+close contact is defined as who has been in the same room
+or vehicle as the child with measles)
+• Follow up in 2 days (p. 49)
+
+--- Page 31 ---
+DOES THE CHILD HAVE AN EAR PROBLEM?
+LOOK AND
+IF YES, ASK:
+FEEL:
+• Tender swelling behind the ear
+• Is there ear pain? • Look for pus draining
+• Does it wake the from the ear
+CLASSIFY
+child at night? • Feel for tender EAR
+• Is there ear swelling behind the PROBLEM discharge? ear
+• If yes, for how long?
+ASSESS AND CLASSIFY THE SICK CHILD AGE 2 MONTHS UP TO 5 YEARS 29
+SITIDIOTSAM
+• Give ceftriaxone IM (p. 35)
+• Give first dose of paracetamol (p. 40)
+• Refer URGENTLY
+• Pus seen draining from the ear and discharge is reported for less than 14 days
+• Ear pain which wakes the child at night
+RAE
+ETUCA
+NOITCEFNI • Give amoxicillin for 5 days (p. 37)
+• If ear discharge: Teach caregiver to clean ear by dry wicking (p. 44) • Give paracetamol for pain (p. 40). Give for two days.
+• Follow-up in 5 days if pain or discharge persists (p. 49)
+• Follow-up in 14 days (p. 49)
+• Pus is seen draining from the ear
+AND
+• Discharge is reported for 14 days or more
+CINORHC
+RAE
+NOITCEFNI • Teach caregiver to clean ear by dry wicking (p. 44)
+• Then instil recommended ear drops, if available (p. 44)
+• Tell the caregiver to come back if she suspects hearing loss
+• Follow up in 14 days (p. 49)
+• No ear pain or ear pain which does not wake
+the child at night
+AND
+• No pus seen draining from the ear
+RAE
+NOITCEFNI
+• No additional treatment
+LOOK AND • Enlarged tonsils with white or yellow exudate IF YES, ASK:
+FEEL: AND
+One or more of the following:
+• No runny nose
+• Does the child have • Enlarged tonsils
+• No cough
+a rash?* • White or yellow
+CLASSIFY • Scarlatiniform rash
+• Does the child have exudate on tonsils
+SORE
+a runny nose? • Scarlatiniform rash*
+THROAT
+• Does the child have
+a cough?
+ELBISSOP
+LACCOCOTPERTS
+NOITCEFNI • Give penicillin (p. 36)
+• Treat pain and fever (p. 43)
+• Soothe the throat with a safe remedy (p. 44)
+• Follow-up in 5 days if symptoms worse or not resolving (p. 49)
+• Not enough signs to classify as streptococcal
+sore throat
+TAORHT
+EROS
+If the child is 3 years old or older
+ASK DOES THE CHILD HAVE A SORE THROAT?
+* The typical streptococcal rash is red, becomes pale • Soothe the throat with a safe remedy (p. 44)
+when pressed and has a rough feel (like sandpaper).
+
+--- Page 32 ---
+THEN
+One or more of the following
+• Oedema of both feet
+CHECK ALL • Weight for length/ height z-score less
+than -3 OR MUAC less than 11.5cm
+AND
+CHILDREN FOR One or more of the following:
+• Any danger sign
+• Any other RED or YELLOW classification
+MALNUTRITION • Weighs 4 kg or less
+• Less than six months of age
+• If fails appetite test (p. 20)
+LOOK AND FEEL:
+• Look for mouth ulcers. Are
+they deep and extensive?
+• Weigh the child and plot the
+child’s weight-for-age in the
+RTHB
+• Look at the shape of
+the child’s weight curve.
+Does it show weight loss,
+unsatisfactory weight gain or
+satisfactory weight gain?
+• If the child is 6 months or
+older measure the child’s
+MUAC* and record in the
+child’s RTHB
+• If the child’s weight-for-age
+chart shows a problem it is
+important to also measure
+and record their length/
+height-for-age and weight-for-
+length/height in the child’s
+RTHB to check for stunting
+and wasting, respectively
+• Look for oedema of both feet
+• Conduct an Appetite Test if
+indicated (p. 20)
+* MUAC is Mid-Upper Arm
+Circumference which should
+be measured in all children 6
+months or older using a MUAC
+tape.
+** Growth curve flattening/
+decreasing is defined by
+changes on the growth curve
+over a 2-3 month period.
+30 ASSESS AND CLASSIFY THE SICK CHILD AGE 2 MONTHS UP TO 5 YEARS
+ETUCA
+EREVES
+LACIDEM
+HTIW
+NOITIRTUNLAM
+NOITACILPMOC
+• Test for low blood sugar, then prevent (p. 35)
+• Keep the child warm (p. 11)
+• Give antibiotic. If indicated for another classification, give ceftriaxone
+(p. 35). Otherwise give first dose of amoxicillin (p. 37)
+• Give stabilizing feed or F75 (p. 35)
+• Give dose of Vitamin A (p. 34)
+• Refer URGENTLY
+• Weight for length/ Height z-score < -3
+• MUAC ≤ 11.5 cm
+AND
+• No oedema of both feet
+• Six months or older
+• Weighs 4 kg or more
+• No other RED or YELLOW classification
+ETUCA
+EREVES
+TUOHTIW
+NOITIRTUNLAM
+NOITACILPMOC
+LACIDEM
+• Give amoxicillin for 5 days (p. 37)
+• Give dose of Vitamin A (p. 34) and treat for worms if due (p. 34)
+• Assess the child’s feeding and counsel the caregiver on the feeding recommendations
+(p. 16 - 23)
+• Assess for possible HIV & TB infection (p. 32 & 33)
+• Provide RUTF or other supplements according to local guidelines (p. 41)
+• Advise caregiver when to return immediately (p. 45)
+• Make sure that the has a birth certificate, and is receiving a child support grant if eligible.
+• Refer to other available services if indicated (CHW, social worker, community based organisations)
+• Follow up in 7 days (p. 48)
+• Weight for length/height between -3
+and –2 z-score OR MUAC from 11.5 cm
+to 12.5cm
+• No oedema of both feet
+ETUCA
+ETAREDOM
+NOITIRTUNLAM
+• Give dose of Vitamin A (p. 34) and treat for worms if due (p. 34)
+• Assess the child’s feeding and counsel the caregiver on the feeding recommendations
+(p. 16 - 23)
+• Assess for possible HIV & TB infection (p. 32 & 33)
+• Provide RUTF or other supplements according to local guidelines (p. 41)
+• Advise caregiver when to return immediately (p. 45)
+• Make sure that the has a birth certificate, and is receiving a child support grant if eligible.
+• Refer to other available services if indicated (CHW, social worker, community based
+organisations)
+• Follow up in 7 days (p. 48)
+• Losing weight OR
+• Weight gain unsatisfactory OR
+• Low or very low weight OR
+• Low length for age (children below 24
+months)
+LLEW
+GNIWORG
+TON
+• Assess the child’s feeding and counsel the caregiver on the feeding recommendations (p. 16 -
+23)
+• Assess for possible HIV & TB infection (p. 32 & 33)
+• Treat for worms and give Vitamin A if due (p. 34)
+• Make sure that the child has a birth certificate, and is receiving a child support grant if
+eligible. Refer to other available services if indicated (CHW, social worker, community based
+organisations)
+• Advise caregiver when to return immediately (p.45)
+• If feeding problem follow up in 7 days (p. 48)
+• If no feeding problem, follow-up after 14 days (p. 48)
+• Weight for length/height greater than
++2 z-score
+THGIEWREVO
+ESEBO
+• Assess feeding, and counsel caregiver( p. 23)
+• Provide dietary counseling (p. 22)
+• Encouraging healthy eating habits for entire family (p. 23)
+• Provide advice on physical activity (p. 21)
+• Weight normal AND
+• Weight gain satisfactory AND
+• Weight for length/height –2 z-score or
+more OR MUAC 12.5 cm or more
+GNIWORG
+LLEW
+CLASSIFY ALL
+CHILDREN’S
+NUTRITIONAL
+STATUS
+• Praise the caregiver
+• If the child is less than 2 years old, assess feeding and counsel the caregiver on feeding
+according to the feeding recommendations (p. 18 - 20)
+• If feeding problem, follow up in 7 days (p. 48)
+
+--- Page 33 ---
+THEN CHECK ALL
+CHILDREN FOR ANAEMIA
+CLASSIFY ALL
+LOOK:
+CHILDREN FOR • Severe palmar pallor
+ANAEMIA OR
+• Look for palmar pallor. Is there: • HB < 7g/dl
+-Severe palmar pallor?
+-Some palmar pallor?
+• If any pallor, check haemoglobin (Hb)
+level
+NOTE:
+• DO NOT give Iron if the child is receiving
+RUTF. Small amounts are available in
+RUTF
+• Iron is extremely toxic in overdose,
+particularly in children
+• All medication should be stored out of
+reach of children
+ASSESS AND CLASSIFY THE SICK CHILD AGE 2 MONTHS UP TO 5 YEARS 31
+EREVES
+AIMEANA
+• Refer URGENTLY
+• Some palmar pallor
+• OR
+• Hb 7 g/dl up to 11 g/dl
+AIMEANA • Give iron (p. 41) and counsel on iron-rich foods
+• Assess feeding and counsel regarding any feeding problems (p. 17 - 23)
+• Treat for worms if due (p. 34)
+• Advise caregiver when to return immediately (p. 45)
+• Follow-up in 14 days (p. 48)
+• No pallor. ON
+AIMEANA
+• If child is less than 2 years, assess feeding and counsel (p. 17 - 20)
+
+--- Page 34 ---
+THEN CHECK ALL CHILDREN FOR HIV INFECTION
+IF YES, ASK:
+• Positive HIV test in child.
+• What was the result?
+• Child on ART
+• If the test was positive, is the child on ART?
+• If the test was negative, was the child still breastfeeding at the time that the test was
+done, or had the child been breastfed in the 6 weeks before the test was done? Is the
+child still breastfeeding?
+HIV TESTING IN CHILDREN:
+• All HIV-exposed infants should have been tested at birth. Ensure you obtain the result
+• If the test was negative, re-test:
+- At 10 weeks of age— all HIV-exposed infants.
+- At 6 months of age— all HIV-exposed infants.
+- If the child is ill or has features of HIV infection
+- 6 weeks after stopping breastfeeding.
+- Universal HIV rapid test at 18 months for all
+infants, regardless of HIV exposure.
+Below 18 months of age, use an HIV PCR test as the first HIV test. If HIV PCR is positive, do a second HIV
+PCR test to confirm the child’s status.
+Between 18 months and 2 years, use an HIV antibody (rapid) test as the first HIV test, but an HIV PCR to
+confirm the child’s HIV status. HIV PCR should be used to confirm any positive HIV test up to 2 years.
+2 years and older, use an HIV antibody (rapid) test as the firsts HIV test. If positive, use a confirmatory
+HIV antibody (rapid) test kit. If the confirmatory test is positive, this confirms HIV infection. If the second
+test is negative, refer for ELISA test and assessment.
+32 ASSESS AND CLASSIFY THE SICK CHILD AGE 2 MONTHS UP TO 5 YEARS
+VIH
+NOITCEFNI • Follow the six steps for initiation of ART (p. 52)
+• Give cotrimoxazole prophylaxis from 6 weeks (p. 38)
+• Ask about the caregiver’s health and manage appropriately
+• Provide long term follow-up (p. 57)
+• Infant is receiving ARV
+prophylaxis
+:DESOPXE-VIH
+VRA
+SIXALYHPORP • Complete appropriate ARV prophylaxis (p. 12)
+• Repeat HIV PCR test according to testing schedule. Reclassify on
+the basis of the test result
+• Ask about the caregiver’s health, and ensure that she is receiving
+the necessary care and treatment
+• Provide follow-up care (p. 50)
+• Negative HIV test
+AND
+• Child still breastfeeding or
+stopped breastfeeding < 6
+weeks before the test.
+GNIOGNO
+VIH
+ERUSOPXE • Complete appropriate infant ARV prophylaxis (p. 12)
+• Repeat HIV testing when indicated. Reclassify the child based on
+the test result
+• Provide follow-up care (p. 50)
+• Negative HIV test.
+AND
+• All breastfeeding stopped
+≥6 weeks before the test.
+-VIH
+EVITAGEN
+• Consider other causes if child has features of HIV infection (repeat
+HIV test if indicated)
+• 3 or more
+features of HIV
+infection.
+DETCEPSUS
+CITAMOTPMYS NOITCEFNI
+VIH
+• Counsel and offer HIV testing for the child. Reclassify the child on the
+basis of the test result
+• Counsel the caregiver about her health, offer HIV testing (if mother
+tests HIV positive: offer same-day initiation)
+• Provide long-term follow-up (p. 50)
+• Mother HIV-
+positive
+DESOPXE-VIH
+• Give infant ARV prophylaxis (p.14)
+• Counsel and offer HIV testing for the child. Reclassify based on the test result
+• Counsel the caregiver about her health, and provide treatment as necessary
+• If mother is not on ART: start ART immediately
+• If mother is on ART: check the mother’s VL and if suppressed repeat VL every
+6 months while breastfeeding
+• Provide long-term follow-up (p. 50)
+• One or two
+features of HIV
+infection
+VIH
+ELBISSOP
+NOITCEFNI • Provide routine care including HIV testing for the child
+• Counsel the caregiver about her health, offer HIV testing and treatment as
+necessary
+• Reclassify the child based on the test results
+• No features of
+HIV infection
+VIH
+NOITCEFNI YLEKILNU
+• Provide routine care including HIV testing for the child and caregiver. (If mother
+is HIV negative, retest at the 10 week visit, 6 month visit and every 3 months
+while breastfeeding)
+DLIHC
+EHT
+NOITCEFNI
+VIH
+ROF
+YFISSALC
+Has the child been
+tested for HIV infection?
+ASK:
+• Ask the mother if she had an HIV test. If yes, what was the result?
+CLASSIFY
+• If the test was positive, is the child on ART?
+FOR HIV
+• If the test was negative, was the child still breastfeeding at the time that
+the test was done, or had the child been breastfed in the 6 weeks before INFECTION
+the test was done? Is the child still breastfeeding?
+FEATURES OF HIV INFECTION
+ASK: LOOK and FEEL:
+• Does the child have PNEUMONIA now? • Any enlarged lymph glands in
+• Is there PERSISTENT DIARRHOEA, now two or more of the following
+or in the past 3 months? sites - neck, axilla or groin?
+• Has the child ever had ear discharge? • Is there oral thrush?
+• Is there low weight? • Is there parotid enlargement?
+• Has weight gain been unsatisfactory?
+
+--- Page 35 ---
+CLASSIFY ALL CHILDREN FOR TB RISK
+• Yes to any question
+ASSESS AND CLASSIFY THE SICK CHILD AGE 2 MONTHS UP TO 5 YEARS 33
+KSIR BT • Investigate for TB (see below)
+• No to all questions
+KSIR
+WOL
+• Routine care
+• GXP or TB culture positive
+NOTE:
+• A close TB contact is an adult who has had pulmonary TB in the last 12 months,
+who lives in the same household as the child, or some-one with whom the child is
+in close contact or in contact for extended periods. If in doubt, discuss the case
+with an expert or refer the child.
+• Chest X-rays can assist in making the diagnosis of TB in children. Decisions as
+to how they are used in your area should be based on the availability of expertise
+for taking and interpreting good quality Xrays in children. Follow local guidelines in
+this regard. Although it is advisable that all children should have a CXR before TB
+treatment is commenced, where good quality CXR are not available, do not delay
+treatment.
+• If you are unsure about the diagnosis of TB, refer the child for assessment and
+investigation.
+• Any child with suspected complicated TB, e.g. TB meningitis or miliary TB should
+be referred.
+DEMRIFNOC
+• Treat for TB (p. 39)
+• Notify and register in TB register
+• Check HIV status (p. 32)
+• Trace contacts and manage according to TB guidelines
+• Follow-up monthly to review progress (p. 51)
+One or more symptoms and signs of
+TB risk
+AND
+• TB contact, OR
+• TST positive, OR
+• CXR suggestive of TB
+ELBABORP
+• Treat for TB (p. 39)
+• Notify and register in TB register
+• Check HIV status (p. 32)
+• Trace contacts and manage according to TB guidelines
+• Follow-up monthly to review progress (p. 51)
+One or more symptoms or signs of TB
+risk, BUT
+• No TB contact
+• Negative TST
+• CXR not suggestive of TB
+ELBISSOP
+• Refer for further assessment or investigation if not done
+• Close TB contact or TST positive
+AND
+• CXR not suggestive of TB
+• TB culture negative
+• GXP negative
+• No symptoms present
+DESOPXE
+ASK
+• Any history of TB contact in the past 12
+months?
+CLASSIFY
+• Cough for more than 2 weeks?
+FOR TB
+• Fever for more than 7 days?
+RISK
+• Not growing well?*
+*Classification of SAM, MAM or poor weight gain
+or weight loss for 3 months
+INVESTIGATE FOR TB
+CLASSIFY
+• Send sputum or gastric aspirate for Gene Xpert FOR TB IF
+and TB culture (one specimen for each test) CLASSIFIED AS
+• Do a TST HAVING RISK
+- TST > 10 mm (or > 5 mm in an HIV OF TB
+infected child) is positive
+• Do a chest x-ray (ideally for all children, but
+guided by local availability)
+• Treat with INH for 6 months (p. 38)
+• Trace other contacts
+• Follow-up monthly (p. 51)
+
+--- Page 36 ---
+THEN CHECK THE CHILD’S IMMUNISATION STATUS
+AND GIVE ROUTINE TREATMENTS
+IMMUNISATION SCHEDULE
+Birth BCG OPV0
+• Give all missed immunisations on this visit (observing contraindications). This includes
+6 weeks Hexavalent1 (DaPT-IPV-HB-Hib1) OPV1 PCV1 RV1
+sick children and those without a RTHB. If the child has no RTHB, give a new one today
+10 weeks Hexavalent2 (DaPT-IPV-HB-Hib2) • Advise caregiver when to return for the next immunisation
+• Give routine Vitamin A (p. 34) and record on the RTHB
+14 weeks Hexavalent3 (DaPT-IPV-HB-Hib3) PCV2 RV2
+• Give routine treatment for worms (p. 34) and record on the RTHB
+6 months Measles1 • Refer to the EPI Vaccinators Manual or EDL for catch up schedule and contraindications
+• Make sure that the child has a birth certificate . If not, refer to Home Affairs or to social
+9 months PCV3
+worker
+12 months Measles2 • Make sure that eligible children are receiving a child support grant. If not refer to SASSA
+or social worker
+18 months Hexavalent4 (DaPT-IPV-HB-Hib4)
+6 years Td
+12 years Td
+ASSESS ANY OTHER PROBLEM e.g. Skin rashes, social problems
+CHECK THE CAREGIVER’S HEALTH
+GIVE MEBENDAZOLE OR ALBENDAZOLE
+• Children older than one year of age should receive routine deworming treatment every 6 months
+GIVE VITAMIN A ADDITIONAL DOSE FOR SEVERE
+• Give Mebendazole or Albendazole
+MALNUTRITION, PERSISTENT
+• Give single dose (or first dose) in the clinic
+• Give Vitamin A routinely to all children from the age of DIARRHOEA, MEASLES OR
+• Record the dose in the child’s RTHB
+6 months to prevent severe illness (prophylaxis) XEROPHTHALMIA
+• If the child has had a dose of Vitamin A in the past MEBENDAZOLE
+• Give therapeutic (non-routine) dose of
+• 3 Vi 0 ta d m ay in s , A d e is f e n r o V t i c ta o m nt i r n a i A n d u i n ca ti t l e 3 d 0 i f d t a h y e s c h h a i s ld e i l s a p o s n e d V m it a a ln m u i t n r i A tio i n f , t h p e e r c s h is il t d e n h t a d s i a s r e r v h e o r e e a a , cute Age S 5 u m sp l) ension (100 mg per Tablet (100 mg) Tablet (500 mg)
+multivitamin treatment
+measles or xerophthalmia (dry eyes)
+• Vitamin A capsules come in 100 000 IU and 200 000 IU 12 up to 5 ml twice daily for One tablet twice daily for 3
+• Record the date Vitamin A given on the RTHB • If the child has measles or 24 months 3 days days
+xerophthalmia (dry eyes), give caregiver
+ROUTINE VITAMIN A* a second dose to take the next day 2 up to 5
+25 ml as single dose Five tablets as single dose One tablet as single dose
+years
+Age Vitamin A dose Vitamin A
+Age
+Additional dose ALBENDAZOLE
+6 up to A single dose of 100 000 IU at age 6
+Age
+12 months months or up to 12 months < 6 months 50 000IU Tablet (100 mg) Tablet (200 mg)
+1 up to A single dose of 200 000 IU at 12 6 up to 12 months 100 000 IU 12 up to 24 months One tablet as single dose
+5 years months, then a dose of 200 000 IU
+2 up to 5 years One tablet as single dose
+every 6 months up to 5 years 1 up to 5 years 200 000 IU
+34 ASSESS AND CLASSIFY THE SICK CHILD AGE 2 MONTHS UP TO 5 YEARS
+
+--- Page 37 ---
+GIVE THESE TREATMENTS
+• Explain to the caregiver why the medicine is given
+• Determine the dose appropriate for the child’s weight (or age)
+IN THE CLINIC ONLY
+• Measure the dose accurately
+PREVENT LOW BLOOD SUGAR GIVE DIAZEPAM TO STOP CONVULSIONS
+(HYPOGLYCAEMIA)
+• Turn the child to the side and clear the
+airway. Avoid putting things in the mouth WEIGHT Age Dose
+• If the child is able to swallow:
+• Give 0.5 mg per kg diazepam injection
+- If breastfed: ask the mother to breastfeed the child, or give expressed breastmilk 3 - < 4 kg 0 up to 2 months 2 mg (0.4 ml)
+solution per rectum. Use a small syringe
+- If not breastfed: give a breastmilk substitute or sugar water. Give 30 - 50 ml of milk without a needle or a catheter 4 - < 5 kg 2 up to 3 months 2.5 mg (0.5 ml)
+or sugar water before the child leaves the facility • Test for low blood sugar, then treat or
+5 - < 15 kg 3 up to 24 months 5 mg (1 ml)
+- To make sugar water: Dissolve 4 level teaspoons of sugar (20 grams) in a 200ml cup of prevent
+---clean water. • Give oxygen (p. 36) 15 - 25 kg 2 up to 5 years 7.5 mg (1.5 ml)
+• If the child is not able to swallow: • REFER URGENTLY
+- Insert nasogastric tube and check the position of the tube • If convulsions have not stopped after 10
+minutes, repeat the dose once while waiting
+for transport
+TREAT FOR LOW BLOOD SUGAR
+(HYPOGLYCAEMIA)
+Low blood sugar < 3 mmol/L in a child
+• Suspect low blood sugar in any infant or child that: GIVE CEFTRIAXONE IM
+- is convulsing, unconscious or lethargic; OR
+- has a temperature below 35ºC • Wherever possible use the weight to calculate the dose
+• Children with severe malnutrition are particularly likely to be hypoglycaemic • Dilute 250 mg vial with 1 ml of sterile water, or 500 mg with 2 ml sterile water (250 mg per ml)
+• Confirm low blood sugar using blood glucose testing strips • Give the injection in the upper thigh, not the buttocks
+• Treat with: • IF REFERRAL IS NOT POSSIBLE OR DELAYED, repeat the ceftriaxone injection every 24 hours
+- 10% Glucose - 5 ml for every kg body weight - by nasogastric tube OR intravenous line
+- Keep warm
+- Refer urgently and continue feeds during transfer WEIGHT Age Dose
+• If neonatalyte is not available, add 1 part 50% dextrose water to 4 parts water to make 10% 3.5 - < 5.5 kg 1 up to 3 months 312 mg (1.25 ml)
+solution
+5.5 - < 7 kg 3 up to 6 months 440 mg (1.75 ml)
+7 - < 9 kg 6 up to 12 months 625 mg (2.5 ml)
+GIVE STABILISING FEED 9 - < 11 kg 12 up to 18 months 750 mg (3 ml)
+11 - < 14 kg 18 months up to 3 years 810 mg (3.25 ml)
+• Encourage the caregiver to continue breastfeeding
+and giving F-75 during referral WEIGHT F - 75 14 - < 17.5 kg 3 up to 5 years 1 g (4 ml)*
+• Give one feed immediately. Repeat two hourly 3.0 - < 5 kg 60 ml ≥17.5 kg 5 years and older 1.5 g (5.5 ml)**
+until the child reaches the hospital
+• Keep the child warm (p. 12) 5 - < 8 kg 90 ml *Give 2ml in each thigh
+≥ 8 kg 120 ml **For children weighing more than 17.5 kg, dilute 1g in 3.5 ml sterile water and give 5.5 ml IM
+ASSESS AND CLASSIFY THE SICK CHILD AGE 2 MONTHS UP TO 5 YEARS 35
+
+--- Page 38 ---
+GIVE THESE TREATMENTS IN THE CLINIC ONLY
+GIVE OXYGEN GIVE NEBULIZED ADRENALINE FOR STRIDOR
+• Give oxygen to all young infants with: • Add 1 ml of 1:1000 adrenaline (one vial) to 1 ml of saline and administer using a nebulizer
+- severe pneumonia, with or without wheeze • Always use oxygen at flow-rate of 6 - 8 litres
+- lethargy or if the child is unconscious • Repeat every 15 minutes, until the child is transferred (or the stridor disappears)
+- convulsions • Give one dose of prednisone as part of pre-referral treatment for stridor
+• Use nasal prongs or a nasal cannula
+Nasal prongs
+GIVE IM PENICILLIN FOR POSSIBLE
+• Place the prongs just inside or below the baby’s nostrils.
+• Secure the prongs with tape STREPTOCOCCAL INFECTION
+• Oxygen should flow 1 - 2 litres per minute
+GIVE IM SINGLE DOSE OR ORAL TREATMENT TWICE DAILY (P. 37)
+Nasal cannula
+• This method delivers a higher concentration of oxygen • IM Penicillin is the treatment of choice (see below)
+• Insert a FG8 nasogastric tube • Give azithromycin if the child is allergic to penicillin (p. 37)
+• Measure the distance from the side of the nostril to the inner • Only give oral penicillin if the caregiver does not want the child to have an injection (p. 37)
+eyebrow margin with the catheter • Dilute 1.2 million units with 3 ml of sterile water or 3 ml of lidocaine 1% without adrenaline
+• Insert the catheter as shown in the diagramme
+• Secure with tape
+BENZATHINE BENZYLPENICILLIN IM INJECTION
+• Turn on oxygen to flow of half to one a litre per minute
+WEIGHT Age 1.2mu in 3 ml lidocaine
+1.2mu in 3 ml sterile water
+1% without adrenaline
+Up to 30 kg 3 up to 5 years 1.5 ml 1.5ml
+GIVE PREDNISONE FOR STRIDOR OR
+RECURRENT WHEEZE WITH SEVERE
+CLASSIFICATION GIVE SALBUTAMOL FOR WHEEZE WITH SEVERE
+CLASSIFICATION
+• Give one dose of
+prednisone as part of WEIGHT AGE PREDNISONE 5 mg
+pre-referral treatment for Up to 8 kg - 2 tabs SALBUTAMOL
+STRIDOR or for RECURRENT
+WHEEZE with severe Up to 2 years 4 tabs Nebulised salbutamol • Dilute 1ml in 3 ml saline
+classification > 8 kg (2.5 ml nebule) • Nebulise in the clinic
+2 - 5 years 6 tabs
+• Always use oxygen at flow rate of 6-8 litres
+• If still wheezing repeat every 15 minutes in first hour and 2 - 4 hourly
+thereafter
+• Add Ipratropium bromide 0.5 ml if available
+MDI - 100 ug per puff • 4 - 8 puffs using a spacer
+• Allow 4 breaths per puff
+• If still wheezing repeat every 15 minutes in first hour and 2-4 hourly
+thereafter
+36 ASSESS AND CLASSIFY THE SICK CHILD AGE 2 MONTHS UP TO 5 YEARS
+
+--- Page 39 ---
+TREAT THE SICK CHILD
+Carry out the treatment steps identified on the assess and classify chart
+TEACH THE CAREGIVER GIVE AZITHROMYCIN IF ALLERGIC TO PENICILLIN
+• Give azithromycin depending on the child’s weight
+TO GIVE ORAL
+• Give azithromycin once daily for three days only
+AZITHROMYCIN SUSPENSSION
+MEDICINES AT HOME WEIGHT Age
+(200 mg per 5 ml)
+3.5 - <5kg 1 up to 3 months 40mg (1 ml)
+5- <7kg 3 up to 6 months 60 mg (1.5 ml)
+Follow the general instructions below for all oral medicines to be given at home
+7 - < 9 kg 6 up to 12 months 80 mg (2 ml)
+Also follow the instructions listed with the dosage table for each medicine
+9 - < 11 kg 12 up to 18 months 100 mg (2.5 ml)
+• Determine the appropriate medicines and dosage for the child’s weight or age
+11 - < 14 kg 18 months up to 3 years 120 mg (3 ml)
+• Tell the caregiver the reason for giving the medicine to the child
+• Demonstrate how to measure a dose 14 - < 18 kg 3 up to 5 years 160 mg (4 ml)
+• Watch the caregiver practise measuring a dose by herself ≥ 18 kg ≥ 5 years 200 mg (5 ml)
+• Explain carefully how to give the medicine
+• Ask the caregiver to give the first dose to her child
+• Advise the caregiver to store the medicines safely
+• Explain that the course of treatment must be finished, even if the child is better GIVE CIPROFLOXACIN FOR DYSENTERY
+• Check the caregiver’s understanding before she leaves the clinic
+• Give twice a day for 3 days
+CIPROFLOXACIN SUSPENSION CIPROFLOXACIN TABLET
+GIVE AMOXICILLIN* FOR PNEUMONIA, ACUTE EAR WEIGHT Age
+(250 mg per 5ml) (250mg)
+INFECTION OR SEVERE ACUTE MALNUTRITION WITHOUT
+< 11 kg 12 up to 18 months 3ml
+MEDICAL COMPLICATIONS
+11 - < 14 kg 18 months up to 3 years 4ml
+14 - < 17.5 kg 3 up to 5 years 5ml One
+• Give two times daily for 5 days
+17.5 - < 25 kg 3 up to 5 years 6ml
+• * If the child is allergic to penicillins, or amoxicillin is out of stock, use azithromycin
+AMOXICILLIN
+WEIGHT Age SUSP. (125mg SUSP. (250mg CAPSULE GIVE PENICILLIN FOR POSSIBLE STREPTOCOCCAL INFECTION
+per 5 ml) per 5 ml) 250 mg
+• Give twice a day for 10 days
+3.5 - 5 kg 2 up to 3 months 7 ml 3.5 ml
+• The recommended treatment for POSSIBLE STREPTOCOOCAL INFECTION is IM Benzathine Benzylpenicillin (p. 36)
+5 - < 7 kg 3 up to 6 months 10 ml 5 ml
+• Only give oral penicillin if the caregiver refuses an injection
+7 - < 11 kg 6 up to 18 months 15 ml 7.5 ml • If the child is allergic, use azithromycin instead
+11 - < 14 kg 18 months up to 3 years 10 ml Two
+PHENOXYMETHYL PENICILLIN
+14 - < 17.5 kg 3 to 5 years 15 ml Three WEIGHT Age
+≥ 17.5 kg ≥ 5 years 20 ml Four SUSPENSION (250 mg per 5ml) TABLET (250 mg)
+11 - < 35 kg 3 up to 5 years 5 ml One tablet
+ASSESS AND CLASSIFY THE SICK CHILD AGE 2 MONTHS UP TO 5 YEARS 37
+
+--- Page 40 ---
+TEACH THE CAREGIVER
+TO GIVE ORAL MEDICINES AT HOME
+INH FOR TB EXPOSURE GIVE COTRIMOXAZOLE
+GIVE ONCE DAILY GIVE ONCE DAILY AS PROPHYLAXIS
+• Follow the general instructions for all oral medicines to be given at • Give to all children with HIV INFECTION (criteria for stopping in children on ART are shown below)
+home
+• Tablets can be crushed and dissolved in water if necessary
+• Treatment must be given for 6 months INDICATIONS WHEN TO START WHEN TO STOP
+• Follow-up children each month (p. 51) to check adherence and
+HIV-infected infants From 6 weeks of age Continue until 1 year of age, regardless of
+progress, and to provide medication
+(< 1 year of age) clinical stage and CD4 count
+ISONIAZID (INH) 100 mg tablet HIV-positive children 1-5 All symptomatic children: WHO Stop if clinically well on ART and CD4 ≥25%
+WEIGHT years of age. clinical stage 2, 3 or 4 or ≥500 cells/μl on ≥2 occasions 3-6
+Once daily
+OR months apart
+2 - < 3.5 kg ¼ tab CD4 <25% / CD4 <500 cells/ Recommence if CD4 drops <200 cells/μl,
+μl. if ART fails or if new opportunistic infection
+3.5 - < 5 kg ½ tab
+develops
+5 - <7.5 kg ¾ tab
+HIV-positive children ≥ 5 Start if CD4 <200 cell/μl Stop if clinically well on ART and CD4 ≥200
+7.5 - < 10 kg 1 tab years of age, adolescents OR cells/μl on ≥2 occasions 3-6 months apart.
+10 - < 15 kg 1½ tabs and adults. Clinical stage 3 or 4 disease Recommence if CD4 drops below 200 cells/
+(including TB) μl
+15 - < 20 kg 2 tabs
+20 - 25 kg 2½ tabs
+≥ 25 kg 3 tabs COTRIMOXAZOLE SYRUP COTRIMOXAZOLE TABLET
+WEIGHT
+(200/40 mg per 5 ml) 400/80 mg 800/160 mg
+Preventative therapy in case of drug-resistant TB contact: 2.5 - < 5 kg 2.5 ml ¼ tablet
+Isoniazid mono-resistant contact: 5 - < 14 kg 5 ml ½ tablet
+Rifampicin, oral, 15 mg/kg for 4 months
+14 - < 30 kg 10 ml 1 tablet ½ tablet
+Rifampicin mono-resistant contact:
+≥ 30 kg 2 tablets 1 tablet
+Isoniazid, oral, 10 mg/kg daily for 6 months (see table above)
+38 ASSESS AND CLASSIFY THE SICK CHILD AGE 2 MONTHS UP TO 5 YEARS
+
+--- Page 41 ---
+TEACH THE CAREGIVER TO GIVE
+ORAL MEDICINES AT HOME
+• Follow the general instructions for all oral medicines to be given at home GIVE REGIMEN 3B FOR COMPLICATED TB
+• Also follow the instructions listed with the dosage table of each medicine
+• Do not change the regimen of children referred from hospital or a TB clinic without discussing • Use this regimen in children with all forms of severe TB (extensive pulmonary TB, spinal or
+this with an exvpert osteo-articular TB or abdominal TB) or retreatment cases
+• All children should receive four medicines during the intensive phase (Rifampicin/INH (RH),
+• Treatment should be given as Directly Observed Treatment (DOT) 7 days a week
+pyrazinamide (PZA) and ethambutol) for two months. This is followed by RH for a further four
+• Follow-up children each month (p. 51) to check adherence and progress months (continuation phase)
+• For small infants dissolve one dispersible PZA tablet (150 mg) in 3 ml of water
+• To make ethambutol solution, crush one tablet (400 mg) to a fine powder and dissolve in 8
+GIVE REGIMEN 3A FOR UNCOMPLICATED TB ml of water. Discard unused solution
+• Add Pyridoxine 12.5 mg daily for 6 months if the child is HIV positive or malnourished
+• Uncomplicated TB includes low bacilliary load TB disease such as pulmonary TB with minimal lung
+CONTINUATION
+parenchymal involvement (with or without involvement of hilar nodes), TB lymphadenitis and TB pleural
+REGIMEN INTENSIVE PHASE PHASE
+effusion
+3B TWO MONTHS Once daily FOUR MONTHS
+• All children should receive Rifampicin/INH (RH) together with pyrazinamide (PZA) for two months followed
+Once daily
+by RH for a further four months
+• For small infants dissolve one dispersible PZA tablet (150 mg) in 3 ml of water ETHAMBUTOL
+RH PZA**
+• Add Pyridoxine 12.5mg daily for 6 months if the child is HIV positive or malnourished WEIGHT (60mg/ PZA OR 150 mg/ 400mg/8ml RH
+(500mg) solution OR (60mg/60mg)
+60)mg 3 ml
+CONTINUATION 400 mg tablet
+REGIMEN INTENSIVE PHASE PHASE EXPERT
+3A TWO MONTHS Once daily FOUR MONTHS ADVICE
+2 - < 3 kg ½ tab 1.5 ml 1ml ½ tab
+Once daily ON
+WEIGHT RH (60mg/60)mg PZA (500mg) OR PZA** 150 mg/3 ml RH (60mg/60mg) DOSE
+EXPERT 3 - < 4 kg ¾ tab ¼ tab 2.5 ml 1.5ml ¾ tab
+2 - < 3 kg ½ tab ADVICE ON 1.5 ml ½ tab
+4 - < 6 kg 1 tab ¼ tab 3 ml 2ml 1 tab
+DOSE
+3 - < 4 kg ¾ tab ¼ tab 2.5 ml ¾ tab 6 - < 8 kg 1½ tab ½ tab 3ml 1½ tabs
+4 - < 6 kg 1 tab ¼ tab 3 ml 1 tab 8 - < 12 kg 2 tabs ½ tab ½ tab 2 tabs
+6 - < 8 kg 1½ tab ½ tab 1½ tabs 12 - < 15 kg 3 tabs 1 tab ¾ tab 3 tabs
+8 - < 12 kg 2 tabs ½ tab 2 tabs
+15 - < 20 kg 3½ tabs 1 tab 1 tab 3½ tabs
+12 - < 15 kg 3 tabs 1 tab 3 tabs
+20 - < 25 kg 4½ tabs 1½ tabs 1 tab 4½ tabs
+15 - < 20 kg 3½ tabs 1 tab 3½ tabs
+25- < 30 kg 5 tabs 2 tabs 1½ tabs 5 tabs
+20 - < 25 kg 4½ tabs 1½ tabs 4½ tabs
+25- < 30 kg 5 tabs 2 tabs 5 tabs
+ASSESS AND CLASSIFY THE SICK CHILD AGE 2 MONTHS UP TO 5 YEARS 39
+
+--- Page 42 ---
+TEACH THE CAREGIVER TO
+GIVE MEDICINES AT HOME
+• Follow the general instructions for all oral medicines to be given at home GIVE SALBUTAMOL FOR WHEEZE
+• Also follow the instructions listed with the dosage table of each medicine
+• Home treatment should be given with an MDI and spacer
+• Teach caregiver how to use it
+• While the child breathes, spray 1 puff into the bottle. Allow the
+TREAT FOR MALARIA child to breathe for 4 breaths per puff
+SALBUTAMOL
+• Give the current malaria treatment recommended for your area. See the Malaria Treatment Guidelines
+• Treat only test-confirmed malaria. Refer if unable to test, or if the child is unable to swallow, or is 1-2 puffs using a spacer.
+under one year of age
+MDI - 100 ug per puff: Allow 4 breaths per puff.
+• Record and notify malaria cases
+Repeat 3 to 4 times a day.
+In all provinces combination therapy (Co-Artem) must be used.
+It is advisable to consult the provincial guidelines on a regular basis.
+Artemether + Lumefantrine (Co-Artem) GIVE PARACETAMOL
+• Watch the caregiver give the first dose of Co-Artem in the clinic and observe for one hour. If the child FOR FEVER 38°C OR ABOVE, OR FOR PAIN
+vomits within an hour repeat the dose
+• Give Co-Artem with fat-containing food/milk to ensure adequate absorption
+• Give a dose for fever 38oC or above
+• Give first dose immediately
+• For pain: give paracetamol every 6 hours until free of pain
+• Second dose should be taken at home 8 hours later. Then twice daily for two more days
+(maximum one week)
+• Treat the underlying cause of fever or pain
+WEIGHT CO-ARTEMETHER TABLET (20mg/120mg)
+• Refer if no pain relief with paracetamol
+WEIGHT Day 1: First dose and repeat Days 2 and 3: take dose twice
+this after 8 hours ( 2 doses) daily (4 doses) PARACETAMOL SYRUP
+WEIGHT AGE
+< 15 kg 1 tablet 1 tab twice a day (120 mg per 5 ml)
+15 - 25 kg 2 tablets 2 tabs twice a day 3 - < 5 kg 0 up to 3 months 2 ml
+5 - < 7 kg 3 up to 6 months 2.5 ml
+7 - < 9 kg 6 up to 12 months 4 ml
+9 - < 14 kg 12 months up to 3 years 5 ml
+14 - < 17.5 kg 3 years up to 5 years 7.5 ml
+40 ASSESS AND CLASSIFY THE SICK CHILD AGE 2 MONTHS UP TO 5 YEARS
+
+--- Page 43 ---
+TEACH THE CAREGIVER TO GIVE
+ORAL MEDICINES AT HOME
+• Follow the general instructions for every oral medicines to be given at home GIVE RUTF TO SAM WITHOUT MEDICAL
+• Also follow the instructions listed with the dosage table of each medicine COMPLICATION AND ELIGIBLE MAM
+CASES (SEE P. 48 FOR CRITERIA)
+GIVE IRON FOR ANAEMIA
+• The child should be at least 6 months of age and weigh more than 4 kg
+• Give three doses daily. Supply enough for 14 days • Make sure that the caregiver knows how to use the RUTF (p. 20)
+• Follow-up every 14 days and continue treatment for 2 months • The child may have been referred from hospital for ongoing care. Give
+• Each dose is 2 mg elemental iron for every kilogram weight. Elemental iron content depends on the preparation you have amounts according to directions from the referring facility, or according to
+• Check the strength and dose of the iron syrup or tablet very carefully local guidelines
+• Tell caregiver to keep Iron out of reach of children, because an overdose is very dangerous
+• Give Iron with food if possible. Inform the caregiver that it can make the stools look black RUTF 500Kcal/92gm sachet
+• REMEMBER: Do not give Iron if the child is receiving the RUTF, as RUTF contains sufficient iron
+For SAM without medical For MAM
+Ferrous Sulphate complication: Child needs additional 75 Kcal/
+AGE Ferrous Gluconate Ferrous Lactate drops tablet Child needs 200kcal/ kg/day above his daily food
+WEIGHT Only if you (40 mg elemental iron OR (25 mg elemental iron per ml) OR (60 mg elemental WEIGHT kg/day intake of 100kcal/day.
+per 5 ml)
+do not know iron) SAM SAM MAM MAM
+the weight
+Give 3 times a day with meals
+Sachets Sachets Sachets Sachets
+0 up to (per day) (per week) (per week) (per month)
+3 - < 6 kg 1.25 ml 0.3 ml (½ dropper)
+3 months
+4 - < 5 kg 2 14 4 16
+3 up to
+6 - < 10 kg 12 months 2 .5 ml 0.6 ml (1 dropper) 5 - < 7 kg 2½ 18 5 20
+One up to 7 - < 8.5 kg 3 21 7 28
+10 - < 25 kg 5.0 ml 0.9 ml (1½ dropper) ½ tablet
+5 years
+8.5 - < 9.5 kg 3½ 25 9 36
+9.5 - < 10.5 kg 4 28 10 40
+GIVE MULTIVITAMINS 10.5 - < 12 kg 4½ 32 11 44
+≥ 12 kg 5 35 13 52
+• Give prophylaxis dose to child with Low birth Weight or Preterm from the third week of life
+• Give to children with Severe Acute Malnutrition not on feed with combined mineral and vitamin complex or Anaemia
+MULTIVITAMINS
+AGE WEIGHT Once Daily GIVE ELEMENTAL ZINC (ZINC SULPHATE,
+Drops Syrup
+GLUCONATE, ACETATE OR PICOLINATE)
+< 2.5 kg 0.3 ml
+Birth to 6 weeks
+≥ 2.5 kg 0.6 ml
+Give elemental zinc 10 mg once daily for 14 days
+All other children 5 ml
+ASSESS AND CLASSIFY THE SICK CHILD AGE 2 MONTHS UP TO 5 YEARS 41
+
+--- Page 44 ---
+GIVE EXTRA FLUID FOR DIARRHOEA
+AND CONTINUE FEEDING
+PLAN A: TREAT FOR DIARRHOEA AT HOME PLAN B: TREAT FOR SOME DEHYDRATION WITH ORS
+Counsel the caregiver on the 4 Rules of Home Treatment: In the clinic: Give recommended amount of ORS over 4-hour period
+• DETERMINE AMOUNT OF ORS TO GIVE DURING FIRST 4 HOURS
+1. GIVE EXTRA FLUID (as much as the child will take)
+* The amount of ORS needed each hour is about 20 ml for each kilogram weight. Multiply the
+• COUNSEL THE CAREGIVER: child’s weight in kg by 20 for each hour. Multiply this by four for the total number of ml over the first
+- Breastfeed frequently and for longer at each feed four hours. One teacup is approximately 200 ml
+- If the child is exclusively breastfed, give sugar-salt solution (SSS) or ORS in addition to breastmilk • SHOW THE CAREGIVER HOW TO GIVE ORS SOLUTION:
+- If the child is not receiving breastmilk or is not exclusively breastfed, give one or more of the - Give frequent small sips from a cup
+following: food-based fluids such as soft porridge, amasi (maas) or SSS or ORS - If the child vomits, wait 10 minutes. Then continue, but more slowly
+- It is especially important to give ORS at home when: - Counsel the mother to continue breastfeeding whenever the child wants
+• the child has been treated with Plan B or Plan C during this visit - If the child wants more ORS than shown, give more
+• the child cannot return to a clinic if the diarrhoea gets worse
+• AFTER 4 HOURS:
+• TEACH THE CAREGIVER HOW TO MIX AND GIVE SSS or ORS: - Reassess the child and classify the child for dehydration
+- To make SSS: - Select the appropriate plan to continue treatment
+1 litre boiled water + 8 level teaspoons sugar + half a level teaspoon salt - Begin feeding the child in clinic
+SSS is the solution to be used at home to prevent dehydration • IF CAREGIVER MUST LEAVE BEFORE COMPLETING TREATMENT, OR THE CLINIC IS CLOSING:
+NB The contents of the ORS sachet is mixed with clean water and administered to correct dehydration - Refer if possible. Otherwise:
+•Show her how to prepare ORS solution at home
+•Show her how much ORS to give to finish the 4-hour treatment at home
+• SHOW THE CAREGIVER HOW MUCH FLUID TO GIVE IN ADDITION TO THE USUAL FLUID INTAKE:
+•Show her how to prepare SSS for use at home
+Up to 2 years 50 to 100 ml after each loose stool. •Explain the Four Rules of Home Treatment:
+2 years or more 100 to 200 ml after each loose stool.
+1. GIVE EXTRA FLUID
+• Counsel the caregiver to:
+- Give frequent small sips from a cup. 2. GIVE ZINC (p. 41)
+- If the child vomits, wait 10 minutes. Then continue, but more slowly.
+- Continue giving extra fluid until the diarrhoea stops 3. CONTINUE FEEDING (p. 17 - 23)
+2. GIVE ZINC (p. 41) 4. WHEN TO RETURN (p. 14 or p. 45)
+3. CONTINUE FEEDING (p. 17 - 23)
+4. WHEN TO RETURN (p. 14 or p. 45)
+42 ASSESS AND CLASSIFY THE SICK CHILD AGE 2 MONTHS UP TO 5 YEARS
+
+--- Page 45 ---
+GIVE EXTRA FLUID FOR DIARRHOEA
+FOLLOW THE ARROWS. IF ANSWER IS
+AND CONTINUE FEEDING
+‘YES’, GO ACROSS. IF ‘NO’, GO DOWN
+* Exception: Another
+PLAN C: TREAT SEVERE DEHYDRATION QUICKLY * severe classification
+e.g. suspected meningitis,
+severe malnutrition
+• Start IV fluid immediately. If the child can drink, give ORS by mouth while the drip is set up. Weigh the child or estimate the weight
+• Too much IV fluid is
+Can you give Within the first half hour: Plan for the next 5 hours: dangerous in very sick
+intravenous (IV) YES children. Treatment
+Rapidly give 20 ml IV for each kilogram weight, before More slowly give 20 ml IV for each kilogram weight, every hour, during
+fluid immediately? should be supervised
+referral (weight x 20 gives ml needed). referral.
+very closely in hospital
+Repeat this amount up to twice if the radial pulse is Ensure the IV continues running, but does not run too fast.
+• Set up a drip for severe
+weak or not detectable.
+dehydration, but give
+• Give Normal Saline IV Normal Saline only 10
+• REFER URGENTLY for further management ml per kilogram over
+one hour
+• Reassess the child every 1- 2 hours while awaiting transfer. If hydration status is not improving, give the IV drip more rapidly
+• Then give sips of ORS
+Is IV treatment • Also give ORS (about 5 ml per kilogram each hour) as soon as the child can drink: usually after 3 - 4 hours (infants) or 1 - 2 hours
+while awaiting urgent
+available nearby
+referral
+(within 30 YES • Refer URGENTLY to hospital for IV treatment
+minutes)? • If the child can drink, provide caregiver with ORS solution and show her how to give frequent sips during the trip, or give ORS by
+nasogastric tube
+Are you trained to
+use a nasogastric
+•• SSttaarrtt rreehhyyddrraattiioonn wwiitthh OORRSS ssoolluuttiioonn,, bbyy ttuubbee:: ggiivvee 2200 mmll ppeerr kkgg eeaacchh hhoouurr ffoorr 66 hhoouurrss ((ttoottaall ooff 112200 mmll ppeerr kkgg))
+(NG) tube for
+•• RREEFFEERR UURRGGEENNTTLLYY ffoorr ffuurrtthheerr mmaannaaggeemmeenntt
+rehydration?
+•• RReeaasssseessss tthhee cchhiilldd eevveerryy 11--22 hhoouurrss wwhhiillee aawwaaiittiinngg ttrraannssffeerr::
+-- IIff tthheerree iiss rreeppeeaatteedd vvoommiittiinngg ggiivvee tthhee flfluuiidd mmoorree sslloowwllyy
+YES -- IIff tthheerree iiss aabbddoommiinnaall ddiisstteennssiioonn ssttoopp flfluuiiddss aanndd rreeffeerr uurrggeennttllyy
+-- AAfftteerr 66 hhoouurrss rreeaasssseessss tthhee cchhiilldd iiff hhee//sshhee iiss ssttiillll aatt tthhee cclliinniicc.. CCllaassssiiffyy ddeehhyyddrraattiioonn.. TThheenn cchhoooossee tthhee aapppprroopprriiaattee ppllaann
+((AA,, BB,, oorr CC)) ttoo ccoonnttiinnuuee ttrreeaattmmeenntt
+Can the child
+drink?
+NO NOTE: If possible, observe the child at least 6 hours after rehydration, to be sure the caregiver can
+maintain hydration giving the child ORS by mouth.
+Refer URGENTLY
+to hospital for IV
+ASSESS AND CLASSIFY THE SICK CHILD AGE 2 MONTHS UP TO 5 YEARS 43
+
+--- Page 46 ---
+TEACH THE CAREGIVER TO TREAT LOCAL INFECTIONS
+• Explain how the treatment is given
+• Watch her as she does the first treatment in the clinic
+• She should return to the clinic if the infection worsens
+FOR THRUSH SOOTHE THE THROAT,
+RELIEVE THE COUGH WITH A SAFE
+• If there are thick plaques the caregiver should:
+REMEDY
+- Wash hands with soap and water
+- Wet a clean soft cloth with chlorhexidine 0.2% or salt water, wrap this around the little finger, then gentle wipe away
+the plaques Safe remedies to encourage:
+- Wash hands again • Breastmilk
+• Give nystatin 1 ml 4 times a day (after feeds) for 7 days • If not breastfed and/or older than 6 months, warm water or
+• If infant is breastfed, weak tea can be given. Sugar or honey and lemon can be
+- Check mother’s breasts for thrush. If present treat mother’s breasts with nystatin added, if available
+- Advise mother to wash nipples and areolae after feeds Harmful remedies to discourage:
+• If bottle fed, change to cup and make sure that the caregiver knows how to clean utensils used to prepare and give • Herbal smoke inhalation
+the milk (p. 23 - 25) • Vicks drops by mouth
+• Any mixture containing vinegar
+FOR CHRONIC EAR INFECTION,
+FOR EYE INFECTION
+CLEAR THE EAR BY DRY WICKING
+The caregiver should:
+• Dry the ear at least 3 times daily
+• Wash hands with soap and water
+- Roll clean absorbent cloth or soft, strong tissue paper into a wick
+• Gently wash off pus and clean the eye with normal saline (or
+- Place the wick in the child’s ear
+cooled boiled water) at least 4 times a day. Continue until the
+- Remove the wick when wet
+discharge disappears
+- Replace the wick with a clean one and repeat these steps until the ear is dry
+• Apply chloramphenicol ointment 4 times a day for seven days
+• The ear should not be plugged between dry wicking
+• Wash hands again after washing the eye
+FOR MOUTH ULCERS
+• Treat for mouth ulcers 3 - 4 times daily for 5 days:
+- Give paracetamol for pain relief (p. 40) at least 30 minutes before cleaning the mouth or feeding the child
+- Wash hands
+- Wet a clean soft cloth with chlorhexidine 0.2% and use it to wash the child’s mouth. Repeat this during the day
+- Wash hands again
+• Advise caregiver to return for follow-up in two days if the ulcers are not improving
+44 ASSESS AND CLASSIFY THE SICK CHILD AGE 2 MONTHS UP TO 5 YEARS
+
+--- Page 47 ---
+COUNSEL THE MOTHER OR CAREGIVER
+ABOUT HOME CARE
+1. FEEDING FOLLOW-UP VISIT: ADVISE CAREGIVER TO COME FOR FOLLOW-UP
+AT THE EARLIEST TIME LISTED
+• Counsel the mother to feed her child based on the child’s age and findings of feeding
+assessment (p. 17 - 23)
+If the child has: Return for follow-up in:
+2. WHEN TO RETURN
+PNEUMONIA
+DYSENTERY
+SOME DEHYDRATION - if diarrhoea not improving
+Advise caregiver to return immediately if the child has any of these signs:
+MALARIA - if fever persists
+2 days
+Any sick child • Becomes sicker SUSPECTED MALARIA - if fever persists
+• Not able to drink or breastfeed FEVER - OTHER CAUSE - if fever persists
+• Has convulsions MEASLES
+• Vomiting everything SUSPECTED MEASLES
+• Develops a fever
+COUGH OR COLD - if no improvement
+• Develops oedema
+WHEEZE - FIRST EPISODE - if still wheezing
+If child has COUGH OR COLD, • Fast breathing
+NO VISIBLE DEHYDRATION - if diarrhoea not improving
+also return if • Difficult breathing
+PERSISTENT DIARRHOEA 5 days
+• Wheezing
+ACUTE EAR INFECTION - if pain / discharge persists
+POSSIBLE STREPTOCOCCAL INFECTION - if symptoms persist
+If child has DIARRHOEA, also • Blood in stool FEEDING PROBLEM
+return if • Drinking poorly
+SEVERE ACUTE MALNUTRITION WITH NO MEDICAL COMPLICATION
+MODERATE ACUTE MALNUTRITION
+7 days
+FEEDING PROBLEM
+HIGH RISK OF TB or RISK OF TB
+ACUTE or CHRONIC EAR INFECTION
+ANAEMIA 14 days
+ROUTINE WELL CHILD VISIT NOT GROWING WELL - but no feeding problem
+Advise caregiver when to return for next Routine Child visit
+HIV-INFECTION
+ONGOING HIV EXPOSURE
+SUSPECTED SYMPTOMATIC HIV
+HIV EXPOSED Monthly
+TB EXPOSED
+CONFIRMED or PROBABLE TB
+OVERWEIGHT/OBESE
+ASSESS AND CLASSIFY THE SICK CHILD AGE 2 MONTHS UP TO 5 YEARS 45
+
+--- Page 48 ---
+COUNSEL THE MOTHER OR CAREGIVER
+ABOUT HOME CARE
+3. SUPPORT THE FAMILY TO CARE 5. GIVE ADDITIONAL COUNSELLING IF
+FOR THE CHILD THE MOTHER OR CAREGIVER IS HIV-POSITIVE
+• Help the mother, family and caregiver to ensure the child’s needs are met • Encourage disclosure: disclosure may improve adherence and viral suppression which is important
+• Assess any needs of the family and provide or refer for management for all caregivers, including breastfeeding mothers
+• If mother is not on ART: offer same-day ART initiation
+• If mother is on ART: check the mother’s VL and if suppressed repeat VL every 6 months while
+breastfeeding. If not virally suppressed: follow the VL non-suppression algorithm in national ART
+4. COUNSEL THE CAREGIVER ABOUT
+guidelines
+HER OWN HEALTH • Emphasise the importance of adherence if on ART
+• Emphasise early treatment of illnesses, opportunistic infections or drug reaction
+• Counsel caregiver on eating healthy foods that include protein, fat, carbohydrate, vitamins and
+• If the caregiver is sick, provide care for her, or refer her for help
+minerals
+• Advise the caregiver to eat well to keep up his/her own strength and health
+• Reassure her that with regular follow-up, much can be done to prevent serious illness, and
+• Encourage caregiver to grow local foods, if possible, and to eat fresh fruit and vegetables
+maintain her and the child’s health
+• Ensure that the child’s birth is registered
+• Where indicated, encourage the caregiver to seek social support services e.g. Child Support Grant
+• Make sure the caregiver has access to:
+- Contraception and sexual health services, including HIV testing services
+- If mother is HIV negative: retest at the 10 week postnatal visit, 6 month visit and
+every 3 months while breastfeeding
+- Counselling on STI and HIV prevention
+- Any other health or social services she requires
+46 ASSESS AND CLASSIFY THE SICK CHILD AGE 2 MONTHS UP TO 5 YEARS
+
+--- Page 49 ---
+GIVE FOLLOW-UP CARE
+• Care for the child who returns for follow-up using ALL the boxes that match the child’s previous classifications
+• If the child has a new problem, assess, classify and treat the new problem as on the ASSESS AND CLASSIFY Chart
+PNEUMONIA AND COUGH OR COLD PERSISTENT DIARRHOEA
+After 2 days After 5 days:
+• Check the child for general danger signs • Ask:
+• Assess the child for cough or difficult breathing - Has the diarrhoea stopped?
+• Ask: - Is the child’s breathing slower? See ASSESS & CLASSIFY (p. 25) - How many loose stools is the child having per day
+- Is there less fever? Assess feeding
+- Is the child eating better? Treatment:
+Treatment: • Check if zinc is being given
+• If there is chest indrawing or a general danger sign, give first dose of ceftriaxone IM. (p. 35) Also give first dose • If the diarrhoea has not stopped reassess child, treat for dehydration, then
+cotrimoxazole (p. 38) unless the child is known to be HIV-negative. Then REFER URGENTLY refer
+• If breathing rate, fever and eating are the same, or worse, check if caregiver has been giving the treatment correctly. If • If the diarrhoea has stopped:
+yes, refer. If she has been giving the antibiotic incorrectly, teach her to give oral medicines at home. Follow-up in 2 days - Counsel on feeding (p. 17 - 20)
+• If breathing slower, less fever or eating better, complete 5 days of antibiotic. Remind the caregiver to give one extra meal - Suggest caregiver gives one extra meal every day for one week
+daily for a week - Review after 14 days to assess weight gain
+WHEEZE - FIRST EPISODE DYSENTERY
+After 2 days (PNEUMONIA with wheeze), or after 5 days (COUGH OR COLD with wheeze): After 2 days:
+• If wheezing has not improved, refer • Assess the child for diarrhoea. See ASSESS & CLASSIFY (p. 26)
+• If no longer wheezing after 5 days, stop salbutamol. Advise caregiver to re-start salbutamol via spacer if wheezing starts Ask:
+again, and return to clinic immediately if child has not improved within 4 hours - Are there fewer stools?
+- Is there less blood in the stool?
+- Is there less fever?
+DIARRHOEA - Is there less abdominal pain?
+- Is the child eating better?
+Treatment:
+After 2 days (for some dehydration) or 5 days (for no visible dehydration, but not improving):
+• If general danger sign present, or child sicker, REFER URGENTLY
+• Assess the child for diarrhoea
+• If child dehydrated, treat for dehydration, and REFER URGENTLY
+• Check if zinc is being given
+• If number of stools, amount of blood, fever or abdominal pain is the same
+• If blood in the stools, assess for dysentery
+See ASSESS & CLASSIFY (p. 26) or worse, refer
+• Ask:
+• If child is better (fewer stools, less blood in stools, less fever, less
+- Are there fewer stools?
+abdominal pain, eating better), complete 3 days of Ciprofloxacin
+- Is the child eating better?
+• Give an extra meal each day for a week. (p. 17-20)
+• If SOME DEHYDRATION, refer
+• If diarrhoea still present, but NO VISIBLE DEHYDRATION, follow-up in 5 days
+• Assess and counsel about feeding (p. 17 - 20)
+• Advise caregiver when to return immediately (p. 45)
+ASSESS AND CLASSIFY THE SICK CHILD AGE 2 MONTHS UP TO 5 YEARS 47
+
+--- Page 50 ---
+GIVE FOLLOW-UP CARE
+SEVERE ACUTE MALNUTRITION (SAM)
+WITHOUT MEDICAL COMPLICATION OR MODERATE
+• Care for the child who returns for follow-up using ALL the boxes that match the child’s ACUTE MALNUTRITION (INCLUDING SAM PATIENTS
+previous classifications DISCHARGED FROM INPATIENT CARE)
+• If the child has a new problem, assess, classify and treat the new problem as on the
+ASSESS AND CLASSIFY Chart After 7 days:
+ASK:
+• Is the child feeding well?
+NOT GROWING WELL • Is the child finishing the weekly amount of RUTF? Are there any new problems?
+LOOK FOR:
+After 14 days: • General danger signs, medical complications, fever and fast breathing. If present or there is a new
+• Weigh the child and determine if the child is still low weight for age problem, assess and classify accordingly
+• Determine weight gain • Weight, MUAC, oedema and anaemia
+• Reassess feeding (p. 17 - 23) • If the child is well and gaining weight, there is no need to repeat the appetite test. If the child is not
+gaining weight or you are concerned for any reason, repeat the appetite test
+Treatment:
+• If the child is gaining weight well, praise the caregiver. Review every 2 weeks until GROWING WELL Treatment:
+• If the child is still NOT GROWING WELL If any one of the following are present, refer:
+- Check for TB and manage appropriately • Any danger sign, RED or YELLOW CLASSIFICATION or other problem
+- Check for HIV infection and manage appropriately • Poor response as indicated by:
+- Check for feeding problem. If feeding problem, counsel and follow-up in 5 days - oedema
+- Counsel on feeding recommendations - weight loss of more than 5% of body weight at any visit or for 2 consecutive visits
+• If the child has lost weight or you think feeding will not improve, refer. Otherwise review again after - static weight for 3 consecutive visits
+14 days: if child has still not gained weight, or has lost weight, refer - failure to reach the discharge criteria after 2 months of outpatient treatment.
+• Check if the child is accessing other additional care and support (e.g. Social security grants) - child fails the appetite test
+If there is no indication for referral:
+• Assess for possible HIV and TB infection (p. 32 - 33)
+FEEDING PROBLEM
+• Give a weekly supply of RUTF (p. 41)
+• Counsel the caregiver on feeding her child (p. 23)
+After 5 days: • Give immunisations and routine treatments when due (p. 34)
+• Reassess feeding (p. 17 - 23) • Follow-up weekly until stable
+• Ask about feeding problems and counsel the caregiver about any new or continuing feeding • Continue to see the child monthly for at least two months until the child is feeding well and gaining
+problems weight regularly or until the child is classified as GROWING WELL
+• If child is NOT GROWING WELL, review after 14 days to check weight gain
+MODERATE ACUTE MALNUTRITION
+ANAEMIA
+Routinely providing supplementary foods (RUTF) to moderately acute malnutrition to infants and
+After 14 days: children presenting to primary healthcare facilities is not recommended
+• Check haemoglobin Supplementary foods are recommended in the following situations:
+Treatment: • Areas with a high prevalence (new and old cases) of moderate acute malnutrition
+• If haemoglobin lower than before, refer • Children/family who are food and nutrient insecure and/or where food based approach is not
+• If haemoglobin the same or higher than before, continue iron. Recommend iron rich diet. Review in feasible (no or very little food)
+14 days. Continue giving iron every day for 2 months (p. 41) • For this group of children special attention to nutrition counselling, interventions to address food
+• If the haemoglobin has not improved or the child has palmar pallor after one month, refer security and follow-up care to assess response is crucial
+48 ASSESS AND CLASSIFY THE SICK CHILD AGE 2 MONTHS UP TO 5 YEARS
+
+--- Page 51 ---
+GIVE FOLLOW-UP CARE
+• Care for the child who returns for follow-up using all the boxes that match the child’s previous classifications
+• If the child has a new problem, assess, classify and treat the new problem as on the ASSESS AND CLASSIFY chart (p. 24-34)
+FEVER: OTHER CAUSE EAR INFECTION
+If fever persists after 2 days: Reassess for ear problem. See ASSESS & CLASSIFY (p. 29)
+Do a full reassessment of the child
+Treatment:
+Treatment: • If there is tender swelling behind the ear or the child has a high fever, REFER
+• If the child has any general danger sign or stiff neck or bulging fontanelle, treat for SUSPECTED MENINGITIS (p. 27) and URGENTLY
+REFER URGENTLY
+• If fever has been present for 7 days, assess for TB (p. 33) ACUTE EAR INFECTION:
+• Treat for other causes of fever After 5 days:
+• If ear pain or discharge persists, treat with amoxicillin for 5 more days
+• Continue dry wicking if discharge persists
+MALARIA OR SUSPECTED MALARIA • Follow-up in 5 more days
+• After two weeks of adequate wicking, if discharge persists, refer
+If fever persists after 2 days: CHRONIC EAR INFECTION:
+• Do a full reassessment of the child After 14 days:
+• Assess for other causes of fever • If some improvement, continue dry wicking, and review in 14 days
+Treatment: • If no improvement, refer
+• If the child has any general danger signs, bulging fontanelle or stiff neck, treat as SUSPECTED SEVERE MALARIA (p. 27)
+and REFER URGENTLY
+POSSIBLE STREPTOCOCCAL INFECTION
+• If malaria rapid test was positive at initial visit and fever persists or recurs, REFER URGENTLY
+• If malaria test was negative at the initial visit, and no other cause for the fever is found after reassessment, repeat the test:
+• - If malaria test is negative or unavailable, refer After 5 days:
+- If malaria rapid test is positive, treat for malaria
+• Assess and monitor dehydration as some children with a sore throat are
+• Treat for any other cause of fever
+reluctant to drink or eat due to pain
+• Stress the importance of completing 10 days of oral treatment
+MEASLES • If no improvement, follow-up in 5 more days
+• After 10 days: If symptoms worse or not resolving, refer
+If fever persists after 2 days or caregiver complains of new problems, do a full reassessment (p. 24 - 34)
+• Look for mouth ulcers and clouding of the cornea
+• Check that the child has received two doses of Vitamin A (p. 34)
+• Check that the necessary specimens have been sent and that contacts have been immunised
+Treatment:
+• If child has any danger sign or severe classification, provide prereferral treatment, and REFER URGENTLY
+• If child is still feverish, has mouth or eye complications, DIARRHOEA WITH SOME DEHYDRATION, PNEUMONIA or has lost
+weight, refer
+• If child has improved, advise caregiver to provide home care, including providing an extra meal for one week. Make sure
+she knows when to return (p. 14 or 45)
+ASSESS AND CLASSIFY THE SICK CHILD AGE 2 MONTHS UP TO 5 YEARS 49
+
+--- Page 52 ---
+GIVE FOLLOW-UP CARE
+HIV INFECTION NOT ON ART SUSPECTED SYMPTOMATIC HIV INFECTION
+All children with confirmed HIV should be initiated on ART Children with this classification should be tested immediately with an age-
+appropriate HIV test, and reclassified on the basis of their test result
+Children whose caregivers are not willing and able to start ART should be referred to the counselor
+and social worker to identify obstacles to treatment and should start ART as soon as possible.
+See the child at least once a month. At each visit:
+The following should be provided at each visit:
+• Provide routine child health care: immunization, growth monitoring, feeding assessment and
+• Routine child health care: immunisation, growth monitoring, feeding assessment and counseling and
+counseling, and developmental screening
+developmental screening
+• Provide Cotrimoxazole prophylaxis from 6 weeks of age (p. 38)
+• Find out why the child is not on ART and counsel appropriately
+• Assess, classify and treat any new problem
+• Provide cotrimoxazole prophylaxis (p. 38)
+• Ask about the caregiver’s health. Provide HIV testing and appropriate treatment
+• Assessment, classification and treatment of any new problem
+• Ask about the caregiver’s health. Provide HIV testing and treatment if necessary
+HIV-EXPOSED: ON ARV PROPHYLAXIS, ONGOING HIV EXPOSURE OR HIV-EXPOSED
+See the child at least once every month. At each visit provide:
+• Routine child health care: immunisation, growth monitoring, and developmental screening
+• Check that the infant/ child has been receiving prophylactic ARVs correctly (p. 12)
+• Support the mother to exclusively breastfeed the infant (p. 17 - 18). If the infant is not breastfed, provide counselling on replacement feeding (p. 23-25) and address any feeding problems (p. 21)
+• Infants of mothers on 1st line regimens and VL > 1000 copies/ ml:
+- Regain maternal VL suppression as a matter of urgency
+- Continue breastfeeding
+- Continue or re-initiate high risk prophylaxis with AZT twice daily for 6 weeks and NVP once daily for a minimum of 12 weeks
+- NVP should only be stopped once the maternal VL is confirmed to be < 1000 copies/ ml, or until 1 week after all breastfeeding has stopped
+• Infants of mothers on 2nd or 3rd line regimens and VL >1000 copies/ ml:
+- Advise not to breastfeed
+- Arrange replacement feeding through dietitian
+• Provide cotrimoxazole prophylaxis (p. 38)
+• Assess, classify and treat any new problem
+• Recheck the child’s HIV status according to the HIV testing schedule (below). Reclassify the child according to the test result, and provide care accordingly
+• Ask about the caregiver’s health. Provide counselling, testing and treatment as necessary
+HIV TEST
+• At birth
+AGE INITIAL TEST CONFIRMATORY TEST
+• At 10 weeks of age
+NB: All HIV-exposed • At 6 months of age HIV-exposed HIV PCR 2nd HIV PCR
+infants not on ART • If the child becomes ill or develops symptoms of HIV < 18 months Exposure A positive HIV antibody test confirms exposure.
+• At 18 months of age (all infants regardless of HIV 2nd HIV PCR
+should be tested/ unknown HIV PCR test to determine if child is infected.
+exposure)
+retested:
+• 6 weeks after cessation of breastfeeding Infant 18 - 24 months HIV antibody (rapid or ELISA) HIV PCR
+• In infants/ children under 18 months of age, test and
+Child > 2 years HIV antibody (rapid or ELISA) HIV antibody (rapid or ELISA)
+confirm HIV with HIV PCR tests
+50 ASSESS AND CLASSIFY THE SICK CHILD AGE 2 MONTHS UP TO 5 YEARS
+
+--- Page 53 ---
+GIVE FOLLOW-UP CARE
+CONFIRMED OR PROBABLE TB (ON TREATMENT)
+• Follow-up monthly
+• Ensure that the child is receiving regular treatment, ideally as Directly Observed Treatment, 7 days a week.
+Remember to switch to the continuation phase after two months treatment (p. 39)
+• Ask about symptoms and check weight
+• If symptoms are not improving or if the child is not growing well, refer
+• Counsel regarding the need for adherence, and for completing six months treatment
+• Counsel and recommend HIV testing if the child’s HIV status is not known
+TB EXPOSURE (ON TREATMENT)
+• Follow-up monthly
+• Ask about symptoms and check weight
+• If symptoms develop, or if child is not growing well, refer
+• Counsel regarding the need for adherence, and for completing six months treatment
+• Ensure that the child is receiving medication, and provide treatment for one month where necessary (p. 38)
+ASSESS AND CLASSIFY THE SICK CHILD AGE 2 MONTHS UP TO 5 YEARS 51
+
+--- Page 54 ---
+INITIATING ART IN
+STEP 4: DECIDE IF A IMCI NURSE
+SHOULD INITIATE ART
+CHILDREN: Follow the
+Check for the following:
+six steps - General danger signs or any severe classification
+- Infant <1 month of age
+- Child weighs less than 3 kg
+- TB
+- Fast breathing
+STEP 1: RECORD PATIENT DETAILS AND HISTORY - Any WHO stage 4 condition
+• If any of these are present, refer to next level of care for ART initiation
+Record the following information in the HIV clinical chart. • If none present, move to Step 5
+• Patient details.
+• Caregiver details: Details of primary and secondary caregiver.
+• Past medical history: STEP 5: ASSESS AND RECORD BASELINE
+- Allergies INFORMATION
+- Mode of transmission
+- ARVs prior to ART start date including PMTCT prophylaxis
+- ART transfer in details • Nutrition assessment:
+- Disclosure status • Weight, height/length, head circumference (if <2 years), MUAC
+- Immunisation status (update from RTHB) • BMI or WFH z-score. Classify based on findings
+- Past medical history including surgical history • Assess and classify for anaemia (p. 31)
+• TB screening and TB contacts (p. 33)
+• Developmental screening, school attendance and school performance
+STEP 2: DECIDE IF THE CHILD HAS • WHO clinical staging
+• Baseline laboratory investigations:
+CONFIRMED HIV INFECTION
+BASELINE INVESTIGATIONS DONE FOR
+Infant/ child <18 months: CD4 count and FBC/ Hb All children starting ART.
+The first positive HIV PCR test is confirmed with a second positive HIV PCR
+Creatinine and eGFR (p. 56) Children/ adolescents starting tenofovir (TDF).
+• Proceed to Steps 3 - 6 whilst awaiting second HIV PCR result
+Alanine Aminotransferase (ALT) On TB treatment or starting nevirapine (NVP).
+Child >18 months:
+Under 2 years: A positive rapid HIV antibody test is confirmed with a positive HIV PCR • If the child has SEVERE ACUTE MALNUTRITION, SEVERE ANAEMIA (Hb < 7g/dl) or TB refer to the
+Over 2 years: A positive rapid HIV antibody tests confirmed with a second positive HIV antibody test next level of care for management and for initiation of ART
+(rapid or ELISA) • If Hb is 7 g/dl - 11 g/dl, classify as ANAEMIA and treat (p. 31). Do not delay starting ART
+• If the first rapid HIV test is positive and the second test is negative (discordant), do an ELISA or refer • Send any outstanding laboratory tests. If the child already meets the criteria for starting
+• Send outstanding tests but proceed to step 3 while awaiting results
+STEP 6: START ART
+STEP 3: DECIDE IF THE CAREGIVER
+• ART regimens always include 3 drugs
+IS ABLE TO GIVE ART WEIGHT/ AGE ART REGIMEN
+• See ART dosing and instructions (p.
+52-59) Age >1 month AND Abacavir (ABC)
+• Check that the caregiver is willing and able to administer ART • Remember to counsel the caregiver Lamivudine (3TC)
+Weight 2.5kg - < 20 kg
+• Complete psychosocial readiness and social record sections in the HIV clinical chart on how to give the drugs and possible Lopinavir/ritonavir (LPV/r)
+• The caregiver should ideally have disclosed the child’s HIV status to another adult who can assist with side-effects Abacavir (ABC)
+Weight 20 - < 35 kg
+providing ART (or be part of a support group) • Remember to give cotrimoxazole Lamivudine (3TC)
+OR Age < 10yrs
+• If caregiver is willing and able to give ART, move to Step 4 (p. 38) Dolutegravir (DTG)
+• If not, classify as HIV INFECTION not on ART, and provide care as outlined on p 50 • Give other routine treatments (p. 34) Tenofovir (TDF)*
+Age ≥10 years AND
+• Follow-up after one week Lamivudine (3TC)
+Weight ≥ 35kg
+Dolutegravir (DTG)
+52 ANTI-RETROVIRAL THERAPY (ART)
+
+--- Page 55 ---
+ADAPTED WHO CLINICAL STAGING
+• All children with CONFIRMED HIV INFECTION must be staged at diagnosis and as part of regular follow-up
+• Children are staged in order to monitor their progress on ART
+• If in doubt, discuss the child with a colleague or refer
+STAGE 1 STAGE 2 STAGE 3 STAGE 4
+• No symptoms • Unexplained persistent enlarged liver and/ • Unexplained Moderate Malnutrition not • Unexplained severe wasting or Severe
+• Persistent generalised lymphadenopathy or spleen adequately responding to standard therapy Malnutrition not adequately responding to
+• Papular pruritic eruptions • Oral thrush (outside neonatal period) standard therapy
+• Seborrheic dermatitis • Oral hairy leucoplakia • Oesophageal thrush
+• Extensive human papilloma infection • Acute necrotising ulcerative gingivitis/ • Herpes simplex ulceration for one month or more
+• Extensive molluscum contagiosum periodontitis • Severe multiple or recurrent bacterial infections,
+• Fungal nail infections • The following conditions if unexplained and if not two or more episodes in a year (not including
+• Recurrent oral ulcerations responding to standard treatment: pneumonia)
+• Linear gingival erythema - Diarrhoea for 14 days or more • Pneumocystis pneumonia (PCP/ PJP)
+• Angular cheilitis - Fever for one month or more • Kaposi sarcoma
+- Anaemia (Hb <8 g/dL) for one month or more
+• Unexplained persistent enlarged parotid • Extrapulmonary TB
+- Neutropaenia (< 500/mm3) for one month
+• Herpes zoster - Thrombocytopaenia (platelets <50,000/mm3)
+• Recurrent or chronic respiratory tract for one month or more
+infections (sinusitis, ear infection, otorrhoea, • Recurrent severe bacterial pneumonia
+sinusitis, tonsillitis) • Pulmonary TB
+• TB lymphadenopathy
+• Chronic HIV-associated lung disease, including
+bronchiectasis
+• Symptomatic Lymphoid Interstitial Pneumonitis
+ANTI-RETROVIRAL THERAPY (ART) 53
+
+--- Page 56 ---
+STARTING ART
+All children should receive three drugs in
+FOR CHILDREN
+their ART regimen (p. 52)
+ABACAVIR (ABC) GIVE ONCE OR TWICE DAILY LAMIVUDINE (3TC) GIVE ONCE OR TWICE DAILY
+• Tablets (except 60mg) must not be chewed, divided or crushed. They should be swallowed whole, with • Lamivudine is very well tolerated and can be taken with our without food
+or without food • Tablets are scored and can be easily divided. They may be crushed and mixed with a small
+• A hypersensitivity (allergic) reaction to abacavir may occur in a very small number of children. This amount of water or food—if this is done they must be given immediately
+usually happens in the first six weeks of treatment • Side-effects are minimal ,but include headache, tiredness, abdominal pain and red cell aplasia
+- Symptoms tend to worsen in the hours immediately after the dose, and worsen with each • If side-effects are mild continue treatment
+subsequent dose • If the child has severe symptoms, REFER URGENTLY
+- Common side-effect symptoms include fever and rash (usually raised and itchy), gastrointestinal
+symptoms (nausea, vomiting, abdominal pain) and respiratory symptoms (dyspnoea, sore throat,
+cough)
+LAMIVUDINE / 3TC (choose one option)
+- If the child has at least 2 of the above, do NOT stop the medicine but call for advice or
+refer URGENTLY Weight Solution: 10 mg/ml Tablet: 150 mg Tablet: 300 mg
+- If a hypersensitivity reaction is confirmed, abacavir will be stopped
+≤3 kg or neonate Consult with expert
+- A child who has had a hypersensitivity reaction must never be given abacavir again. Make sure that
+the reaction is recorded, and that the patient knows that he/ she should never take abacavir again 3 – < 5 kg 2 ml twice daily
+5 – < 7 kg 3 ml twice daily
+ABACAVIR / ABC (choose one option) 7 – <10 kg 4 ml twice daily
+Weight Solution: 20 mg/ml Tablet: 60 mg Tablet: 300 mg 6 ml twice daily OR
+10 – <14 kg
+12 ml once daily
+≤3 kg or neonate Consult with expert
+8 ml twice daily OR ½ tablets twice daily OR
+3 – < 5 kg 2 ml twice daily 14 – < 20 kg
+15 ml once daily 1 tablet once daily
+5 – < 7 kg 3 ml twice daily
+15 ml twice daily OR 1 tablet twice daily OR
+20 – < 25 kg
+7 – <10 kg 4 ml twice daily 30 ml once daily 2 tablet once daily 1 tablet once daily
+10 – <14 kg 6 1 2 m m l t l w o i n c c e e d d a a il i y l y OR 2 4 t t a a b b l l e e t t s s t o w n i c c e e d d a a i i l l y y OR 15 ml twice daily OR 1 tablet twice daily OR 1 tablet once daily
+30 ml once daily 2 tablet once daily
+> 25 kg
+8 ml twice daily OR 2½ tablets twice daily
+14 – < 20 kg 15 ml once daily OR 5 tablets once daily 1 tablet once daily One ABC/3TC (600/300 mg) combination tablet once daily
+10 ml twice daily OR 3 x 60 mg tablets twice daily OR
+20 – < 23 kg
+20 ml once daily 1 x 300 mg + 1 x 60 mg tablet once daily
+10 ml twice daily OR 3 x 60 mg tablets twice daily OR
+23 – < 25 kg
+20 ml once daily 1 x 300 mg + 2 x 60 mg tablet once daily
+1 x 300 mg tablet twice daily OR 1 x 600 mg tablet
+> 25 kg
+once daily
+54 ANTI-RETROVIRAL THERAPY (ART)
+
+--- Page 57 ---
+STARTING ART
+All children should receive three drugs in
+FOR CHILDREN
+their ART regimen (p. 52)
+LOPINAVIR/ RITONAVIR (LPV/R) DOLUTEGRAVIR (DTG) GIVE ONCE DAILY
+MUST BE GIVEN TWICE DAILY
+• Dolutegravir belongs to a ARV drug class called integrase inhibitors
+• It is not recommended for children and adolescents weighing <20kg
+• The solution should be stored in a fridge. However it can be stored at room temperature up to 25OC for
+• Dolutegravir is well tolerated and can be taken with or without food
+up to 6 weeks
+• Can be taken in the morning or in the evening according to preference, but if the patient develops
+• Give with food (a high-fat meal is best)
+insomnia it should be taken in the morning
+• May need techniques to increase tolerance and palatability: coat mouth with peanut butter, dull taste
+• Side-effects are usually mild and self-limiting, but may include insomnia, headache, central
+buds with ice, follow dose with sweet foods
+nervous system (CNS) effects, gastrointestinal effects, and weight gain
+• Tablets must not be chewed, divided or crushed. Swallow them whole, with or without food
+• There is a possible association between Dolutegravir and increased risk of neural tube defects
+• Side-effects include nausea, vomiting and diarrhoea. Continue if these are mild
+(NTD) if taken in the first six weeks of a pregnancy. Extra care must be taken among girls/
+• There are many drug interactions, and doses must be adjusted for children on TB medicines
+women living with HIV desiring pregnancy or who may be at risk of pregnancy for any reason
+(e.g. TB drugs).
+• Standard Dose:
+- Children ≥20kg and <35kg regardless of age: 50 mg daily (combined with ABC and 3TC)
+- Children/ adolescents ≥35kg and ≥10 years of age: 50 mg daily (combined with TDF and 3TC
+LOPINAVIR/ RITONAVIR (choose one option) in the fixed dose formulation TLD)
+Weight Solution: 80/20 mg/ml Tablet: 100/25 mg Tablet: 200/50 mg
+≤3 kg or neonate Consult with expert
+DOLUTEGRAVIR / DTG (choose one option)
+3 – < 5 kg 1 ml twice daily
+TLD combination tablet
+5 – <10 kg 1.5 ml twice daily Weight Dose DTG tablet: 50 mg (TDF 300mg + 3TC 300mg
++ DTG 50mg)
+2 tablets in morning 1
+10 – <14 kg 2 ml twice daily
+tablet in evening ≥35 kg 2 ml twice daily 1 tablet once daily
+14 – < 20 kg 2.5 ml twice daily 2 tablets twice daily 1 tablet once daily 20 – < 35 kg 2 ml twice daily 1 tablet once daily
+20 – <25 kg 3 ml twice daily 2 tablets twice daily 1 tablet once daily
+2 tablets in morning plus
+3 tablets twice daily
+3.5 ml twice daily 1 tablet in evening
+25 – <30 kg
+1 of each tablet twice daily
+>30 kg 5 ml twice daily 4 tablets twice daily 2 tablets twice daily
+ANTI-RETROVIRAL THERAPY (ART) 55
+
+--- Page 58 ---
+STARTING ART
+All children should receive three drugs in
+FOR CHILDREN
+their ART regimen (p. 52)
+TENOFOVIR (TDF) GIVE ONCE DAILY EFAVIRENZ (EFV) GIVE ONCE DAILY AT NIGHT
+• Tenofovir is not recommended for children/ adolescents <10 years old and weighing < 35kg • Efavirenz is not recommended in children < 3 years and weighing <10 kg
+• Tenofovir is well tolerated can be taken with or without food in the morning or in the evening • Can be taken with our without food, but avoid giving with fatty foods
+• Uncommon but important side effects of Tenofovir include reduced bone density and reduced kidney • Tablets must not be chewed, divided or crushed. They should be swallowed whole
+function • Capsules may be opened and powder content dispersed in water or mixed with a small amount
+• Creatinine and estimated GFR are done before starting Tenofovir and then monitored at month 3, 6 of food (e.g. yogurt, to disguise peppery taste) and immediately ingested
+and 12, and thereafter every 12 months • Side-effects include skin rash, sleep disturbances and confusion/abnormal thinking. REFER
+• If eGFR <80 ml/min: start or change to ABC in place or TDF and refer children who develop these symptoms
+• Estimated GFR will need to be calculated for children/ adolescents 10-<16 years: • Best given at bed time to reduce central nervous side effects, especially during the first two
+eGFR (ml/min) = height [cm] x 40 x creatinine [μmol/l] weeks
+TENOFOVIR / TDF (choose one option) EFAVIRENZ / EFV (choose one option)
+TLD combination tablet Weight Dose 50 mg tablet/ capsule 200 mg tablet/ capsule 600 mg tablet
+Weight Solution: 20 mg/ml Tablet: 300 mg (TDF 300mg + 3TC 300mg
++ DTG 50mg) 10 – <14 kg 200 mg 1 capsule/ tablet
+<35 kg AND 2 x 50 mg capsules/ tablets +
+Not recommended for children/ adolescents <35 kg and <10 years old 14 – <25 kg 300 mg
+<10 years old 1 x 200 mg capsule/ tablet
+≥35 kg and ≥10 years old 300 mg 1 tablet once daily 1 tablet once daily 25 – <40 kg 400 mg 2 capsules/ tablets
+≥40 kg 600 mg 1 tablet
+56 AASNSTEI-SRSE ATRNODV CIRLAASLS TIHFYE RTAHPE YS I(CAKR TC)H ILD AGE 2 MONTHS UP TO 5 YEARS
+
+--- Page 59 ---
+PROVIDE FOLLOW-UP
+FOR CHILDREN ON ART:
+Follow the seven steps STEP 3: CHECK FOR VIRAL SUPPRESSION
+AND PROVIDE ART
+VIRAL LOAD MONITORING:
+STEP 1: ASSESS AND CLASSIFY
+• If VL is between 50 -1000 copies/mL, begin step-up adherence support and repeat VL after
+3 months
+• ASK: Does the child have any problems? • If VL is >1000 copies/mL, begin step-up adherence support and repeat VL after 3 months
+• Has the child received care at another health facility since the last visit? If the repeat VL is:
+• Check for General Danger Signs (p. 24) - <50 copies/mL, return to routine VL monitoring
+• Check for ART Danger Signs - 50-1000 copes/mL, continue step-up adherence support and repeat VL after 6 months
+- Severe skin rash If present, REFER URGENTLY - >1000 copies/mL, refer the child to be managed for possible treatment failure
+- Difficulty breathing and severe abdominal pain
+PROVIDE ART
+- Yellow eyes
+- Fever, vomiting, rash (only if on abacavir) • Check ARV doses —these will need to increase as the child grows
+• Check for main symptoms (p. 5 - 10 or 24 - 31). Treat and follow-up accordingly. • Check if child is eligible to transition onto a new ARV regimen. See p. 52 and 59
+• Consider (screen for) TB: Assess, classify and manage (p. 33)
+• If child has TB, refer to next level of care
+STEP 4: PROVIDE OTHER HIV TREATMENTS
+STEP 2: MONITOR PROGRESS ON ART • Provide cotrimoxazole prophylaxis (p. 38)
+• Remember to stop when it is no longer needed
+ASSESS AND CLASSIFY FOR NUTRITION
+AND ANAEMIA (P. 30 AND 31):
+IF ANY OF THE FOLLOWING ARE PRESENT, STEP 5: PROVIDE ROUTINE CARE
+• Record the child’s weight, height and head REFER THE CHILD (NON-URGENTLY)
+circumference
+• Not gaining weight for 3 months despite • Check that the child’s immunisations are up to date (p. 34)
+ASSESS DEVELOPMENT:
+nutritional supplements • Provide Vitamin A and deworming if due (p. 34)
+• Decide if the child is: developing well, has • Loss of milestones
+some delay or is losing milestones • Poor adherence despite adherence
+ASSESS ADHERENCE: counselling STEP 6: COUNSEL THE CAREGIVER
+• Ask about adherence and how often, if ever, • Significant side-effects despite appropriate
+the child misses a dose management • Use every visit to educate and provide support to the caregiver
+• Record your assessment • Higher WHO stage than before (clinical • Key issues to discuss include: How the child is progressing, feeding, adherence, side-effects and
+deterioration)
+ASSESS DRUG RELATED SIDE-EFFECTS:
+• Any WHO stage 4 condition
+correct management, disclosure (to others and to the child), support for the caregiver, access to
+CSG and other grants
+• Ask about side-effects. Ask specifically about • CD4 count significantly lower than before
+the side-effects in the table on p. 59 or < 50 cells/mL • Ask about the health of the mother, father, and siblings. Remember that VL suppression is critical
+in all family members living with HIV
+ASSESS CLINICAL PROGRESS: (P. 53) • Viral load >1000 copies despite adherence
+• Assess the child’s stage of HIV infection counselling
+• Compare with the stage at previous visits • Total non-fasting cholesterol >3.5 mmol/L STEP 7: ARRANGE FOLLOW-UP CARE
+• TGs >5.6 mmol/L
+MONITOR BLOOD RESULTS: (P. 58) • Other abnormal clinical or lab findings
+• Record results of tests that have been sent. • If the child is well, make an appropriate follow-up date in 1-3 months time, taking into account
+Manage mild side-effects (p. 59)
+Send tests that are due (p. 58) repeat medication, blood results and clinical check ups
+• If there are any problems, follow-up more frequently
+ASSESS AND CLASSIFY THE SICK CHILADN ATIG-REE 2T RMOOVNIRTAHLS TUHPE TROA P5Y Y (EAARRTS) 57
+
+--- Page 60 ---
+ROUTINE LABORATORY TESTS
+• Laboratory tests that should be routinely sent are shown in the table below
+• Always make sure that the results are correctly recorded in the child’s records and Paediatric and Adolescent Stationery
+• Make sure that you act on the tests: if you are unsure discuss the test results with a colleague or refer the child
+TEST WHEN SHOULD IT BE DONE VIRAL LOAD (VL) RESPONSE
+CD4 count and • At ART initiation Lower than detectable • Praise the patient and caregiver (s)
+percentage • After 12 months on ART limits (LDL) or <50 • Continue VL monitoring according to normal schedule
+• Thereafter every 6 months until the child copies/mL • Continue routine follow up and adherence support
+meets the criteria to discontinue cotrimoxazole
+prophylaxis 50 - 1 000 copies/mL • Begin step up adherence package
+• If not virally suppressed, monitor CD4 count 6 • Repeat VL in 3 months
+monthly • Thereafter monitor VL according to normal schedule if adherence support is effective
+Viral load (VL) • After 6 months on ART >1 000 copies/mL • Begin step-up adherence package
+• Thereafter, if virally suppressed, every 12 months • Repeat VL in 3 months:
+• If not virally suppressed, address adherence, - If <50: Return to routine monitoring as above
+repeat VL after 3 months and reassess - If 50 - 1 000: Continue step up adherence support and repeat VL after 6 months
+- If VL still >1000: Refer to doctor visiting the clinic or local hospital if no visiting doctor
+Hb or FBC • At initiation/ before change to 2nd line ART Creatinine and creatinine For children/ adolescents on tenofovir (TDF)
+• If less than 8 g/dl refer to next level of care clearance (Cr Cl) • At initiation
+• If on AZT (1st or 2nd line ART) • At month 3, 6 and 12
+• Thereafter, repeat every 12 months
+Non-fasting total For children on Protease Inhibitor based regimens
+cholesterol and (LPV/r, ATV/r, DRV/r)
+triglycerides • After 3 months on ART ADHERENCE PRINCIPLES
+• Then every 12 months thereafter, if within
+normal/ acceptable range
+• Very high levels of adherence (>95%) should be attained for adequate virological response and prevention of viral
+Creatinine For children/ adolescents on tenofovir (TDF) resistance
+and creatinine • At initiation • This can be achieved with regular education and support
+clearance (Cr Cl) • At month 3, 6 and 12 • All efforts to encourage this level of adherence should be made
+• Thereafter, repeat every 12 months • Viral load measurements are useful for monitoring adherence
+58 ANTI-RETROVIRAL THERAPY (ART)
+
+--- Page 61 ---
+SWITCHING CHILDREN AND ADOLESCENTS
+BETWEEN FIRST LINE ART REGIMENS
+• If a child is taking an old ARV regimen, change to the corresponding new regimen once the child meets the criteria for switching
+• Make sure all the requirements for switching are met (age, weight, Viral Load (VL), renal function if switching to TDF)
+• If the child is taking a regimen with LPV/r, make sure this is a first line regimen. Do not switch if the child/adolescent is on a second line regimen
+• If the child did not have a VL in the last 6 months, do not do additional VL outside the routine monitoring. Wait for the result of the next routine VL before switching
+• For adolescent girls in childbearing age, provide information on risks and benefits of DTG (p. 55) to enable the girl/ caregiver to make an informed choice to either
+stay on EFV or switch to DTG
+• Dose according to the paediatric ART dosing chart
+TEST CURRENT first line NEW FIRST LINE REGIMEN REQUIREMENTS BEFORE SWITCHING
+regimen
+Infants >4 weeks of age and AZT + 3TC + NVP ABC + 3TC + LPV/r • VL is not required before switching
+>42 weeks gestational age • If body weight is <3 kg, obtain expert advice on dosing
+Children and adolescents weighing ≥20 kg ABC + 3TC + LPV/r* ABC + 3TC + DTG • If VL <50 copies/mL in the last 6 months or alternatively VL 50-999 copies/
+OR mL twicee in the last 6 months, provided adequate assessment (cause of
+ABC + 3TC + EFV elevated VL) and enhanced adherence counselling is provided
+• If VL >1000 copies/mL on 2 successive tests, refer to doctor
+Children and adolescents weighing ≥35 kg and ABC + 3TC + LPV/r* TDF + 3TC + DTG • If VL <50 copies/mL in the last 6 months or alternatively VL 50-999 copies/
+≥10 years of age OR mL twice in the last 6 months, provided adequate assessment (cause of
+ABC + 3TC + EFV elevated VL) and enhanced adherence counselling is provided
+• If VL >1000 copies/mL on 2 successive tests, refer to doctor
+• Estimated GFR >80 mL/min is required for starting TDF
+* Ensure that the patient is taking a first line regimen with LPV/r and not a second line regimen.
+• If a child is taking an old ARV regimen, change to the corresponding new regimen once the child meets the criteria for switching
+• Make sure all the requirements for switching are met (age, weight, Viral Load (VL), renal function if switching to TDF)
+• If the child is taking a regimen with LPV/r, make sure this is a first line regimen. Do not switch if the child/adolescent is on a second line regimen
+• If the child did not have a VL in the last 6 months, do not do additional VL outside the routine monitoring. Wait for the result of the next routine VL before switching
+• For adolescent girls in childbearing age, provide information on risks and benefits of DTG (p. 55) to enable the girl/ caregiver to make an informed choice to either
+stay on EFV or switch to DTG
+• Dose according to the paediatric ART dosing chart
+ANTI-RETROVIRAL THERAPY (ART) 59
+
+--- Page 62 ---
+SIDE EFFECTS OF ARVs
+SIGNS/SYMPTOMS MANAGEMENT
+Yellow eyes (jaundice) or abdominal pain • Stop medicines and REFER URGENTLY
+Rash • If on abacavir, assess carefully. Are there any signs & symptoms of Abacavir hypersensitivity: Is there any fever, nausea, vomiting, diarrhoea or
+abdominal pain? Is there generalized fatigue or achiness? Is there any shortness of breath, cough or pharyngitis? If the child has at least 2 of the
+above, do NOT stop medicine but call for advice or refer URGENTLY
+• If on efavirenz or nevirapine:
+• If the rash is severe and associated with symptoms such as fever, vomiting, oral lesions, blistering, facial swelling, conjunctivitis and skin peeling,
+STOP all mediciness and refer URGENTLY
+• If the rash is mild to moderate, with no systemic symptoms; the medicine can be continued with no interruption but under close observation
+Nausea and vomiting • Advise that the medicines should be given with food. If persists for more than 2 weeks or worsens, call for advice or refer. If vomiting everything, or
+vomiting associated with severe abdominal pain or difficult breathing, REFER URGENTLY
+Diarrhoea • Assess, classify and treat using diarrhoea charts (p. 4, 26, 42-43). Reassure caregiver that if due to ARV, it will improve in a few weeks. Follow-up as
+per Chart Booklet (p. 47). If not improved after two weeks, call for advice or refer
+Fever • Assess, classify and manage according to Fever Chart (p. 3, 27)
+Headache • Give paracetamol (p. 40). If on efavirenz, reassure that this is common and usually self-limiting. If persists for more than 2 weeks or worsens, call for
+advice or refer
+Sleep disturbances, nightmares, anxiety • This may be due to efavirenz. Give at night; counsel and support (usually lasts less than 3 weeks). If persists for more than 2 weeks or worsens, call
+for advice or refer
+Tingling, numb or painful feet/legs • If new or worse on treatment, call for advice or refer
+Changes in fat distribution • Ask about and look for changes in appearance, especially thinness around the face and temples and excess fat around the tummy and shoulders.
+• If child on stavudine: Substitute stavudine with abacavir if VL is less than 50 copies/mL. If VL is greater than 50 copies/mL or if the child is not on
+stavudine, REFER
+• If child develops enlarged breasts (lipomastia) which is severe and/or occurs before puberty, REFER
+60 ANTI-RETROVIRAL THERAPY (ART)
+
+--- Page 63 ---
+IDENTIFY SKIN PROBLEMS
+IF SKIN IS ITCHING
+LOOK SIGNS CLASSIFY TREAT FEATURES IN HIV INFECTION
+• Itchy papules at different stages of PAPULAR • Trim finger nails and avoid scratching. • Is a clinical stage 2 defining case (p. 53)
+evolution. URTICARIA • Apply 1% hydrocortisone to new, inflamed lesions for five • Consider HIV infection in all cases.
+• Found on the arms and legs. days.
+• Healed lesions are often dark/ hyper • Give oral antihistamine to relieve itch:
+PAPULAR
+pigmented. - Short term use: Chlorphenamine, oral, 0.1mg/kg/
+PRURITIC
+• The itch is difficult to manage. dose 6-8 hourly
+• May flare after starting ART, but ERUPTIONS - Long term use for children 2-6 years: Cetirizine,
+generally improves as the CD4 count oral, 5mg once daily
+increases. - Caution: Do not give antihistamines to children
+• Essential to exclude scabies. < 2 years of age.
+• Refer if no improvement after 2 weeks or if underlying
+malignancy or systemic disease is suspected.
+• An itchy circular lesion with a raised RINGWORM • Avoid sharing clothes, towels and toiletries (e.g. brushes • Extensive: there is a high incidence of co-
+edge and fine scaly area. (TINEA) and combs) to prevent spreading the infection to others. existing nail infection which has to be treated
+• Scalp lesions may result in loss of • Wash and dry skin well before applying treatment. adequately to prevent recurrence of tinea
+hair. • Apply an imidazole (e.g. clotrimazole 1% cream) three infections of skin.
+times daily until two weeks after lesions have cleared. • Fungal nail infection is a clinical stage 2
+• For scalp infections (tinea capitis) give oral fluconazole defining disease (p. 53).
+6mg/kg once daily for 28 days.
+• Intense itching, more severe at night. SCABIES • All close contacts should be treated simultaneously (even • HIV-positive children, may present with crusted
+• Small burrows between fingers, tows, if not itchy). scabies - extensive areas of crusting mainly on
+elbow areas and buttocks. • Wash all bed linen and underwear in hot water the scalp, face, back and feet.
+• Secondary infection may occur. • Expose all bedding to direct sunlight. • Patients may not complain of itching.
+• Small babies may have vesicles and • Put on clean clothes after treatment.
+pustules on the palms and soles and
+In children 6 yrs and older
+face.
+• Apply benzyl benzoate 25% from the neck to the toes.
+• The infestation spreads easily, usually
+Allow the lotion to remain on the body for 24 hours , then
+affecting more than one person in the
+wash off using soap and water.
+household.
+If benzyl benzoate is unsuccessful or in children > 6 yrs
+• Apply permethrin 5% lotion. Leave on overnight and wash
+off in the morning (may be repeated after one week).
+• Treatment may need to be repeated after one week.
+• Treat secondary bacterial infection if present.
+SKIN PROBLEMS 61
+
+--- Page 64 ---
+IDENTIFY SKIN PROBLEMS
+IF SKIN HAS BLISTERS/SORES/PUSTULES
+LOOK SIGNS CLASSIFY TREAT FEATURES IN HIV INFECTION
+• Mild fever preceding the rash. CHICKEN POX • Limit contact with other children and pregnant women • Atypical presentation in
+• Rash begins on the trunk and face, until all lesions have crusted. immunocompromised children.
+later spreads to the arms and legs. • Ensure adequate hydration. • May last longer.
+• Vesicles appear progressively over • Cut fingernails short and discourage scratching. • Complications like secondary bacterial
+days and forms scabs after they • Treat itching: infection, myocarditis, hepatitis,
+rupture. - Apply calamine lotion encephalitis, meningitis and pneumonia
+• Contagious from the fever starts until - In severe cases, give an oral antihistamine: are more frequent.
+all lesions have crusted. Chlorphenamine 0.1 mg/kg/dose 6–8 hourly NB: only • Chronic infection with continued
+• Usually lasts for about 1 week. children >2 years). appearance of new lesions for >1 month;
+• Refer urgently if severe rash or complications (e.g. • Typical vesicles evolve into non-healing
+pneumonia, jaundice, meningitis, myocarditis, hepatitis). ulcers that become necrotic and crusted.
+• Vesicles in one area on one side of HERPES • Keep lesions clean and dry. • Duration of disease longer.
+body with intense pain or scars plus ZOSTER • Acyclovir 20 mg/kg 4 times daily for 7 days. • Haemorrhagic vesicles, necrotic ulceration.
+shooting pain. • Give paracetamol for pain relief (p. 40). • Rarely recurrent, disseminated or
+• They are uncommon in children except • Follow up in 7 days. multidermatomal.
+when they are immune-compromised. • Refer if disseminated disease, involvement of the eye, • A clinical stage 2 defining disease (p. 53).
+pneumonia or features meningtis.
+• Monitor for secondary bacterial infection.
+• Pustules and papules with honey- IMPETIGO • Good personal and household hygiene to avoid spread of
+coloured crusts. infection.
+• Commonly starts on the face or • Wash and soak sores in soapy water to soften and
+buttocks, then spreads to the neck, remove crusts.
+hands, arms and legs. • Apply antiseptic 8 hourly: Povidone iodine 5% cream or
+10% ointment.
+• Drain pus if fluctuant.
+• Give antibiotic if extensive lesions: Cephalexin, oral, 12-
+25mg/kg/dose 6 hourly OR Flucloxacillin, oral, 500mg 6
+hourly.
+• Refer urgently if child has fever and or if infection
+extends to the muscles.
+62 SKIN PROBLEMS
+
+--- Page 65 ---
+IDENTIFY SKIN PROBLEMS
+NON-ITCHY
+LOOK SIGNS CLASSIFY TREAT FEATURES IN HIV INFECTION
+• Caused by a poxvirus. MOLLUSCUM • Allow to heal spontaneously if few in number. • Incidence is higher.
+• Dome-shaped papules with a central CONTAGIOSUM • Apply a tincture of iodine BP to the core of individual • More than 100 lesions may be seen.
+depression (umblication). lesions using an applicator. • Lesions often chronic and difficult to eradicate.
+• Most commonly seen on the face and • Refer children with: • Extensive molluscum contagiosum indicates
+trunk in children. - Extensive lesions Stage II HIV disease (p. 53).
+- No response to treatment
+- Lesions close to the eye (to an ophthalmologist).
+• Appears as papules or nodules with a WARTS • May be left alone to wait for improvement • Lesions are numerous and recalcitrant to
+rough surface. • Apply salicylic acid 15-20% to the warts. therapy.
+• Seen most often on the hands and - Protect surrounding skin with petroleum jelly • Extensive viral warts indicates Stage II HIV
+fingers, but can be found anywhere on - Apply daily to the wart and allow to dry disease (p. 53).
+the body. - Occlude for 24 hours
+- Soften lesions by soaking in warm water, and remove
+loosened keratin.
+- Repeat process daily until the warts disappear.
+• Refer if extensive.
+• Greasy scales and redness on central SEBORRHOEIC • Apply hydrocortisone 1% cream to the face and flexures. • May be severe in HIV infection.
+face, body folds. DERMATITIS • For scalp itching, scaling and dandruff: wash hair and • Secondary infection may occur.
+• The scalp, face, ears and skin folds scalp 2-3 times a week with selenium suphide 2.5%
+(e.g. axillae, groins, under the breasts) suspension.
+are commonly affected. • If severe, REFER.
+SKIN PROBLEMS 63
+
+--- Page 66 ---
+CLINICAL REACTIONS TO MEDICINES
+LOOK SIGNS CLASSIFY TREAT FEATURES IN HIV
+INFECTION
+• One or more dark round or oval skin FIXED DRUG • Stop the offending medication. • Could be a sign of reactions to ARVs or
+lesions with central vesicles . REACTION • In mild cases, apply 1% hydrocortisone for five days. clotrimazole (See also p. 59).
+• The lesions recur on the same spot, and • Discuss all cases with a doctor.
+increase in number with each successive
+attack.
+• Erythematous (red), sometimes scaly ECZEMA • Bath in warm water using soap substitutes only once daily. • Lesions are numerous and recalcitrant
+plaques found on the face, flexures, trunk • Dry skin gently. to therapy.
+and extensors. • Apply Hydrocortisone 1% cream followed by application of
+• Yellow pustules which crust indicate moisturizer (emulsifying ointment).
+secondary bacterial infection. • Treat itching oral chlorphenamine 0.1 mg/kg/dose 6–8
+hourly
+• Treat secondary infection: Cephalexin, oral, 12–25 mg/kg/
+dose 6 hourly for 5 days OR: Flucloxacillin, oral, 12–25mg/
+kg/dose 6 hourly for 5 days.
+• Refer if:
+- severe acute moist or weeping eczema is present
+- no improvement after two weeks
+- Secondary herpes infection (eczema herpeticum) is
+suspected
+• Severe and acute reaction due to STEVEN • Stop medication • May be caused by a number of drugs
+many drugs, the commonest being JOHNSON • REFER URGENTLY including nevirapine, cotrimoxazole,
+cotrimoxazole or nevirapine. SYNDROME (SJS) • Assess for dehydration (p. 26) and give fluids according to efavirenz, antiepileptics, antibiotics,
+• Lesions involve the skin as well as the plan A, B or C (p. 42-43). antifungals and traditional medications.
+mucous membranes (e.g. eyes, mouth and • Give pain relief (Paracetamol p. 40). • HIV and other infections predispose
+genitalia). patients to SJS.
+• May start as widespread red irregular
+rash with or without blisters. The blisters
+rupture leaving denuded areas of skin.
+• May cause difficulty in breathing.
+64 SKIN PROBLEMS
+
+--- Page 67 ---
+I NEED
+Developmental screening HIGH RES
+PDF or
+Hearing/ Vision and Cognitive/ Caregiver OPEN FILES
+communication adaptive behaviour Motor skills concerns
+6 weeks
+10 weeks
+Hearing/ Vision and Cognitive/ Caregiver
+14 weeks Startles to F ollows face or S miles at Holds head communication adaptive behaviour Motor skills concerns
+loud sounds close objects people upright when
+Date __ /__ /__ with eyes held against 18 months Understands L ooks at small F ollows simple Walks alone
+shoulder
+Sign_________ names of at things and commands
+Hands are Date __ /__ /__ least 2 pictures (e.g. ‘come
+open most of common here’) feed
+the time Sign_________ objects e.g.
+6 months Moves eyes or E yes move Laughs aloud Grasps toy in cup
+_ _
+_ _
+n of
+l l
+e r U
+i f
+e rent e
+g on
+R esponds by familiar faces show hunger, tummy
+m wh a e k n in t g a s lk o e u d n t d o s L h o a o n k d s s at own t d i i r s e c d o n m es fo s r , t 3 years Child speaks in S ees small P lays with Runs well
+simple 3 word shapes clearly other children/
+9 months B abbles E yes focus on T hrows, bangs Sits without Date __ /__ /__ sentences at a distance adults Eats on own
+(‘ma-ma’, far objects toys/objects support (across room)
+Date __ /__ /__ ‘da-da’) R eacts when Moves objects Sign_________ U ses pretend
+Sign_________
+when c
+a lms
+hand to
+(e.g. feeds
+when she/he
+returns 5-6 years Speaks in full N o reported/ I nteracts with Hops on one
+sentences observed children and foot
+12 months U ses simple L ooks for toys/ I mitates Stands with Date __ /__ /__ vision adults
+gestures objects that gestures support
+_ _
+_ _
+__ (
+. g
+p )
+L o
+sely
+la pping P
+c t
+all Sign_________ C u
+n a
+d r
+e g
+s i v t
+e a
+r n
+c h (Us
+r o
+ill
+te E
+ta nds H
+lds
+id d
+o f
+H as one at toys/objects U nderstands thumb and chart if available) commands pencil or stick
+meaningful word and pictures ‘no’
+(e.g. ‘go to the to draw
+(dada, mama)
+kitchen and
+although
+sounds may
+bring me your Dresses self
+not be clear plate’)
+I mitates
+different REFERRED TO: Speech Doctor O ccupational Physiotherapist
+speech sounds
+therapy therapist
+Optometrist Occupational
+Audiology Doctor therapist
+For Health Workers… O phthalmic
+Doctor nurse Psychologist Doctor
+child hears, sees, communicates, learns, behaves, interacts with others and uses their hands, O ccupational S peech
+arms, legs and body. therapist therapist
+Tick the boxes above if the caregiver says that the child CAN do the following or if it was
+OBSERVED during the visit. Try to elicit the behaviour or movement if not observed through
+spontaneous play and interaction. initial developmental assessment: Doctor/physiotherapist/occupational therapist/speech therapist
+If the child can complete the task, tick the box ✓. If the child cannot complete the task,
+cross the box ✕. If you were unable to assess the task, indicate ND (not done) next to the
+relevant task.
+ASSESS AND CLASSIFY THE SICK CHILD AGE 2 MONTHS UP TO 5 YEARS 65
+
+--- Page 68 ---
+
+
+--- Page 69 ---
+ASSESS AND CLASSIFY THE SICK CHILD AGE 2 MONTHS UP TO 5 YEARS 67
+
+--- Page 70 ---
+BOYS: Height-for-age charts
+birth to 5 years
+INTERPRETATION OF LINES
+This Length/Height-for-Age Chart
+shows height relative to age in
+comparison to the Median green
+(0-line)
+A boy whose length/height-for-age
+is below the orange -2 line, is
+stunted
+A boy whose length/height-for-age
+is below the red -3 line, is severely
+stunted
+
+--- Page 71 ---
+GIRLS: Weight-for-age charts
+GIRLS: Weight-for-age charts
+24kg 24kg
+23.5 23.5
+23 23
+22.5 22.5
+22 22
+21.5 21.5
+20kg 21 21
+19.5 20kg 20 2 . 0 5 +3 line 2 20 0 .5
+19 19.5 19.5 19.5
+18.5 19 19 19
+18 18.5 18.5 18.5
+17.5 18 18 18
+17kg 17kg 17 17.5 17.5 +2 line 17.5
+16.5 16.5 16.5 17 17 17
+16 16 16 16.5 16.5 16.5
+15.5 15.5 15.5 16 16 16
+15 15 15 15.5 15.5 15.5
+15 15 15
+14.5 14.5 14.5 14.5 14.5 14.5
+14 14 14 14 14 14
+1 .
+3 5
+1 .
+3 5
++3 line 1
+1 .
+3 5
+1 .
+3 5
+1 .
+3 5
+0 Line
+(median)
+1 1
+3 .
+12 12 12 12 12 12
+11 1 . 1 5 11 1 . 1 5 +2 line 11 1 . 1 5 11 1 . 1 5 11 1 . 1 5 1 11 1 .5
+10.5 10.5 10.5 10.5 10.5 -2 line 10.5
+10 10 10 10 10 10
+9.5 9.5 9.5 9. 9 5 9. 9 5 -3 line 9 9.5
+8. 9 5 8. 9 5 0 Line (median) 8. 9 5 8. 8 5 8. 8 5 8 8.5
+8 8 8 7.5 7.5 7.5
+7.5 7.5 7.5 7 7 7
+7 7 -2 line 7 6.5 6.5 6.5
+6.5 6.5 6.5 6 6 6
+6 6 -3 line 6 5.5 5.5 5.5
+5.5 5.5 5.5 5 5kg 5kg
+5 5 5 4. 4 5
+4.5 4.5 4.5 3.5 25 26 27 28 29 30 31 32 33 34 35 36
+4 4 4 3 Months
+3.5 3.5 3.5
+2 to 3 years
+3 3 3 13 14 15 16 17 18 19 20 21 22 23 24
+2.5 2.5
+2 2 Months
+1.5 1.5 1 to 2 years
+1 1
+0.5 0.5
+Birth Weight 4 5 6 7 8 9 10 11 12
+1 2 3 4 5 6 7 8 9 10 11 12 11 3 14 2 3
+WEEKS
+Interpretation of lines:
+Birth Weight 4 5 6 7 8 9 10 11 12
+1 2 3 l This Weight-for-Age Chart shows body-weight relative to age in comparison to the Median (0-line).
+Months l A girl whose weight-for-age is below the orange (-2 line), is underweight.
+l A girl whose weight-for-age is below the red (-3 line), is severely underweight.
+l If her line crosses a z-score line and the shift is away from the median, this may indicate a
+Birth to 1 year problem or risk of a problem.
+l If her line shifts away from her birth trend line, this may indicate a problem or a risk of a problem.
+SideBySide final layout.indd 17 2018/02/16 3:52 PM
+SideBySide final layout.indd 16 2018/02/16 3:52 PM ASSESS AND CLASSIFY THE SICK CHILD AGE 2 MONTHS UP TO 5 YEARS 69
+
+--- Page 72 ---
+GIRLS: Weight-for-age charts 3 to 5 years GIRLS: Height-for-age charts
+30kg 30kg birth to 5 years
+29.5 29.5
+29kg 29kg
+line 2
+27.5 27.5
+27kg 27kg 27kg
+26.5 26.5 26.5
+26 26 26
+25.5 25.5 25.5
+25 25 25
+24.5 24.5 24.5
+24 24 +2 line 24
+23.5 23.5 23.5
+23kg 23 23kg
+22.5 22.5 22.5
+22 22 22
+21.5 21.5 21.5
+21 21 21
+20.5 20.5 20.5
+20 20 20
+19.5 19.5 19.5
+19 19 19
+18.5 18.5 18.5
+5 17
+5 0 Line
+(median)
+17 17 17
+16.5 16.5 16.5
+16 16 16
+15.5 15.5 15.5
+15 15 15
+14.5 14.5 14.5
+14 14 14
+13.5 13.5 -2 line 13.5
+13 13 13
+12.5 12.5 12.5
+12 12 -3 line 12
+11.5 11.5 11.5
+11 11 11
+10.5 10.5 10.5
+10 10 10
+9.5 9.5 9.5
+9 9 9
+8.5 8.5 8.5
+8 8 8
+7.5 7.5 7.5
+7 7 7
+6.5
+5.5 49 50 51 52 53 54 55 56 57 58 59 60
+Months
+36 37 38 39 40 41 42 43 44 45 46 47 48 4 to 5 years
+INTERPRETATION OF LINES
+Months
+This Length/Height-for-Age Chart shows height relative to age in comparison to the Median green (0-line)
+3 to 4 years
+A girl whose length/height-for-age is below the orange -2 line, is stunted
+A girl whose length/height-for-age is below the red -3 line, is severely stunted
+
+--- Page 73 ---
+ASSESS AND CLASSIFY THE SICK CHILD AGE 2 MONTHS UP TO 5 YEARS 71
+
+--- Page 74 ---
+________________
+:egA
+elameF
+elaM
+:xeS
+__________________________________
+:emaN
+_______________
+:pmeT
+gk___________
+:thgieW
+mc__________
+:CH
+______________:emiT_________________
+:etaD
+hcaorppa
+ehtaerB
+seibaB
+gnipleH
+eht
+wollof
+,sey
+fI ?dereviled
+neeb tsuj ybab eht saH :KCEHC
+__________________________________________
+:ereh
+drocer
+,sey
+fI ?smelborp
+yna evah ybab eht seoD :KSA
+________________________________________________________________________________________________ _________________
+:ereh
+drocer
+,sey
+?htrib
+ecnis
+ytilicaf
+htlaeh
+rehtona
+ta erac deviecer ybab eht saH :KSA
+________________________________________________________________________________________________ ________________________________________________________________________________________________ ________________________________________________________________________________________________ ________________________________________________________________________________________________
+:yfissalc
+SYAWLA
+)STNAFNI
+GNUOY
+LLA(
+ECIDNUAJ
+DNA
+NOITCEFNI
+LAIRETCAB ELBISSOP ROF KCEHC
+aeonpa
+ssenlli siht htiw snoisluvnoc
+gnihtaerb
+tsaf
+____ :)deriuqer
+fi( taepeR ______ :etunim rep shtaerB
+ellenatnof
+gniglub
+gnitnurg
+ro gnirafl lasan gniwardni tsehc ereves
+)dloc
+sleef
+ro Co 5.53
+woleb(
+erutarepmet wol ro )evoba ro Co5.73( revef detalumits nehw sevom ylno
+seye
+morf egrahcsid
+ykcits eye morf gniniard sup
+gniniard
+sup si
+ro niks ot
+dnetxe ti seod ,sey fI ssender lacilibmu
+ereves
+ro ynam
+yeht era ,sey fI tneserp selutsup niks
+ega
+sruoh
+42 retfa
+gniraeppa
+ecidnuaj
+sruoh 42 naht ssel ega fi ecidnuaj selos dna smlap wolley
+sey
+?AEOHRRAID
+EVAH TNAFNI GNUOY EHT SEOD
+loots
+doolb
+)htnom
+1 <( tnafni
+gnuoy yrev syad _____rof aeohrraiD
+seye
+neknus
+elbatirri dna
+sseltser suoicsnocnu ro cigrahtel
+)sces
+2 >(
+ylwols
+yrev kcab
+seog
+ylwols kcab seog lamron :hcnip nikS
+LATINEGNOC
+ROF
+KCEHC
+,erofeb
+rekrow
+htlaeh yb nees neeb ton sah tnafni
+SMELBORP
+epahs
+lamronba
+,placs
+fo gnillewS
+:sngiS
+ytiroirP rof kcehC RPR rehtoM kcehC
+gnibbew
+,sgnillewS
+kceN
+etalap ro pil tfelC stluser
+lamronba
+eson
+htuoM
+,seyE
+,ecaF
+suna etarofrepmI evitisoP
+ecnaraeppa
+lausunU
+ailatineG
+suougibmA evitageN
+smelborp
+rehtO
+tnetap ton esoN nwonknU ylahpecorcaM si rehtoM ,evitisop
+:knurT
+dna
+sbmiL
+kcehC
+noisnetsid
+lanimodbA detaertnU
+sbmil
+noitisop
+lamronbA
+thgiew
+htrib wol yreV detaert yllaitraP )gk2 ≤(
+toof
+bulC
+a < detelpmoc xT
+smlap
+,seot
+dna
+sregniF
+lamronbA
+:kceN
+dna daeH kcehC yreviled erofeb htnom
+nemodba
+dna
+kcab
+,tsehc
+lamronbA
+ylahpecorciM
+ainreh
+ro sitset
+dednecsednU
+serutus
+ro ellenatnoF lamronba
+:yfissalc
+SYAWLA
+STNAFNI
+GNUOY
+LLA NI SROTCAF KSIR REDISNOC BT latinegnoc fo smotpmys/sngiS tnemtaert BT no si rehtoM
+yreviled
+retfa syad
+eerht naht erom rof latipsoh ot dettimdA htrib ta gk 2 naht ssel dehgiew tnafnI melborp latinegnoc ro lacigoloruen nwonK
+:yfissalc
+SYAWLA
+NOITCEFNI VIH REDISNOC
+tset geN
+tset soP
+tset
+oN ?tset )RCP( VIH na dah ybab eht saH
+?)enod
+saw
+tset eht
+erofeb
+skeew
+eht ni deftsaerb
+ro(
+deftsaerb gnieb dlihc eht si ,evitagen si tset
+on sey
+tset
+geN
+tset
+soP
+tset oN
+?tset
+VIH na dah rehtom eht sah ,detset ton dlihc
+
+--- Page 75 ---
+:yfissalc
+SYAWLA
+;)stnafni
+gnuoy
+lla(
+HTWORG
+ROOP
+MELBORP
+GNIDEEF
+ROF
+KCEHC NEHT
+sruoh
+semit
+______
+sey
+gnideeftsaerB
+sey
+gnideef
+htiw seitlucfifiD
+sruoh
+semit
+______
+sey
+sknird
+ro doof
+rehto gnivieceR
+__________________________________
+?ybab
+eht
+deef ot
+esu uoy
+od tahw ,sey
+thgiew
+wol
+ton
+thgiew
+wol
+ega
+rof thgiew tolP
+yrotcafsitasnu
+yrotcafsitas
+niag thgieW hsurhT
+,sknird
+doof
+rehto
+yna
+gnikat
+,sruoh
+42 ni
+semit
+naht
+ssel
+gnideef
+,gnideef
+ytlucfifid
+yna sah
+tnafni
+gnuoy eht
+:ereh
+sgnidnfi
+droceR
+.gnideef
+ssessa
+,latipsoh
+yltnegru
+refer
+noitacidni
+sah
+DNA
+ega rof
+thgiew wol
+GNIDEEFTSAERB
+SSESSA
+:stnafni
+deftsaerb-non
+roF
+sey
+?ruoh
+suoiverp
+ni deftsaerB
+?gniviecer
+tnafni
+eht
+etutitsbus
+klimtsaerb
+hcihW
+eht
+tup
+rehtom
+eht
+ksa
+,ruoh
+suoiverp
+eht ni def
+ton sah
+rehtom eht
+_______________________________________________
+tsaerb
+eht ot dlihc
+:tnemhcatta
+kcehc
+,setunim
+ruof rof
+deeftsaerb
+eht evresbO
+sey
+?srh
+ni nevig
+gnieb
+klim
+hguone
+sey
+?noitaraperp
+deef tcerroC
+sey
+tsaerb
+gnihcuot nihC
+sey
+?alumrof
+naht
+rehto
+sdiufl
+ro doof
+ynA
+sey
+nepo
+ediw htuoM
+puc
+?slisnetu
+gnideeF
+sey
+tuo
+denrut pil rewoL
+elttob
+sey
+htuom
+eht
+woleb
+naht evoba
+aloera eroM
+sey
+?yletauqeda
+denaelc
+slisnetU
+tnemhcatta
+dooG
+dehcatta
+llew
+toN
+dehcatta toN
+semitemos
+,skcus
+peed
+wols(
+ylevitceffe
+gnilkcus
+tnafni
+gnuoy eht
+?)gnisuap
+ylevitceffe
+gnilkcus
+toN
+lla ta
+gnikcus toN
+ylevitceffe
+gnilkcuS
+esoht
+kciT
+nevig
+ydaerla
+esoht
+enilrednU:
+)stnafni
+gnuoy
+llA(
+SUTATS
+NOITASINUMMI
+S’TNAFNI
+GNUOY
+EHT KCEHC yadot dedeen
+0VPO
+GCB
+htriB
+:yadot
+dedeen
+sesoD
+1VR
+1VCP
+1VPO
+1biH-BH-VPI-TPaD
+skeew
+2biH-BH-VPI-TPaD
+skeew
+:etad
+noitasinummi
+txeN
+HTLAEH
+S’REVIGERAC
+RO REHTOM
+EHT
+TUOBA
+KSA
+SMELBORP
+DNA
+SROTCAF
+KSIR
+REHTO
+REDISNOC
+)TNEMEGANAM
+DNA
+SGNIDNIF
+DROCER(
+TNAFNI
+GNUOY
+KCIS
+EHT TAERT
+_______________________
+:yadot
+noitazinummi
+yna
+eviG__________________________
+:ni pu-wollof
+rof nruteR
+_____________________________________
+:noitangiseD_________________________________________
+:emaN
+________________________________________
+:on
+CNAS
+__________________________________
+:erutangiS
+____________________________________
+:on tcatnoC
+
+--- Page 76 ---
+________________
+:egA
+elameF
+elaM
+:xeS __________________________________
+:emaN
+______________
+:pmeT
+gk___________
+:thgieW
+mc__________ :CH
+tisiv
+pu-wolloF
+tisiv
+tsriF
+:tisiV ______________:emiT_________________
+:etaD
+_____________________________________________________________
+?smelborp
+s’dlihc eht era tahW
+:yfissalc
+SYAWLA
+on sey
+SNGIS REGNAD
+LARENEG ROF KCEHC
+SSENLLI
+SIHT
+GNIRUD SNOISLUVNOC
+DEEFTSAERB
+RO KNIRD OT ELBA TON
+SUOICSNOCNU
+RO CIGRAHTEL
+GNIHTYREVE STIMOV
+sey ?GNIHTAERB
+TLUCIFFID RO HGUOC
+gnihtaerb
+tsaF
+etunim rep
+shtaerb ______ detnuoC
+syad ______ ?gnol woh roF
+ezeehW
+rodirtS
+gniwardni tsehC
+syad
+naht erom
+rof
+ezeehW
+ssenlli siht erofeb ezeehW
+:ksa ,ezeehw
+tneserp
+ta amhtsa rof tnemtaerT
+thgin ta hguoc tneuqerF
+loots
+eht
+doolB
+syad
+_____ ?gnol
+woh roF
+sey ?AEOHRRAID
+_______________________________________________________
+:nevig
+sah
+rehtom diufl tahw / hcum woH
+seye
+neknuS
+elbatirri
+ro sseltseR
+suoicsnocnu ro
+cigrahteL
+:noitidnoc lareneG
+ytsriht
+,ylregae
+gniknirD
+ylroop
+gniknird/knird ot elba toN
+)sces
+ylwols
+yreV
+ylwolS
+lamroN
+:kcab
+seog niks nemodba dehcniP
+syad
+_ _____?gnol
+woh
+rof reveF
+sey ?)evoba
+ro C°5.73
+ro leef ro yrotsih yb( REVEF
+ellenatnof
+gnigluB kcen ffitS
+enod
+toN
+evitageN
+evitisoP :tseT airalaM
+:ksir airalam fI .ksiR airalaM on sey ?SELSAEM
+selsaem
+htiw
+tcatnoC
+seye deR ro
+hguoC ro ,eson ynnuR
+hsar selsaeM reveF
+sreclu
+htuom
+peeD
+deduolc aenroC
+noitcefni VIH
+citamotpmyS
+ainomuenP
+sup
+gniniard
+seyE sreclu htuoM
+sey ?MELBORP RAE
+.rae
+morf gniniard
+nees suP ?thgin
+dlihc sekaW niap raE
+rae
+eht
+dniheb gnillews
+redneT syad
+_____
+rof :detroper egrahcsid raE
+on sey
+?)redlo ro dlo
+sraey
+3 nerdlihc rof( TAORHT EROS
+hguoC
+eson ynnuR
+hsar mrofinitalracS
+slisnot
+no etaduxe wolley/etihW
+slisnot degralnE
+:yfissalc
+SYAWLA
+nerdlihc
+llA
+NOITIRTUNLAM ROF KCEHC
+amedeO
+htgnel/thgieH
+rof thgieW
+CAUM
+thgieW
+teef
+htob
+erocs-z
+mc5.11 <
+thgieW woL yreV
+seY
+dna 3-≥
+erocs-z
+mc5.21 < - 5.11≥
+thgiew gnisoL
+dna 2-≥
+erocs-z
+mc5.21 >
+yrotcafsitasnu niag thgieW
+erom
+ro 2
+erocs-z
+yrotcafsitas niag thgieW
+_____:tH
+:yfissalc
+SYAWLA
+nerdlihc
+llA
+AIMEANA ROF KCEHC
+rollaP oN
+rollaP
+emoS rollaP ereveS
+ld / mg _______
+derusaem nibolgomeaH ,elap
+:yfissalc
+SYAWLA
+nerdlihc
+llA
+NOITCEFNI VIH REDISNOC
+tset
+VIH
+geN
+tset VIH
+soP ?tluser
+eht saw tahw ,sey
+?tset VIH na dah dlihc eht saH
+on sey
+TRA no dlihc si :evitisoP tseT
+tset
+VIH geN
+tset VIH soP
+tset oN ?tset
+VIH na
+dah rehtom eht sah ,tset on
+niag
+thgiew yrotcafsitasnU
+won ainomuenP :dnA
+hsurht larO
+shtnom 3
+tsap ni
+ro won aeohrraid tnetsisreP
+ega
+rof
+thgiew
+woL
+tnemegralne
+ditoraP
+tsap
+eht ni ro won egrahcsid raE
+niorg ro allixa ,kcen
+:fo
+erom ro 2 ni sdnalg degralnE
+:yfissalc
+SYAWLA
+thgiew
+ssoL
+skeew
+2 rof hguoC
+tcatnoc BT
+esolC
+nerdlihc llA KSIR BT
+LLEW GNIWORG
+TON
+syad7 rof reveF
+defiissalc
+eb dna
+tnemssessa
+BT lluf
+evah tsum BT FO KSIR
+ro BT
+FO KSIR HGIH htiw nerdlihc llA
+
+--- Page 77 ---
+:yfissalc
+SYAWLA
+sraey
+owt
+ega
+llew
+gniworg
+ton
+,aimeana
+GNIDEEF
+S’DLIHC
+SSESSA
+_____________________________________________________________
+?dlihc
+ruoy
+gnideef
+uoy era woH
+_________________________________________________________________________________________
+thgin
+eht
+gnirud
+def
+tsaerB
+yad
+eht
+gnirud
+semit
+________
+:deftsaerB
+klim
+eht
+evig
+ot____________________
+gnisU
+epyt
+______________
+:klim
+rehto
+neviG
+_____________:emit
+hcae
+klim
+rehto
+stnuomA
+.yad
+rep
+semit
+__________
+nevig
+klim rehtO
+_____________________________________________________
+:era
+esehT
+.sdiufl
+ro doof
+rehto
+neviG
+_________________________________________________________________________________________
+sdiufl
+rehto
+evig
+_________________gnisU
+.yad
+rep
+semit
+__________
+nevig esehT
+_______________________________
+?woh
+,sey
+ssenlli
+siht
+ni degnahc
+gnideeF
+_________________________________________________________________________________________ ______________________________________________
+?sgnivres
+eht
+era
+egral
+woH
+:lleW
+gniworG
+toN
+________
+?woh
+dna
+dlihc
+eht
+sdeef
+ohW
+nevig
+gnivres
+nwO
+_________________________________________________________________________________________
+STNEMTAERT
+ENITUOR
+EVIG
+DNA
+SUTATS
+NOITASINUMMI
+KCEHC
+nimatiV
+0VPO
+GCB
+htriB
+seY
+1VCP
+1VR
+1VPO
+1biH-BH-VPI-TPaD
+skeew
+enilrednU
+2biH-BH-VPI-TPaD
+skeew
+taht esoht
+elozadnebeM
+2VCP
+2VR
+3biH-BH-VPI-TPaD
+skeew
+neeb evah
+seY
+1selsaeM
+shtnom
+.nevig
+3VCP
+shtnom
+esoht kciT
+2selsaeM
+shtnom
+ydaerla
+4biH-BH-VPI-TPaD
+shtnom
+nevig
+sraey
+__________________________________________________________________________________
+:SMELBORP
+REHTO
+SSESSA
+DLIHC
+KCIS
+EHT TAERT
+.noitacfiissalc
+ereves
+rehto
+neve
+,ngis
+regnad
+a sah
+ohw
+dlihc
+yna refeR
+____________________________________
+:noitangiseD_________________________________________
+:emaN
+_______________________________________
+:on
+CNAS
+__________________________________
+:erutangiS
+____________________________________
+:on
+tcatnoC
+
+======================================================================
+  END OF DOCUMENT
+======================================================================

@@ -1,0 +1,15 @@
+======================================================================
+  Topic: Chest pain
+======================================================================
+  Source Document: Paediatrics STWs - Sepsis and Septic Shock
+  Source: ICMR
+  Document URL: https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952338_paediatrics_sepsis_and_septic_shock_in_children.pdf
+  Keywords: chest pain, cardiac, angina, myocardial infarction, heart attack, cardiovascular, cardiac pain
+  Extracted: 2026-07-21 07:22:36
+======================================================================
+
+#For severe acute malnutrition – consider SAM STW
+#For suspected Dengue follow Dengue Fever STW
+When to refer When to Suspect Cardiac Failure Complications
+• Shock does not improve after 2nd • History of underlying heart disease • Respiratory failure ( excessive increase in the respiratory
+fluid bolus • History of forehead sweating/ suck rest suck cycle rates and inability to maintain saturation> 94% with

@@ -1,0 +1,482 @@
+======================================================================
+  Topic: Referral recommendations
+======================================================================
+  Source Document: Standard Treatment Protocol of Emergency Health Service Package
+  Source: WHO
+  Document URL: https://cdn.who.int/media/docs/default-source/nepal-documents/hss_nepal/standard-treatment-protocol-of-emergency-health-service-package.pdf
+  Keywords: referral, transfer, specialist, hospital, secondary care, tertiary care, higher centre, consultation, escalation, admission
+  Extracted: 2026-07-21 07:25:10
+======================================================================
+
+in the series of consultative meetings of STP of EHSP development.
+I would also like to applaud the support and guidance of the Secretary of Ministry of Health
+and Population (MoHP) Mr. Laxman Aryal, Chief Specialists of MoHP Dr. Roshan Pokhrel and Mr.
+Mahendra Prasad Shrestha, Division Chiefs of MoHP- Chief of Policy Planning and Monitoring
+Division Dr. Gunaraj Lohani, Chief of Quality Standard and Regulation Division Dr. Bikash Devkota,
+at different levels while drafting and finalizing this protocol.
+In this regard, I would like to acknowledge the support and guidance of the Secretary of
+Ministry of Health and Population (MoHP) Mr. Laxman Aryal, Chief Specialists of MoHP Dr.
+Roshan Pokhrel and Mr. Mahendra Prasad Shrestha, Director General of Department of
+Health Services Dr. Dipendra Raman Singh, Division Chiefs of MoHP- Chief of Policy Planning
+ANNEX I: Schedule 2: Emergency Health Services 254
+ANNEX II: List of Essential Medicines 257
+Annex III: Patient Referral Form 270
+ANNEX IV: Participants of Pre Planning/ Preliminary Consultative
+Meeting with key government officials on STP of EHS 271
+Rule 8 commits that ‘every health institution shall immediately provide emergency services
+to patients that have come for treatment in such institution and, if it is necessary, the patient
+shall be admitted to the hospital’, while Rule 7 ensures that ‘if the emergency health services
+required to treat the patient are not available in a given health institution, the health
+institution shall immediately provide whatever emergency health services are available, and
+service, the service provided in response to emergency events of public health importance.2
+Emergency Medical Services (EMS), also known as ambulance services or paramedic services,
+are emergency services that provide urgent pre-hospital treatment and stabilization for
+serious illness and injuries and transport to definitive care.3 The purpose of emergency
+medical service is to stabilize patients who have a life-threatening or limb-threatening injury
+(1) Emergency health services shall be as mentioned in Schedule 2 (listed in the Annex
+I of this document).
+(2) General hospitals, specialist hospitals, specialised hospitals, teaching hospitals
+under the Institute of Health Sciences and other teaching hospitals shall provide
+emergency health services as mentioned in Schedule 2.
+(3) Ayurveda service centres, specialist Ayurveda hospitals and homeopathy hospitals
+shall provide emergency health services as per their related medical practices.
+(4) At least Primary Hospitals shall provide 24-hour emergency health services in
+accordance with this Regulation.
+(5) While providing emergency health services, priority shall be given on the basis of
+(7) Every health institution shall immediately provide emergency services to patients
+that have come for treatment in such institution and, if necessary, the patient shall
+be admitted to the hospital.
+(8) Notwithstanding anything mentioned elsewhere in this Regulation, if the patient
+seeking emergency health services cannot immediately pay the expenses of the
+recently by the Government of Nepal, depending on the resources available:
+1. Basic Health Service Centers (BHSC)
+2. Primary hospitals (up to 5-15 bedded hospitals)
+3. General hospitals (up to 50 bedded hospitals)
+--- Page 22 ---
+equipment present in the level of health facility where s/he is working are
+important factors that affect compliance to this STP.
+v. Care should be taken for arrangement of referral services when the health care
+provider is unable to manage the patient either due to lack of experience or the
+unavailability of necessary resources. Patients should be referred to facilities
+where the necessary competence, diagnosis and support facilities exist after
+providing the necessary emergency services and stabilizing the patient. A
+patient referral form has been provided in the annex.
+vi. The emergency drug list, referral form, bibliography and list of participants of
+the various consultative meetings are provided in the annexes.
+E: Events
+Stabilization
+Transfer Definitive care
+--- Page 26 ---
+occur as sudden or insidious and complete or partial. Airway management should be
+done in all forms of health facilities as per the resources and manpower available to
+stabilize the patient before referring the patient to higher centres.
+For Basic and Primary level facilities (up to 15 bedded hospitals):
+Positioning
+Positioning of the patient supine on a flat, firm surface with the arms along the
+--- Page 33 ---
+STANDARD TREATMENT PROTOCOL OF EMERGENCY HEALTH SERVICE PACKAGE
+For General hospitals and above (25-50 bedded and above)
+Advanced airway techniques:
+Intubation:
+Breathing management:
+Steps 1-3 should be followed by the Basic and Primary level health facilities.
+Management from step 4 onwards should be continued by the general hospitals and
+higher level health facilities.
+Steps Actions Descriptions
+Urine output
+Types of shock and its management
+(For Basic and Primary levels of health facilities and General Hospitals)
+Hypovolaemic Shock
+Clinical signs
+Aimed at preventing death and disability in seriously injured patients using the available
+resources. Primary trauma care should be provided by all the health workers from the
+basic levels, primary levels of health facilities and general hospitals before referring the
+patient to higher centres.
+Primary Trauma Care System
+Prevention
+Secondary survey
+Transfer
+--- Page 41 ---
+--- Page 42 ---
+• Adenosine only if regular and arrhythmic drug
+monomorphic • Expert
+• Antiarrhythmic infusion consultation
+• Expert consultation
+• Vagal maneuvers (if regular)
+• Adenosine (if regular)
+• Blockers or calcium channel
+blocker
+• Cᵦ-onsider expert consultation
+--- Page 51 ---
+• Electrolyte abnormality ( eg. hyperkalemia)
+Consider:
+• Transvenous pacing
+Thrombosis, Coronary
+• Evaluate and treat rapidly reversible etiologies
+• Involve expert consultation for continued
+management
+abnormality in lung (bronchiectasis), COPD Inj. Piperacillin–Tazobactam 4.5gm IV 6-8
+with frequent AE (more than 2 per year or hourly +
+more than 1 or more requiring hospital Inj. Azithromycin 500mg IV OD or
+admission)
+Second choice:
+Inj. Levofloxacin 750mg IV OD
+If improvement worsen, refer
+Discharge
+CTVS consultation
+Thoracotomy
+VATS
+Aim: Hb>10gm %, SBP>90mmhg
+If bleeding persists
+Urgent referral/ surgical
+intervention
+Bronchoscopy
+S/C 12 hourly contraindication
+Refer
+Admission for intensive care
+Surgical intervention (if needed)
+- Embolectomy
+Inj. 20% Mannitol 100ml IV
+Admission for intensive
+over 30 minutes.
+monitoring
+b) Reperfusion therapy
+1) PCI (Immediate referral after stabilization)
+2) Thrombolysis
+Indication
+3) Ventilatory Support
+Non- invasive- Bi PAP, CPAP
+Invasive: Referral for intensive/ cardiac care
+--- Page 102 ---
+Refer:
+– Inj. Flumazenil 0.2 mg/min IV stat
+- Neurosurgical consultation
+4) If suspected opioid overdose
+- ICU monitoring
+in 100ml NS over 30 min.
+If seizures continue,
+- Consider referral to higher centre after stabilisation
+Intubation
+- Inj. Midazolam infusion 0.1-2mg/kg/hr
+viewing LP reports.
+Disposition:
+Admission.
+Discharge after completing antibiotics dose and clinical improvement
+Maintain saturation of >94%
+If TIA is suspected: ABCD2 Score
+ABCD2 Score (Score of 4 or more needs admission and evaluation)
+Age ≥ 60 years =1
+BP≥140/90 mmHg at initial evaluation =1
+as infusion over 1 hour in 1-2 hrs, another
+Mechanical thrombectomy 15-20% in 6 hrs.
+- Referral to higher centre Refer if
+Surgery considered:
+- Large bleed with
+C: Secure IV access
+IV fluids for hypotension
+Refer to higher centre: Supportive
+Specific management management:
+IVIg Bed sores: Frequent
+Other causes ruled out
+Symptoms persist
+Discharge on oral medications Admission/ referral after stabilization
+Plan for UGI endoscopy
+Treat underlying disease
+Inj. Ceftazidime 2gm IV stat
+Reassess
+Admission/ Refer Discharge after 24- 48 hours
+Still symptomatic Asymptomatic and tolerating oral feeds
+n n
+Inj. Ceftriaxone 1gm IV stat
+Inj. Metronidazole 500mg IV stat
+Admission/ refer to surgical team
+Emergency surgical intervention
+Antibiotics
+Exploratory laparotomy and proceed
+Resection anastomosis
+(Inj. Ceftriaxone 1 gm IV + Inj. Metronidazole 500 mg IV stat)
+Exploratory laparotomy
+3) Pain management
+4) Antibiotics if evidence of infection
+Surgery consultation
+--- Page 147 ---
+If difficulty in passage of Foley catheter
+Suprapubic catheterization (if severe pain or
+anticipated delay in urological consultation)
+Seek urological consultation
+Treatment of underlying causes
+- Keep NPO
+Disposition Admission/ Urosurgery consultation
+Emergency exploration
+laparotomy/ deteriorates and surgical facility
+hysterectomy not available,
+Refer to higher centre after
+stabilization
+Plan for Caesarean section If shock persists or patient deteriorates
+and C-section facility not available,
+Refer to higher centre with C-section facility
+after stabilization
+Atonic
+Surgical intervention
+(Refer to higher centre after stabilization)
+Uterine artery ligation
+B-lynch suture
+for shock and reassess
+If shock persist or patient deteriorates,
+Refer to higher centre after stabilization
+--- Page 168 ---
+mother and foetus. It is usually seen at 8-12 weeks of gestation. It may lead to fluid and
+electrolyte imbalance, weight loss of 5% or greater; and nutritional deficiency requiring
+hospital admission. The etiology is not well understood and it is thought to be caused by
+endocrine, infectious, psychosocial, and hereditary factors.
+Clinical Features:
+Evaluate and follow up in OPD
+Severe (Urine acetone positive with signs of dehydration)
+Admission
+IV fluids 4 hourly
+Inj. Metoclopramide 10mg IV BD, or
+Then 100 mg IV TDS
+5 Inj. Tetanus toxoid 0.5ml IM stat
+Transfer for
+definitive care
+Intensive monitoring
+abdomen
+(Avoid if suspected base of skull
+Transfer for fracture)
+definitive care 5. Foley catheterization
+(Avoid if blood in urethral meatus)
+Refer if unstable
+Surgical intervention Surgical thoracotomy if
+- Initial blood loss in chest
+Secondary Survey E: Exposure
+1. Log roll
+Stabilize and transfer
+2. Wound management
+for definitive care
+visible blood Initiate antibiotics.
+Emergent dental
+referral
+Temporomandibular Joint (TMJ) Dislocation
+TMJ consists of the articulation of temporal and mandibular bones. TMJ dislocation is a
+If failure to reduce or
+If severe pain post reduction, suspect fracture
+Discharge with instruction: Urgent referral to dental surgeon
+1. Avoid extreme opening of jaw (3 1. TMJ dislocation with fracture
+weeks) 2. Failure to reduce after multiple
+Admit and monitor
+o if K+ corrected, discharge and follow up.
+o If K+ not corrected, consider referral for dialysis and needful.
+--- Page 188 ---
+• Monitor and discharge If not responsive to treatment
+• Treat underlying cause
+Plan for Dialysis/ Referral
+--- Page 189 ---
+Look for underlying
+treatable causes
+Referral
+--- Page 194 ---
+Correct hypoglycemia
+Admission for intensive monitoring OR
+Refer to higher center.
+3. Topical antibiotics: Ciprofloxacin eye drops, Ofloxacin eye drops
+Referral for specialist consultation
+--- Page 199 ---
+Eye Drops
+• Ciprofloxacin
+• For specialist consultation
+• Treatment of complications
+Coagulopathy
+Disposition
+ENT referral
+--- Page 201 ---
+pack after 24-48 hours)
+• Posterior nasal packing
+• Admission
+* Application of ribbon gauze
+soaked in 2% lignocaine with
+strong salt solution
+No improvement
+Referral to higher centre
+--- Page 203 ---
+Full thickness <2% in anyone
+No major burn
+Rest should be hospitalized.
+--- Page 206 ---
+• Anxiolytics • Antibiotics (if needed)
+Inj. Cloxacillin 500mg IV stat /QID
+Minor Burns Disposition Admission Criteria
+• Provide analgesics • 10-15% burn in children
+• Clean with water • > 20% burn in adult
+ECG, Cardiac enzymes
+Management
+Scene and Pre-hospital care
+Resuscitation: ABC
+Supportive management
+Scene and
+- Do not touch or pull patient
+pre-hospital care
+without severing the source of
+current
+- DC shocks if ventricular fibrillation
+- Start CPR if cardiac arrest.
+Admission / refer to Discharge (after 12
+higher centres hrs observation)
+• Cardiac arrhythmias • Asymptomatic
+• Renal failure, patients
+If symptoms subside If symptoms persist/
+and patient conscious worsen
+Discharge on oral - Plan referral after
+medications stabilization
+- Tab. Lorazepam 2mg
++ - Inj. Thiamine 200mg IV stat / TDS
+- Tab. Thiamine 100mg PO - Adjunct: Inj. Haloperidol 2.5-5mg IV sos.
+Discharge Admission / Psychiatric consultation
+Reassess and taper Or
+dose during follow up Referral after stabilization
+--- Page 213 ---
+CIWA-Ar score <8 — Detoxification may not be needed. Can be discharged
+CIWA-Ar score 8 to 15 — Discharge with ambulatory medical detoxification
+CIWA-Ar score >15 - Admission
+--- Page 216 ---
+- Inj. Haloperidol 5mg IV stat
+- Inj. Diazepam 5mg-10mg IV stat , then
+- Admission/refer to psychiatrist
+--- Page 222 ---
+ampules IV stat
+Refer to higher centre
+ICU Monitoring/ CCU Monitoring
+If improvement, Emergency observation for 4-5 days → Discharge
+If deteriorates, ICU admission/ referral
+--- Page 235 ---
+- Multi-organ failure
+- Coma
+Discharge ICU admission
+Refer for specialist
+care/ consultation
+--- Page 236 ---
+5. Disposition
+• Observation for 24-48 hours : discharge if asymptomatic
+• If not, ICU or referral for admission.
+--- Page 239 ---
+If no symptoms observe for If not:
+24-48 hours and discharge • ICU Admission
+• Referral
+--- Page 240 ---
+Observation for 5 days- if improvement – discharge
+If no improvement- Refer to higher centre after stabilisation.
+--- Page 241 ---
+Deterioration: Deterioration:
+ICU/ Referral 1) Encephalopathy, FHF
+2) Progressive
+coagulopathy
+Rapid transport to health facility.
+Do's Dont's
+• Early transfer of patient to nearest health • Avoid tight tourniquet
+facility • If already applied, do not release it unless
+• If patient is vomiting or having difficulty in treatment is started.
+support support May need discharged
+Needs Needs ventilatory Swelling
+admission admission support needs to be
+May need monitored
+fasciotomy
+Needs
+admission
+--- Page 248 ---
+Inj. Chloramphenicol 50mg/kg/day
+If obstruction worsens
+Urgent referral
+Endotracheal intubation
+Tracheostomy
+Moderate to severe
+Treat fever with paracetamol
+15mg/kg/dose
+Encourage oral liquids Racemic epinephrine (2.25%) diluted with
+drawing: antibiotic breathing
+Severe and General First dose
+Pneumonia referral to danger antibiotic
+facility for signs: † and referral
+injectable Severe to facility
+General
+meatus, neonatal sepsis)
+16 Common emergency health services
+Injuries and Dressing on injuries and wounds, necessary referral and counselling
+wounds
+Stitching of cuts, necessary referral and counselling
+Treatment of abscess or boil, necessary referral and counselling
+Common Shock: Management and necessary referral
+emergency
+Assessment of unconsciousness: Preliminary management, necessary
+conditions
+treatment and referral
+Convulsion: Management and necessary referral
+Serious injuries from accidents: Stabilisation, necessary management
+and referral
+Fracture, joint subluxation, dislocation: Stabilisation, diagnosis,
+management of pain, referral and counselling
+Burn and scald: Provisional diagnosis, symptomatic treatment, referral
+and counselling
+Poisoning: Preliminary management including gastric lavage, use of
+available antidote and necessary referral
+Drowning: Preliminary management and necessary referral
+Snake bite Primary treatment, referral and counselling
+--- Page 275 ---
+--- Page 288 ---
+ANNEX III: Patient Referral Form
+Patient Information: History and Physical Findings:
+Name:
+Address:
+Occupation: Treatment received:
+Date of admission:
+Time of admission:
+AM/PM
+Reason for referral: At the time of referral:
+GCS
+Temperature
+Provisional diagnosis at the time of referral: R/R
+Pulse
+SpO
+Name of treating health worker: Phone No.:
+Phone No.:
+Mode of transport: Monitoring during transfer:
+Ambulance
+Others: (Please Specify) Treatment received during transfer:
+Escorting personnel:
+Feedback from the receiving health
+with key government officials on STP of EHS
+SN. Name Designation Institution
+1 Mr. Mahendra Prasad Chief Specialist MoHP
+Shrestha
+2 Dr. Dipendra Raman Singh DG DoHS
+2 Dr. Shree Ram Tiwari Emergency Medicine Expert/Reviewer MoHP
+3 Dr. Pomawati Thapa Section Chief CSD
+4 Dr. Ashis Shrestha Emergency Medicine Expert/Reviewer Patan Hospital
+5 Dr. Sanu Krishna Shrestha Emergency Medicine Expert/Reviewer Dhulikhel Hospital
+6 Dr. Ajay Singh Thapa Emergency Medicine Expert/Reviewer Grande Int.
+Hospital
+7 Mr. Bharat Mani Marhatta, Sr. Pharmacy Officer CSD
+8 Ms. Nilam Kumari Singh Nursing Officer CSD
+1 Mr. Laxman Aryal Secretary MoHP
+2 Dr. Roshan Pokharel Chief Specialist MoHP
+3 Mr. Mahendra Prasad Shrestha Chief Specialist MoHP
+4 Dr. Dipendra Raman Singh DG DoHS
+5 Dr. Bikash Devkota Chief, QSRD MoHP
+28 Dr. Sujan Shrestha MO CSD
+29 Mr. Deepak Raj Bhatta PHO CSD
+30 Dr. Ajay Singh Thapa Emergency Medicine Expert/Reviewer Grande Int. Hospital
+31 Dr. Sanu Krishna Shrestha Emergency Medicine Expert/Reviewer Dhulikhel Hospital
+32 Dr. Ashis Shrestha Emergency Medicine Expert/Reviewer Patan Hospital
+33 Mr. Bharat Mani Marhatta Sr. Pharmacy officer CSD
+2. Textbook of Adult Emergency Medicine. 4th Edition. Peter Cameron
+3. Rosen’s Textbook of Emergency Medicine. 9th Edition
+4. The Massachusetts General Hospital Handbook of Internal Medicine. Pocket book.
+6th Edition
+5. Primary Trauma Care Course manual for trauma management in locations with
+10. Essential Pediatrics. 7th Edition. OP Ghai.
+11. Advanced Obstetric life support (ALSO). 2014
+12. Pocket Book of Hospital Care for Mothers. Guidelines for Management of Common
+Maternal Conditions. WHO SEARO. 2017.
+13. Emergency Neurological Life support (ENLS) 2019
+19. Manual of Medical Emergencies. Third Edition. Gopal Prasad Acharya.
+20. Emergency. 3rd Edition. 2015. PAHS.
+21. Tansen Clinical Guidelines. 2018. United Mission Hospital Tansen
+22. The ICU book. 4th Edition. Paul Marino.

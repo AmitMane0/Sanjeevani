@@ -1,0 +1,107 @@
+======================================================================
+  Topic: Common infectious diseases
+======================================================================
+  Source Document: Emergency and Injury Care at District Hospitals (NITI/AIIMS Study)
+  Source: AIIMS
+  Document URL: https://www.niti.gov.in/sites/default/files/2023-02/AIIMS_STUDY_2_0.pdf
+  Keywords: infectious, infection, bacterial, viral, antimicrobial, antibiotic, epidemic, outbreak, sepsis, dengue, malaria, typhoid, cholera
+  Extracted: 2026-07-21 07:22:27
+======================================================================
+
+in India. RTIs alone contribute to 1.5 Lakh deaths annually. Approximately 2 persons died of
+heart attack every hour in 2015-16. Currently, Non Communicable Diseases alone account for
+~62% of deaths in India and Communicable infections, Maternal, New born account for ~27%
+of deaths. Most of these deaths present as emergency conditions. In fact, as per one estimate
+more than 50% of deaths and 40% of total burden of disease in Low Middle Income Countries
+transfer-in/out and handling of death. Further, policies for triaging (17%) and disaster
+management were found only in 26% of District Hospitals.
+ Specific protocols for definitive care for chest pain, suspected sepsis, stroke, trauma and
+cardiac arrest were found lacking across hospitals. Similar patterns were seen for Disaster
+management planning and systems to enforce continuous quality improvements.
+As per a study, injuries alone accounted for 14% of the burden of disease among adult in 2002.
+It is thus challenging to define the burden of disease addressed by emergency medical systems.
+Emergency medical system is a set of diseases encompasses of communicable infections, non-
+communicable conditions, obstetrics and injuries. Patients with all these conditions may present
+to the emergency medical system either in the acute stages (such as diabetic hypoglycaemia,
+Despite tremendous improvement in health care delivery in the SEAR over recent decades, high
+rates of injuries and cardiovascular emergencies, now among the leading causes of death, co-exist
+with persistent high rates of infectious disease and maternal and infant mortality in some areas.
+Timely, quality emergency care prevents death and disability from all of these conditions, but
+ECS are still under-developed in many SEAR countries. 90% of deaths and 84% of DALYs were
+country, due to rapid economic growth and urbanization, it faces the ills of both an under-
+developed as well as developed economy. Every day, India faces the dual challenges posed
+by emergencies related to infections and communicable diseases and those related to chronic
+diseases and trauma.
+Pre-hospital care is being provided by the state government regulated ambulances in many states
+emergency care. District hospitals often lack trained staff, adequate infrastructure, and supply of
+consumables.(14)Triage is rarely practiced. As a result, impressive but non-life-threatening extremity
+trauma may take precedence over bacterial meningitis or myocardial infarction.
+There are no dedicated trauma surgeons and very few designated trauma centres in India.
+Orthopedic surgeons lead the trauma response in 50% of facilities.(15) In the remainder; the
+Emergency Medicine (EM) Departments are the front line for the community during a disaster.
+A disaster is defined as that time, when the need for staff, supplies and space exceed resources
+due to an extraordinary stress on a community, e.g. earthquake, biological outbreak or terrorist
+attack. As a result, Disaster Medicine has been, and continues to be, an important focus for
+Emergency Medicine. The Emergency Department (ED) is the place to train, set standards for
+Government Multispeciality Hospital, Sector 16, Chandigarh) had alert system for cardiac
+arrest, 3% district hospital had alert system for trauma, 3% district hospital had alert
+system for chest pain, only 3%district hospital had alert system for sepsis and 5% district
+hospitals had alert system for stroke (table 19 and figure 20).
+Table 19: Summary of Emergency Care protocols in District Hospitals
+Trauma 1 1 13 0 0 19
+Chest Pain 1 0 14 0 0 19
+Sepsis 1 2 12 0 0 19
+Stroke 2 0 13 0 0 19
+Figure 20: Representation of Emergency Care protocols in District Hospitals
+Disaster Management (>300 beds) (n=15) (<300 beds) (n=19)
+Yes Partial No Yes Partial No
+Disease Management Outbreak Plan 6 3 6 1 7 11
+Surge Capacity 7 3 5 1 9 9
+Separate Decontamination Area at ED
+Hospitals in India
+In district hospitals >300 beds, it was observed that only 18% district hospitals had
+documented disease outbreak management plan, 20% district hospitals had surge capacity,
+only 3% district hospital (Government Multispeciality hospital, Sector-16, Chandigarh)had
+separate decontamination area for ED entrance, 20% district hospitals had separate disease
+disaster as shown in table 21 and figure 22.
+In district hospitals <300 beds, it was observed that only 3% district hospital (Coronation
+Hospital, Dehradun) had documented disease outbreak management plan, 3% district
+hospital (District Hospital, Ganderbal) had surge capacity, none of the district hospital
+had separate decontamination area for ED entrance, 5% district hospitals (Civil Hospital,
+Peak Expiratory Flowmeter 0 28 3 28
+Microscopy: Thin & Thick Smear 12 17 28 7
+Rapid Diagnostic Test (Malaria) 12 17 29 3
+CSF: Microscopy & Gram staining 3 25 11 20
+referral hospital, Kebbi state, Nigeria. International Journal of Gynaecology and Obstetrics
+1997;59 Suppl 2:S75-81
+25. World Health Organization. Management of the child with a serious infection or severe
+malnutrition: guidelines for care at the first-referral level in developing countries. Geneva:
+WHO, Department of Child and Adolescent Health and Development; 2000.
+Pain? Interview
+Verify written SOP &
+12. Do you have alert system: Sepsis? SCORE
+Interview
+No.
+Admin interview/ See Plan
+Do you have disease outbreak document [e.g. for Dengue,
+1 SCORE
+management plan? malaria etc. and other community
+emergencies]
+Admin interview/ Facility visit
+Admin interview
+Do you have dedicated staff (Dedicated staff can be: Patient
+1. for gap identification and loop safety nurse, Infection control nurse, SCORE
+closure? Emergency nurse coordinators,
+Quality manager)
+Do you have dedicated Isolation rooms Negative pressure and separate AHUe.g.
+5. Score
+(Emergency Infections)? Swine flu/Ebola pts.
+6. Do you have dedicated minor OT? Score
+Do you have provision for Emergency
+17. Thromboelastogram (TEG) Score Score Remarks
+18. Peak expiratory Flowmeter Score Score Remarks
+19. Microscopy: Thick & Thin smear (For Malaria parasite & Score Score Remarks
+Gram staining)
+20. Rapid diagnostic test for Malaria (Card test) Score Score Remarks
+21. CSF: Microscopy & Gram staining Score Score Remarks
+22. Portable USG (Bed side/Point of Care) Score Score Remarks

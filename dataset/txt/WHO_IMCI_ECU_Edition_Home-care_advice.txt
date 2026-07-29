@@ -1,0 +1,481 @@
+======================================================================
+  Topic: Home-care advice
+======================================================================
+  Source Document: Integrated Management of Childhood Illness (ECU Edition)
+  Source: WHO
+  Document URL: https://knowledgehub.health.gov.za/system/files/elibdownloads/2023-05/2022%20IMCI%20chart%20booklet_final.pdf
+  Keywords: home care, self-care, home management, home remedy, oral rehydration, rest, monitoring, follow-up, home treatment, conservative management
+  Extracted: 2026-07-21 07:25:41
+======================================================================
+
+Penicillin 12 Treat Low Blood Sugar 35 Counsel the Caregiver
+Diazepam 35
+Cephalexin 12 Advise Caregiver to Give Home Care 45-46
+Ceftriaxone 35
+Give ARV Prophylaxis: Nevirapine (NVP) 12 When to Return 45
+Stabilising Feed (F-75) 35
+Give ARV Prophylaxis: Zidovudine (AZT). 12
+Oxygen 36 Give Follow-up Care
+Diarrhoea 12
+Local Infections 12 Nebulised Adrenaline 36 Pneumonia 47
+Counsel the Caregiver Classification 36 Diarrhoea 47
+Prednisone for Stridor or Recurrent Wheeze 36
+Advise Caregiver to Give Home Care 14 Penicillin Persistent Diarrhoea 47
+When to Return 14
+Dysentery 47
+Give Follow-up Care Oral Medicines Not Growing Well 48
+Local Bacterial Infection 15 Amoxicillin 37 Feeding Problem 48
+Jaundice 15 Azithromycin 37 Anaemia 48
+Support Mothers to Breastfeed 17 Feeds 20 Adapted WHO Clinical Staging 53 Non-itchy Skin Rash 63
+Successfully 17 Appetite Test 20 First-line ART Regimens for Children 53 Drug and Allergic Reactions 64
+Breastfeeding Assessment Feeding Assessment 21 Follow-up Care for Children on ART:
+Support on Expressing Breastmilk and 18 Counsel the Caregiver about Follow the 7 Steps 54- 56
+Cup Feeding Feeding Problems 22 Routine Laboratory Tests 58
+• Ensure that an infant who has come for an INITIAL VISIT (i.e. because they are sick) is fast-tracked
+• Measure the infant’s weight and temperature
+IF THE INFANT BEEN BROUGHT TO THE FACILITY IF THIS IS A FOLLOW-UP VISIT: IF THE YOUNG INFANT HAS BEEN BROUGHT FOR
+BECAUSE S/HE IS SICK (INITIAL VISIT): • Complete the YOUNG INFANT assessment A ROUTINE POST-NATAL OR WELL CHILD VISIT:
+• URGENTLY ASSESS and CLASSIFY for POSSIBLE including ASSESS and CLASSIFY for POSSIBLE • Complete the YOUNG INFANT assessment
+SERIOUS BACTERIAL INFECTION (p. 3) SERIOUS BACTERIAL INFECTION (p. 3) including ASSESS and CLASSIFY for POSSIBLE
+• Then complete the YOUNG INFANT assessment (p. 4 - 10) • Provide FOLLOW-UP CARE (p. 15) SERIOUS BACTERIAL INFECTION (p. 3)
+• Provide treatment (including pre-referral treatment and • Counsel the caregiver on Home Care for the • TREAT (if necessary)
+referral if required) Young Infant and When to Return (p. 14) • Counsel the caregiver on Home Care for the
+• Counsel the caregiver on Home Care for the Young Infant • Assess breastfeeding and support the mother Young Infant and When to Return (p.14)
+and When to Return (p. 14) to successfully breastfeed the infant • Assess breastfeeding and support the mother to
+• Assess breastfeeding and support the mother to success- (p. 17 - 18) successfully breastfeed the infant (p. 17 - 18)
+discharge of eyes is present (p. 13)
+• If the discharge is purulent, give one dose of Ceftriaxone (p.
+12). Follow-up after one day (p. 15).
+• Teach the caregiver to treat local infections at home (p. 13)
+and counsel on home care for the young infant (p. 14)
+• Follow-up in 2 days (p. 15)
+• None of the above signs ON
+LAIRETCAB NOITCEFNI
+• Counsel the caregiver on home care for the young infant (p.
+14)
+• Any jaundice if age less than 24 hours
+ECIDNUAJ • Advise the caregiver to return immediately if palms and soles
+appear yellow (p. 15)
+• Follow-up in 1 day (p. 15)
+• If the young infant is older than 14 days, refer for assessment
+• No jaundice ON
+• Look at the young infant’s ALL YOUNG
+palms and soles. Are they INFANTS
+• Counsel the caregiver on home care for the young infant (p. yellow?
+• Lethargic or
+unconscious?
+• Restless and irritable?
+• Look for sunken eyes
+• Pinch the skin of the
+• Keep the infant warm on the way to hospital (p. 11)
+• Refer URGENTLY
+• Restless, irritable
+• Sunken eyes
+• Skin pinch goes back slowly
+• Advise mother to continue breastfeeding
+• Give zinc for 14 days (p. 41)
+• Counsel the caregiver on home care for the young infant
+(p. 14)
+• Not enough signs to classify as
+• If exclusively breastfed, do not give other fluids except SSS
+• Diarrhoea lasting 14 days or more
+EREVES
+CLASSIFY YOUNG
+INFANT
+• Give BCG on completion of INH or TB treatment
+• Ask about the caregiver’s health, and treat as necessary (p. 10)
+• Provide follow-up (p. 51)
+• Mother on TB treatment for
+more than 2 months before
+• Consider HIV infection in the infant (p. 7)
+• Infant weighed less than 2 kg
+at birth
+• Assess feeding and encourage breastfeeding (p. 21 - 23)
+• Conduct home visits to assess feeding and growth
+• Encourage mother to attend follow-up appointments and refer to other services if indicated
+(further medical assessment, social worker, support group)
+• Make sure that the birth has been registered and that the child is receiving a child support grant
+• Refer to other available services if indicated (social worker, community based organisations)
+• No risk factors
+• Counsel the caregiver on home care for the young infant (p. 14)
+KSIR
+SROTCAF
+--- Page 9 ---
+• Ask about the caregiver’s health, and ensure that she is receiving the necessary care and
+treatment.
+• Provide long term follow-up (p. 57)
+• Infant is receiving ARV prophylaxis
+:DESOPXE-VIH
+• Repeat HIV PCR test according to testing schedule. Reclassify on the basis of the test result.
+• Ask about the caregiver’s health, and ensure that she is receiving the necessary care and treatment.
+• Provide follow-up care (p. 50)
+• Infant has completed ARV
+prophylaxis
+• Check the mother’s VL at delivery and if suppressed repeat VL every 6 months while breastfeeding.
+• Infant has a negative HIV PCR test
+AND
+EVITAGEN
+• Stop cotrimoxazole prophylaxis
+• Mother is HIV-positive -VIH
+DESOPXE
+- If mother on ART: check the mother’s VL at delivery and if suppressed repeat VL every 6 months while
+breastfeeding
+• Provide long term follow-up (p. 50)
+• No HIV test done on mother
+• HIV test result not available
+pregnancy or since the child was born?
+• If YES, was the test negative or positive?
+• Retest the mother at the 10 week visit, 6 month visit and every 3 months while breastfeeding
+• If thrush, treat and teach the mother to treat for
+thrush at home (p. 13)
+• More than 10% weight loss in
+the first week of life
+• Advise the mother to breastfeed as often and for
+as long as the infant wants, day and night
+• If less than 2 weeks old follow-up in 2 days (p. 15)
+• If more than 2 weeks old follow-up in 7 days (p.
+15)
+• Not low weight for age and
+GNIWORG
+• Praise the mother for feeding the infant well
+• Counsel the caregiver on home care for the young
+infant (p. 14)
+• If thrush, treat and teach the caregiver to treat it at home
+(p. 13)
+• Check for feeding problem (p. 21)
+• Counsel about feeding (p. 19 - 20)
+• If more than 2 weeks old follow-up in 7 days (p. 15)
+no other signs of inadequate
+Non-breastfed infants
+emphasising the need for good hygiene (p. 14)
+• Praise the caregiver
+--- Page 16 ---
+COUNSEL THE MOTHER OR CAREGIVER
+ON HOME CARE FOR THE YOUNG INFANT
+1. FLUIDS AND FEEDING
+• Ensure good communication with the mother to promote early and exclusive breastfeeding (p. 17—18)
+• Assess any needs of the family and provide or refer for management
+5. WHEN TO RETURN
+FOLLOW-UP VISITS nt has:up in: WHEN TO RETURN IMMEDIATELY:
+If the infant has: Follow-up in: Advise caregiver to return immediately if the young infant has any of these signs:
+JAUNDICE 1 day • Breastfeeding poorly or drinking poorly
+LOCAL BACTERIAL INFECTION: Purulent discharge of eye • Irritable or lethargic
+--- Page 17 ---
+GIVE FOLLOW-UP CARE FOR
+If there is a new problem, assess, classify and
+treat the new problem using the ASSESS AND
+• Skin pustules: Are there many or severe pustules? changes in feeding, ask her to bring the young infant back again after 5 days
+• If the young infant has POOR GROWTH (low weight for age or has poor weight gain), ask the caregiver to return again
+Treatment: after 5 days to measure the young infant’s weight gain. Continue follow-up until the weight gain is satisfactory
+• If condition remains the same or is worse, refer • If the young infant has lost weight, refer
+• If condition is improved, tell the caregiver to continue giving the antibiotic and
+• If palms and soles yellow, refer • If the infant is no longer low weight for age, praise the caregiver and encourage her to continue
+• If palms and soles not yellow and infant feeding well, counsel mother to • If the infant is still low weight for age, but is gaining weight, praise the caregiver. Ask her to have her infant weighed
+continue breastfeeding and to provide home care again within 14 days or when she returns for immunisation, whichever is the earlier
+• If you are concerned about the jaundice, ask the mother to return after one or
+two days or if the jaundice becomes worse EXCEPTION:
+• Ask open-ended questions
+• Be respectful and understanding
+• Use responses and gestures that show interest
+• Listen to the family’s concerns and encourage them
+• Reflect back what the caregiver says
+TIPS TO HELP A MOTHER BREASTFEED HER BABY
+• Express a few drops of milk on the baby’s lip to help the baby start breastfeeding
+• For low birth weight baby give short rests during a breastfeed
+• If the baby coughs, gags, or spits up when starting to breastfeed, the milk may be letting down too fast for the baby.
+Teach the mother to take the baby off the breast if this happens
+• Make sure mother is sitting comfortably – a little forward
+• Show her how to cup the breast just behind her areola
+• Squeeze the breast gently, using thumb and the rest of fingers in a C shape. This shouldn’t hurt (don’t squeeze the nipple
+directly as you’ll make it sore and difficult to express). Release the pressure then repeat, building up a rhythm. Try not to slide
+the fingers over the skin
+• Tip the cup so that the milk just reaches the baby’s lips
+- Boil the container and lid for 10 minutes before use to sterilise them
+• The cup rests lightly on the baby’s lower lip and the edge
+- If the mother is literate, teach her to write the time and date the milk was
+of the cup touches the outer part of the baby’s upper lip
+Birth 3 kg 400ml 8 X 50ml - To children from food-insecure households
+2 weeks 3 kg 400ml 8 X 50ml • For this group of children special attention to nutrition counselling, interventions to address food security
+and follow-up care to assess response is crucial
+6 weeks 4 kg 600ml 7 X 75ml
+• The provision of RUTF for children who are stunted is not recommended
+• Offer small, frequent feeds. Try when the child is alert and happy, and give more food if he/she
+If the child is less than 6 months old, and:
+shows interest
+• Clear a blocked nose if it interferes with feeding
+• the child is taking foods or fluids other than breastmilk: • Offer soft foods that don’t burn the mouth, if the child has mouth ulcers / sores e.g. eggs,
+• Greet the caregiver
+• ASK THE CAREGIVER WHAT THE CHILD’S PROBLEMS ARE
+• Determine if this is an initial or follow-up visit for this problem
+• If follow-up visit, use the follow-up instructions on pages 47 - 51
+• If initial visit, assess the child as follows:
+ASSESS CLASSIFY TREATMENT
+• Soothe the throat and relieve the cough (p. 44)
+• Advise caregiver when to return immediately (p. 45)
+• Follow-up in 2 days (p. 47)
+• No signs of pneumonia or very severe disease
+HGUOC DLOC
+FAST BREATHING
+• Give salbutamol via spacer for 5 days (p. 40)
+• Follow-up in 5 days if still wheezing (p. 47)
+If the child is: Fast breathing is:
+• 2 months up to 12 months • 50 or more breaths per minute
+• Look for sunken eyes AND
+• Offer the child fluid. Is DIARRHOEA
+possible
+Two of the following signs:
+• Drinks eagerly, thirsty
+• Advise caregiver to continue breastfeeding and feeding
+• Give zinc for 2 weeks (p. 41)
+• Advise the caregiver when to return immediately (p. 45)
+• Give additional dose of Vitamin A (p. 34)
+• Follow-up in 5 days (p. 47)
+• Dehydration present
+• Treat for 3 days with ciprofloxacin (p. 37)
+• Advise when to return immediately (p. 45)
+--- Page 29 ---
+• Treat for other causes
+• Follow-up in 2 days if fever persists (p. 49)
+• Any general danger sign
+• Stiff neck or bulging fontanelle
+• Notify confirmed malaria cases
+• Malaria test not done and PNEUMONIA
+• Malaria test not done and no other
+--- Page 30 ---
+NOITCEFNI • Give amoxicillin for 5 days (p. 37)
+• If ear discharge: Teach caregiver to clean ear by dry wicking (p. 44) • Give paracetamol for pain (p. 40). Give for two days.
+• Follow-up in 5 days if pain or discharge persists (p. 49)
+• Follow-up in 14 days (p. 49)
+• Pus is seen draining from the ear
+• Treat pain and fever (p. 43)
+• Soothe the throat with a safe remedy (p. 44)
+• Follow-up in 5 days if symptoms worse or not resolving (p. 49)
+• Not enough signs to classify as streptococcal
+sore throat
+• Advise caregiver when to return immediately (p.45)
+• If feeding problem follow up in 7 days (p. 48)
+• If no feeding problem, follow-up after 14 days (p. 48)
+• Weight for length/height greater than
++2 z-score
+• Treat for worms if due (p. 34)
+• Follow-up in 14 days (p. 48)
+• No pallor. ON
+AIMEANA
+• Give cotrimoxazole prophylaxis from 6 weeks (p. 38)
+• Ask about the caregiver’s health and manage appropriately
+• Infant is receiving ARV
+• Ask about the caregiver’s health, and ensure that she is receiving
+the necessary care and treatment
+• Negative HIV test
+• Repeat HIV testing when indicated. Reclassify the child based on
+the test result
+• Negative HIV test.
+• Counsel the caregiver about her health, offer HIV testing (if mother
+tests HIV positive: offer same-day initiation)
+• Provide long-term follow-up (p. 50)
+• Mother HIV-
+positive
+• If mother is on ART: check the mother’s VL and if suppressed repeat VL every
+6 months while breastfeeding
+• One or two
+features of HIV
+• Check HIV status (p. 32)
+• Trace contacts and manage according to TB guidelines
+• Follow-up monthly to review progress (p. 51)
+One or more symptoms and signs of
+TB risk
+One or more symptoms or signs of TB
+risk, BUT
+• Treat with INH for 6 months (p. 38)
+• Trace other contacts
+• Follow-up monthly (p. 51)
+--- Page 36 ---
+• Tablets can be crushed and dissolved in water if necessary
+• Treatment must be given for 6 months INDICATIONS WHEN TO START WHEN TO STOP
+• Follow-up children each month (p. 51) to check adherence and
+HIV-infected infants From 6 weeks of age Continue until 1 year of age, regardless of
+progress, and to provide medication
+• Treatment should be given as Directly Observed Treatment (DOT) 7 days a week
+pyrazinamide (PZA) and ethambutol) for two months. This is followed by RH for a further four
+• Follow-up children each month (p. 51) to check adherence and progress months (continuation phase)
+• For small infants dissolve one dispersible PZA tablet (150 mg) in 3 ml of water
+• To make ethambutol solution, crush one tablet (400 mg) to a fine powder and dissolve in 8
+• Follow the general instructions for all oral medicines to be given at home GIVE SALBUTAMOL FOR WHEEZE
+• Also follow the instructions listed with the dosage table of each medicine
+• Home treatment should be given with an MDI and spacer
+• Teach caregiver how to use it
+• While the child breathes, spray 1 puff into the bottle. Allow the
+• The child should be at least 6 months of age and weigh more than 4 kg
+• Give three doses daily. Supply enough for 14 days • Make sure that the caregiver knows how to use the RUTF (p. 20)
+• Follow-up every 14 days and continue treatment for 2 months • The child may have been referred from hospital for ongoing care. Give
+• Each dose is 2 mg elemental iron for every kilogram weight. Elemental iron content depends on the preparation you have amounts according to directions from the referring facility, or according to
+• Check the strength and dose of the iron syrup or tablet very carefully local guidelines
+AND CONTINUE FEEDING
+PLAN A: TREAT FOR DIARRHOEA AT HOME PLAN B: TREAT FOR SOME DEHYDRATION WITH ORS
+Counsel the caregiver on the 4 Rules of Home Treatment: In the clinic: Give recommended amount of ORS over 4-hour period
+• DETERMINE AMOUNT OF ORS TO GIVE DURING FIRST 4 HOURS
+1. GIVE EXTRA FLUID (as much as the child will take)
+• SHOW THE CAREGIVER HOW MUCH FLUID TO GIVE IN ADDITION TO THE USUAL FLUID INTAKE:
+•Show her how to prepare SSS for use at home
+Up to 2 years 50 to 100 ml after each loose stool. •Explain the Four Rules of Home Treatment:
+2 years or more 100 to 200 ml after each loose stool.
+1. GIVE EXTRA FLUID
+- Wet a clean soft cloth with chlorhexidine 0.2% and use it to wash the child’s mouth. Repeat this during the day
+- Wash hands again
+• Advise caregiver to return for follow-up in two days if the ulcers are not improving
+44 ASSESS AND CLASSIFY THE SICK CHILD AGE 2 MONTHS UP TO 5 YEARS
+--- Page 47 ---
+ABOUT HOME CARE
+1. FEEDING FOLLOW-UP VISIT: ADVISE CAREGIVER TO COME FOR FOLLOW-UP
+AT THE EARLIEST TIME LISTED
+• Counsel the mother to feed her child based on the child’s age and findings of feeding
+assessment (p. 17 - 23)
+If the child has: Return for follow-up in:
+2. WHEN TO RETURN
+PNEUMONIA
+--- Page 48 ---
+3. SUPPORT THE FAMILY TO CARE 5. GIVE ADDITIONAL COUNSELLING IF
+FOR THE CHILD THE MOTHER OR CAREGIVER IS HIV-POSITIVE
+minerals
+• Advise the caregiver to eat well to keep up his/her own strength and health
+• Reassure her that with regular follow-up, much can be done to prevent serious illness, and
+• Encourage caregiver to grow local foods, if possible, and to eat fresh fruit and vegetables
+maintain her and the child’s health
+--- Page 49 ---
+GIVE FOLLOW-UP CARE
+• Care for the child who returns for follow-up using ALL the boxes that match the child’s previous classifications
+• If the child has a new problem, assess, classify and treat the new problem as on the ASSESS AND CLASSIFY Chart
+PNEUMONIA AND COUGH OR COLD PERSISTENT DIARRHOEA
+cotrimoxazole (p. 38) unless the child is known to be HIV-negative. Then REFER URGENTLY refer
+• If breathing rate, fever and eating are the same, or worse, check if caregiver has been giving the treatment correctly. If • If the diarrhoea has stopped:
+yes, refer. If she has been giving the antibiotic incorrectly, teach her to give oral medicines at home. Follow-up in 2 days - Counsel on feeding (p. 17 - 20)
+• If breathing slower, less fever or eating better, complete 5 days of antibiotic. Remind the caregiver to give one extra meal - Suggest caregiver gives one extra meal every day for one week
+daily for a week - Review after 14 days to assess weight gain
+• Give an extra meal each day for a week. (p. 17-20)
+• If SOME DEHYDRATION, refer
+• If diarrhoea still present, but NO VISIBLE DEHYDRATION, follow-up in 5 days
+• Assess and counsel about feeding (p. 17 - 20)
+--- Page 50 ---
+SEVERE ACUTE MALNUTRITION (SAM)
+WITHOUT MEDICAL COMPLICATION OR MODERATE
+• Care for the child who returns for follow-up using ALL the boxes that match the child’s ACUTE MALNUTRITION (INCLUDING SAM PATIENTS
+previous classifications DISCHARGED FROM INPATIENT CARE)
+• If the child has a new problem, assess, classify and treat the new problem as on the
+- Check for TB and manage appropriately • Any danger sign, RED or YELLOW CLASSIFICATION or other problem
+- Check for HIV infection and manage appropriately • Poor response as indicated by:
+- Check for feeding problem. If feeding problem, counsel and follow-up in 5 days - oedema
+- Counsel on feeding recommendations - weight loss of more than 5% of body weight at any visit or for 2 consecutive visits
+• If the child has lost weight or you think feeding will not improve, refer. Otherwise review again after - static weight for 3 consecutive visits
+• Counsel the caregiver on feeding her child (p. 23)
+After 5 days: • Give immunisations and routine treatments when due (p. 34)
+• Reassess feeding (p. 17 - 23) • Follow-up weekly until stable
+• Ask about feeding problems and counsel the caregiver about any new or continuing feeding • Continue to see the child monthly for at least two months until the child is feeding well and gaining
+problems weight regularly or until the child is classified as GROWING WELL
+• If haemoglobin the same or higher than before, continue iron. Recommend iron rich diet. Review in feasible (no or very little food)
+14 days. Continue giving iron every day for 2 months (p. 41) • For this group of children special attention to nutrition counselling, interventions to address food
+• If the haemoglobin has not improved or the child has palmar pallor after one month, refer security and follow-up care to assess response is crucial
+48 ASSESS AND CLASSIFY THE SICK CHILD AGE 2 MONTHS UP TO 5 YEARS
+--- Page 51 ---
+• Care for the child who returns for follow-up using all the boxes that match the child’s previous classifications
+• If the child has a new problem, assess, classify and treat the new problem as on the ASSESS AND CLASSIFY chart (p. 24-34)
+FEVER: OTHER CAUSE EAR INFECTION
+• If ear pain or discharge persists, treat with amoxicillin for 5 more days
+• Continue dry wicking if discharge persists
+MALARIA OR SUSPECTED MALARIA • Follow-up in 5 more days
+• After two weeks of adequate wicking, if discharge persists, refer
+If fever persists after 2 days: CHRONIC EAR INFECTION:
+reluctant to drink or eat due to pain
+• Stress the importance of completing 10 days of oral treatment
+MEASLES • If no improvement, follow-up in 5 more days
+• After 10 days: If symptoms worse or not resolving, refer
+If fever persists after 2 days or caregiver complains of new problems, do a full reassessment (p. 24 - 34)
+• If child is still feverish, has mouth or eye complications, DIARRHOEA WITH SOME DEHYDRATION, PNEUMONIA or has lost
+weight, refer
+• If child has improved, advise caregiver to provide home care, including providing an extra meal for one week. Make sure
+she knows when to return (p. 14 or 45)
+ASSESS AND CLASSIFY THE SICK CHILD AGE 2 MONTHS UP TO 5 YEARS 49
+--- Page 52 ---
+HIV INFECTION NOT ON ART SUSPECTED SYMPTOMATIC HIV INFECTION
+All children with confirmed HIV should be initiated on ART Children with this classification should be tested immediately with an age-
+See the child at least once a month. At each visit:
+The following should be provided at each visit:
+• Provide routine child health care: immunization, growth monitoring, feeding assessment and
+• Routine child health care: immunisation, growth monitoring, feeding assessment and counseling and
+counseling, and developmental screening
+developmental screening
+HIV-EXPOSED: ON ARV PROPHYLAXIS, ONGOING HIV EXPOSURE OR HIV-EXPOSED
+See the child at least once every month. At each visit provide:
+• Routine child health care: immunisation, growth monitoring, and developmental screening
+• Check that the infant/ child has been receiving prophylactic ARVs correctly (p. 12)
+• Support the mother to exclusively breastfeed the infant (p. 17 - 18). If the infant is not breastfed, provide counselling on replacement feeding (p. 23-25) and address any feeding problems (p. 21)
+--- Page 53 ---
+CONFIRMED OR PROBABLE TB (ON TREATMENT)
+• Follow-up monthly
+• Ensure that the child is receiving regular treatment, ideally as Directly Observed Treatment, 7 days a week.
+Remember to switch to the continuation phase after two months treatment (p. 39)
+• Counsel and recommend HIV testing if the child’s HIV status is not known
+TB EXPOSURE (ON TREATMENT)
+• Ask about symptoms and check weight
+• If symptoms develop, or if child is not growing well, refer
+• If not, classify as HIV INFECTION not on ART, and provide care as outlined on p 50 • Give other routine treatments (p. 34) Tenofovir (TDF)*
+Age ≥10 years AND
+• Follow-up after one week Lamivudine (3TC)
+Weight ≥ 35kg
+Dolutegravir (DTG)
+--- Page 55 ---
+ADAPTED WHO CLINICAL STAGING
+• All children with CONFIRMED HIV INFECTION must be staged at diagnosis and as part of regular follow-up
+• Children are staged in order to monitor their progress on ART
+• If in doubt, discuss the child with a colleague or refer
+--- Page 59 ---
+PROVIDE FOLLOW-UP
+FOR CHILDREN ON ART:
+Follow the seven steps STEP 3: CHECK FOR VIRAL SUPPRESSION
+AND PROVIDE ART
+VIRAL LOAD MONITORING:
+STEP 1: ASSESS AND CLASSIFY
+• If VL is between 50 -1000 copies/mL, begin step-up adherence support and repeat VL after
+• ASK: Does the child have any problems? • If VL is >1000 copies/mL, begin step-up adherence support and repeat VL after 3 months
+• Has the child received care at another health facility since the last visit? If the repeat VL is:
+• Check for General Danger Signs (p. 24) - <50 copies/mL, return to routine VL monitoring
+• Check for ART Danger Signs - 50-1000 copes/mL, continue step-up adherence support and repeat VL after 6 months
+- Severe skin rash If present, REFER URGENTLY - >1000 copies/mL, refer the child to be managed for possible treatment failure
+- Yellow eyes
+- Fever, vomiting, rash (only if on abacavir) • Check ARV doses —these will need to increase as the child grows
+• Check for main symptoms (p. 5 - 10 or 24 - 31). Treat and follow-up accordingly. • Check if child is eligible to transition onto a new ARV regimen. See p. 52 and 59
+• Consider (screen for) TB: Assess, classify and manage (p. 33)
+• If child has TB, refer to next level of care
+ASSESS CLINICAL PROGRESS: (P. 53) • Viral load >1000 copies despite adherence
+• Assess the child’s stage of HIV infection counselling
+• Compare with the stage at previous visits • Total non-fasting cholesterol >3.5 mmol/L STEP 7: ARRANGE FOLLOW-UP CARE
+• TGs >5.6 mmol/L
+MONITOR BLOOD RESULTS: (P. 58) • Other abnormal clinical or lab findings
+• Record results of tests that have been sent. • If the child is well, make an appropriate follow-up date in 1-3 months time, taking into account
+Manage mild side-effects (p. 59)
+Send tests that are due (p. 58) repeat medication, blood results and clinical check ups
+• If there are any problems, follow-up more frequently
+ASSESS AND CLASSIFY THE SICK CHILADN ATIG-REE 2T RMOOVNIRTAHLS TUHPE TROA P5Y Y (EAARRTS) 57
+TEST WHEN SHOULD IT BE DONE VIRAL LOAD (VL) RESPONSE
+CD4 count and • At ART initiation Lower than detectable • Praise the patient and caregiver (s)
+percentage • After 12 months on ART limits (LDL) or <50 • Continue VL monitoring according to normal schedule
+• Thereafter every 6 months until the child copies/mL • Continue routine follow up and adherence support
+meets the criteria to discontinue cotrimoxazole
+Viral load (VL) • After 6 months on ART >1 000 copies/mL • Begin step-up adherence package
+• Thereafter, if virally suppressed, every 12 months • Repeat VL in 3 months:
+• If not virally suppressed, address adherence, - If <50: Return to routine monitoring as above
+repeat VL after 3 months and reassess - If 50 - 1 000: Continue step up adherence support and repeat VL after 6 months
+- If VL still >1000: Refer to doctor visiting the clinic or local hospital if no visiting doctor
+and creatinine • At initiation • This can be achieved with regular education and support
+clearance (Cr Cl) • At month 3, 6 and 12 • All efforts to encourage this level of adherence should be made
+• Thereafter, repeat every 12 months • Viral load measurements are useful for monitoring adherence
+58 ANTI-RETROVIRAL THERAPY (ART)
+• Make sure all the requirements for switching are met (age, weight, Viral Load (VL), renal function if switching to TDF)
+• If the child is taking a regimen with LPV/r, make sure this is a first line regimen. Do not switch if the child/adolescent is on a second line regimen
+• If the child did not have a VL in the last 6 months, do not do additional VL outside the routine monitoring. Wait for the result of the next routine VL before switching
+• For adolescent girls in childbearing age, provide information on risks and benefits of DTG (p. 55) to enable the girl/ caregiver to make an informed choice to either
+stay on EFV or switch to DTG
+Nausea and vomiting • Advise that the medicines should be given with food. If persists for more than 2 weeks or worsens, call for advice or refer. If vomiting everything, or
+vomiting associated with severe abdominal pain or difficult breathing, REFER URGENTLY
+Diarrhoea • Assess, classify and treat using diarrhoea charts (p. 4, 26, 42-43). Reassure caregiver that if due to ARV, it will improve in a few weeks. Follow-up as
+per Chart Booklet (p. 47). If not improved after two weeks, call for advice or refer
+Fever • Assess, classify and manage according to Fever Chart (p. 3, 27)

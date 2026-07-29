@@ -1,0 +1,176 @@
+======================================================================
+  Topic: Seizures
+======================================================================
+  Source Document: Operational and Technical Guidelines on Emergency Care Services at District Hospital
+  Source: NHM
+  Document URL: https://nhsrcindia.org/sites/default/files/OT_emergency%20services%20at%20DH_inside_dt%2003%20march%202023_revised.pdf
+  Keywords: seizure, convulsion, epilepsy, status epilepticus, febrile seizure, tonic-clonic
+  Extracted: 2026-07-21 07:23:56
+======================================================================
+
+lanoitarepO
+7. Algorithm for the Management of Shock in Adults ................................................................54
+8. Algorithm for the management of Seizure in adults ..............................................................56
+9. Algorithm for the management of Suspected Stroke ...........................................................57
+10. Algorithm for the management of Shortness of Breath ........................................................60
+27. Algorithm for management of Diarrhea in children ...............................................................86
+28. A lgorithm for Cardiopulmonary Resuscitation for an unresponsive child .......................87
+29. Algorithm for the management of Seizure ...............................................................................88
+Annexure IV ....................................................................................................................................................89
+Annexure V .....................................................................................................................................................90
+9 Number of patients Referred in per month.
+9 Disease wise classification of patients attending emergency as per scope of services
+(e.g.: chest pain, shortness of breath, seizures, poisoning, animal bites, road traffic
+injuries, acute abdomen, burns etc.).
+3. Performance indicators
+y Acute Pulmonary exacerbation y Ascites/Anasarca y Altered sensorium
+Embolism of COPD y Acute Gastroenteritis y Panic Attacks
+y Accelerated y Severe Respiratory with or without y Status Epilepticus/
+Hypertension/ distress- dehydration Febrile Seizures
+Hypertensive Crisis Pneumothorax etc. y Hepatic y Acute Psychoses or
+Haematological y Acute Anaphylactic Encephalopathy Extreme Agitation
+7. Shock in adults
+22. Shock in child with SAM
+8. Seizure
+23. Asthma in children less than 12 yrs
+9. Suspected acute stroke
+28. CPR in an unresponsive child
+14. Anaphylaxis
+29. Seizure in pediatric age group
+15. Chest pain
+It is imperative to note that these algorithms are dynamic and will need regular review (e.g.
+z Focused History: Consider SAMPLE
+DIMTOPS {Drugs/withdrawal, Infection, Metabolic, Trauma,
+Others (endocrine, environmental), Psych, Structural/Seizure}
+Onset & Neuro Deficit Initiate ventilatory +
+circulatory management
+H - Head Injury
+SAMPLE:
+E - Epilepsy
+A - Alcoholic Intoxication S - Symptoms
+Consult appropriate specialist
+dna
+8. Algorithm for the management of Seizure in adults
+Seizure
+Assess & manage ABC; put in recovery position if not alert; Check blood glucose & correct
+hypoglycemia if present
+IV Lorazepam 4mg over 2 minutes
+IM Midazolam 5mg stat (0.1 – 0.2 mg/kg)
+Seizure continues
+IF SEIZURE STOPS Give IV Lorazepam 4mg over 2 minutes and 1
+of the following:
+If GCS > 12, Non-intubated &
+kg. To be given minimum over 30 min,
+maximum @ 50mg/min
+Shift to Yellow Area If seizure
+stops OR
+IV Levetiracetam 10-20mg/kg
+Focused history & relevant
+examination
+If seizure
+CBC/Electrolyte/RBS/Serum stops
+Calcium/ABG/VBG
+Repeat half dose of above
+If history of alcohol – give IV
+Thiamine (100-200mg, 100 mg If
+dissolved in 10 ml NS slowly over 5 min).
+seizure
+Consult Specialist Help
+an extension infusion time is preferred for
+Levetiracetam 40-60mg/kg
+Consider CT Head if not a diagnosed case
+of seizure disorder
+Consult specialist and admit stop
+Shift to ICU
+> 5 mins, vomiting for > 2 or
+Discharge z C- IV Cannula 16 G- take more episodes, ENT bleed,
+samples CBC, KFT, Electrolytes, seizures, any
+S. Creatinine, ABG
+z Bolus 1 L pre warm RL or NS 20 E Consider-
+Scenarios
+Agitation
+Only Local Local & Systemic Local & Systemic Seizures
+Envenomation Envenomation with Envenomation (Treatment in
+with Hypertension
+z Grade or Class III- Evidence of cardiotoxicity including heart failure with acute pulmonary edema
+or cardiogenic shock with hypotension
+z Grade or Class IV- Progressive cardiogenic shock with coma, seizures, or other manifestations of
+multisystem organ failure such as acute kidney or liver injury
+withdrawal withdrawal
+Characterized by:
+z Seizures
+z PR>100, Tremors z Delirium tremens
+z Sleep disturbances z Wernicke’s
+per FIMNCI guidelines examination findings
+*Emergency sign/Danger sign: not breathing at all or gasping, obstructed breathing/central cyanosis/
+oxygen saturation < 90%, severe respiratory distress, shock, coma, convulsions, inability to breastfeed
+or drink
+**Fever with cough or loss of smell/taste or difficulty in breathing of less than 10 days or history of
+Circulation: Look for CFT, peripheral pulses; Give IV fluid bolus NS severe retractions, grunt
+10ml/kg, if CFT ≥ 3sec  Central cyanosis
+Dextrose: Look for seizures; give 10% dextrose 2ml/kg, if blood sugar  Shock (cold periphery,
+< 40 mg/dl CFT >3sec, weak &
+Exposure: Examine thoroughly after exposing, look for jaundice thready pulses
+Get Calcium (preferably ionized calcium), ABG, mother’s and baby’s  Coma, convulsions or
+blood group, CBC, CRP encephalopathy
+YELLOW
+z Ensure euglycemia: Give feed/dextrose/IV Fluid
+ Severe pallor
+z If active seizures present, give injection phenobarbitone 20mg/kg  Severe jaundice
+slow IV stat, followed by 3-5 mg/kg/day maintenance
+ Bleeding from any site
+29. Algorithm for the management of Seizure
+Active Seizure
+Shift to Red
+IV Lorazepam 0.05 – 0.1 mg/kg (max 4mg)
+0.2 mg/kg
+PR Diazepam 0.2 – 0.5 mg/kg
+If seizure continues
+2nd dose of IV Lorazepam OR IV Midazolam
+IV Diazepam (same dose)
+Inj. Phenytoin 20mg/kg @ 1mg/kg/min
+F-Phenytoin 20 PE/kg @ 3PE/kg/min
+Inj. Phenytoin 10mg/kg @ 1mg/kg/min
+F-Phenytoin 10 PE/kg @ 3PE/kg/min
+Inj. Sodium Valproate 20-40 mg/kg @ 6mg/kg/min
+IV Phenobarbitone 20mg/kg @ 2mg/kg/min
+Consider Pyridoxine 100mg stat IV in children < 2 years without
+clear etiology
+Consult specialist, shift to ICU
+7 No. of live saving cases treated for snake
+bite, COMA/unresponsive, cardiac arrest,
+poisoning, RTA, shock, seizure, stroke, dog
+bite cases
+8 No. of emergency surgeries done
+Noisy Breathing/Stridor; Pulse<50 or >120/min;
+Criteria >> A Angioedema C SBP <90 mm Hg or >220mm Hg;
+Active seizures Capillary refill >2 sec
+(If any one of these mentioned Shock index > 1
+vital criteria is present on the Talking incomplete sentence; Altered sensorium,
+2. Active Bleeding (Hematemesis, Hemoptysis, Epistaxis, 2. Major Vascular injury • >3 times height of patient
+Hematuria, etc) 3. Stab wounds • >5 stairs
+3. Active seizures (Head/Neck/Chest/Abdomen/Groin) 2. Roll over vehicle
+4. H/o Fainting / Syncope 4. Multiple injuries 3. Co-passenger death
+5. Fever with Delirium 5. Open fractures excluding fractures of 4. Ejection from vehicle
+• CCT Positive
+12. Traumatic Amputation
+Y 1. Post-seizure stage Y 1. Minor Head Injury 1. Suspected abuse
+2. Open or closed fractures of hand & feet (Child/Women/Elderly)
+2. Pain abdomen / Loose motions (>3episodes)
+(cid:31) Check and correct hyperglycem ia
+(cid:31) Give IV calcium if infant < 3 month s
+Check for (cid:31) If convulsions continue, give an- ti
+severe acute convulsant
+malnutritio n
+History of pervious intracranial haemorrhage
+Intracranial neoplasm, arteriovenous malformation, or aneurysm*
+Seizure with positive residual neurologic impairment thought to be due to seizure
+Recent intracranial or intraspinal injury
+Pre-treatment SBP > 185 mmHg or DBP > 110 mmHg despite therapy
+rtPA for ischemic stroke in pregnancy. Case
+series have reported mixed results.
+Seizure at onset with postictal residual neurological rtPA can be given if the residual impairment
+impairments are thought to be secondary to the stroke as
+opposed to the seizure
+Major surgery or serious trauma within preceding 14 d
+Previous GI or Urinary tract haemorrhage within

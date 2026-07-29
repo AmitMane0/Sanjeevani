@@ -1,0 +1,47 @@
+======================================================================
+  Topic: Maternal and child health
+======================================================================
+  Source Document: Paediatrics STWs - Sepsis and Septic Shock
+  Source: ICMR
+  Document URL: https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952338_paediatrics_sepsis_and_septic_shock_in_children.pdf
+  Keywords: maternal, pregnancy, antenatal, postnatal, child, paediatric, neonatal, newborn, infant, IMCI, obstetric, gynecological, prenatal, perinatal
+  Extracted: 2026-07-21 07:22:36
+======================================================================
+
+Ministry of Health and Family Welfare, Government of India
+Standard Treatment Workflow (STW) for the Management of
+SEPSIS AND SEPTIC SHOCK IN CHILDREN
+ICD-A41.9, R65.21
+WHEN TO SUSPECT (2-59 MONTHS)? CHECK FOR HISTORY OF
+to be suspected: Decreased Prior treatment
+Poor Feeding Lethargy Unconsciousness
+in children with any responsiveness
+Previous recurrent infections
+infections (fever with
+Per abdomen: Abdominal distension
+Pallor Chest in drawing seconds (saturation <95%) CNS: *AVPU scale, signs of meningitis,
+>1 year child if seizures
+Cyanosis Cold peripheries Blood pressure*
+systolic BP < 70+ Age Skin: Rashes (Systolic blood Pressure
+MANAGEMENT
+DIAGNOSTIC ALGORITHM
+CHILD (2-59 MONTHS OF AGE WITH FEBRILE ILLNESS (WITH WARNING SIGNS)
+GOOD PERIPHERAL PERFUSION POOR PERIPHERAL PERFUSION**
+With fast pulse, cold peripheries, poor pulse volume, CRT >3 seconds
+Admit or initiate treatment as per IMNCI guidelines2
+(Fast pulse: HR> 180 in < 12 month old child,
+HR >120 in >12 month old child)
+Admit, initiate treatment, refer to centre with facility of ICU,
+ventilation, 24 hour monitoring (if required)
+history of diarrhea present then:
+Start O with face mask @ 4-6 lit/min, or hood
+Give 70 ml/kg over 5 hours in infants and over 2
+@8-10 lit if not available nasal prongs 1-2 lit/min to
+2 ½ hours in a child with hypovolemic shock.
+maintain SpO >95%, Insert two IV cannulas, give
+Give additional fluids if losses continue. 2
+as per culture sensitivity for age >1ml/kg/hr
+KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES
+*DISABILITY (AVPU SCALE) A Is the child Alert? If not; V Is the child responding to Voice? If not; P Is the child responding to Pain?; U The child who is Unresponsive to voice (or being
+shaken) AND to pain is Unconscious *Anything below A should be classify as danger sign
+October/

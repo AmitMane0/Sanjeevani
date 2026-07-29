@@ -1,0 +1,26 @@
+======================================================================
+  Topic: Stroke symptoms
+======================================================================
+  Source Document: Acute Abdominal Pain in Pregnancy
+  Source: NICE
+  Document URL: https://www.rcp.ac.uk/media/pnsglw10/acute-care-toolkit-15_act_pregnancy_nov19_0.pdf
+  Keywords: stroke, CVA, cerebrovascular, FAST, hemiplegia, paralysis, aphasia, ischaemic, haemorrhagic, transient ischaemic
+  Extracted: 2026-07-21 07:24:25
+======================================================================
+
+Posterior reversible encephalopathy syndrome (PRES) Very rare Uncommon Occurs in the presence of pre-eclampsia
+Reversible cerebral vasoconstriction syndrome (RCVS) Occurs postpartum
+Stroke Can occur Can occur More common More common
+Idiopathic intracranial hypertension Can occur Can occur Can occur Less common
+Subarachnoid haemorrhage Can occur Can occur More common More common
+increases. Acetazolamide is safe in pregnancy
+Red flags in a pregnant or postpartum patient
+> Stroke: no contraindication to thrombolysis, thrombectomy
+or stenting during pregnancy for ischaemic stroke presenting with psychiatric symptoms and signs:
+> Recent significant change in mental state or
+‘ Those with a history of mental emergence of new symptoms
+> New medication: think of drug-induced liver injury pre-pregnancy or early pregnancy renal profile as a baseline;
+hence this may confound the diagnosis, as some may have pre-
+> Obstetric haemorrhage: think of ischaemic hepatitis
+existing chronic kidney disease. AKI in pregnancy is more common
+in the third trimester and postpartum period.

@@ -1,0 +1,20 @@
+======================================================================
+  Topic: Seizures
+======================================================================
+  Source Document: IPHS Guidelines for District Hospitals (101-500 beds)
+  Source: NHM
+  Document URL: https://nhm.gov.in/images/pdf/guidelines/iphs/iphs-revised-guidlines-2012/district-hospital.pdf
+  Keywords: seizure, convulsion, epilepsy, status epilepticus, febrile seizure, tonic-clonic
+  Extracted: 2026-07-21 07:24:17
+======================================================================
+
+4 Hypoglycemia Investigate & Treat
+5 Meconium aspiration syndrome treat
+6 Convulsions (seizures) Investigate & Treat
+7 neonatalsepsis Investigate & Treat
+8 LBW Investigate & Treat
+Sl.No. NameoftheIllness RecommendedServiceMix
+(suggested actions)
+1 Epilepsy Investigate and Treat
+2 C. V. A. Investigate and Treat
+3 Infections Investigate and Treat

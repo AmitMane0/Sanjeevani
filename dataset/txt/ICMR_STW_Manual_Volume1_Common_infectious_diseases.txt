@@ -1,0 +1,783 @@
+======================================================================
+  Topic: Common infectious diseases
+======================================================================
+  Source Document: STW Manual Volume 1 - Standard Treatment Workflows
+  Source: ICMR
+  Document URL: https://www.icmr.gov.in/icmrobject/custom_data/pdf/downloadable-books/STW_Manual_v1.pdf
+  Keywords: infectious, infection, bacterial, viral, antimicrobial, antibiotic, epidemic, outbreak, sepsis, dengue, malaria, typhoid, cholera
+  Extracted: 2026-07-21 07:23:32
+======================================================================
+
+EPISTAXIS
+HEARING IMPAIRMENT IN PEDIATRIC AGE GROUP
+NECK SPACE INFECTION
+OTORRHOEA
+PHARYNGITIS AND SORE THROAT
+CHRONIC KIDNEY DISEASE
+GLOMERULONEPHRITIS
+URINARY TRACT INFECTION
+NEUROLOGY
+APPROACH TO ACUTE PARALYSIS
+EPILEPSY
+HEADACHE
+NEUROINFECTIONS
+STROKE
+OBG
+ACUTE ENCEPHALITIS SYNDROME
+ACUTE DIARRHEA
+DENGUE FEVER
+FEVER IN CHILDREN
+SEPSIS AND SEPTIC SHOCK IN CHILDREN
+SEVERE ACUTE MALNUTRITION
+SEVERE PNEUMONIA IN CHILDREN
+SOMATOFORM DISORDERS
+PULMONOLOGY
+ACUTE RESPIRATORY INFECTION
+ASTHMA
+CHRONIC OBSTRUCTIVE PULMONORY DISORDER
+- More marked on exertion embolism lasting for > 1 year
+SUSPECT ?
+• Sepsis, hyperthyroidism • Permanent AF: AF with heart rate
+control as only option
+SIGNS
+3. RHD: existing valvular disease
+2. Tachycardia or irregular
+4. Post-viral: acute onset
+pulse
+breathlessness within last 3 months
+with symptom free intervals of more than 3 months in duration.
+WHEN TO SUSPECT?
+Symptoms with duration less than 7 days are treated as viral
+Usually a sequela of viral
+upper respiratory infection.
+infection which causes
+ciliary impairment and
+bacterial superinfection
+Diagnosis- persistence of
+nasal blockage/ nasal
+∙ Suspicion of complications viz. (A) Orbital involvement (Periorbital edema/ erythema, displaced globe,
+ophthalmoplegia, visual disturbance); (B) Meningitis/ altered sensorium; (C) Frontal fullness.
+∙ Non-resolution with oral antibiotics for ten days
+∙ Pointers of invasive fungal sinusitis (Facial hypoesthesia, facial skin/palatal/turbinate discoloration)
+CLINICAL EXAMINATION LABORATORY INVESTIGATIONS
+PRELIMINARY Desirable in non-resolving/worsening cases despite antibiotic
+therapy
+∙ Anterior rhinoscopy: Discharge, bleeding, crusting, polyposis
+∙ Assess for contributory factors listed above ∙ Endoscopy- for guided nasal swabs/ KOH smear
+∙ CT PNS (for suspected complications / non-resolving cases on
+antibiotics for 14 days)
+DESIRABLE
+∙ Screen for Diabetes / Immunodeficiency
+PHC / PRIMARY LEVEL
+Duration of treatment 7-14 days INDICATIONS OF PARENTERAL
+ANTIBIOTIC THERAPY
+∙ Oral antibiotics- Amoxycillin/ Co-amoxyclav for 7-10 days. Levofloxacin and Azithromycin can be
+opted for patients intolerant/ sensitive to penicillins. ∙ Orbital/ intracranial
+∙ Topical budesonide/ mometasone nasal spray once/twice a day for 2 weeks provides earlier complications
+∙ Normal saline nasal washes help in clearing secretions and improved effect of topical with atleast 7 days of oral
+medications
+antibiotics
+∙ Topical/ oral decongestant (Oxymetazline/ pseudoephedrine) for 3-5 days relieves symptoms.
+∙ Worsening of symptoms while
+∙ Adequate hydration and steam inhation.
+on oral antibiotics
+∙ Antihistaminics (patients with co-existing allergy).
+DISTRICT HOSPITAL
+Cases of acute invasive fungal sinusitis/
+sinusitis like- DNS/ adenoid hypertrophy/ anatomical variations seen on CT
+complicated acute bacterial sinusitis
+• Ophthalmology referral for suspected intraorbital complications
+and patients with
+• Dental deferral for suspected dental origin infection.
+immunocompromised status may be
+• Invasive fungal sinusitis- start antifungal medications, control underlying
+PHC: Primary Health Center LPR: Laryngo Pharyngeal Reflux
+REFERENCES
+1. Indian Council of Medical Research. Treatment Guidelines for Antimicrobial Use in Common Syndromes. New Delhi, India, 2017.
+2. Fokkens W, Lund V, Mullol J, et al. EPOS 2012: European Position Paper on Rhinosinusitis and Nasal Polyps 2012. Rhinol 2012;50(Suppl 23):1-298.
+3. Sharma V, Saxena RK, Sharma S, Sharma G, Dhasmana DC, Mishra KC. Comparative Efficacy and safety of various anti-microbials in patients of acute rhinosinusitis at tertiary-care hospital in Uttarakhand. Indian
+and consider NCCT of paranasal sinuses
+In presence of nasal purulent discharge
+1. Culture directed antibiotics to be considered HYPERLINK
+2. If culture is negative, empirical antibiotics (Amoxycillin/
+(https://www.dovemed.c
+Co-amoxyclav/ Fluoroquinolone/ Roxithromycin) to be given for at
+least 2weeks.
+airborne-irritant-induce
+3. Upper dental (particularly 1st molar) infection may cause maxillary
+d-sinusitis/)
+sinusitis which is to be treated with metronidazole.
+4. Tamponade of bleeders by anterior nasal packing/ epistaxis balloon
+5. Posterior nasal packing if bleeding is not controlled with above measures
+6. Antibiotic prophylaxis and hospitalizarion is recommended after nasal packing
+7. H2blockers/ PPI to be given in case of blood aspiration to avoid gastritis
+8. Persisting bleeding despite nasal packing > consider arterial ligation (sphenopalatine /
+ABBREVIATIONS
+JNA: Juvenile Nasopharyngeal Angiofibroma CT: Computerized Tomograms
+DSA: Digital Subtraction Angiography URTI: Upper Respiratory Tract Infection
+KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES
+October/
+3. Exposure to ototoxic drugs/ hyperbilirubinemia requiring immunization schedule
+exchange transfusion/ Neonatal ICU stay for > 3days. ii. By primary health care workers.
+4. In-utero infections (CMV/ rubella/ syphilis/ herpes/ iii. Using calibrated noisemakers/
+toxoplasmosis) toys
+5. Syndromes (NF) Or neurodegenerative disorders (Hunter
+syndrome, FA) associated with HL. • All children who fail preliminary
+6. Post-natal infection known to cause HL (Meningitis) screen to undergo detailed evaluation
+7. Head Trauma at health care facility.
+8. Recurrent/ persistent (>/=3 months) middle ear disease
+Ministry of Health and Family Welfare, Government of India
+Standard Treatment Workflow (STW) for the Management of
+ICD-10-J36, J39.0, K 12.2, J39.1
+Rapidly progressive bacterial infections which spread along facial planes and spaces of head and neck region. They may be fatal unless
+emergently treated. Most of these infections are secondary to dental infection.
+The typical presentation is with acute onset of pain and swelling in the neck with fever,
+malaise, trismus and dysphagia.
+They usually present as
+• Ludwig’s angina
+(submandibular space infection)
+• Peritonsillar abscess
+Cervical space infection may spread inferiorly to the anterior mediastinum and
+• Parapharyngeal abscess
+posteriorly along prevertebral space.
+display inflammatory signs or rapid progression.
+SYSTEMIC ASSESSMENT
+Screen for diabetes mellitus, HIV infection, agranulocytosis and immunosuppressive therapy or chemotherapy.
+Signs of inflammation may be less marked and disease course may be more rapidly progressive in immunocompromised patients.
+CLINICAL EXAMINATION
+• Monitor temperature, heart rate, respiratory rate, BP, and signs
+• Breathing difficulty
+of sepsis/ septic shock.
+• Trismus
+• Oral cavity examination to check jaw opening, condition of teeth
+INVESTIGATIONS
+ESSENTIAL INVESTIGATIONS
+1. Contrast enhanced CT scan of head and neck is the standard in evaluation of neck space infections. If CT Scan facility is not available, following
+should be done:-
+a. Lateral x-ray neck: Prevertebral soft tissue thickening >7 mm at the level of C2 or > 2/3rd of the width of the vertebral body at C6 is highly
+b. Ultrasound neck can suggest abscess and guide aspiration attempts.
+2. Blood: Total and differential leukocyte count, blood sugar, urea
+3. Abscess Cultures with Gram stain to direct antimicrobial therapy. Anaerobic culture, when available.
+MANAGEMENT
+PHC/PRIMARY LEVEL DISTRICT HOSPITAL
+airway. If found management. • Necrotizing fibrofascitis
+compromised, do 2. Airway management: In progressive disease, in view of impending • Abscess formation
+endotracheal intubation/ airway compromise, consider securing the airway early. During acute • No response to antibiotics over
+consider tracheotomy respiratory difficulty, tracheostomy should be done if intubation is 48-72 hours
+2. Immediately gain an IV difficult • Deterioration despite antibiotics
+access for hydration, broad 3. Correction of fluid and electrolyte imbalance over 24 hours
+spectrum antibiotics and 4. Antibiotics: Early and aggressive IV antibiotic therapy with a • Airway compromise or impending
+pain killers. combination of Crystalline Penicillin, Aminoglycoside and airway compromise
+3. Transfer the patient to Metronidazole or Clindamycin is preferred. • Mediastinal spread
+surgical drainage other abscesses are drained via an external approach thrombosis
+QUALITY ASSESSMENT PARAMETERS FOLLOW UP SERVICES
+Complete resolution of infection and follow up to ensure no recurrence; Consider cold tonsillectomy for patients with history of multiple
+treatment of initial cause of infection in tooth or tonsil. episodes of tonsillar abscess
+CT – Computerized Tomography MRI – Magnetic Resonance Imaging
+1. Smith II JL, Hsu JM, Chang J (2006) Predicting deep neck space abscess using computed tomography. Am J Otolaryngol 27: 244-247.
+2. Mayor GP, Millán JMS, Martínez VA (2001) Is conservative treatment of deep neck space infections appropriate? Head And Neck 23: 126-133.
+3. Bottin R, Marioni G, Rinaldi R, Boninsegna M, Salvadori L, et al. (2003) Deep neck infection: A present day complication. A retrospective review of 83 cases. Eur Arch Otorhinolaryngol 260: 576-579.
+This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are
+based on expert opinions and available scientific evidence. There may be variations in the management of an individual patient based on his/her specific condition, as decided by the
+amidst edema (localized-pus: furunculosis or generalized: Acute otitis
+Fig 1
+externa denoting Staph/ Pseudomonas infection)
+Fig 2 • Thick discharge with itching usually in hot/ humid climate:
+Otomycosis (Candida- white spores; Aspergillus- black spores) [Fig 2]
+• Unsafe type : cholesteatoma [Fig 5A] and granulation [Fig 5B]
+Fig 5A • Recurrent painless profuse mucopurulent discharge with pale
+granulations/ multiple perforations unresponsive to antibiotics:
+Tubercular otitis media should be suspected and needs biopsy
+confirmation
+• Inactive CSOM: Referral to DH for surgery. meningitis
+• Active CSOM: Ciprofloxacin ear drops with dry mopping & referral to DH for surgery. A course of oral
+antibiotics maybe prescribed in ase of persistant otorrhoea after topical antibiotics TERTIARY LEVEL
+• Traumatic perforation: Topical antibiotics for otorrhoea if any and maintain ear dry till healing complete Surgical management particularly
+• In case of suspicion of complications start intravenous Amoxycillin clavulanic acid combination and refer to of intracranial complications
+DH including neurosurgical
+• To ensure adequate immunization (measles/ H.Influenza/ Pneumococcus) in recurrent AOM and to adopt correct posture during
+breastfeeding while avoiding bottle feeding
+• Pus culture sensitivity to guide antibiotic regime in recurrent/ complicated cases
+Patient education to refrain from indigenous (oil/ hot water/ acid etc) ear treatments
+CT: Computerized Tomogram AOM: Acute Otitis Media EAC: External Auditory Canal
+MRI: Magnetic Resonance Imaging CSOM: Chronic Suppurative Otitis Media URI: Upper Respiratory Infection
+• Otitis media (acute): antimicrobial prescribing. NICE guideline. Published: 28 March 2018. nice.org.uk/guidance/ng91
+• Primary ear and hearing care training resource, Student’s workbook: intermediate level. Chronic disease prevention and management. WHO 2006
+• Primary ear and hearing care training resource, advanced level. Chronic disease prevention and management. WHO 2006
+• Treatment Guidelines for antimicrobial use in common syndromes. ICMR. Department of Health Research. 2017
+• Sagar P, Thakar A, Samant S. Otorhinolaryngology. In Paul VK, Bagga A. eds. Ghai Essential Pediatrics, 9th ed. New Delhi: CBS Publishers & Distributors; 2019. p.357-370
+ICD-10-J02
+Acute onset of throat pain with or without – Fever, tonsillo-pharyngeal exudates, odynophagia
+and tender cervical lymphadenopathy is typically seen in bacterial pharyngitis.
+Streptococcal (GABHS) pharyngitis is the commonest cause of bacterial pharyngitis
+Rhinitis, conjunctivitis, skin or mucosal rashes point towards a viral etiology.
+Pharyngitis and sore throat may be the initial symptoms in epidemics of flu
+CLINICAL SCENARIOS
+Sore throat followed by high grade fever, cough, drooling, lymphadenopathy,
+spectrum of disease
+varying from simple
+viral pharyngitis to
+dreaded neck space
+infection. An adherent membrane extending beyond the tonsillar confines with
+toxaemia suggests Diphtheria
+Pharyngitis with generalized lymphadenopathy is consistent with Infectious
+Mononucleosis (IM)
+Smoking and GERD are common causes of non-infective pharyngitis
+PRELIMINARY
+DESIRABLE RED FLAGS
+• Temperature chart: fever is usually absent or low-grade in viral pharyngitis
+• Check for vitals/ signs of dehydration due to compromised oral intake due to odynophagia
+Assess • Generalized
+• Hepatosplenomegaly can be found in IM with tachypnea
+its
+• A sandpapery scarlatiniform rash may be seen in GABHS infection whereas maculopapular suggestive of LRTI
+score
+rashes are seen with various viral infections and with IM empirically treated with penicillin • Hot potato voice
+• Unilateral tonsillar
+enlargement
+CENTOR UNLIKELY TO HAVE LIKELY TO HAVE REQUIRE LAB TESTS TO
+CLINICAL FEATURES membrane going
+SCORE GABHS GABHS CONFIRM GABHS INFECTION
+beyond its
+Fever 1 confines
+• Agranulocyosis
+Anterior cervical
+lymphadenopathy Score = 0-1 Score = 4 Score = 2-3 • Epidemic of flu
+Tonsillar exudate 1
+Absence of cough 1
+4. Ibuprofen or Paracetamol is recommended for analgesia
+e.g.
+5. Antibiotic therapy:
+• Deep neck
+a. Patients positive for all 4 Centor criteria to be treated with antibiotics without waiting for antigen testing or cultures
+space infection
+b. Patients with Centor score of 2&3 to be treated with antibiotics only if antigen testing or throat swab culture is positive
+• Diphtheria
+c. Patients with Centor score of only 1 not to be treated with antibiotics
+• Epiglottitis
+d. Amoxicillin (50 mg/kg/d in 2-3 doses orally) for 10 days is the first choice for GABHS infection. For patients who are
+• Croup
+sensitive for penicillin group, Erythromycin or Azithromycin is the antibiotic of choice
+6. Parenteral antibiotics (Ceftriaxone/ cefotaxime) and steroids are to be started when the airway is compromised due to suspected
+epiglottis/ Croup.
+FOLLOW UP SERVICES
+ABBREVIATIONS GERD: Gastro Esophageal Reflux Disease
+RADT: Rapid Antigen Detection Test
+LRTI: Lower Respiratory Tract Infection
+Cochrane Database Syst Rev. 21. CD004872.
+• Exclude urinary outlet obstruction
+• Stabilize blood pressure
+• Treat infection
+• Assess for dialysis need
+LOOK OUT FOR AKI IN THE
+• Ultrasound of KUB region
+Increase in Serum • Pregnancy-related
+• Assessment for infection
+creatinine by >0.3 complications
+• Laboratory investigation for specific cause
+obstruction metabolic acidosis and pulmonary • Identify and treat hyperkalemia, metabolic acidosis
+• Give anti-snake venom if indicated edema and pulmonary oedema
+• Identify hyperkalemia and start • Identify and correct urinary tract • Detailed investigation for infections
+treatment obstruction (USG, CT) • Manage pregnancy complications- deliver if indicated
+• Identify pulmonary edema- start • Detailed investigation for infections • Look for underlying CKD
+intravenous furosemide and • Manage pregnancy complications - • Investigations for specific cause (including imaging,
+oxygen deliver if indicated genetic tests)
+• Involvement of other organs
+• Severe uraemia TMA)
+• Sepsis
+• To create space for fluids or blood • Serum creatinine and urine protein q 6-12 months for
+• Systemic disease
+• Identify and treat reversible factors (hypertension,
+and those not tolerating orally
+volume loss, obstruction, infection)
+• If Hb still <8 g/dl – start erythropoietin,
+• Look for complications (anemia, bone disease,
+• Start 6 months INH therapy (5mg/kg day) if mg/kg A/D x 6w • Corticosteroid (Prednisolone, IV
+asymptomatic Mantoux +ve methylprednisolone)
+• Be on the lookout for common infections (e.g. • In case of relapse- • CNIs (cyclosporine/tacrolimus)
+peritonitis, pneumonia and skin infections) Prednisolone 2 • Cyclophosphamide
+mg/kg x 2w • Azathioprine
+followed by 1.5 • Mycophenolate mofetil
+• AKI Evaluate bleeding risk: S alb <2 + non-ambulatory:
+• Thromboembolism Do not use if risk high start aspirin, OAC if high risk
+• Infections
+PHC/CHC INDICATIONS FOR REFERRAL DISTRICT HOSPITALS
+URINARY TRACT INFECTIONS
+ICD-10-N39.0
+DETERMINE UTI TYPE MANAGEMENT PRIMARY/ SECONDARY LEVEL
+TERTIARY LEVEL
+• Send for culture Rx Rx Rx all male UTI Rx Rx
+• Imaging if no response to antibiotics in 48 hrs Pyelonephritis/ pregnancy including recurrent non-resolving
+• Urology services if obstruction complicated UTI UTI prostatitis UTI UTI
+PYELONEPHRITIS PREGNANCY UTI CATHETER UTI MALES WITH PROSTATITIS RECURRENT UTI
+• Consider initial dose of a parenteral • For asymptomatic recommended • Refer - post coital voiding
+agent bacteriuria/acute cystitis: • Urinary catheters • Urine culture & MSU and post coital
+- Ceftriaxone 1-2 g IV/IM x 1 - Nitrofurantoin 100 mg PO should be removed as • Digital rectal exam- antibiotic
+- Gentamicin 5 mg/kg IV/IM x 1 BD x 5-7 d (avoid near- soon as not required tender prostate - Low dose
+• Followed by term ) • If indwelling catheter • Older >35 yrs- nitrofurantoin 50
+Piperacillin Tazo • Repeat urine culture in each UTI for gonorrhoea • Complicated RUTI
+antenatal visit • No role of routine • Rx- 6 weeks - Urology referral
+IV therapy required until afebrile x • If recurrent- Antibiotic antibiotic prophylaxis • Imaging to rule out - Cystoscopy,
+48 hrs, then switch to PO If no prophylaxis till term for prevention abscess urodynamics (post
+menopausal)
+• No symptoms
+• Bacteria in urine culture SYMPTOMS
+• Neonates and Infants < 1yr FIRST URINARY TRACT INFECTION*
+>105CFU/ml
+- Fever,vomiting, diarrhoea, jaundice, Poor
+Age >5 yr
+Age <1 yr
+- Pregnancy IV antibiotics
+• Ultrasound
+- Older children
+MCU and DMSA
+• Upper UTI- IV antibiotics
+scan
+gentamicin, amikacin, ceftriax
+• Clinical diagnosis of epilepsy: detailed history from an eyewitness (centres with specialists like • Careful evaluation of all
+• Differentiate between provoked seizures and epilepsy (provoked due to fever, paediatrician, referral patients, provide
+acute CNS insult, antibiotics, and metabolic causes) neurologist) specialized management
+• Laboratory investigations: CBC, liver function tests, routine biochemistry,
+for patients and refer
+Angiogram, Stroke unit Intravenous UFH /
+Surgery,
+clipping/ admission and subcutaneous Antibiotics/
+radiation,
+coiling of neurosurgery for heparin/LMWH antivirals
+chemotherapy
+aneurysm cortical
+ICD-10-G03.9
+DIFFERENTIAL
+stroke
+SYMPTOMS
+Infections
+Alteration in sensorium
+viral/bacterial/fungal/protozoal
+meningoencephalits/brain abscess
+Metabolic encephalopathies
+Rule out circulatory shock, ongoing convulsions and hyperthermia/hyperpyrexia(core temperature > 40.5°C • Inj Mannitol
+or hypothermia(< 36.5°C) • Inj Steroids
+Establish IV access-urgent blood for hemogram/sugar/electrolytes/malaria testing-peripheral smear/rapid CRITERIA FOR
+antigen detection REFERRAL
+Altered
+Dexamethasone 8 mg
+• Fundus examination,CSF study to rule out
+Start treatment for cerebral malaria-first dose of IV Artesunate 2.4 mg/kg OR
+meningoencephalitis-if imaging rules out any
+Quinine 20 mg/kg bolus
+If abscess-emergency neurosurgical consultation for favour of aspiration –open/stereotactic
+• Blood cultures-aerobic/anaerobic
+• CSF analysis-biocehmistry/cytology/gram staining/culture-bacterial , AFB and fungal/viral PCR/TB-PCR/fungal antigen
+Empirical antibiotic (within 30 minutes of arrival) Viral-Herpes Cerebral malaria
+• If suspecting pyogenic meningitis-Inj Ceftriaxone 2 g+ Inj simplex/Zoster Inj Artesunate 2.4 mg/kg IM or IV 3 doses
+Vancomycin 500 mg+ Inj Ampicillin 2 g if older than 50 years or 12 hours apart and then OD /
+genetic disorders/ congenital causes. All such cases to be Aneuploidy screen* by USG & double • Give first dose of
+problems, multiple pregnancy, referred to CHC or higher marker tetanus toxoid
+infections including tuberculosis centre
+SECOND VISIT (SECOND TRIMESTER)
+ASK EXAMINE INVESTIGATIONS DO
+CONTRAINDICATION
+Molar pregnancy
+Acute pelvic and vaginal infections
+WHERE CAN IT BE PERFORMED?
+• In secondary or tertiary healthcare centres preferably where facilities for anaesthesia and operation theatre are available to deal
+ANESTHESIA (ANY OF THE FOLLOWING)
+• General anesthesia • Regional anesthesia • Paracervical block with 1% xylocaine • IV sedation • IM/ oral analgesia
+Strict asepsis to be maintained. Antibiotics to be used judiciously and decided as per need of individual case.
+POST PROCEDURE CARE & FOLLOW UP COMPLICATIONS DOʼS DONTʼS
+• Observe the patient for minimum two • Excessive bleeding • Evacuation of urinary bladder • Over abduction of legs
+complications prior to discharge • Injury to bowel and • Dorsal/lithotomy position • No forceful insertion of
+• Patient can be discharged as soon as she is bladder • Bimanual pelvic examination any instrument
+comfortable and alert. • Pelvic infection prior to the procedure • Abandon the
+• Most common side effect is abdominal • Post-operative intra • Sounding to measure procedure in case of
+cramps which can be managed by oral uterine adhesions uterocervical length ONLY in suspected perforation
+COMPLICATIONS TO BE EXPLAINED
+• Discharge summary with operative details
+• Risk of Infection
+• Review for histopathology report
+• Bleeding (primary/ reactionary/ secondary)
+lethargy, unconsciousness
+Acute onset of fever • Rash, vesicles, past history of chicken pox
+( </= 5-7 days) with • Residence of child: rural/urban, endemic for cerebral malaria, any
+altered sensorium epidemic of AES in neighborhood
+Seizures
+and/or new onset of • Animal contact, insect bite, dog bite
+ESSENTIAL DESIRABLE OPTIONAL
+CBC, LFT, KFT, blood sugar, CECT Brain, MRI Brain, CSF PCR for Herpes CSF Neurovirology panel, anti-NMDA receptor antibody
+CSF examination* (cytology, biochemistry, culture, simplex encephalitis, JE testing, PCR viral testing of other samples (throat swab,
+AFB staining, Gene Xpert), peripheral smear for serology, EEG, Dengue nasopharyngeal aspirates, stool etc), Blood Tandem Mass
+malarial parasite, Rapid Malarial Antigen Test serology and NS1 testing, HIV Spectrometry and urine gas chromatography, antinuclear
+testing antibodies
+*Lumbar puncture is contra-indicated or neuroimaging must be obtained before lumbar puncture
+• Ceftriaxone: 100 mg/kg/day in 2 divided doses X 10-14 days
+• Circulation: Establish IV access, take samples for
+• Acyclovir (use in all suspected sporadic viral encephalitis):
+relevant investigations, fluid bolus if in circulatory failure
+3 mo to 12 y: 500mg/m2 8 hourly (min 21 days)
+exposure keratitis • Treat raised intracranial pressure#, mild head-end elevation–15-30°
+• Complications: aspiration pneumonia, nosocomial • Treat seizures##; Give anticonvulsant if: history of seizures / GCS <8 /
+infections, coagulation disturbances child has features of raised ICP
+• Nutrition: early feeding • Steroids: Pulse steroids (methylprednisolone) to be given in children with
+• Psychological support to patient and family suspected acute disseminated encephalomyelitis or autoimmune
+2. National Program for Prevention and Control of Japanese Encephalitis/Acute Encephalitis Syndrome 2014. Government of India Ministry of Health & Family Welfare Directorate General of Health Services National Vector
+Borne Disease Control Programme.
+3. Sharma S, Mishra D, Aneja S, Kumar R, Jain A, Vashishtha VM. Consensus guidelines on evaluation and management of suspected acute viral encephalitis in children in India. Indian Pediatr. Nov 2012;49(11):897-910.
+4. Sankhyan N, Vykunta Raju KN, Sharma S, Gulati S. Management of raised intracranial pressure. Indian J Pediatr. 2010 Dec;77(12):1409-16.
+remedies taken during illness up and down the child’s body. • Dysentery with no improvement
+• Acute Diarrhea <14
+• Firmly pick up all layers of the skin and on antibiotics
+days
+tissue under them. • Persistent diarrhea with
+• Dysentery – blood
+• General condition of child
+goes back: systemic infection such as
+in stools
+• Nutritional status (weight/
+• Very slowly (longer than 2 seconds) pneumonia, sepsis, infants <4
+weight for height / MUAC)
+• Slowly (skin stays up even for a months of age, or when there is
+medicinal teas / infusions. • Refer for hospitalization
+• Vaccination as per IAP guidelines
+• Zinc supplement (Zinc sulphate/ • If prevalance of cholera –
+carbonate / acetate) Doxycycline single dose 300mg or
+• 2-6 months → 10mg/day x 2 weeks Tetracycline 12.5mg/kg 4 times a day x 3 days.
+Preferable Tests- Renal Function Tests, VBG
+• Those not on breast feed to radial pulse is present and then every hour
+• In suspected cholera cases:
+continue their usual milk feed/ If hydration status is not improving, give IV
+Preferable tests- stool for hanging drop and
+stool culture
+• Give age appropriate foods to >6 • After 6 hours (infants) and 3 hours (older
+• Dysentery: (no response to antibiotic in 2
+months old based on their pre patients) - evaluate for dehydration and
+days) Preferable test- stool culture & stool
+• Passing many watery stools urine routine microscopy, urine culture ,
+(infants) or 1-2 hours (children)
+• Repeated vomitings / very thirsty sepsis screen
+• Observe for 6 hours after the child has been
+• Eating / drinking poorly
+• Supplement vitamins / minerals
+after 2 days.
+• Antimicrobial to treat diagnosed infection
+Improvement: 3 days of treatment
+A) Intestinal infection:
+• No improvement → Cefixime 10 mg//kg/d, 2 div
+• If blood in stool: Treat like dysentery
+1. IMCI (WHO) module on Diarrhea 2014.
+2. WHO Treatment for Diarrhea - A manual for physicians and other senior health workers 2005.
+3. WHO GLOBAL TASK FORCE ON CHOLERA CONTROL 2010.
+ICD-10-A90
+SYMPTOMS WARNING SIGNS
+2. Vomiting travel to
+WHEN TO ascites.
+3. Rash dengue
+• Mucosal bleed – malena, epistaxis, gum bleed
+SUSPECT? 4. Myalgia endemic
+clammy skin, restlessness.
+8. Hemorrhagic manifestations
+Dengue without Dengue with Severe
+ASSESSMENT
+warning signs warning signs dengue
+TREATMENT OF PROBABLE DENGUE SEVERE REASONS FOR REFERRAL
+DENGUE
+WITHOUT WARNING SIGNS
+• Cold extremities,
+• Chest X-ray • Echocardiography
+• Hb, TLC, DLC, Platelets, PCV
+• LFT, RFT, • PCR - dengue
+• Positive tourniquet test
+• CPK, albumin • CVP monitoring
+• NS1 antigen (ELISA method) • USG abdomen • USG guided measurement of collapsibility of
+• Dengue IgM IVC for monitoring hypovolemia
+SHOCK
+Assess airway, breathing, circulation & start oxygen inhalation
+Localizing symptoms of: RTI, UTI, GI
+Laryngotracheobronchitis/ croup
+tract infection, CNS infection
+General Examination:
+• Ear, nose, throat Fever + rash
+• Red maculopapular rash: Measles,
+• Rash (petechieae, macules, papules, vesicles,
+WHAT Rash, joint symptoms, skin/ soft Rubella, Dengue.
+nodules, polymorphic)
+• Fine generalized maculopapular rash
+If fever >72 hours, DESIRABLE: As given in consider: serology for DESIRABLE: Consider Mantoux
+investigations mentioned in
+consider: TLC, DLC, P.S for the first box + consider: specific viral infection, test, ultrasonography
+the prior boxes. Additionally
+leukocyte (Clean-catch) urine rapid antigen test for
+consider: serology for
+morphology, malarial microscopy & culture, malaria, NS1 antigen and
+Brucella, CMV, Herpes,
+parasite & platelet count chest Xray, CSF analysis dengue IgM antibody, OPTIONAL: As given before.
+Japanese encephalitis. CT
+blood culture, serology Additionally consider:
+DESIRABLE: Rapid for scrub typhus Ultrasonography of abdomen,
+or lung abscess, Bone
+antigen test for malaria, OPTIONAL: As given in the chest, pericardium, joint(s),
+marrow examination, ANA
+NS1 antigen and dengue first box + consider: abscess, lymph node clusters,
+IgM antibody, blood ultrasonography, throat/ OPTIONAL: As given before parotid gland etc, for profile, HIV serology, PET
+culture pharyngeal swab, pus microscopy, Xpert MTB RIF assay, scan.
+Mycobacterial culture. Consider:
+aspiration. OPTIONAL: All
+OPTIONAL: C reactive bone marrow, ANA-profile, HIV
+life-threatening issue. • >14 days illness without complications of the based on • Physician is satisfied that
+• Consider first dose diagnosis. primary illness subsequently available further care can be
+antibiotic in suspected • Any reason deemed by investigation reports & continued on
+meningitis, severe the treating physician. local antimicrobial ambulatory basis
+pneumonia, or severe sensitivity. • Duration of i.v antibiotic
+malnutrition. • Anti tuberculosis therapy is completed
+• Consider anti-malarial in treatment (ATT)
+suspected malaria should not be started
+on empiric basis
+except in suspected
+TBM
+ANA: Anti-nuclear antibody CSF: Cerebro-spinal fluid HR: Heart rate RTI: Respiratory tract infection
+BP: Blood pressure CT: Computed tomography JIA: Juvenile idiopathic arthritis TLC: Total leukocyte count
+CFT: Capillary filling time DLC: Differential leukocyte count PET: Positron emission tomography URTI: Upper respiratory tract infection
+CMV: Cytomegalovirus CVS: Cardiovascular system PS: Peripheral smear UTI: Urinary tract infection
+CNS: Central nervous system GI: Gastro-intestinal RR: Respiratory rate
+http://apps.who.int/iris/bitstream/handle/10665/104772/9789241506823_Module-5_eng.pdf;jsessionid=942F89F89671BA396EC7F46C9B5C1158?sequence=7
+2. Mahajan P, et al. Consensus Guidelines on Evaluation and Management of the Febrile Child Presenting to the Emergency Department in India. Indian Pediatr 2017; 54: 652-60.
+3. World Health Organization 2015. Government of India National Guidelines for Clinical Management of Dengue Fever.
+4. Kliegman RM (ed). Nelson Textbook of Pediatrics 20th edition, 2016.
+ICD-A41.9, R65.21
+WHEN TO SUSPECT (2-59 MONTHS)? CHECK FOR HISTORY OF
+Sepsis
+to be suspected: Decreased Prior treatment
+Poor Feeding Lethargy Unconsciousness
+in children with any responsiveness
+Previous recurrent infections
+infections (fever with
+Cold/ Rapid or
+or without rashes/ Chest
+INVESTIGATIONS- (Based on symptoms and available facility)
+Essential – Complete blood counts, peripheral blood Desirable - Blood culture, blood gas, relevant cultures (based on Optional- PCT , USG
+film, urine routine, blood sugar, CRP, serum symptoms), chest X-ray, specific illness- Malaria – rapid malarial to guide the fluids
+electrolytes, renal function test, liver function test antigen test, Dengue- dengue NS1, IgM, CSF study
+DIAGNOSTIC ALGORITHM
+tain SpO >95%, Insert two IV cannulas, give first
+shock. Give additional fluids if losses 2
+dose of antibiotics within first one hour
+continue.
+Start maintenance fluid in case of other
+Give 20 ml/kg of normal saline fluid bolus over 20- 30
+minutes.
+Antibiotics
+1. >3 months Inj Ceftriaxone 100mg/kg/day ( 2
+Reassess for decreases in heart
+If no improvement
+Inj Gentamicin 5-7.5 mg/kg single dose /day
+3. If soft tissue infection: consider Inj Cloxacillin Repeat bolus of 20 ml/kg over 30 minutes, with careful
+200mg/kg divided monitoring for hepatomegaly, oxygen saturation, crepitation’s
+6 hourly or Inj Amoxicillin- Clavulanic acid 30 in chest (if any of above appears then stop fluids)
+@0.1 microgram/kg/min and refer to higher centre
+#For severe acute malnutrition – consider SAM STW
+#For suspected Dengue follow Dengue Fever STW
+When to refer When to Suspect Cardiac Failure Complications
+• Shock does not improve after 2nd • History of underlying heart disease • Respiratory failure ( excessive increase in the respiratory
+monitoring. • Congestive heart failure- Dobutamine / Milrinone
+• Before referral counsel the parents If it is suspected be careful in giving fluid bolus infusion and Furosemide
+and inform referring facility • Infections on other sites- explore and treat accordingly
+DISCHARGE CRITERIA
+Completion of antibiotics Vitals within normal limit Adequate urine output
+Afebrile for 48 hours Good oral intake
+as per culture sensitivity for age >1ml/kg/hr
+(thinness)
+Hospitalize
+Inter-current infections:
+• Pneumonia
+• Diarrhea INVESTIGATIONS
+• Sepsis ESSENTIAL DESIRABLE OPTIONAL
+• Skin infections Hemogram, RBS, LFT, ECG, Stool pH, Stool
+Blood Culture, Blood
+• Severe dehydration
+• Inj.. Ampicillin – 50 mg/kg/iv or im X 6hrly Plus inj. Gentamicin- 7.5 mg/kg iv or im, OD for 7-10 days
+Facilities for supportive
+INFECTIONS • If no response within 48 hrs or critically ill give inj. Ceftriaxone 50 mg/kg, OD for 7-10 days
+monitoring,
+(empirically) • When accepting orally, switch to oral amoxicillin 40-45 mg/kg/dose twice a day for 7 days
+and follow up. If plan to refer: Give first dose of
+oxygen, clinical supervision, X ray
+antibiotics, arrange transport and inform
+film (desirable).
+to the referral centre.
+ESSENTIAL: OXYGEN INHALATION: by mask (1-2 L/min) or hood (4-6 L/Minute) to
+Hemogram, random maintain oxygen saturation> 95%. NON RESPONDERS: persistence
+blood sugar, CRP, IV ANTIBIOTICS: of symptoms and/or signs
+chest X-ray. • For children 2-59 months: Ampicillin 100-200mg/kg in four divided doses + 48-72 hours after initiation of
+DESIRABLE: Blood Gentamicin + 5-7.5 mg/kg as single dose daily. appropriate
+culture, pleural tap, • For children >5 years: Ampicillin/Amoxicillin, add macrolide treatment-change
+serum electrolytes, (Azythromycin/Erythromycin) if atypical pneumonia is suspected. antimicrobials.
+renal and liver • If suspected Staphylococcal pneumonia in any age (Pneumatocele on PLEURAL EFFUSION: diagnostic
+function tests. CXR, post measles, infected scabies or pyoderma) add Cloxacillin/ aspiration.
+OPTIONAL: ABG, lung Amoxiclavulanic acid. EMPYEMA: drainage with ICD.
+ultrasound, PCT, SUPPORTIVE CARE: Paracetamol for fever, IV fluid, bronchodilators LUNG ABSCESS: change
+tracheal aspirate (inhaled) as needed. antibiotics for longer duration
+(gram stain with WHEN AND WHAT TO SWITCH TO ORAL AND DURATION: (4-6 weeks).
+culture), • Child is afebrile, RR has returned to below age specific cutoffs, no chest PNEUMOTHORAX: Intercostal
+microbiology total of 5-7 days duration (include duration of IV also in it). RESPIRATORY FAILURE: consider
+culture, • If getting Doxacillin/Amoxyclav: continue oral Cloxacillin or Amoxclav for 2 ventilation.
+investigations for weeks. INFECTION IN OTHER SITES:
+atypical organisms, • Start feeding as soon as possible when child shows improvement. identify and treat
+PCR for viral etiology. IF ASSOCIATED SAM: follow treatment guidelines for SAM. appropriately.
+ADDITIONAL First and second line FIRST LINE ALTERNATE FIRST LINE SECOND LINE
+antibiotics for severe
+INFORMATION Amoxiclav Cefuroxime
+pneumonia: Ampicillin First gen Cephalosporins
+Cefotaxime/ Ceftrioxone
+WHEN TO REFER TO WHEN TO SUSPECT WHEN TO SUSPECT ACUTE WHEN TO SUSPECT WHEN TO SUSPECT CHRONIC
+HIGHER CENTERS? INFECTION WITH H1N1 BRONCHIOLITIS? ASTHMA? RESPIRATORY PROBLEM?
+VIRUS?
+Facilities (as described A child below 2 years of A child of age >3 years Child has any of the
+complications (if fever with similar illness definition of first episode cough, cold, wheezing malnutrition, clubbing,
+develops) are not in any family members, of severe pneumonia with or without fever with feeding difficulty, family
+available, suspecting consider H1N1 infection. with predominant good response to history of sibling death due
+chronic respiratory Start Oseltamivir (as per finding of wheezing on bronchodilator and to pneumonia, multi site
+problems. national guideline). auscultation. personal or family history infections (diarrhea, ear
+of asthma. discharge oral thrush).
+Discharge when child is switched to oral medications, accepting oral for 24 to 48 hours
+http://apps.who.int/iris/bitstream/handle/10665/137319/9789241507813_eng.pdf;jsessionid=8BF6F1C94BD7BA81B8F464D4CBA40249?sequence=1
+3. Bradley JS, Byington CL, Shah SS, et al. Executive summary: the management of community-acquired pneumonia in infants and children older than 3 months of age: clinical practice guidelines by the Pediatric
+Infectious Diseases Society and the Infectious Diseases Society of America. Clin Infect Dis 2011;53:617-30.
+4. Lodha R, Kabra SK, Pandey RM. Antibiotics for community-acquired pneumonia in children. Cochrane Database Syst Rev. 2013 Jun 4;(6):CD004874
+• Ask subjective distress (low mood, irritability, sadness, lack of
+symptoms
+enjoyment of activities, worries, fears, tensions, autonomic • Post-viral syndrome
+• Home environment, family life and
+symptoms) • Recurrent attacks of
+relationships, parenting practices and
+• Stressful events (loss, death in the family, separation, frightening malaria
+stressors
+experiences, traumatic abusive or shocking events, humiliating • Chronic infections, chronic
+• Information (from paretns and school) about
+experiences, bullying in school, academic stress) and interpersonal physical illness, anaemia,
+• Rule out use of anticancer drugs
+Moderate
+2 3 or more (Cyclophoshamide) / anti retroviral drugs
+depression
+(Efavirenz, Zidovudine)/ Antibiotics (Dapsone ,
+Severe
+depression 3 4 or more Ethambutol)/ Anabolic Steroids/ Propanolol
+--- Page 61 ---
+Standard Treatment Workflow (STW) for Management of
+ACUTE RESPIRATORY INFECTION IN ADULTS
+WHEN TO
+SUSPECT
+Low Risk OP
+severe runny nose or sneezing (plenty)
+• Antibiotics in acute follicular tonsillitis: • Inhaled bronchodilators: Salbutamol Intermediate IP
+Amoxicillin/ Ampicillin 500mg tid X 5 days nebulization (5mg/ 2.5ml ) 6-8 hourly Risk
+In penicillin sensitive individuals: • Antibiotics if there is purulent sputum and High Risk ICU
+Erythromycin estolate 250mg q 6 hrly X 5 polymorphonuclear leukocytosis
+days with food • Amoxicillin 500mg tidX 5 days *65 in the scoring mnemonic refers to age> 65
+Suspect epidemic flu • In penicillin sensitive individuals:
+Give 1 point for each of the following Prognostic features:
+H/ o recent travel, symptoms of upper Erythromycin estolate 250mg q 6 hrly
+• Confusion
+respiratory infection, diarrhoea, myalgia, X5 days with food
+• Respiratory rate ≥30/ min
+breathlessness Refer to higher centre for • If asthma is suspected refer to asthma STW
+OUT-PATIENT BASED CARE OF CAP (CRB-65 SCORE 0-1)
+INPATIENT MANAGEMENT OF CAP
+ANTIBIOTIC THERAPY IN THE HOSPITALIZED NON-ICU SETTING
+a. Single agent IV β-lactam
+b. If suspected atypical pathogens, other end organ disease, diabetes, malignancy,
+severe CAP, use of antibiotics in past 3 months: Combination of IV β-lactam
+(Cefotaxime 2 grams TID/ IV Ceftriaxone 1gram BD/ Amoxicillin–Clavulanic acid 1.2
+grams TID ) + ORAL macrolide (Tab Azithromycin 500 mg PO OD/ Tab
+Clarithromycin 500 mg PO BD)
+ANTIBIOTIC THERAPY IN THE HOSPITALIZED ICU SETTING
+i. Patients withoutr isk factors for Pseudomonas aeruginosa: Manage as above
+ii. Suspected P. aeruginosa (diabetes, chronic lung disease like bronchiectasis,
+POINTS TO NOTE WHILE SHIFTING
+1. If referring to a higher center, give the first dose of
+antibiotic (oral and if available, parenteral), secure an IV line
+and start 0.9% Normal saline and oxygen supplementation
+through face mask at 4-6 litres per minute during shift
+INVESTIGATIONS TREATMENT
+Preliminary 1. Targeted towards Streptococcus pneumoniae
+Chest radiogram 2. Oral antibiotics after checking for comorbidities* (Diabetes, CVDs, CKD, CLD, Hepatic
+Repeat if: Pathology, Cancer, Alcohol Abuse, H/ o antibiotics within last 3 months.)
+i. Patient is not improving/ worsening a. Without comorbidities: Cap. Amoxicillin (500 mg TDS) / Tab. Erythromycin
+clinically 250mg QID/ Tab. Doxycycline 100mg BD
+2. Sputum microbiology: In suspected 4. Do not give:
+PTB & non-response after 48 hours of a. Corticosteroids: unless other medical indications present
+antibiotics b. Fluoroquinolones: as they have anti-tubercular activity.
+ADJUNCTIVE THERAPIES FOR THE MANAGEMENT OF CAP
+a. Steroids are not recommended for use in non-severe CAP
+Pseudomonas risk factor:
+--- --- --- Amoxycillin IV or ---
+ANTIBIOTICS levofloxacin or piperacillin
+Ceftriaxone IV
+tazobactam or ceftazidime
+Stabilize CAB, transfer to higher center
+• LRTI : Lower Respiratory Tract Infection • SABA : Short Acting Beta Agonist • CAP: Community Acquired Pneumonia
+• LMWH: Low Molecular Weight Heparin • SAMA: Short Acting Muscarinic Antagonist • UFH : Unfractionated Heparin
+1-3 days*
+COMPLICATIONS DUE TO AUR
+Refer to urologist • Urinary tract infection
+• Acute kidney injury
+Precipitated AUR
+Fecal impaction • Urethral injury during
+urinary tract
+Urinary/ peri anal Infection symptoms T.W.O.C catheterization
+Treat the cause Surgery
+Succeeds Fails INDICATIONS FOR HOSPITALIZATION
+tuberculosis
+• Magnetic resonance imaging of Kidney bacilli - 3 samples
+• Bladder: infection, genitourinary tuberculosis,
+urinary bladder region (if KFT deranged) (if tuberculosis
+stone, malignancy
+if required (primary • Suspected nephrotic/nephritic syndrome: cola coloured urine, proteinuria, anasarca, hypertension - Refer to
+level) nephrologist (tertiary level)
+• If Anaemia - may trans- • Suspect urinary tract infection : presents with dysuria, increased frequency of voiding and other irritative lower
+fuse blood as required urinary tract symptoms with/ without fever- treat with broad spectrum oral antibiotics (primary level)
+(primary level)
+• Manage clot colic /
+tion - catheterise with Flank pain Flank mass Haematuria Dysuria
+20/22Fr 3 way Foley and Symptoms Ureteric colic Flank pain Urinary retention Frequency
+may start continuous Recurrent urinary tract infection Haematuria Nocturia
+irrigation with normal Haemturia Haematuria
+saline (Primary level)
+Rule out sexual Collection, Retrograde Obstructive Antisperm antibodies, Sperm structural defect, Hypogonadism
+dysfunctions, Anatomic ejaculation, Ejac. duct (Epididymal,vasal) • Multiple defects: Varicocele, Cryptorchidism, Genital tract
+abnormalities, Female obstruction, Cong. Absence of • Nonobstructive: (Genetic, infection, Systemic illness, Prolonged abstinence, Drugs
+factor and unexplained VasDeferens, Hypogonadism Chromosomal, Hormonal, (Sulfasalazine, NFT, Colchicine, Chemotherapy, GnRh analogs,
+CT/RT, Post torsion testes, Spironolactone, Ketokonazole, Anabolic steroids, cocaine, alcohol.
+• Female partner to be evaluated by gynecologist
+• Advanced surgery: Microsurgical VVA,VEA,
+• Management of reversible nonsurgical causes (Infections etc.) and surgical cause i.e. varicocoele if
+Varicocelectomy, TURED, Sperm retreival
+surgeon available.
+(↓ count, ↓ motility, poor morphology)
+↑ FSH
+↑ASA Varicocele Infection Idiopathic
+Severe Germ epith damage
+Steroids + Varicocelectomy Antibiotics Empirical Medical Rx
+Refer for Assisted Reproductive
+Technique (IUI/IVF/ICSI)
+rigors
+• Restrict extra salt Fevers with Empiric ∙ Suspected renal failure
+intake and chills & rigors/ Antibiotic/ ∙ Persistent haematuria
+increase dietary Anuria hydration
+fibre.
+spinach, nuts, beet <10mm
+root, potato chips, ∙ In the absence of
+French fries. infection, obstruction
+• Avoid purine rich or deranged renal
+foods like animal function.
+SPERMATIC CORD SWELLING
+contents
+AS PER NATURE DIAGNOSE THE NATURE PAINFUL Fever Present Acute infection TESTICULAR
+OF SWELLING? SWELLING
+Fever Absent • Traumatic
+PARIETAL SWELLINGS INTRASCROTAL SWELLINGS
+FURUNCLE/ABSCESS AC. EPIDIDYMO-ORCHITIS CHRONIC EPIDIDYMO-ORCHITIS
+• Broad Spectrum Antibiotic • If patient had a urinary tract • Mostly filarial in origin but if -
+Amoxy + Clavulinic acid instrumentation or dysuria - - Patient has had H/O UTI or urethral
+• Consider drainage if suspect bacterial type, catheterization, suspect bacterial
+fluctuations+ or impending treat by - antibiotic and support - Patient has H/O TB, suspect
+rupture tuberculosis
+REFER REFER If no response in 48 hrs • Treat by DEC 100 mg

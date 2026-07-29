@@ -1,0 +1,15 @@
+======================================================================
+  Topic: Seizures
+======================================================================
+  Source Document: Intrapartum Care for Women with Medical Conditions (NG121)
+  Source: NICE
+  Document URL: https://www.ncbi.nlm.nih.gov/books/NBK576723/bin/bm1.pdf
+  Keywords: seizure, convulsion, epilepsy, status epilepticus, febrile seizure, tonic-clonic
+  Extracted: 2026-07-21 07:24:23
+======================================================================
+
+ Women with previous myomectomy or hysterotomy
+ Women with pelvic girdle pain
+ Women with neurological disorders such as epilepsy
+ Women with neuromuscular disorders such as multiple sclerosis
+Intrapartum care for women with existing medical conditions or obstetric complications

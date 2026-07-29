@@ -1,0 +1,329 @@
+======================================================================
+  Topic: Maternal and child health
+======================================================================
+  Source Document: Acute Abdominal Pain in Pregnancy
+  Source: NICE
+  Document URL: https://www.rcp.ac.uk/media/pnsglw10/acute-care-toolkit-15_act_pregnancy_nov19_0.pdf
+  Keywords: maternal, pregnancy, antenatal, postnatal, child, paediatric, neonatal, newborn, infant, IMCI, obstetric, gynecological, prenatal, perinatal
+  Extracted: 2026-07-21 07:24:25
+======================================================================
+
+Acute care toolkit 15
+Managing acute medical problems
+in pregnancy Nov 2019
+Who should
+read this
+toolkit?
+Over two-thirds of all maternal deaths in the UK are due
+to non-obstetric, medical problems in pregnancy and
+This toolkit is intended
+postpartum. This may be linked with increasing maternal
+to be used widely,
+age and obesity. This toolkit provides practical guidance
+on managing women with acute medical problems in
+healthcare professionals
+pregnancy for hospital physicians and others who may and those involved in local
+be unfamiliar with the normal physiology of pregnancy and national planning
+and policy.
+and/or diseases that present in pregnancy.
+Summary of key recommendations/standards
+> Named clinical lead from acute medicine to liaise > Local inpatient shared care pathways/services in place
+with obstetrics for pregnant women presenting with acute medical
+problems, including where they should be cared for
+> Named clinical lead from obstetrics to liaise with
+acute medicine > Local clinical guidelines available for staff looking after
+pregnant women presenting with acute medical problems
+> Contact details for emergency obstetrics on-call or
+midwife readily available to staff on the acute medical > Joint inpatient medical and obstetric care for women with
+unit (AMU) complex medical problems (such as inflammatory bowel
+disease, connective tissue diseases, cardiac disease) and
+in the management of acute medical problems in
+taken regarding timing of delivery
+pregnancy and the postpartum period (including use
+of MEOWS*)
+> Escalation measures in place for the acute deterioration
+--- Page 2 ---
+Acute care toolkit 15: Managing acute medical problems in pregnancy
+Background Safe practice
+Pregnant women can present to any acute hospital service > A ll clinicians looking after pregnant women should make
+at any time during their pregnancy or the postpartum an entry in the woman’s handheld notes, which may also
+period, which is up to 12 months post-delivery. Women be digital and found on an app on the mobile phone.
+may present with acute medical problems that need to
+> E arly involvement of experienced decision makers should
+be managed differently because of pregnancy, or may
+take place if red flags are present.
+present with obstetric syndromes. Women aged over 40
+years, those of a black ethnic background and those who > W omen of childbearing age seen by acute medical
+have had in vitro fertilisation (IVF) resulting in the current services should be given the opportunity to discuss any
+pregnancy have a higher risk of morbidity and mortality. pre-existing medical condition and how it could affect or
+be affected by a pregnancy.
+Deaths occurring between 42 days and 1 year after
+the end of pregnancy are called late maternal deaths.
+Most of the women who die up to a year after pregnancy
+have had longstanding and multiple health conditions
+and lead socially complex lives. MBRRACE (Mothers and ‘Challenges arise in managing
+two lives – the mother and the
+Enquiries) undertakes a confidential enquiry into every
+maternal death in the UK and Ireland; the most common
+baby – often leading to
+medical causes of maternal death are cardiac disease,
+venous thromboembolism (VTE), neurological and a state of clinical inertia.’
+psychiatric disorders. Suicide is a significant cause of
+postpartum mortality.1
+Clinical management
+All women of childbearing potential presenting with
+acute medical conditions should have a pregnancy test.
+Physiology of pregnancy
+Observations and laboratory measures have different ranges and not the National Early Warning Score (NEWS2), which
+in pregnancy. Physiological monitoring of women who are has not been validated in pregnancy. There is no nationally
+pregnant and require acute assessment should use the standardised MEOWS chart; therefore, all women should
+Modified Early Obstetric Warning Signs (MEOWS) scoring have their observations recorded on the locally agreed
+MEOWS chart.
+Table 1. Physiological changes and normal findings in pregnancy
+Indicator What’s normal in pregnancy?
+Heart rate An increase of 10–20 beats per minute, particularly in third trimester
+Blood pressure Can decrease by 10–15 mmHg by 20 weeks, but returns to pre-pregnancy levels by term
+Respiratory rate (RR) Unaltered in pregnancy
+If RR >20 breaths per minute, consider a pathological cause
+Oxygen saturation Unchanged throughout pregnancy
+Temperature Unchanged throughout pregnancy
+Full blood count Ranges altered in pregnancy:
+Hb (105–140 g/L)
+WBC (6–16 x109/L)
+Normal urea reference range 2.5–4.0 mmol/L
+Normal creatinine <77 μmol/L
+Liver tests Raised alkaline phosphatase up to three- to fourfold of pre-pregnancy level is normal during pregnancy
+Troponin Not elevated during normal pregnancy
+May be elevated in pre-eclampsia, pulmonary embolism, myocarditis, arrhythmias and sepsis
+--- Page 3 ---
+Table 1. Physiological changes and normal findings in pregnancy (continued)
+D-dimer Not recommended for use in pregnancy
+Creatinine kinase Normal range 5–40 IU/L, ie lower in pregnancy
+Cholesterol Up to five times elevated in pregnancy (therefore should not be checked routinely)
+Thyroid function tests (TFTs) Use local gestation-specific ranges
+ECG Sinus tachycardia
+Holter monitor Supraventricular and ventricular ectopics are more common
+Chest X-ray (CXR) Prominent vascular markings, raised diaphragm due to gravid uterus, flattened left hemidiaphragm
+Peak expiratory flow rate (PEFR) Unchanged in pregnancy
+Arterial blood gas Mild, fully compensated respiratory alkalosis is normal during pregnancy
+Radiological investigations in pregnancy
+> The first-line radiological investigation in women with
+breathlessness or chest pain is a CXR. Radiation from a
+CXR is equivalent to a week’s exposure to background
+radiation in London and is therefore safe throughout
+pregnancy. ‘Recurrent presentations or
+> Ultrasound, CT scans of head and chest, and MRI are readmission during pregnancy
+safe throughout pregnancy. Gadolinium contrast
+are red flags and should be
+should be avoided.
+> For women with suspected pulmonary embolism and a discussed with the obstetric
+normal CXR, a perfusion lung scan should be requested
+and medical team.’
+in preference to CT pulmonary angiography (CTPA),
+because the radiation dose to maternal lung and breast
+tissue is lower.
+Common medications used in acute medical conditions, and their use in pregnancy
+> Antibiotics: avoid trimethoprim and tetracyclines, all > Antiarrhythmic agents: adenosine, ß-blockers, flecainide
+others safe and verapamil are all safe
+> Antiemetics: all safe > Anticoagulants: twice-daily dosing of low-molecular-
+weight heparins for VTE treatment in pregnancy, once
+> Analgesia: paracetamol safe, NSAIDs safe except in
+daily postpartum. Warfarin is teratogenic, and only used
+> Direct oral anticoagulants (DOACS): There is insufficient
+respiratory depression, and bradycardia –advise the
+evidence to support the use of DOACS in pregnancy and
+mother of this;2 use dihydrocodeine3
+in breastfeeding
+and angiotensin receptor blockers throughout
+contraindicated. For status epilepticus, intravenous
+pregnancy, enalapril has been shown to be safe
+benzodiazepines or levetiracetam safe
+postpartum if breastfeeding. Evidence is lacking for other
+ACEIs in breastfeeding > Bronchodilators: all safe
+> Steroids: all safe*
+* Risk of gestational diabetes mellitus and pregnancy-induced hypertension and infections. If >7.5 mg per day prednisolone
+equivalent >3 weeks needs intrapartum steroid cover
+--- Page 4 ---
+Common clinical
+Case study presentations of medical
+problems in pregnancy
+A woman attended the emergency
+department in her third trimester with Chest pain
+is as for non-pregnant patients.
+for suspected pulmonary embolism were
+negative, she was discharged home with a Table 2. Differential diagnosis of chest pain during pregnancy
+and the postpartum period
+diagnosis of presumed pneumonia. Neither
+an obstetrician nor a physician was asked to First Second Third Postpartum
+trimester trimester trimester
+review her. Two days later she re-presented,
+common
+was admitted to the intensive care unit. She
+Pulmonary embolism More common throughout pregnancy and the
+was not seen by an obstetrician for a further postpartum period
+36 hours. Her metastatic liver disease was Highest risk occurs immediately postpartum
+Incidence: 0.1–0.67 per 1,000 pregnancies
+diagnosed on a preoperative ultrasound scan.
+Mortality: 1.13 per 100,000 pregnancies
+Gastro-oesophageal More common throughout pregnancy and the
+Modified from MBRRACE-UK, Nov 2018.1 reflux disease postpartum period
+Acute coronary Three- to fourfold-increased risk of myocardial
+syndrome (ACS) infarction in pregnancy and the postpartum period
+Pneumomediastinum More Can occur Most Can occur
+common if frequent
+vomiting stage of
+don’t simply exclude a labour
+Biliary disease Can occur throughout pregnancy and postpartum
+diagnosis.’
+Adapted from the 2018 European Society of Cardiology (ESC) Guidelines.4
+Palpitations
+collapsed with severe chest and abdominal
+Palpitations are a common physiological symptom during pregnancy.
+pain, and had a cardiac arrest. She underwent
+Differential diagnoses of palpitations other than an arrhythmia in
+a perimortem section. Autopsy showed
+pregnancy include:
+aortic dissection. For this woman, once
+> Physiological > Sepsis
+Supraventricular tachycardias are common. Management is the same
+and this opportunity was missed.
+as outside of pregnancy. Vagotonic manoeuvres, adenosine, calcium
+channel blockers and ß-blockers are safe. Direct-current cardioversion can
+Modified from MBRRACE-UK, Dec 2016.1
+--- Page 5 ---
+Red flags in a pregnant patient Red flags in a pregnant patient
+presenting with palpitations: presenting with breathlessness:
+> Persistent, severe tachycardia > Breathlessness with associated tachycardia
+Breathlessness
+Physiological breathlessness is a common symptom in pregnancy is worse at rest or talking and relieved by mild exertion. Peripartum
+affecting up to 75% of women. Its onset can be in early pregnancy cardiomyopathy can occur in the third trimester or postpartum;
+and it is not always due to the bulky uterus. Women with physiological pre-existing and undiagnosed heart disease may deteriorate from
+breathlessness of pregnancy often describe an ‘air hunger’, which the second trimester onwards.
+Table 3. Differential diagnosis of breathlessness in pregnancy and the postpartum period
+First trimester Second trimester Third trimester Postpartum
+Physiological breathlessness Can occur Can occur More n/a
+of pregnancy common
+Anaemia Can occur Can occur More common More common
+Asthma Can occur throughout pregnancy and in the postpartum period
+Pulmonary Can occur throughout pregnancy and is most common in the postpartum period
+embolism
+Dilated cardiomyopathy (DCM) Rarely presents May decompensate Could be decompensated Could be decompensated
+or peripartum
+cardiomyopathy (PPCM)
+Pneumonia Can occur throughout pregnancy and postpartum
+Pneumothorax Can occur Can occur Can occur Most common after
+vaginal delivery
+Hyperventilation Can occur throughout pregnancy and postpartum
+Headache
+Headaches are common in pregnancy. The challenge lies in Primary headaches are more common in the first trimester.
+distinguishing between primary headaches and potentially Other causes are more common in the third trimester and
+life-threatening causes. postpartum period.
+Table 4. Differential diagnosis of headache during pregnancy and the postpartum period
+Migraine More common Can occur Can occur More common
+Cluster headache More common Can occur Can occur Can occur
+Meningitis Can occur throughout pregnancy and the postpartum period
+Pre-eclampsia Does not Can occur but not Most common Can occur
+present in common
+--- Page 6 ---
+Table 4. Differential diagnosis of headache during pregnancy and the postpartum period (continued)
+Cerebral vein thrombosis Can occur Can occur More common Can occur
+cerebral angiography. > Has associated symptoms – fever, seizures, focal
+neurology, photophobia, diplopia
+> Cerebral vein thrombosis can be associated with pregnancy,
+most commonly in the third trimester and postpartum. > Excessive use of opioids
+Management of headache is as for non-pregnant patients.
+Clinical pointers:
+> Migraine: NSAIDS are safe to take up to 32 weeks’ gestation Psychiatric disorders
+> Meningitis/encephalitis: Streptococcus pneumoniae and Pregnancy is a happy and fulfilling time for most, but this isn’t the
+Listeria monocytogenes are more common during pregnancy case for everyone. Take the opportunity to enquire after a woman’s
+> Pre-eclampsia: blood pressure >140/90 mmHg and urinary mental wellbeing when she presents to acute medical services during
+protein : creatinine ratio (PCR) >50: refer to obstetric team pregnancy and the postpartum period.
+> Posterior reversible encephalopathy syndrome (PRES): treat Mental illness can affect anyone, but those with a history of mental
+hypertension, give intravenous magnesium sulphate as per health problems such as postpartum psychosis and bipolar affective
+NICE pre-eclampsia guidelines5 disorder are more likely to develop new symptoms during pregnancy
+and the postpartum period, even if they have been well for a number
+> Reversible cerebral vasoconstriction syndrome (RCVS): self-limiting
+of years. Anxiety and depression are also common. Specialist
+condition in pregnancy. Treat with nimodipine. Resolves within
+perinatal psychiatric services have expertise in this area for women
+1–3 months of onset
+who experience symptoms during this time.
+> Idiopathic intracranial hypertension: can worsen as weight
+increases. Acetazolamide is safe in pregnancy
+Red flags in a pregnant or postpartum patient
+> Stroke: no contraindication to thrombolysis, thrombectomy
+or stenting during pregnancy for ischaemic stroke presenting with psychiatric symptoms and signs:
+> Recent significant change in mental state or
+‘ Those with a history of mental emergence of new symptoms
+affective disorder are more likely
+to develop new symptoms during
+pregnancy.’
+--- Page 7 ---
+Abnormal liver function tests in pregnancy
+Consider the patient’s medical history, previous pregnancy history
+and gestation of pregnancy when interpreting abnormal liver
+function tests in pregnancy.
+Table 5. Pregnancy-related causes of abnormal liver function tests
+Hyperemesis gravidarum Most common Unusual Unusual Does not present postpartum
+Acute fatty liver of pregnancy Does not occur Occurs rarely Most common Occurs rarely
+HELLP* syndrome Does not occur Occurs rarely Most common Can occur
+Intrahepatic cholestasis of pregnancy Does not occur Occurs rarely Most common Does not occur
+* HELLP = haemolysis, elevated liver enzymes and low platelet count
+Clinical pointers: Acute kidney injury (AKI)
+> Hypertension and proteinuria: consider pre-eclampsia/HELLP
+International classifications of acute kidney injury (AKI) and eGFR
+> Pruritus: consider intrahepatic cholestasis of pregnancy are not validated in pregnancy. Diagnosis of AKI in pregnancy
+remains a challenge, due to limited evidence-based guidance.
+> Nausea and vomiting in first trimester: consider
+A creatinine >77 μmol/L should trigger investigations for AKI in
+hyperemesis gravidarum
+pregnancy. However, most pregnant women do not have a
+> New medication: think of drug-induced liver injury pre-pregnancy or early pregnancy renal profile as a baseline;
+hence this may confound the diagnosis, as some may have pre-
+> Obstetric haemorrhage: think of ischaemic hepatitis
+existing chronic kidney disease. AKI in pregnancy is more common
+in the third trimester and postpartum period.
+Figure 1. Obstetric AKI pathway. Adapted with permission from the London Acute Kidney Network.6
+Monitoring in AKI
+> Venous blood gas and lactate, U&E Supportive AKI care
+References
+Further resources
+1 Mothers and babies: Reducing Risk through Care of the critically ill woman in childbirth; enhanced
+Audits and Confidential Enquiries across the maternal care. Royal College of Anaesthetists, 2018.
+UK (MBRRACE-UK). Lessons learned to inform www.rcoa.ac.uk/system/files/EMC-Guidelines2018.pdf
+maternity care from the UK and Ireland [Accessed 27 September 2019].
+Confidential Enquiries into Maternal Deaths and
+Faculty of Sexual and Reproductive Healthcare.
+Morbidity 2014–16. MBRRACE-UK, 2018.
+clinical-guidance/ [Accessed 27 September 2019].
+2 Medicines and Healthcare products Regulatory Lewis G (ed). Saving mothers’ lives: reviewing
+Agency. Codeine: very rare risk of side-effects in maternal deaths to make motherhood safer 2003–
+breastfed babies. 11 December 2014. 2005. The seventh report on confidential enquiry into
+www.gov.uk/drug-safety-update/codeine-very- maternal deaths in the United Kingdom. Obstet Med
+rare-risk-of-side-effects-in-breastfed-babies 2008;1:54. https://doi.org/10.1258/om.2008.080017
+[Accessed 27 September 2019].
+[Accessed 21 November 2019].
+Royal College of Obstetricians and Gynaecologists.
+3 Specialist Pharmacy Service. Which weak opioids
+Reducing the risk of venous thromboembolism during
+can be used during breastfeeding? Considering
+pregnancy and the puerperium. Green-top Guideline
+the evidence for codeine, dihydrocodeine, and No. 37a. London: RCOG, 2015. www.rcog.org.uk/
+tramadol. Updated 14 May 2018. globalassets/documents/guidelines/gtg-37a.pdf
+4 Regitz-Zagrosek V, Roos-Hesselink JW, Bauersachs
+J et al. ESC Guidelines for the management of
+cardiovascular diseases during pregnancy.
+Eur Heart J 2018;39:3165–241. The acute care toolkit series
+https://doi.org/10.1093/eurheartj/ehy340
+www.rcplondon.ac.uk/act
+5 National Institute for Health and Care Excellence.
+Hypertension in pregnancy: diagnosis and
+management. NICE guideline 133, 2019.
+www.nice.org.uk/guidance/ng133
+[Accessed 18 September 2019].
+6 Banerjee A. Acute kidney injury in pregnancy:
+causes not due to preeclampsia. In Bramham
+K, Hall M, Nelson-Piercy C (eds), Renal disease
+in pregnancy, 2nd edn. Cambridge: Cambridge
+University Press, 2018:197–206.
+Royal College of Physicians

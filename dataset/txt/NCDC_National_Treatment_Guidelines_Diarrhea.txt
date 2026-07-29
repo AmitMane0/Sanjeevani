@@ -1,0 +1,228 @@
+======================================================================
+  Topic: Diarrhea
+======================================================================
+  Source Document: National Treatment Guidelines for Antimicrobial Use in Infectious Diseases
+  Source: NCDC
+  Document URL: https://ncdc.mohfw.gov.in/uploads/resource/1769332642_File622.pdf
+  Keywords: diarrhea, diarrhoea, dysentery, dehydration, ORS, oral rehydration, gastroenteritis, watery stool
+  Extracted: 2026-07-21 07:23:44
+======================================================================
+
+Chapter 9 ................................................................................................................................................................................................................ 59
+Case Definitions And Diagnosis For Common Infections .................................................................................................................................. 59
+DIARRHEA ................................................................................................................................................................................................... 59
+ENTERIC FEVER ......................................................................................................................................................................................... 59
+SPONTANEOUS BACTERIAL PERITONITIS ........................................................................................................................................... 59
+genomic technologies and point of care testing.
+Since ‘post antibiotic era’ is reported to be “discovery void”; antimicrobial resistance is considered to be the most serious
+health threats especially for the common infections like sepsis, diarrhea, pneumonia, urinary tract infection, gonorrhea,
+malaria, tuberculosis, HIV, influenza. Presently, carbapenem resistance is reported worldwide in more than 50% of strains of
+Klebsiella pneumoniae causing health care associated infections like pneumonia, blood stream infections, infections in the
+50%), Fluoroquinolones (up to 30%), Meningococcal infections: Cotriamoxazole, Ciprofloxacin and Tetracycline (50-100%),
+Gonococcal infections: Penicillin (50-80%), Ciprofloxacin (20-80%). Resistance is also seen in Meningococcal infections,
+malaria, leprosy, kala-azar, TB, & HIV. Recently, NDM-1 positive bacteria have also been reported. Factors responsible for
+emergence of antimicrobial resistance could be widespread use and availability of practically all the antimicrobials over the
+counter for human, animal and industrial consumption. There are definite policies/guidelines for appropriate use of
+antimicrobials at national level in specific national health programmes (e.g. RNTCP, National AIDS Control Programme,
+National Malaria Control Programme etc.). etc
+For other pathogens of public health importance like enteric fever, diarrhoeal disease, respiratory infections etc., the individual
+hospitals are following their own antimicrobial policies and hospital infection control guidelines.
+Reliable Indian data on antimicrobial resistance (AMR)for important pathogens of public health importance is an essential pre-
+These suggestions may be sent to: amrsurveillance@gmail.com
+DISCLAIMER:
+This publication provides only suggestive guidelines and the opinions expressed herein reflect those of the contributors. The
+protocols described herein are general and may not apply to a specific patient. They should NOT supplant clinical judgment,
+factors like hemodynamics of specific patients, availability of antimicrobials and local antibiogram of healthcare setting.
+--- Page 9 ---
+2. Antibiotics SHOULD be started only after after sending appropriate cultures if facilities are available. Similary any
+change in antibiotic MUST be guided by sensitivity profile.
+3. Assess the factors affecting activity of antimicrobilas such as renal excretion, interactions and allergy before
+prescribing antibiotics.
+4. Review of antibiotic therapy MUST be done daily and the therapy escalated or deescalated accordinglyespacially
+there is a need to extend the antimicrobial spectrum beyond a use of a single agent is the treatment of polymicrobial infections.
+Also, it may be used where treatment is initiated for pan-resistant organisms and to prevent emergence of resistance.
+Host factors like age, physiological state of the patient (e.g. pregnancy and lactation), organ function (e.g. renal or hepatic
+function), genetic variation (e.g. G6PD deficiency), allergy or intolerance must be kept in mid while prescribing antimicrobial
+therapy. Due consideration should be give to the efficacy of an antimicrobial agent at the site of infection (e.g. first- and
+antibiotics/First Line
+Acute Viral, None None Rehydration
+Gastroenteritis Entero-toxigenic & (oral/IV) essential
+Entero-pathogenic
+E. coli
+and pregnant women adjunctive therapy.
+(1g)
+Bacterial dysentery Shigella sp., Ceftriaxone 2gm IV Azithromycin 1g OD x For Campylobacter
+Campylobacter, OD for 5 days or oral 3days the drug of choice
+Non- typhoidal cefixime 10-15 is azithromycin.
+hemolytic uremic
+syndrome.
+Amoebic dysentery E. histolytica Metronidazole 400mg Tinidazole 2gm Oral OD Add diloxanide
+Oral TDS for 7-10 for 3 days furoate 500 mg
+days TDS for 10d
+known.
+Hospital acquired C. difficile Metronidazole 400 mg Severe disease:start
+diarrhea oral TDSfor 10 days Vancomycin 250 mg oral
+6h empirically.
+Spontaneous bacterial Enterobacteriaceae Cefotaxime 1-2 gm IV Imipenem 500 mg IV Descalate to
+sensitivity result for 7 hypo perfusion due to
+days. maternal anemia
+dehydration, may cause
+fetal cerebral hypo
+perfusion.
+(soft contact lense Suggested –(Chlorhexidine a & soft contact
+users) 0.02% or lenses are risk
+Polyhexamethylenebiguanide factors
+0.02%) +
+(Propamidineisethionate
+QID or Penicillin G 50,000
+units/kg IV 12 hourly.
+Diptheria antitoxin: Horse
+serum.
+<48 hrs:20,000-40,000 units,
+(h) Pertussis
+ Erythromycin for 14 days, Azithromycin for 5 days, Clarithromycin for 7 days and have similar efficacy but differ in
+terms of cost, duration of therapy, side effects, tolerability, likelihood of drug interaction. Considering all factors,
+Azithromycin in a dose of 10 mg/kg once a day for 5 days in infants less than 6 months and 10 mg/kg on day 1 and
+then 5 mg/kg day on 2 to 5 days is the cheapest, shortest best tolerated and most convenient option and can be safely
+given to infants less than 1 month (unlike all other macrolides).
+GASTRO-INTESTINAL DISEASES
+(1) Dysentery
+(a) For inpatients- Inj Ceftriaxone (100mg/kg) for 5-7 days.
+(b) For OPD cases
+a) Liposomal Amphotericin B or
+b) an echinocandin (eg, caspofungin, micafungin)
+5. Patients with risk factors for rickettsial infection (eg, travel to or reside in an endemic region):
+Add a tetracyclin antibiotic (eg, doxycycline) to the antimicrobial regimen
+The empiric drug choice should be in accordance with the ongoing epidemic and endemic infections eg, H1N1, methicillin-
+b. Fluconazole can be used in patients without azole exposure in the previous 3 months in health care settings where the risk
+of Candida krusei or Candida glabratainfection is very low.
+*It should be suspected in septic patients with any of the following risk factors: total parenteral nutrition, prolonged use of
+broad-spectrum antibiotics, hematologic malignancy, receipt of bone marrow or solid-organ transplant, femoral
+catheterization, or colonization due to Candida species at multiple sites.
+P. NEONATAL INFECTIONS
+a. SEPTICEMIA OR PNEUMONIA
+1. In asymptomatic babies at high risk of sepsis eg. presence of foul smelling liquor or two or more risk factors listed
+below warrants the initiation of antibiotic therapy.
+Risk factors for Early onset sepsis are :
+(a) Maternal fever (Temperature > 380C) before delivery or during labor
+(b) Membranes ruptured for more than 24 hours before delivery.
+c. Which antimicrobial agents are available and active against the presumed cause of the illness? Is their range of
+antimicrobial activity appropriate and what information is available about the likelihood of drug resistance?
+d. Check for factors, which will affect choice of drug and dose, e.g., renal function, interactions, allergy, pregnancy
+and lactation.
+e. Check that the appropriate dose is prescribed. If uncertain, contact Infectious Diseases Physician or clinical
+The following criteria has been proposed to protect the Carbapenems and Linezolid from overuse –
+1. Severe sepsis as defined by more than one organ failure of new onset and/or elevated serum lactate.
+2. Clinical failure of other classes of antibiotics over 48 hours in terms of worsening inflammatory markers, unresolving
+fever and new/worsening hemodynamic instability.
+3. Underlying severe immuno-suppression – Neutropeniea, immuno-suppressive therapy, Diabetic Ketoacidosis (DKA)
+etc.
+ Clinical features suggestive of drug intolerance:
+One or more symptoms developed during or following drug administration including gastrointestinal symptoms e.g.
+nausea, vomiting, diarrhoea, abdominal pain and feeling faint.
+If patients are unable to give an allergy history, the doctor caring in the patient should take reasonable steps to contact
+someone who can provide a reliable allergy history. It is the prime responsibility of the prescribing doctor to ensure that:
+Collectively, these are among the drugs most frequently prescribed irrationally which is largely responsible for the current
+escalation of antibiotic costs. They also account for a significant proportion of serious antibiotic toxicity including Clostridium
+difficilediarrhoea and CNS toxicity/seizures as well as the emergence of major antimicrobial resistance. Safer, cheaper and
+equally effective alternatives are often available which allow such agents to be kept in reserve for occasions when there are
+clear cut microbiological indications. It is critical, therefore, that these Alert antibiotics be prescribed only on the
+ second line therapy in exacerbation of chronic bronchitis
+ pyelonephritis
+ acute inflammatory infective diarrhoeas
+ serious infected diabetic ulcers infected burn wounds with coliforms or Pseudomonas infection present
+ treatment of documented or presumed gram-ve bacilli resistant to penicillins or cephalosporins or when the patient is
+resistance is no longer a prediction for the future; it is happening right now, across the world, and is putting at risk the
+ability to treat common infections in the community and hospitals. It is an increasingly serious threat to global public
+health that requires action across all government sectors and society.
+There are high proportions of antimicrobial resistance (AMR) amongst bacteria that cause common infections (e.g. urinary
+tract infections, pneumonia, bloodstream infections) throughout the world. Resistant microorganisms (including bacteria,
+in 2-3 doses hours, max doses
+1.5mg/Kg
+Amoxycillin Fever, rash, diarrhea, abdominal cramps, Oral 20-50mg/Kg/day, 3-4 250-500mg q 8 hourly
+AST ALT elevation. doses
+Amoxycillin- Rash, diarrhea, abdominal, AST ALT Oral, 40mg/kg/day 375mg 8hourly
+clavunate elevation (amoxicillin) in 2 625-1000mg 12 hourly
+(co-amoxyclav) doses
+100mg/kg/day
+Ampicillin Hypersensitivity reaction, nausea, Intravenous 100-400 mg/kg/day 500 mg-1gm q 6 hourly
+diarrhea, exfoliative dermatitis, seizures, or in 4 doses (IV)
+precipitates infectious mononucleosis Oral
+rash, interstitial nephritis.
+Enteric fever 20
+mg/kg/day once daily
+Azetronam Rash, Diarrhoea , vomiting, AST, ALT Intravenous 30 - 120mg/kg/day 1-2g q 8 hourly, Max
+elevation Q 6-8 hourly dose 8gm in 24 hours
+In cystic fibrosis max
+Cefepime Same as third generation cephalosporins. Intravenous 1-4gm/day 2-3 doses
+Adjust dose in renal failure.
+Cefixime Diarrhoea, Leukopenia, renal toxicity, Oral 15mg/kg/day in 2 400mg/day in 1-2
+transient elevation of liver enzymes. divided doses, divided doses.
+20mg/kg/day in 2
+meningitis
+Ceftazidime Hypersensitivity reaction, dizziness, rash, Intravenous 75-100mg/kg/day in 1-2g q 8-12 hourly (IV)
+diarrhea, colitis, exfoliative dermatitis, 3 divided doses
+thrombocytopenia Intramuscular 100mg/kg/day in
+meningitis (IV)
+renal toxicity, nausea, abdominal cramps divided doses
+Oral
+Clindamycin Diarrhea, nausea, pseudomembranous Oral 40-60mg/kg/day in 3- 150-300 mg q 6-8
+colitis, skin rash, Erythema multiforme , 4 divided doses hourly (oral, iv)
+raised ALT AST, thrombocytopenia, Intravenous Severe infections 300-
+Pneumocystis
+jirovecii pneumonia
+Ertapenem Diarrhoea, nausea, vomiting, headache, Intravenous 3-12 years: 13 years and above
+hallucination, seizures, arrhythmia, 15mg/kg/day twice 1gm IV infusion/ IM
+pseudomembranous colitis, dose Intramuscular daily. (not to exceed once daily in 3-5 ml of
+Erythromycin Arrhythmia Jaundice Oral 40on 4 divided doses 250-500mg q 6 hourly
+Furazolidine Avoid alcohol, tyramine containing food, Oral 100mg 3-4 times a 100mg 3-4 times a day
+Mao inhibitors, Nausea headache, day 5mg/kg in 3-4
+dizziness, fall in BP, urticarial, safety in divides doses (not
+pregnancy unknown below one year)
+Gentamicin Nephrotoxicity ototoxicity and optic Intravenous 5-7.5 mg/kg/day in 2- 1.3-6 mg/kg/day in 3
+neuritis Intramuscular 3 divided doses divided doses
+Imipenemcilastin Nausea, diarrhea, rash Oral Intravenous 500mg once daily
+Linezolid Peripheral and optic neuropathy, Oral 10mg/kg/dose 6-8 400-600 mg q 12
+thrombocytopenia, hypertension, Intravenous hourly (oral, IV) hourly
+namely Kala-azar and Lymphatic Filariasis have been targeted for elimination by 2015. Malaria, Filaria, Japanese
+Encephalitis, Dengue and Chikungunya are transmitted by mosquitoes whereas Kala-azar is transmitted by sand-flies.
+The transmission of vector borne diseases depends on prevalence of infective vectors and human vector contact,
+which is further influenced by various factors such as climate, sleeping habits of human, density and biting of vectors
+Following links can be referred for further details:
+Chapter 9
+Case Definitions and Diagnosis for Common Infections
+DIARRHEA
+“Diarrhea” is an alteration in a normal bowel movement characterized by an increase in the water content, volume, or
+frequency of stools. A decrease in consistency (i.e., soft or liquid) and an increase in frequency of bowel movements to ⩾3
+stools per day have often been used as a definition for epidemiological investigations.
+“Infectious diarrhea” is diarrhea due to an infectious etiology, often accompanied by symptoms of nausea, vomiting, or
+abdominal cramps.
+“Acute diarrhea” is an episode of diarrhea of <14 days in duration. “Persistent diarrhea” is diarrhea of >14 days in
+duration.
+If diarrhoea present WITH vomiting, low grade fever with no mucus in stools think of viral infection.
+If diarrhoea present WITH vomiting, abdominal cramps, blood and mucus in stools WITH fever, think
+of bacterial infection.
+If diarrhoea present WITH blood and mucus in stool WITH no fever, think of amoebiasis.
+If profuse diarrhoea present (rice water stools) WITH vomiting, think of cholera.
+If diarrhoea present WITH excessive vomiting (especially if in more than one member of the
+household or group) think of food poisoning.
+ENTERIC FEVER
+Acute non-complicated disease: Acute typhoid fever is characterized by prolonged fever, altered bowel function (constipation
+in adults, diarrhea in children), headache, malaise and anorexia. Bronchitic cough and exanthem (rose spots on chest ,
+abdomen, and trunk) may be seen in the early disease.
+Complicated disease: Severe disease can have abdominal pain, occult blood in stools, malena, perforation peritonitis,
+Cystitis: The typical symptoms of cystitis are dysuria, urinary frequency, and urgency. Other symptoms are nocturia,
+hematuria, suprapubic discomfort, and hesitancy.
+Pyelonephritis : severe pyelonephritis present as high fever, rigors, nausea, vomiting, flank or loin pain.symptoms are acute in
+onset and symptoms of cystitis may not be present. Fever is the main distinguishing feature between cystitis and
+pyelonephritis.
+--- Page 64 ---
+LIST OF EXPERTS
+Authors-
+Dr..S. Venkatesh, Director, National Centre for Disease Control, New Delhi.
+Dr..L.S. Chauhan, Ex-Director, National Centre for Disease Control, New Delhi.
+Dr. Shashi Khare, Ex-Additional Director, Microbiology, National Centre for Disease Control, New Delhi.
+Dr. Sarika Jain, Assistant Director, Microbiology, National Centre for Disease Control, New Delhi.
+Contributors/Reviewers-
+Dr K. K. Aggarwal, Hon’ble Secretary General, Indian Medical Association, Delhi
+Dr Jagdish Chandra, Director Professor & Head Paediatrics, Kalawati Saran Children Hospital & Lady Hardinge Medical College, Delhi

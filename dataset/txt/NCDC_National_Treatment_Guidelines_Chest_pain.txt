@@ -1,0 +1,74 @@
+======================================================================
+  Topic: Chest pain
+======================================================================
+  Source Document: National Treatment Guidelines for Antimicrobial Use in Infectious Diseases
+  Source: NCDC
+  Document URL: https://ncdc.mohfw.gov.in/uploads/resource/1769332642_File622.pdf
+  Keywords: chest pain, cardiac, angina, myocardial infarction, heart attack, cardiovascular, cardiac pain
+  Extracted: 2026-07-21 07:23:44
+======================================================================
+
+A. Gastrointestinal & Intra-Abdominal Infections ......................................................................................................................................... 10
+B. Central Nervous System Infections ........................................................................................................................................................... 13
+C. Cardiovascular Infections .......................................................................................................................................................................... 14
+D. Skin & Soft Tissue Infections ................................................................................................................................................................... 15
+E. Respiratory Tract Infections ...................................................................................................................................................................... 16
+L. Fungal Infections ...................................................................................................................................................................................... 27
+M. Febrile Neutropenia .................................................................................................................................................................................. 27
+N. Post-Cardiovascular Surgery Infections .................................................................................................................................................... 29
+O. Pediatric Infections ................................................................................................................................................................................... 31
+P. Neonatal Infections .................................................................................................................................................................................... 39
+A.Gastrointestinal & Intra-Abdominal Infections
+B. Central Nervous System Infections
+C. Cardiovascular Infections
+D. Skin & Soft Tissue Infections
+E. Respiratory Tract Infections
+L. Fungal Infections
+M. Febrile Neutropenia
+N. Post-Cardiovascular Surgery Infections
+O. Pediatric Infections
+P. Neonatal Infections
+--- Page 14 ---
+C. CARDIOVASCULAR INFECTIONS
+Condition Likely causative Empiric Alternative Comments
+Organism antibiotics antibiotics
+penicillin 12 lac
+units IM stat
+Ludwig’s angina Polymicrobial Clindamycin 600 Piperacillin- Duration based on
+Vincent’s angina (Cover oral anaerobes) mg IV 8 hourly Tazobactam 4.5gm improvement
+or IV 6 hourly
+Amoxicillin-
+--- Page 29 ---
+N. POST-CARDIOVASCULAR SURGERY INFECTIONS
+Surveillance regarding the Infections following CTVS should be done in each institute
+1. Antibiotic Prophylaxis to be guided by the institutional prevalence of MRSA infection and in patients at increased risk for
+ Oral Amoxycillin (45 mg/kg/day TDS) for 7-10 days is recommended. For severe
+cases, Amoxycillin Clavulanate (45 mg/kg/day oral BD) or Inj.Ceftriaxone 75 mg/kg/day OD can be used.
+(g) Ludwig’s Angina
+ 1st line : Clindamycin IV 8 hourly or Amoxicillin-Clavulanate IV
+ 2nd line : Piperacillin-Tazobactam IV 6 hourly
+Pathological criteria
+ Microorganisms demonstrated by culture or on histological examination of a vegetation, vegetation that has
+embolized, or an intracardiac abscess specimen; or
+ Pathological lesions; vegetation or intracardiac abscess confirmed by histological examination showing active
+endocarditis
+Clinical criteria
+a. Echocardiogram positive for IE
+ Vegetation;
+ Abscess pseudoaneurysm, intracardiac fistula
+ Valvular perforation or aneurysm;
+ New partial dehiscence of prosthetic valve
+b. Abnormal activity around the site of prosthetic valve implantation detected by “F-FDG PET/CT (only if the
+prosthesis was implanted for >3 months) or radiolabelled leucocytes SPECT/CT
+c. Definite paravalvular lesions by cardiac CT
+Minor Criteria
+1. Predisposition such as predisposing heart condition, or injection drug use
+--- Page 62 ---
+Sudden onset of fever, productive cough, chest pain, shortness of breath and (in some cases) pleuritic chest pain; systemic
+symptoms like headache, bodyache and delirium are more severe with atypical pneumonia.
+For assessment of the severity of pneumonia “CURB- 65” severity score can be used-
+CSSD- Central Stores and Supply Department STI-Sexually Transmitted Infection
+CTVS- Cardio Thoracic and Vascular Surgery TB-Tuberculosis
+CVS- Cardiovascular System TDS - Ter die sumendum (8 hourly)
+DS- Double Strength TMP-SMX- Trimethoprim sulphamethoxazole
+DT-Dispersible Tablet TMP-SMX-DS- Trimethoprim sulphamethoxazole double

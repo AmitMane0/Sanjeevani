@@ -1,0 +1,143 @@
+======================================================================
+  Topic: Difficulty breathing
+======================================================================
+  Source Document: Integrated Management of Childhood Illness (IMCI) Chart Booklet
+  Source: WHO
+  Document URL: https://cdn.who.int/media/docs/default-source/mca-documents/child/imci-integrated-management-of-childhood-illness/imci-in-service-training/imci-chart-booklet.pdf
+  Keywords: breathing, dyspnea, shortness of breath, respiratory distress, tachypnea, wheezing, stridor, asthma, respiratory failure
+  Extracted: 2026-07-21 07:25:25
+======================================================================
+
+Contents: - Introduction, self-study modules – Module 1: general danger signs for
+the sick child – Module 2: The sick young infant – Module 3: Cough or difficult
+breathing – Module 4: Diarrhoea – Module 5: Fever – Module 6: Malnutrition and
+anaemia – Module 7: Ear problems – Module 8: HIV/AIDS – Module 9: Care of
+the well child – Facilitator guide – Pediatric HIV: supplementary facilitator guide –
+--- Page 6 ---
+THEN ASK ABOUT MAIN SYMPTOMS:
+Does the child have cough or difficult breathing?
+If yes, ask: Look, listen, feel*: Any general danger sign Pink: Give first dose of an appropriate antibiotic
+For how long? Count the Classify or SEVERE Refer URGENTLY to hospital**
+breaths in COUGH or Stridor in calm child. PNEUMONIA OR
+one minute. DIFFICULT VERY SEVERE
+Look for BREATHING DISEASE
+chest
+indrawing.
+CHILD Chest indrawing or Yellow: Give oral Amoxicillin for 5 days***
+Look and
+MUST BE Fast breathing. PNEUMONIA If wheezing (or disappeared after rapidly
+CALM acting bronchodilator) give an inhaled
+listen for
+bronchodilator for 5 days****
+stridor.
+If chest indrawing in HIV exposed/infected child,
+Soothe the throat and relieve the cough with a
+wheezing.
+safe remedy
+If wheezing with either If coughing for more than 14 days or recurrent
+fast breathing or chest wheeze, refer for possible TB or asthma
+indrawing: assessment
+Give a trial of rapid acting Advise mother when to return immediately
+inhaled bronchodilator for up Follow-up in 3 days
+to three times 15-20 minutes
+No signs of pneumonia or Green: If wheezing (or disappeared after rapidly acting
+apart. Count the breaths and
+very severe disease. COUGH OR COLD bronchodilator) give an inhaled bronchodilator for
+again, and then classify.
+If the child is: Fast breathing is: safe remedy
+2 months up to 12 months 50 breaths per minute or more If coughing for more than 14 days or recurrent
+wheezing, refer for possible TB or asthma
+12 Months up to 5 years 40 breaths per minute or more assessment
+Advise mother when to return immediately
+*If pulse oximeter is available, determine oxygen saturation and refer if < 90%.
+** If referral is not possible, manage the child as described in the pneumonia section of the national referral guidelines or as in WHO Pocket Book for hospital care for children.
+***Oral Amoxicillin for 3 days could be used in patients with fast breathing but no chest indrawing in low HIV settings.
+**** In settings where inhaled bronchodilator is not available, oral salbutamol may be tried but not recommended for treatement of severe acute wheeze.
+(cid:51)(cid:68)(cid:74)(cid:72)(cid:3)(cid:21)(cid:3)(cid:82)(cid:73)(cid:3)(cid:26)(cid:25)(cid:3)
+**Look for local tenderness; oral sores; refusal to use a limb; hot tender swelling; red tender skin or boils; lower abdominal pain or pain on passing urine in older children.
+*** If no malaria test available: High malaria risk - classify as MALARIA; Low malaria risk AND NO obvious cause of fever - classify as MALARIA.
+**** Other important complications of measles - pneumonia, stridor, diarrhoea, ear infection, and acute malnutrition - are classified in other tables.
+(cid:51)(cid:68)(cid:74)(cid:72)(cid:3)(cid:23)(cid:3)(cid:82)(cid:73)(cid:3)(cid:26)(cid:25)(cid:3)
+Give the first dose of artemether-lumefantrine in the clinic and observe for one hour. If the child
+vomits within an hour repeat the dose.
+Give Inhaled Salbutamol for Wheezing Give second dose at home after 8 hours.
+Then twice daily for further two days as shown below.
+Artemether-lumefantrine should be taken with food.
+Diarrhoea Yellow eyes
+Severe skin rash
+Fatigue AND shortness of breath
+Fever
+Zidovudine Nausea Seek care urgently:
+Vomiting Children may commonly vomit medication. Repeat the dose if the medication is seen in the vomitus, or if vomiting occurred 30 minutes of the dose being given.
+If vomiting persists, the caregiver should bring the child to clinic for evaluation.
+If vomiting everything, or vomiting associated with severe abdominal pain or difficulty breathing, REFER URGENTLY.
+Diarrhoea Assess, classify, and treat using diarrhoea charts. Reassure mother that if due to ARV, it will improve in a few weeks. Follow-up as per chart booklet. If not
+improved after two weeks, call for advice or refer.
+Check the child for general danger signs.
+Treatment:
+Assess the child for cough or difficult breathing.
+If the child is dehydrated, treat dehydration.
+Ask:
+If number of stools, amount of blood in stools, fever, abdominal pain, or eating are worse or
+Is the child breathing slower? See ASSESS & CLASSIFY chart.
+the same:
+Is there a chest indrawing?
+Exceptions - if the child: is less than 12 months old, or
+Treatment: was dehydrated on the first visit, or REFER to hospital.
+If any general danger sign or stridor, refer URGENTLY to hospital. if he had measles within the last 3 months
+If chest indrawing and/or breathing rate, fever and eating are the same or worse, refer
+URGENTLY to hospital. If fewer stools, less blood in the stools, less fever, less abdominal pain, and eating better,
+If breathing slower, no chest indrawing, less fever, and eating better, complete the 5 days of continue giving ciprofloxacin until finished.
+antibiotic.
+Ensure that mother understands the oral rehydration method fully and that she also understands
+skin rash stage worse than
+Difficulty Assess clinical stage. before
+breathing (cid:38)(cid:82)(cid:80)(cid:83)(cid:68)(cid:85)(cid:72)(cid:3)(cid:90)(cid:76)(cid:87)(cid:75)(cid:3)(cid:87)(cid:75)(cid:72)(cid:3)(cid:70)(cid:75)(cid:76)(cid:79)(cid:71)(cid:182)(cid:86) CD4 count
+and stage at previous visits. lower than
+If present, give before
+Develops a fever
+ACUTE EAR INFECTION
+CHRONIC EAR INFECTION If child has COUGH OR COLD, also return if: Fast breathing
+COUGH OR COLD, if not improving Difficult breathing
+UNCOMPLICATED SEVERE ACUTE 14 days If child has diarrhoea, also return if: Blood in stool
+MALNUTRITION Drinking poorly
+difficulty in feeding? breaths in one YOUNG INFANTS Not feeding well or DISEASE Refer URGENTLY to hospital **
+Has the infant had minute. Repeat INFANT Convulsions or Advise mother how to keep the infant warm
+convulsions (fits)? the count if more MUST Fast breathing (60 breaths on the way to the hospital
+than 60 breaths
+BE per minute or more) or
+Feels unusually cold
+Fast breathing
+Difficult breathing
+Palms and soles appear yellow
+(cid:51)(cid:68)(cid:74)(cid:72)(cid:3)(cid:24)(cid:20)(cid:3)(cid:82)(cid:73)(cid:3)(cid:26)(cid:25)(cid:3)
+Severe reaction due to cotrimoxazole or NVP involving the skin STEVEN Stop medication refer The most lethal reaction to
+as well as the eyes and the mouth. Might cause difficulty in JOHNSON urgently NVP, Cotrimoxazole or even
+breathing SYNDROME Efavirens
+(cid:51)(cid:68)(cid:74)(cid:72)(cid:3)(cid:24)(cid:28)(cid:3)(cid:82)(cid:73)(cid:3)(cid:26)(cid:25)(cid:3)
+selecting
+classifications
+DOES THE CHILD HAVE COUGH OR DIFFICULT BREATHING? Yes __ No __
+For how long? ___ Days Count the breaths in one minute: ___ breaths per minute. Fast breathing?
+Look for chest indrawing
+Look and listen for stridor
+Look and listen for wheezing
+DOES THE CHILD HAVE DIARRHOEA? Yes __ No __
+For how long? ___ Days Look at the childs general condition. Is the child:
+Yellow eyes
+Assess, classify, treat, and follow-up main symptoms according to IMCI guidelines.
+Difficulty breathing and severe abdominal pain Refer if necessary.
+Fever, vomiting, rash (only if on Abacavir)
+Check for main symptoms:
+Cough or difficulty breathing
+Diarrhoea
+CHECK FOR SEVERE DISEASE AND LOCAL BACTERIAL INFECTION
+Is the infant having difficulty in feeding? Count the breaths in one minute. ___ breaths per minute
+Has the infant had convulsions? Repeat if elevated: ___ Fast breathing?
+Look for severe chest indrawing.
+Look and listen for grunting.
+01'
+• In older children the main symptoms include: admission,
+• Cough or difficulty breathing, indicates initiation of specific
+• Diarrhoea. outpatient treatment.
+• Fever, and • "GREEN" indicates supportive home care,

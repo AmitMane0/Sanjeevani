@@ -1,0 +1,169 @@
+======================================================================
+  Topic: Referral recommendations
+======================================================================
+  Source Document: Clinical Guideline of Acute Stroke Management
+  Source: WHO
+  Document URL: https://extranet.who.int/ncdccs/Data/MNG_D1_1.%20Clinical%20guideline%20of%20Acute%20Stroke%20.pdf
+  Keywords: referral, transfer, specialist, hospital, secondary care, tertiary care, higher centre, consultation, escalation, admission
+  Extracted: 2026-07-21 07:24:30
+======================================================================
+
+B.1. Evaluation and management of acute stroke
+B.1.1. Orders and steps of emergency medical services
+B.1.2. Referral and patient transfer
+B.1.3. Emergency room management of Acute Stroke
+B.1.4. Diagnosis of Stroke
+Many advances have been made in stroke prevention, treatment, and rehabilitation. For
+example, thrombolytic therapy can limit the extent of neurologic damage from stroke and
+improve outcome, but the time available for treatment is limited. Healthcare providers, hospitals,
+and communities must develop systems to increase the efficiency and effectiveness of stroke
+care. The “7 D’s of Stroke Care”— detection, dispatch, delivery, door (arrival and urgent triage in
+- Rapid recognition and reaction to stroke warning signs;
+- Rapid emergency medical services (EMS) dispatch;
+- Rapid EMS system transport and hospital pre-notification;
+- Rapid diagnosis and treatment in the hospital;
+- Rehabilitation;
+- Primary prevention;
+The guidelines for management of strokes developed by leading experts of Mongolia were
+approved by the Council of Neurology at Ministry of Health Mongolia and recommended to
+introduce into out-of-hospital and ED assessment and In-hospital stroke management.
+--- Page 6 ---
+A.3. Users of this Guideline
+The guidelines would be used by personnel of Emergency Aid, Stroke Units, Neurological Clinics
+and Neurosurgery and Rehabilitation specialists.
+A.4. Objective
+These guidelines are directed to emergency room personnel sand stroke specialists for
+management of acute ischemic stroke, TIAs, Intracerebral and subarachnoid hemorrhages and
+their prevention in the modern era.
+Sciences University
+A.Kuruvilla WHO consultant
+J.Ariunaa Chairman, Neurological Center, State Third Central Hospital
+J.Sarangerel Director, Reflex Hospital
+R.Amarbayasgalan Head of Neurological clinic, State First Central Hospital
+G.Baigalmaa Neurologist, State Third Central Hospital
+U.Saraa Neurologist, State Third Central Hospital
+Ts.Delgermaa Neurologist, State First Central Hospital
+Ts.Ouyngerel Neurologist, State First Central Hospital
+L.Enkhsaikhan Neurologist, State First Central Hospital
+--- Page 7 ---
+O.Tsetsgee Anesthesiologist, State Third Central Hospital
+D.Enkhbold Neurosurgeon, State Third Central Hospital
+R.Munkhbayar Neurologist, Reflex Hospital
+D.Baasanjav Medical Research Institute, President of Mongolian Neurology
+Association
+Emergency medical service:
+- Support ABC; give oxygen if needed by nasal cannula
+- Perform pre-hospital assessment of stroke
+Time goals - Establish time when patient last known normal(Note: thrombolysis
+therapy available within 3 hours from onset!)
+- Transport to a hospital with stroke unit;take a witness and caregiver
+- Notification to the receiving hospital
+- Check blood sugar if possible
+Arrival to Emergency
+E mergency
+depa rtment: 25min
+Immediate neurological assessment by stroke team or specialist of stroke:
+- Review patient history
+- Establish symptomsonset
+No hemorrhage Hemorrhage
+6 Possible acute ischemic stroke: consider iv thrombolysis Consult neurologist or neurosurgeon;
+therapy consider transfer if not available
+- Establishcontraindications
+- Repeat neurologic exam: are symptoms rapidly reduced to
+Any patient suspected of having a stroke should be transported as quickly and safely as
+possible to the nearest hospital with staff experienced in acute stroke management and
+emergency brain imaging. The emergency aid to the stroke patients can be taken in a
+short time in following orders:
+• Pre-hospital recognition stroke symptoms;
+• Transportation to the hospital with stroke unit;
+• Evaluation of general condition and neurological status of patients in stroke unit;
+• Immediate clinical and neuroimaging diagnosis;
+Step 1: Identify signs of a possible stroke
+Step 2: Call 103 immediately (activate EMS system)
+This is an important step because EMS responders can transport the patient to a hospital that
+provides acute stroke care and notify the hospital that the patient is coming. The hospital staff
+can then prepare for efficient evaluation and management of the patient. Currently, half of all
+stroke victims are driven to the ED by family members or friends.
+Step 3. Emergency medical service assessments and actions
+Table 1. EMS personnel assessments and actions
+Assess neurologic status while the patient is being Bring a family member or witness to
+transported confirm time zero
+Alert the receiving hospital
+Check glucose levels
+--- Page 12 ---
+Table 2. Prehospital stroke Scale (Cincinnati criteria)
+Facial Droop (have patient show teeth or smile):
+• Normal—both sides of face move equally
+• Abnormal—patient slurs words, uses the wrong words, or is unable to speak
+Interpretation: If any 1 of these 3 signs is abnormal, the probability of a stroke is 72%.
+Table 3. Prehospital stroke Scale (Los Angeles criteria)
+Criteria Yes Unknown No
+1. Age >45 years □ □ □
+Assess the patient using a neurologic screening assessment, such as the NIH Stroke Scale
+(NIHSS).
+Order a CT brain scan and have it read quickly by a qualified specialist.
+Obtain a 12-lead ECG and assess for arrhythmias.
+Do not delay the CT scan to obtain the ECG. The ECG is taken to identify a recent or ongoing
+Neurosonological investigations within 24 Specialized neuroradiological,
+hours (extracranial Doppler sonography) neurosurgical and vascular surgical
+consultation (including telemedicine
+networks)
+Transthoracic echocardiography Carotid surgery
+B.1.5. Treatment decisions by stroke team
+Time goal: 45 min
+Step 6. Within 45 minutes of the patient's arrival, the specialist must decide, based on the CT scan or
+MRI, if a hemorrhage is present.
+Table 9. Stroke unit specialist actions
+Take these actions if a hemorrhage is
+Take these actions if a hemorrhage is present
+Note that the patient is not a candidate for Decide if the patient is a candidate for
+thrombolytics. thrombolytic therapy.
+Arrange for a consultation with a neurologist or Review criteria for IV thrombolytic therapy by
+neurosurgeon. using the thrombolytic checklist
+Repeat the neurologic exam (NIHSS)
+Consider transfer, if available.
+If the patient is rapidly improving and moving to normal, thrombolytics may not be necessary.
+B.1.6. Treatment of Ischemic Stroke
+Check blood glucose
+Watch for complications of stroke and fibrinolytic therapy
+Transfer patient to intensive care if indicated
+Patients with acute ischemic stroke who are hypoglycemic tend to have worse clinical outcomes, but
+there is no direct evidence that active glucose control improves outcomes. Consider giving IV or
+Research. Several studies have shown that good to excellent outcomes are more likely when tPA is
+given to adults with acute ischemic stroke within 3 hrs of onset of symptoms. However, these results
+happened when tPA was given in hospitals with a stroke protocol that adheres closely to the
+therapeutic regimen and eligibility requirements of the NINDS protocol. Evidence from prospective
+randomized studies in adults documented a greater likelihood of benefit when early treatment is
+• Management life-threatening hemorrhagic complications by (1) discontinuing
+ongoing infusion of rt-PA, (2) obtaining blood samples for coagulation testing, (3)
+obtaining surgical consultation as needed and (4) implementation of other
+interventions that may be useful (plasma transfusion, fibrinogen cryoprecipitate
+(6-8 units), platelets concentrate (6-8 units);
+• An assessment of falls risk is recommended for every stroke patient;
+• Calcium/vitamin-D supplements are recommended in stroke patients at risk of falls;
+• In stroke patients with urinary incontinence, specialist assessment and management is
+recommended;
+• Swallowing assessment is recommended as a routine, but there are insufficient data to
+interventions designed to encourage active participation.
+Setting for rehabilitation
+• Admission to a stroke unit with rehabilitation facility is recommended for acute stroke
+patients to receive coordinated multidisciplinary rehabilitation;
+• Early initiation of rehabilitation is recommended;
+• Provide educational programs to increase stroke awareness among professionals
+(paramedics/emergency physicians);
+• Provide a community awareness for prevention of stroke and urgent referral to
+emergency medical service if stroke occurs;
+• Blood pressure should be checked regularly. It is recommended that high blood
+The using of the guidelines for management of acute stroke into each level of medical
+organizations should be needed to provide the next requirements (table 17).
+Table 17. Requirements for managing acute stroke patients in each hospital level
+Requirements for State central Zonal diagnostic Soumon
+managing acute hospitals centers, aimag and hospitals
+stroke patients (3rdlevel) district hospitals (1st level)
+(2nd level)
+Emergency medical Transport the patient Transport the patient Transport the
+Hepatic and renal ESR, Hepatic and stroke; Obtain
+chemical analysis renal chemical neurologist
+analysis consultation and
+establish close
+observation

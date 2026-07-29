@@ -1,0 +1,138 @@
+======================================================================
+  Topic: Symptom assessment
+======================================================================
+  Source Document: Antibiotic Guidelines (Copenhagen)
+  Source: WHO
+  Document URL: https://platform.who.int/docs/default-source/mca-documents/policy-documents/guideline/COK-AD-17-05-GUIDELINE-2018-eng-Antibiotic-Guidelines.pdf
+  Keywords: symptom, assessment, evaluation, clinical signs, history, examination, presentation, complaint, clinical assessment, diagnostic
+  Extracted: 2026-07-21 07:24:37
+======================================================================
+
+Bordetella See Whooping cough
+pertussis
+Brain abscess Ceftriaxone plus Chloramphenicol. Aspiration for diagnostic
+Primary or associated metronidazole If failing, ceftriaxone material very useful if can
+with sinusitis, otitis plus chloramphenicol be done safely. If > 2.5 cm or
+chickenpox
+Chlamydia Azithromycin Non-pregnant: Treat partners, even if
+And other non- 1 g (child: 10 mg/kg up to Doxycycline 100 mg orally asymptomatic
+gonococcal urethritis or 1 g) orally single dose 2 times daily for 7 days
+Notifiable
+Diarrhoea See Gastroenteritis or
+individual organism
+Dientamoeba If symptomatic, (see Metronidazole 400 to Almost all patients are
+fragilis comments) doxycycline 600 mg (child: 10 to 15 asymptomatic and do not
+Gastroenteritis 100 mg (child > 8 years: mg/kg up to 600 mg) require treatment
+2 mg/kg up to 100 mg) orally 3 times daily for
+abscess
+Epiglottitis Cover any recent Chloramphenicol alone. Refer for hospital
+Staphylococcus aureus Or cephalexin plus assessment
+isolates doxycycline (8 years or
+It is common to add
+Empiric and targeted guidelines
+InFectIon FIrst choIce alternatIves comments
+Giardiasis Metronidazole 400 mg Metronidazole 2 g (child Treat if symptomatic. Do not treat if
+(child: 10 mg/kg up to 30 mg/kg up to 2 g) orally carrier, unless pregnant, immune-
+400 mg) orally 3 times daily for 3 days compromised, or food worker
+2 g IV daily until 2 days after
+doses
+symptoms settled then switch
+Ciprofloxacin and oral to oral regime; total duration (IV
+cephalosporins are no plus oral) is at least 7 days
+benefit. Give antibiotics only if
+1 g 2 times daily for 5 days If penicillin or
+worsening symptoms or failure to
+(7 to 10 days if age < 2 years, cephalosporin
+resolve after 2 to 3 days, bilateral
+otitis media, age < 2 years, or
+or perforated ear drum) trimethoprim+
+systemic symptoms (high fever,
+sulfamethoxazole
+Consider alternative vomiting, lethargy). For others,
+media redeem or start taking only if
+> 8 years) likely to
+symptoms persist at 48 to 72
+work but unproven
+hours or worsen
+> 20 kg or adult 900 mg (1.2
+MU). Consider mixing with • Past personal, close family
+0.25 mL lignocaine 2% or household history of
+rheumatic fever (treat at
+any age)
+neck infections
+Consider adding
+corticosteroids if symptoms
+very severe (e.g. restricted
+swallowing, drooling)
+3 to 5 days, nasal antibiotics if worsening or
+doxycycline (8 years or older),
+steroid (especially if severe symptoms, or marked
+or chloramphenicol alone
+underlying allergic sinus tenderness, especially
+Syphilis Benzathine penicillin Procaine penicillin 1.5 g Do lumbar puncture to test
+Latent > 2 years G 1.8 g (2.4 MU) IM, IM, daily for 15 days for neurosyphilis if neurologic
+duration once weekly for 3 Doxycycline 100 mg symptoms, treatment failure,
+weeks or eye or ear involvement.
+orally 2 times daily for
+compromise, to amoxicillin+ antibiotics if face swelling,
+metronidazole IV, or
+see Mouth, para- clavulanate systemic symptoms or fever
+chloramphenicol IV
+pharyngeal and deep
+metronidazole IV
+Trichomoniasis Metronidazole 2 g orally If relapse, Treat partners, even if
+single dose metronidazole 400 mg asymptomatic
+infection (child: 3 mg/kg up fluconazole 400 mg meaningless colonizer, especially
+Candida sp. to 200 mg) orally (child 6 mg/kg up to with indwelling catheter. Treat
+daily for 14 days 400 mg) orally daily for if symptomatic, neutropenic,
+and ideally change 14 days and consider imminent urological manipulation
+or remove urinary candidaemia (which or infant of low birth weight
+Cephalexin 500 mg 2 or recent travel to Asia, Africa,
+times daily for 5 days Middle East or Southern Europe
+Nitrofurantoin 100 Asymptomatic bacteriuria
+mg 3 times daily for common and usually harmless
+5 days (not if GFR < in women, especially elderly;
+Urinary tract Trimethoprim+ If susceptible bacteria Always try to culture urine before
+infection sulfamethoxazole isolated, you may use starting treatment. Do not treat
+Cystitis, child 4+20 mg/kg up to amoxicillin+clavulanate asymptomatic bacteriuria in
+160+800 mg 2 times 15 mg/kg up to 500+125 infants or children
+daily mg 3 times daily
+Urinary Nil unless Cephalexin plus Asymptomatic bacteriuria and pyuria are
+tract symptomatic either trimethoprim+ common and should not be treated
+infection sulfamethoxazole
+Wait for culture Culture urine (not from collection bag) and
+Indwelling results before or doxycycline, or treat only if:
+catheter prescribing ciprofloxacin alone if
+can’t wait for results of • Symptoms (fever, rigors, mental status
+culture changes without other explanation, flank
+pain or tenderness – not just if smelly or
+Prophylaxis
+Procedure FIrst choIce alternatIves comments
+Urological Test all elective patients pre-op for urine infection, even if asymptomatic,
+and treat based on culture results
+Vasectomy, scrotal surgery, Nil Nil If clinical or dipstick evidence
+varicocoele ligation, urodynamics, of infection on day of surgery:
+simple diagnostic cystoscopy cefazolin or trimethoprim+
+or ureteroscopy (without sulfamethoxazole
+manipulation)
+Handbook 2017 (www.health.govt.nz/immunisation).
+Self-treatment of acute fever
+Patients after splenectomy should have antibiotics on hand in case of acute fever, rigors or any other symptom of
+acute severe infection. Appropriate choices include amoxicillin+clavulanate, chloramphenicol or trimethoprim+
+sulfamethoxazole in high doses (e.g. in adults - amoxicillin+clavulanate 500+125 mg x2, chloramphenicol 1 g or
+• Severe crush injury
+• Deep (e.g. muscle, joint) or penetrating (e.g. stab) wound
+• Presentation over 24 hours after injury.
+Antibiotic options
+Cover any recent Staphylococcus aureus isolates. First choice is doxycycline 100 mg (child over 8 years: 4 mg/kg up to
+Do not use probenecid if the patient has a previous allergy or adverse reaction to probenecid, is taking high-dose
+aspirin therapy (e.g. for acute rheumatic fever), has moderate to severe kidney disease (GFR < 35 mL/min), has
+a past history of uric acid kidney stones, or is currently suffering from an attack of gout. If the patient has a past
+history of attacks of gout, then probenecid could trigger another attack. In this situation, you should either avoid
+probenecid or give gout prophylaxis (e.g. colchicine).
+Caution: limited data in breastfeeding.
+common. Cross reactions between carbapenems and either penicillins or cephalosporins are very uncommon.
+rIsk oF
+hIstory allergIc reactIon recommendatIon comments
+Penicillin To another penicillin, 10 to 15% Avoid 1
+allergy

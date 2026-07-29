@@ -1,0 +1,375 @@
+======================================================================
+  Topic: Diarrhea
+======================================================================
+  Source Document: Integrated Management of Childhood Illness (ECU Edition)
+  Source: WHO
+  Document URL: https://knowledgehub.health.gov.za/system/files/elibdownloads/2023-05/2022%20IMCI%20chart%20booklet_final.pdf
+  Keywords: diarrhea, diarrhoea, dysentery, dehydration, ORS, oral rehydration, gastroenteritis, watery stool
+  Extracted: 2026-07-21 07:25:41
+======================================================================
+
+Assess, Classify and Identify Treatment Cough or Difficult Breathing 25 Antimalarials 40 Measles 49
+Possible Bacterial Infection 3 Wheezing 25 Salbutamol for Wheeze 40 HIV Infection not on ART 50
+Jaundice 3 Diarrhoea 26 Paracetamol 40 Ongoing HIV Exposure 50
+Diarrhoea 4 Fever 27 Iron 41 HIV-exposed 50
+Congenital Problems 5
+Measles 28 Ready to Use Therapeutic Food (RUTF). 20&41 Suspected Symptomatic HIV infection 50
+Risk Factors 6
+HIV Infection 7 Ear Problem 29 Multivitamins 41 Confirmed or Probable TB 51
+Feeding and Growth (Breastfed) 8 Sore Throat 29 Zinc 41 TB Exposure or Infection 51
+Nutritional Status 30
+Feeding and Growth (Non-breastfed) 9 Plan A: Treat for Diarrhoea at Home 42 Palliative Care for Children 51
+Anaemia 31
+Immunisation Status 10 HIV Infection 32 Plan B: Treat for Some Dehydration with ORS. 42
+Other Problems 10 TB 33 Plan C: Treat Severe Dehydration 43
+Caregiver’s Health 10
+Immunisation Status 34
+Give ARV Prophylaxis: Zidovudine (AZT). 12
+Oxygen 36 Give Follow-up Care
+Diarrhoea 12
+Local Infections 12 Nebulised Adrenaline 36 Pneumonia 47
+Salbutamol for Wheeze & Severe 36
+Wheeze 47
+Counsel the Caregiver Classification 36 Diarrhoea 47
+Prednisone for Stridor or Recurrent Wheeze 36
+Advise Caregiver to Give Home Care 14 Penicillin Persistent Diarrhoea 47
+When to Return 14
+Dysentery 47
+Give Follow-up Care Oral Medicines Not Growing Well 48
+Local Bacterial Infection 15 Amoxicillin 37 Feeding Problem 48
+• Skin pinch goes back very slowly
+• Young infant less than one month
+DIARRHOEA? of age
+LOOK, FOR
+DEHYDRATION
+ASK LISTEN,
+FEEL
+abdomen. Does it go
+AND back:
+DIARRHOEA
+• Very slowly
+14 DAYS OR
+• Slowly?
+A YOUNG INFANT HAS
+DIARRHOEA IF THE
+STOOLS HAVE CHANGED AND IF
+FROM THE USUAL BLOOD IN
+• Start intravenous infusion (Plan C, p. 43)
+• Give first dose of ceftriaxone IM (p. 12)
+• Breastfeed or give frequent sips of ORS if possible
+• Keep the infant warm on the way to hospital (p. 11)
+• Refer URGENTLY
+NOITARDYHED
+• If other severe classification, refer with breastfeeding or
+ORS sips on the way
+• Give fluid for some dehydration Plan B (p. 42)
+• Advise mother to continue breastfeeding
+• Give zinc for 14 days (p. 41)
+(p. 14)
+• Not enough signs to classify as
+some or severe dehydration
+ELBISIV
+NOITARDYHED • Give fluids to treat for diarrhoea at Home (Plan A p. 42)
+• If exclusively breastfed, do not give other fluids except SSS
+• Follow-up in 2 days (p. 15)
+• Diarrhoea lasting 14 days or more
+EREVES
+TNETSISREP AEOHRRAID
+• Start treatment for dehydration if present
+• Refer urgently
+MELBORP
+CLASSIFY
+--- Page 8 ---
+THEN CONSIDER
+RISK FACTORS IN ALL YOUNG INFANTS
+• Mother on TB treatment for
+LOOK AT THE less than 2 months before CLASSIFY
+if eligible.
+• Refer to other available services if indicated (social worker, community based organisations)
+• No risk factors
+• Counsel the caregiver on home care for the young infant (p. 14)
+KSIR
+SROTCAF
+TREAT THE
+YOUNG INFANT
+Treat for Diarrhoea (p. 42- 43)
+• If there is DIARRHOEA WITH SEVERE DEHYDRATION or DIARRHOEA WITH SOME DEHYDRATION (p.42 – 43)
+• Explain how the treatment is given
+• If there is SEVERE DEHYDRATION commence intravenous rehydration, give the first dose of ceftriaxone IM (p. 12) and REFER
+URGENTLY
+Teach the Caregiver to treat Local Infections at home
+• Watch her as she does the first treatment in the clinic
+• She should return to the clinic if the infection worsens
+Treat for Thrush with Nystatin Treat for Skin Pustules or Umbilical Infection
+If there are thick plaques the caregiver should: The caregiver should:
+THRUSH
+• Fast breathing
+SOME DEHYDRATION
+• Difficult breathing
+FEEDING PROBLEM
+• If the young infant has POOR GROWTH (low weight for age or has poor weight gain), ask the caregiver to return again
+Treatment: after 5 days to measure the young infant’s weight gain. Continue follow-up until the weight gain is satisfactory
+• If condition remains the same or is worse, refer • If the young infant has lost weight, refer
+• If condition is improved, tell the caregiver to continue giving the antibiotic and
+continue treating for the local infection at home (p. 13) EXCEPTION:
+continue breastfeeding and to provide home care again within 14 days or when she returns for immunisation, whichever is the earlier
+• If you are concerned about the jaundice, ask the mother to return after one or
+two days or if the jaundice becomes worse EXCEPTION:
+If you do not think that feeding will improve, or if the young infant has lost weight, refer
+• Reassess feeding. (p. 8 or 9)
+Treatment:
+• If thrush is worse check that treatment is being given correctly, and that the mother has been treated for thrush, if she is
+breastfeeding. Also consider HIV INFECTION (p. 7)
+• If the infant has problems with attachment or feeding, refer
+BENEFITS OF BREASTFEEDING
+• Breastfeeding is the perfect food for the baby. It contains many antibodies and substances that fight infection, mature the gut and body, and promote optimal growth, development and health for the baby
+• The risk of not breastfeeding is a much higher chance of the baby becoming ill with, or even dying from, diarrhoea, pneumonia or malnutrition
+• If the mother is HIV positive, with ART prophylaxis the risk of HIV transmission is much less than in the past
+REQUIREMENTS FOR
+CHILD HAVE
+FOR
+DIARRHOEA? DEHYDRATION
+LOOK,
+ASK
+• Restless and irritable?
+• Look for sunken eyes AND
+• Offer the child fluid. Is DIARRHOEA
+the child: 14 DAYS OR
+• Not able to drink, or MORE
+26 ASSESS AND CLASSIFY THE SICK CHILD AGE 2 MONTHS UP TO 5 YEARS
+NOITARDYHED • Start treatment for severe dehydration (Plan C, p. 43)
+• Test for low blood sugar, then treat and prevent (p. 35)
+• Give frequent sips of ORS on the way
+• Advise the caregiver to continue breastfeeding when
+possible
+EMOS
+• Give fluids to treat for some dehydration (Plan B, p. 42)
+• Advise caregiver to continue breastfeeding and feeding
+• Give zinc for 2 weeks (p. 41)
+• Advise the caregiver when to return immediately (p. 45)
+severe or some dehydration
+• Give fluid and food for diarrhoea at home (Plan A, p. 42)
+• Advise caregiver when to return immediately (p. 45)
+• Follow up in 5 days if not improving (p. 47)
+• Dehydration present
+• Losing weight
+• Start treatment for dehydration
+• Give additional dose of Vitamin A (p. 34)
+• No visible dehydration
+TNETSISREP AEOHRRAID • Counsel the caregiver about feeding (p. 18 - 24)
+• Follow-up in 5 days (p. 47)
+• Age less than 12 months
+• Age 12 months or more
+AND
+• No dehydration
+YRETNESYD
+• Treat for 3 days with ciprofloxacin (p. 37)
+• Advise when to return immediately (p. 45)
+• Treat pain and fever (p. 43)
+• Soothe the throat with a safe remedy (p. 44)
+• Follow-up in 5 days if symptoms worse or not resolving (p. 49)
+• Not enough signs to classify as streptococcal
+sore throat
+ASK: LOOK and FEEL:
+• Does the child have PNEUMONIA now? • Any enlarged lymph glands in
+• Is there PERSISTENT DIARRHOEA, now two or more of the following
+or in the past 3 months? sites - neck, axilla or groin?
+• Has the child ever had ear discharge? • Is there oral thrush?
+14 weeks Hexavalent3 (DaPT-IPV-HB-Hib3) PCV2 RV2
+• Give routine treatment for worms (p. 34) and record on the RTHB
+6 months Measles1 • Refer to the EPI Vaccinators Manual or EDL for catch up schedule and contraindications
+• Make sure that the child has a birth certificate . If not, refer to Home Affairs or to social
+9 months PCV3
+MALNUTRITION, PERSISTENT
+• Give single dose (or first dose) in the clinic
+• Give Vitamin A routinely to all children from the age of DIARRHOEA, MEASLES OR
+• Record the dose in the child’s RTHB
+6 months to prevent severe illness (prophylaxis) XEROPHTHALMIA
+• Ask the caregiver to give the first dose to her child
+• Advise the caregiver to store the medicines safely
+• Explain that the course of treatment must be finished, even if the child is better GIVE CIPROFLOXACIN FOR DYSENTERY
+• Check the caregiver’s understanding before she leaves the clinic
+• Give twice a day for 3 days
+--- Page 44 ---
+GIVE EXTRA FLUID FOR DIARRHOEA
+AND CONTINUE FEEDING
+PLAN A: TREAT FOR DIARRHOEA AT HOME PLAN B: TREAT FOR SOME DEHYDRATION WITH ORS
+Counsel the caregiver on the 4 Rules of Home Treatment: In the clinic: Give recommended amount of ORS over 4-hour period
+• DETERMINE AMOUNT OF ORS TO GIVE DURING FIRST 4 HOURS
+1. GIVE EXTRA FLUID (as much as the child will take)
+* The amount of ORS needed each hour is about 20 ml for each kilogram weight. Multiply the
+• COUNSEL THE CAREGIVER: child’s weight in kg by 20 for each hour. Multiply this by four for the total number of ml over the first
+- Breastfeed frequently and for longer at each feed four hours. One teacup is approximately 200 ml
+- If the child is exclusively breastfed, give sugar-salt solution (SSS) or ORS in addition to breastmilk • SHOW THE CAREGIVER HOW TO GIVE ORS SOLUTION:
+- If the child is not receiving breastmilk or is not exclusively breastfed, give one or more of the - Give frequent small sips from a cup
+following: food-based fluids such as soft porridge, amasi (maas) or SSS or ORS - If the child vomits, wait 10 minutes. Then continue, but more slowly
+- It is especially important to give ORS at home when: - Counsel the mother to continue breastfeeding whenever the child wants
+• the child has been treated with Plan B or Plan C during this visit - If the child wants more ORS than shown, give more
+• the child cannot return to a clinic if the diarrhoea gets worse
+• AFTER 4 HOURS:
+• TEACH THE CAREGIVER HOW TO MIX AND GIVE SSS or ORS: - Reassess the child and classify the child for dehydration
+- To make SSS: - Select the appropriate plan to continue treatment
+1 litre boiled water + 8 level teaspoons sugar + half a level teaspoon salt - Begin feeding the child in clinic
+SSS is the solution to be used at home to prevent dehydration • IF CAREGIVER MUST LEAVE BEFORE COMPLETING TREATMENT, OR THE CLINIC IS CLOSING:
+NB The contents of the ORS sachet is mixed with clean water and administered to correct dehydration - Refer if possible. Otherwise:
+•Show her how to prepare ORS solution at home
+•Show her how much ORS to give to finish the 4-hour treatment at home
+• SHOW THE CAREGIVER HOW MUCH FLUID TO GIVE IN ADDITION TO THE USUAL FLUID INTAKE:
+•Show her how to prepare SSS for use at home
+- Give frequent small sips from a cup. 2. GIVE ZINC (p. 41)
+- If the child vomits, wait 10 minutes. Then continue, but more slowly.
+- Continue giving extra fluid until the diarrhoea stops 3. CONTINUE FEEDING (p. 17 - 23)
+2. GIVE ZINC (p. 41) 4. WHEN TO RETURN (p. 14 or p. 45)
+3. CONTINUE FEEDING (p. 17 - 23)
+--- Page 45 ---
+FOLLOW THE ARROWS. IF ANSWER IS
+‘YES’, GO ACROSS. IF ‘NO’, GO DOWN
+* Exception: Another
+PLAN C: TREAT SEVERE DEHYDRATION QUICKLY * severe classification
+e.g. suspected meningitis,
+severe malnutrition
+• Start IV fluid immediately. If the child can drink, give ORS by mouth while the drip is set up. Weigh the child or estimate the weight
+• Too much IV fluid is
+Can you give Within the first half hour: Plan for the next 5 hours: dangerous in very sick
+• Set up a drip for severe
+weak or not detectable.
+dehydration, but give
+• Give Normal Saline IV Normal Saline only 10
+• REFER URGENTLY for further management ml per kilogram over
+one hour
+• Reassess the child every 1- 2 hours while awaiting transfer. If hydration status is not improving, give the IV drip more rapidly
+• Then give sips of ORS
+Is IV treatment • Also give ORS (about 5 ml per kilogram each hour) as soon as the child can drink: usually after 3 - 4 hours (infants) or 1 - 2 hours
+while awaiting urgent
+available nearby
+referral
+(within 30 YES • Refer URGENTLY to hospital for IV treatment
+minutes)? • If the child can drink, provide caregiver with ORS solution and show her how to give frequent sips during the trip, or give ORS by
+nasogastric tube
+Are you trained to
+drink?
+NO NOTE: If possible, observe the child at least 6 hours after rehydration, to be sure the caregiver can
+maintain hydration giving the child ORS by mouth.
+Refer URGENTLY
+to hospital for IV
+FOR THRUSH SOOTHE THE THROAT,
+RELIEVE THE COUGH WITH A SAFE
+2. WHEN TO RETURN
+PNEUMONIA
+DYSENTERY
+SOME DEHYDRATION - if diarrhoea not improving
+Advise caregiver to return immediately if the child has any of these signs:
+MALARIA - if fever persists
+WHEEZE - FIRST EPISODE - if still wheezing
+If child has COUGH OR COLD, • Fast breathing
+NO VISIBLE DEHYDRATION - if diarrhoea not improving
+also return if • Difficult breathing
+PERSISTENT DIARRHOEA 5 days
+• Wheezing
+ACUTE EAR INFECTION - if pain / discharge persists
+POSSIBLE STREPTOCOCCAL INFECTION - if symptoms persist
+If child has DIARRHOEA, also • Blood in stool FEEDING PROBLEM
+return if • Drinking poorly
+SEVERE ACUTE MALNUTRITION WITH NO MEDICAL COMPLICATION
+• Care for the child who returns for follow-up using ALL the boxes that match the child’s previous classifications
+• If the child has a new problem, assess, classify and treat the new problem as on the ASSESS AND CLASSIFY Chart
+PNEUMONIA AND COUGH OR COLD PERSISTENT DIARRHOEA
+After 2 days After 5 days:
+• Check the child for general danger signs • Ask:
+• Assess the child for cough or difficult breathing - Has the diarrhoea stopped?
+• Ask: - Is the child’s breathing slower? See ASSESS & CLASSIFY (p. 25) - How many loose stools is the child having per day
+- Is there less fever? Assess feeding
+- Is the child eating better? Treatment:
+Treatment: • Check if zinc is being given
+• If there is chest indrawing or a general danger sign, give first dose of ceftriaxone IM. (p. 35) Also give first dose • If the diarrhoea has not stopped reassess child, treat for dehydration, then
+cotrimoxazole (p. 38) unless the child is known to be HIV-negative. Then REFER URGENTLY refer
+• If breathing rate, fever and eating are the same, or worse, check if caregiver has been giving the treatment correctly. If • If the diarrhoea has stopped:
+yes, refer. If she has been giving the antibiotic incorrectly, teach her to give oral medicines at home. Follow-up in 2 days - Counsel on feeding (p. 17 - 20)
+• If breathing slower, less fever or eating better, complete 5 days of antibiotic. Remind the caregiver to give one extra meal - Suggest caregiver gives one extra meal every day for one week
+daily for a week - Review after 14 days to assess weight gain
+WHEEZE - FIRST EPISODE DYSENTERY
+After 2 days (PNEUMONIA with wheeze), or after 5 days (COUGH OR COLD with wheeze): After 2 days:
+• If wheezing has not improved, refer • Assess the child for diarrhoea. See ASSESS & CLASSIFY (p. 26)
+• If no longer wheezing after 5 days, stop salbutamol. Advise caregiver to re-start salbutamol via spacer if wheezing starts Ask:
+again, and return to clinic immediately if child has not improved within 4 hours - Are there fewer stools?
+- Is there less blood in the stool?
+- Is there less fever?
+DIARRHOEA - Is there less abdominal pain?
+- Is the child eating better?
+After 2 days (for some dehydration) or 5 days (for no visible dehydration, but not improving):
+• If general danger sign present, or child sicker, REFER URGENTLY
+• Assess the child for diarrhoea
+• If child dehydrated, treat for dehydration, and REFER URGENTLY
+• Check if zinc is being given
+• If number of stools, amount of blood, fever or abdominal pain is the same
+• If blood in the stools, assess for dysentery
+See ASSESS & CLASSIFY (p. 26) or worse, refer
+• Ask:
+• If child is better (fewer stools, less blood in stools, less fever, less
+• Give an extra meal each day for a week. (p. 17-20)
+• If SOME DEHYDRATION, refer
+• If diarrhoea still present, but NO VISIBLE DEHYDRATION, follow-up in 5 days
+• Assess and counsel about feeding (p. 17 - 20)
+• - If malaria test is negative or unavailable, refer After 5 days:
+- If malaria rapid test is positive, treat for malaria
+• Assess and monitor dehydration as some children with a sore throat are
+• Treat for any other cause of fever
+reluctant to drink or eat due to pain
+• Stress the importance of completing 10 days of oral treatment
+MEASLES • If no improvement, follow-up in 5 more days
+• After 10 days: If symptoms worse or not resolving, refer
+If fever persists after 2 days or caregiver complains of new problems, do a full reassessment (p. 24 - 34)
+• Look for mouth ulcers and clouding of the cornea
+• If child has any danger sign or severe classification, provide prereferral treatment, and REFER URGENTLY
+• If child is still feverish, has mouth or eye complications, DIARRHOEA WITH SOME DEHYDRATION, PNEUMONIA or has lost
+weight, refer
+• If child has improved, advise caregiver to provide home care, including providing an extra meal for one week. Make sure
+• Fungal nail infections • The following conditions if unexplained and if not two or more episodes in a year (not including
+• Recurrent oral ulcerations responding to standard treatment: pneumonia)
+• Linear gingival erythema - Diarrhoea for 14 days or more • Pneumocystis pneumonia (PCP/ PJP)
+• Angular cheilitis - Fever for one month or more • Kaposi sarcoma
+- Anaemia (Hb <8 g/dL) for one month or more
+• A hypersensitivity (allergic) reaction to abacavir may occur in a very small number of children. This amount of water or food—if this is done they must be given immediately
+usually happens in the first six weeks of treatment • Side-effects are minimal ,but include headache, tiredness, abdominal pain and red cell aplasia
+- Symptoms tend to worsen in the hours immediately after the dose, and worsen with each • If side-effects are mild continue treatment
+subsequent dose • If the child has severe symptoms, REFER URGENTLY
+- Common side-effect symptoms include fever and rash (usually raised and itchy), gastrointestinal
+LOPINAVIR/ RITONAVIR (LPV/R) DOLUTEGRAVIR (DTG) GIVE ONCE DAILY
+MUST BE GIVEN TWICE DAILY
+• Dolutegravir belongs to a ARV drug class called integrase inhibitors
+• It is not recommended for children and adolescents weighing <20kg
+• The solution should be stored in a fridge. However it can be stored at room temperature up to 25OC for
+• Tablets must not be chewed, divided or crushed. Swallow them whole, with or without food
+• There is a possible association between Dolutegravir and increased risk of neural tube defects
+• Side-effects include nausea, vomiting and diarrhoea. Continue if these are mild
+(NTD) if taken in the first six weeks of a pregnancy. Extra care must be taken among girls/
+• There are many drug interactions, and doses must be adjusted for children on TB medicines
+SIGNS/SYMPTOMS MANAGEMENT
+Yellow eyes (jaundice) or abdominal pain • Stop medicines and REFER URGENTLY
+Rash • If on abacavir, assess carefully. Are there any signs & symptoms of Abacavir hypersensitivity: Is there any fever, nausea, vomiting, diarrhoea or
+abdominal pain? Is there generalized fatigue or achiness? Is there any shortness of breath, cough or pharyngitis? If the child has at least 2 of the
+above, do NOT stop medicine but call for advice or refer URGENTLY
+STOP all mediciness and refer URGENTLY
+• If the rash is mild to moderate, with no systemic symptoms; the medicine can be continued with no interruption but under close observation
+Nausea and vomiting • Advise that the medicines should be given with food. If persists for more than 2 weeks or worsens, call for advice or refer. If vomiting everything, or
+vomiting associated with severe abdominal pain or difficult breathing, REFER URGENTLY
+Diarrhoea • Assess, classify and treat using diarrhoea charts (p. 4, 26, 42-43). Reassure caregiver that if due to ARV, it will improve in a few weeks. Follow-up as
+per Chart Booklet (p. 47). If not improved after two weeks, call for advice or refer
+Fever • Assess, classify and manage according to Fever Chart (p. 3, 27)
+Headache • Give paracetamol (p. 40). If on efavirenz, reassure that this is common and usually self-limiting. If persists for more than 2 weeks or worsens, call for
+advice or refer
+Sleep disturbances, nightmares, anxiety • This may be due to efavirenz. Give at night; counsel and support (usually lasts less than 3 weeks). If persists for more than 2 weeks or worsens, call
+for advice or refer
+Tingling, numb or painful feet/legs • If new or worse on treatment, call for advice or refer
+Changes in fat distribution • Ask about and look for changes in appearance, especially thinness around the face and temples and excess fat around the tummy and shoulders.
+• If child on stavudine: Substitute stavudine with abacavir if VL is less than 50 copies/mL. If VL is greater than 50 copies/mL or if the child is not on
+• Erythematous (red), sometimes scaly ECZEMA • Bath in warm water using soap substitutes only once daily. • Lesions are numerous and recalcitrant
+plaques found on the face, flexures, trunk • Dry skin gently. to therapy.
+and extensors. • Apply Hydrocortisone 1% cream followed by application of
+• Yellow pustules which crust indicate moisturizer (emulsifying ointment).
+secondary bacterial infection. • Treat itching oral chlorphenamine 0.1 mg/kg/dose 6–8
+• Severe and acute reaction due to STEVEN • Stop medication • May be caused by a number of drugs
+many drugs, the commonest being JOHNSON • REFER URGENTLY including nevirapine, cotrimoxazole,
+cotrimoxazole or nevirapine. SYNDROME (SJS) • Assess for dehydration (p. 26) and give fluids according to efavirenz, antiepileptics, antibiotics,
+• Lesions involve the skin as well as the plan A, B or C (p. 42-43). antifungals and traditional medications.
+mucous membranes (e.g. eyes, mouth and • Give pain relief (Paracetamol p. 40). • HIV and other infections predispose

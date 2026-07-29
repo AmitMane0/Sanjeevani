@@ -1,0 +1,37 @@
+======================================================================
+  Topic: Common infectious diseases
+======================================================================
+  Source Document: Clinical Guideline of Acute Stroke Management
+  Source: WHO
+  Document URL: https://extranet.who.int/ncdccs/Data/MNG_D1_1.%20Clinical%20guideline%20of%20Acute%20Stroke%20.pdf
+  Keywords: infectious, infection, bacterial, viral, antimicrobial, antibiotic, epidemic, outbreak, sepsis, dengue, malaria, typhoid, cholera
+  Extracted: 2026-07-21 07:24:30
+======================================================================
+
+includes respiratory and cardiac care, fluid and metabolic management, blood pressure
+control, the prevention and treatment of conditions such as seizures, venous
+thromboembolism, dysphagia, aspiration pneumonia, other infections, or pressure
+ulceration, and occasionally management of elevated intracranial pressure. It is common
+practice to actively manage neurological status and vital physiological functions such as
+complications (pneumonia, cerebral angiography, chest Workup and treatment as
+DVT, urinary tract X ray specifically indicated
+infection), nursing care
+Location of the hemorrhage and associated symptoms
+Supratentorial Lobar Basal ganglia Intraventricular Brain stem Cerebellar
+elevated ICP. Ventricular drains should be used in patients with or at risk for hydrocephalus.
+Drainage can be initiated and terminated according to clinical performance and ICP values.
+Because of infectious complications, external drainage devices must be checked regularly, and
+duration of placement ideally should not exceed 7 days. Use of anti-infectious prophylaxis is
+recommended.
+Although universally accepted standardized therapy protocols for elevated ICP have not been
+may act as free radical scavengers. The complications of high-dose barbiturate administration
+(safe limit: ≈10 mg/kg per day) include hypotension, which is most pronounced at the time of
+bolus administration, and possible predisposition to infection. Systemic hypotension mainly
+results from decreased venous tone, baroreflex tone, and sympathetic activity.
+Cardiovascular side effects may be aggravated by concomitant dehydration promoted by
+correction.
+E.2. Prevention and management of other complications in Strokes
+• Infections after strokes should be treated with appropriate antibiotics. Prophylactic
+administration of antibiotics is not recommended;
+• Early rehydration and graded compression stockings / pneumatic compression devices
+are recommended to reduce the incidence of venous thromboembolism;

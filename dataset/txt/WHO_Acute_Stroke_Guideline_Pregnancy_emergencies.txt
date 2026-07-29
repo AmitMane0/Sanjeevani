@@ -1,0 +1,24 @@
+======================================================================
+  Topic: Pregnancy emergencies
+======================================================================
+  Source Document: Clinical Guideline of Acute Stroke Management
+  Source: WHO
+  Document URL: https://extranet.who.int/ncdccs/Data/MNG_D1_1.%20Clinical%20guideline%20of%20Acute%20Stroke%20.pdf
+  Keywords: pregnancy emergency, eclampsia, preeclampsia, haemorrhage, abortion, ectopic, ante partum, post partum, obstetric emergency, labor
+  Extracted: 2026-07-21 07:24:30
+======================================================================
+
+1 Brain Imaging: CT or MRI
+2 ECG
+3 Laboratory Tests: Complete blood count and platelet count, prothrombin time or INR,
+Partial Thrombin Time (PTT) Serum electrolytes, blood glucose, C-reactive protein
+(CRP) or sedimentation rate, Hepatic and renal chemical analysis
+networks)
+Transthoracic echocardiography Carotid surgery
+Laboratory examinations (including Angioplasty and stenting
+coagulation parameters)
+Automated ECG monitoring at bedside Established network of rehabilitation
+facilities to provide a continuous process of
+care, including collaboration with outside
+rehabilitation center
+Table 8. National Institutes of Health Stroke Scale (NIHSS)

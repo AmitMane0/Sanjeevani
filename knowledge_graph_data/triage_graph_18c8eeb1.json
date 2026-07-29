@@ -1,0 +1,20 @@
+{
+  "id": "18c8eeb1",
+  "timestamp": "2026-07-21T21:53:17.398782",
+  "triage_level": "routine",
+  "symptoms": [
+    "Melis Army\u0434 data u\u011fra\u0438\u0432\u0430\u044e\u0442trans and bookar v Steve"
+  ],
+  "emergency_flags": [],
+  "recommendation_summary": "ROUTINE: Your symptoms (Melis Army\u0434 data u\u011fra\u0438\u0432\u0430\u044e\u0442trans and bookar v Steve) do not appear to require immediate emergency care.\n\nRECOMMENDED ACTION:\n1. Rest and stay hydrated\n2. Monitor your symptoms o",
+  "evidence_sources": [
+    "WHO_EWAR_Emergencies",
+    "ICMR_STW_Manual_Volume1",
+    "NHM_Emergency_Care_District_Hospital",
+    "WHO_Emergency_Treatment_Protocol",
+    "AIIMS_NITI_Emergency_Care_Study"
+  ],
+  "num_nodes": 9,
+  "num_edges": 8,
+  "visualization_path": "knowledge_graph_data/triage_graph_18c8eeb1.html"
+}

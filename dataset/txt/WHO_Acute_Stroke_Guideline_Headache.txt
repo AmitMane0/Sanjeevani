@@ -1,0 +1,124 @@
+======================================================================
+  Topic: Headache
+======================================================================
+  Source Document: Clinical Guideline of Acute Stroke Management
+  Source: WHO
+  Document URL: https://extranet.who.int/ncdccs/Data/MNG_D1_1.%20Clinical%20guideline%20of%20Acute%20Stroke%20.pdf
+  Keywords: headache, migraine, tension headache, intracranial, meningitis, encephalitis
+  Extracted: 2026-07-21 07:24:30
+======================================================================
+
+D.5. Management of cerebral vasospasm
+E. Management of complications in Strokes 31-34
+E.1. Therapy of elevated Intracranial pressure and Hydrocephalus
+E.1.1. Management of intracranial pressure
+E.2. Prevention and management of other complications in Strokes
+F. Rehabilitation 34-35
+FLAIR fluid attenuated inversion recovery
+ICA internal carotid artery
+ICP intracranial pressure
+INR international normalized ratio
+ICH Intracerebral hemorrhage
+be a TIA.
+The three leading causes of cerebral infarcts are:
+• Extra- and intracranial large artery disease
+• Cardioembolism
+• Small artery disease (microangiopathy)
+Atherosclerotic large artery disease is the presumed cause of cerebral infarcts in 15-40% of
+patients. The principal sites of atherosclerotic plaque are in the internal carotid artery at the
+extracranial bifurcation, carotid siphon, and large intracranial arteries (more often seen in Asians
+and Black African Americans).
+In the posterior circulation similar lesions occur in the proximal and distal vertebral arteries, and
+internists and rehabilitation experts
+Specially trained nursing personnel Transcranial Doppler sonography
+Early multidisciplinary stroke unit rehabili- Extracranial and intracranial colour-coded
+tation including speech therapy, occupa- duplex sonography
+tional therapy and physical therapy
+control, the prevention and treatment of conditions such as seizures, venous
+thromboembolism, dysphagia, aspiration pneumonia, other infections, or pressure
+ulceration, and occasionally management of elevated intracranial pressure. It is common
+practice to actively manage neurological status and vital physiological functions such as
+blood pressure, pulse, oxygen saturation, blood glucose and temperature. Neurological
+was a common practice to have a minimum of 4-hourly observations for the first 72 hours
+after stroke. Close monitoring is also required for the first 24 hours after thrombolysis. More
+invasive monitoring procedures, such as central venous catheters or intracranial pressure
+monitoring, are used only in highly selected patient groups.
+General principles of caring for patients with Ischemic stroke
+If the patient is a candidate for thrombolytic therapy (recombinant tissue plasminogen activator),
+review the risks and benefits of therapy with the patient and family (the main complication of IV tPA is
+intracranial hemorrhage) and give the tissue plasminogen activator.
+Do not give anticoagulants or antiplatelet treatment for 24 hours after tPA until a follow-up CT scan at
+24 hrs does not show intracranial hemorrhage.
+If the patient is NOT a candidate for thrombolytic therapy, give the patient aspirin.
+For both groups (those treated with tPA and those given aspirin), give the following basic stroke care:
+Table 10. Thrombolytic Checklist
+Inclusion criteria Exclusion criteria Exclusion criteria
+Evidence of intracranial Active internal bleeding or acute
+Age: 18 yrs or older
+hemorrhage from CT scan trauma, such as a fracture
+symptoms is within 3 in more than one-third of the trauma, or previous stroke within the
+hours cerebral hemisphere on CT past 3 months
+History of intracranial Arterial puncture at a non- compressible
+hemorrhage site within the past 7 days
+Uncontrolled hypertension based
+--- Page 19 ---
+Complications. The major complication of IV tPA is intracranial hemorrhage. Other bleeding
+complications, ranging from minor to severe, may also happen. Angioderma and transient
+hypotension also can occur.
+Observe patient unless there is other end-organ
+involvement.
+Treat the patient's other symptoms of stroke (headache,
+Systolic ≤220 or diastolic ≤120 pain, nausea, etc).
+Treat other acute complications of stroke, including
+hypoxia, increased intracranial pressure, seizures, or
+hypoglycemia.
+Labetalol 10 to 20 mg IV for 1–2 min—may repeat or
+1. Aspirin (81-325 mg/day, commonly 325 mg)
+• Initial treatment low grade stenosis in anterior or posterior circulation
+• Initial treatment in symptomatic high grade stenosis intracranial carotid artery,
+vertebrobasilar system, or extracranial carotid artery, if not candidate for warfarin or
+operation
+• Symptomatic occlusion of carotid, vertebral, or basilar artery with associated
+thromboembolic symptoms (use warfarin 4-6 wk or 3 months, INR 2.0-3.0)
+• Symptomatic high grade stenosis in intracranial carotid artery, vertebrobasilar system, or
+extracranial carotid artery, if not a surgical candidate
+• Cardiac source of emboli, level and duration of anticoagulation depending on cause
+ischemia, although some clues suggest one possibility more than the other. For example, ICH
+shows rapid onset, whereas cerebral ischemia may present with TIA. Signs of increased ICP
+and edema (headache, vomiting, hiccups, seizures, and disturbance of consciousness) may also
+be misleading and should not be considered in the differential diagnosis, although rapid
+progression of symptoms and impaired consciousness occur more often after ICH.
+Norepinephrine Titrate from 0.05–0.2 µg/kg/min
+Nitroprusside, the most commonly used agent for severe elevations of blood pressure, is a
+vasodilatory agent that theoretically can increase cerebral blood flow and thereby intracranial
+pressure. This possible disadvantage has yet to be demonstrated in a clinical study.
+C.2.4. Surgical Removal of ICH
+D.1. Manifestations and Diagnosis of SAH
+• SAH is a medical emergency that is frequently misdiagnosed. A high level of suspicion
+for SAH should exist in patients with acute onset of severe headache.
+• CT scanning for suspected SAH should be performed, and lumbar puncture for analysis
+of CSF is strongly recommended when the CT scan is negative.
+SAH grading scale
+l GCS score Motor deficit Grade Criteria
+I 15 Absent I Asymptomatic, minimal headache, stiff
+neck
+II 14-13 Absent II Moderate to severe headache, stiff
+neck, cranial nerve palsy, no focal
+neurologic symptoms
+V 6-3 Present or absent V Deep coma
+Management algorithm 1
+Sudden severe headache, Urgent CT scan
+nauseas, vomiting, (noncontrast)
+unconscious, meningismus,
+--- Page 32 ---
+E. Management of complications in Strokes
+E.1. Therapy of elevated Intracranial Pressure and Hydrocephalus
+ICP is considered a major contributor to mortality after Stroke; thus, its control is essential. ICP
+may be managed through osmotherapy, controlled hyperventilation, and barbiturate coma.
+Elevated ICP is defined as intracranial pressure ≥20 mm Hg for >5 minutes. A therapeutic goal
+for all treatment of elevated ICP is ICP <20 mm Hg and cerebral perfusion pressure (CPP) >70
+mm Hg. Optimal head position (raised 15-30) can be adjusted according to ICP values. Patients
+clopidogrel and aspirin immediately before and for at least 1 month after stenting;
+• It is recommended that endovascular treatment may be considered in patients with
+symptomatic intracranial stenosis;
+--- Page 40 ---

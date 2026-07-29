@@ -1,0 +1,932 @@
+======================================================================
+  Topic: Symptom assessment
+======================================================================
+  Source Document: Early Warning Alert and Response in Emergencies (EWAR)
+  Source: WHO
+  Document URL: https://applications.emro.who.int/docs/EMRPUB_2018_20364_EN.pdf
+  Keywords: symptom, assessment, evaluation, clinical signs, history, examination, presentation, complaint, clinical assessment, diagnostic
+  Extracted: 2026-07-21 07:24:53
+======================================================================
+
+Early Warning Alert And Response
+Network in emergencies:
+evaluation protocol
+Humanitarian emergencies often increase the risk of transmission of communicable diseases,
+resulting in increased morbidity and mortality, particularly from outbreak-prone diseases. To address
+this increased risk, WHO and its partners established the Early Warning Alert and Response Network
+(EWARN), a simplified disease surveillance and response system that focuses on early detection of
+and rapid response to outbreaks or unusual health events. Evaluations of EWARN have previously
+been conducted without a standardized methodology in place. This evaluation protocol has been
+developed to provide guidance and standardized methods to ministries of health to evaluate EWARN
+implemented in countries of WHO’s Eastern Mediterranean Region. This protocol draws on lessons
+learned from previous EWARN implementation and evaluations.
+--- Page 3 ---
+--- Page 4 ---
+WHO Library Cataloguing in Publication Data
+Names: World Health Organization. Regional Office for the Eastern Mediterranean
+Title: Early warning alert and response network in emergencies: evaluation protocol / World Health Organization.
+Regional Office for the Eastern Mediterranean
+Description: Cairo: World Health Organization. Regional Office for the Eastern Mediterranean, 2018
+Identifier: ISBN 978-92-9274-525-7 (pbk.) | ISBN 978-92-9274-526-4 (online)
+Subjects: Emergencies | Emergency Responders | Program Evaluation - standards | Evaluation Studies as Topic | Surveys
+and Questionnaires | Communicable Disease Control | Disaster Planning | World Health Organization
+Classification: NLM WA 295
+the copyright holder. The risk of claims resulting from infringement of any third-party-owned component in the work rests
+solely with the user.
+General disclaimers. The designations employed and the presentation of the material in this publication do not imply
+the expression of any opinion whatsoever on the part of the World Health Organization concerning the legal status of any
+country, territory, city or area or of its authorities, or concerning the delimitation of its frontiers or boundaries. Dotted lines
+Introduction 7
+Guideline objectives 7
+Evaluation objectives 8
+Evaluation methodology 8
+Introduction
+Background and rationale 9
+Approach 10
+Evaluating EWARN
+Evaluation objectives 11
+Evaluation period 11
+Evaluation team 12
+Process 12
+Supplementary questions 137
+Key monitoring indicators 145
+Remote evaluation 149
+Administration and logistics 153
+Data analysis and example calculations 157
+Laboratory review 159
+Example calculations 160
+Evaluation checklist 169
+I. Pre-evaluation preparation and planning 169
+II. Evaluation 169
+III. Post-evaluation conclusions and recommendations 170
+Common evaluation findings and causes 173
+Glossary of terms 175
+Control and Prevention (CDC)1, and the Technical Unit of Pandemic and Epidemic Diseases at
+the Regional Office for the Eastern Mediterranean of the World Health Organization (WHO).
+This guidance was used in pilot evaluations in the Iraqi Kurdistan Region and in Darfur,
+Sudan, in January 2016 and further revised based on input from partners at a consultative
+meeting held in the WHO Regional Office for the Eastern Mediterranean, Cairo, in February
+transmission during humanitarian emergencies, when national surveillance systems may be
+underperforming or non-functional. Since its introduction, EWARN has been implemented
+in response to emergencies in many countries. Several evaluations of EWARN have been
+conducted, however no standardized methodology currently exists. The purpose of this
+guidance is to provide standardized methods to evaluate EWARN implemented in countries
+in the Eastern Mediterranean Region of WHO, based on lessons learned from previous
+EWARN implementation and evaluations.
+Guideline objectives
+Findings from previous EWARN evaluations consistently revealed these systems were
+primarily used for weekly reporting rather than early outbreak detection and response.
+They also demonstrated poor data quality and seldom resulted in public health action.
+process (e.g. implementation) and operational (e.g. public health action and data quality)
+procedures.
+Evaluation Protocol 7
+--- Page 10 ---
+Evaluation objectives
+The objectives of the evaluation are to: 1) describe the EWARN system and how it operates;
+2) assess the effectiveness and usefulness of EWARN to meet system objectives; and 3)
+provide recommendations and practical measures for improvement. The evaluation will
+ideally examine the whole life of the system, focusing on the preceding three to six months
+of system implementation, and will be a joint assessment conducted by external evaluators
+and local counterparts.
+Evaluation methodology
+The evaluation methodology includes a qualitative and quantitative review of the system.
+It is divided into three phases. The first is the pre-evaluation or planning phase. It includes
+obtaining background documents, identifying key stakeholders, planning interviews and
+site visits and adapting evaluation tools. The second phase is the evaluation, which includes
+system description and review. The system description provides insight into the system
+design and intended operation. This is based on the documentation collected in the first
+phase. System review includes information on the actual system operation and utilizes
+both qualitative and quantitative analysis to evaluate system attributes. The third and final
+phase is the post-evaluation phase, which provides conclusions on system strengths and
+weaknesses, specific recommendations and follow-up measures for system improvements.
+8 Evaluation Protocol
+--- Page 11 ---
+2 Outbreak surveillance and response in humanitarian emergencies: WHO guidelines for EWARN implementation. Geneva: World
+Health Organization; 2012.
+Evaluation Protocol 9
+--- Page 12 ---
+Purpose
+Systematic evaluation of EWARN implemented during emergencies provides opportunities
+for ensuring the system effectively meets its objectives. Previous EWARN evaluations and
+reviews have been conducted in several countries3,4,5,6, but there is no standard guidance
+to conduct a systematic evaluation of these systems. The purpose of this document is to
+provide standardized methods to evaluate EWARN implemented in the countries affected
+by humanitarian emergencies and is based on lessons learnt from previous emergencies
+and systems’ evaluations. Realities on the ground will dictate the exact methods used for
+the evaluation and may require modifications to these standardized guides and tools. The
+overall goal is to strengthen the effectiveness and operational efficiency of EWARN in future
+emergencies.
+The main findings from previous EWARN evaluations consistently revealed that these systems
+were primarily used for weekly reporting rather than early outbreak detection and response,
+demonstrated poor data quality and seldom resulted in public health action. Furthermore,
+implementation) and operational (e.g. public health action and data quality) procedures.
+Approach
+This protocol is based on a review of tools and methods from six previous EWARN evaluations7,
+existing surveillance system evaluation guidelines8,9,10, and follows the Centers for Disease
+Control and Prevention (CDC) guidelines to evaluate a public health surveillance system11,12,13.
+This guidance will focus on reviewing the following attributes: simplicity, flexibility, data
+8 Communicable disease surveillance and response systems: guide to monitoring and evaluating. Geneva: World Health Organization;
+2006.
+9 Emerging and other communicable diseases, surveillance and control. Protocol for the evaluation of epidemiological surveillance
+systems. Communicable disease surveillance and response systems: Guide to monitoring and evaluating. Geneva: World Health
+Organization; 1997 (WHO/EMC/ DIS/97.2).
+10 Data quality monitoring and surveillance system evaluation: a handbook of methods and applications. Stockholm: European Centre
+for Disease Prevention and Control; 2014.
+11 Centers for Disease Control and Prevention. Updated guidelines for evaluating public health surveillance systems: recommendations
+outbreaks; recommendations from the CDC Working Group. MMWR. 2004;53 (No. RR-5)
+13 Teutsch SM, Churchill RE, eds. Principles and practice of public health surveillance, 2nd ed. New York: Oxford University Press; 2000.
+10 Evaluation Protocol
+--- Page 13 ---
+This protocol establishes standard practices for evaluating EWARN systems, focusing on
+common challenges faced by the implementation, operations, and termination of the EWARN
+system as the crisis comes to an end, as well as the challenges faced by the evaluation itself.
+Standard templates and indicators are provided (see Appendices 1–3), but these should be
+adapted based on the settings and context of the evaluation. Special consideration has been
+given to conducting remote evaluations as security and physical access to participating
+facilities and personnel may often be limited.
+· Describe the EWARN system and how it operates within the emergency-affected area.
+· Assess the effectiveness and usefulness of EWARN to detect, confirm, and respond to
+priority diseases.
+· Provide recommendations and practical measures to improve system performance.
+Evaluation period
+The evaluation should describe the evolution of the system from initial implementation to
+its current status; however data collection should focus on the preceding 3–6 months prior
+to the evaluation and may vary based on the situation and length of system implementation.
+Evaluation Protocol 11
+--- Page 14 ---
+Evaluation team
+A formal evaluation should be a joint assessment conducted by external evaluators and
+corresponding local counterparts. The size of the evaluation team will depend on the
+extent and scope of the evaluation, but should consist of a minimum of three people
+with experience in infectious disease epidemiology and surveillance in emergencies. The
+evaluation should be planned for a maximum of 2 weeks in-country, although remote data
+collection and analysis may take longer. While this guidance has been developed for the
+purpose of a comprehensive external evaluation, the methods and indicators may be useful
+for internal periodic monitoring of the system. See Appendix 4 for minimum monitoring
+indicators.
+Process
+This evaluation is based on a qualitative and quantitative review of the system. This guidance
+has been divided into three phases: pre-evaluation (planning and preparation), evaluation
+(system description and review), and post-evaluation (conclusions and recommendations). It
+also provides alternatives for remote evaluation if access or time is limited.
+Pre-evaluation: planning and preparation
+Evaluation methods
+When planning an evaluation following a humanitarian emergency, it is important to consider
+possible limitations such as access to health facilities, security concerns, time constraints or
+other restrictions. In order to minimize biases introduced by only evaluating accessible sites,
+two protocol methods are described below: on-site and remote (Table 1). Depending on the
+situation and setting, components of both protocol methods (on-site and remote) may be
+used. See Appendix 5 for remote evaluation planning, and Appendix 6 for administrative
+and logistic considerations when planning an evaluation.
+12 Evaluation Protocol
+--- Page 15 ---
+Table 1. On-site versus remote evaluations
+Method Question Process
+On-site To be used when facilities/sites Interviews of all relevant stakeholders and
+are physically accessible and document review should be conducted
+there are minimal restrictions to in person as outlined in this guidance
+conduct the evaluation document
+Remote To be used when facilities/sites/ Interviews of key stakeholders should
+staff are physically inaccessible be conducted via phone or internet and
+review if other options not available
+Background information
+While preparing for the evaluation, identify and obtain all relevant documents pertaining to
+the system. These documents will provide information on the background and operational
+context of the system, and help adapt the methodology and tools for the system review to
+conduct a comprehensive evaluation. Additional background information may be collected
+during the evaluation.
+Evaluation Protocol 13
+--- Page 16 ---
+Data sources to facilitate system review and evaluation
+· EWARN funding proposal, standard operating procedures, field manuals, protocols and
+other operational documents;
+laboratory standard operating procedures;
+· outputs (e.g. reports, epi bulletins, etc.);
+· documentation of previous training (e.g. training manuals, presentations, etc.);
+· notifications to WHO International Health Regulations (IHR, 2005) focal point for potential
+public health emergencies of international concern (PHEIC) within the past 3–6 months,
+or the selected evaluation period, as mandated by IHR (2005);
+· list of ministry of health or nongovernmental organization supported health facilities in
+the area that do not participate in EWARN;
+· any other relevant documents (e.g. previous evaluations, progress reports, policy reports,
+etc.).
+Site selection
+if > 100 sites, then select an average of 50 sites, depending on available resources
+and time.
+14 Evaluation Protocol
+--- Page 17 ---
+The following documents are required for the document review section (see Appendix 2):
+· at health facility-level: patient registers, laboratory registers and weekly reporting forms
+time period: 5 non-consecutive epi weeks from the evaluation period. Ensure epi
+weeks are the same for all materials
+· at district/governorate/central level: alert logbook, laboratory register, epi bulletins,
+outbreak investigation forms and database
+time period: entire evaluation period.
+Central level indicates the highest administrative level at which the system is implemented.
+Depending on the system, this may be at the federal or national level or on a smaller scale
+at the state or regional level. Table 2 provides guidance on key informants to interview and
+documents to review at the central level.
+Evaluation Protocol 15
+--- Page 18 ---
+Key informants EWARN focal points or public health officials in charge of surveillance at
+to interview sub-central level (all surveillance officers responsible for selected reporting
+sites under evaluation within an administrative areas, i.e. all district, state,
+governorate-level surveillance officers), rapid response team leader and/
+or additional members participating in alert verification and outbreak
+key informants to interview and documents to review at reporting sites. Criteria to consider
+when selecting reporting sites are provided below the table.
+16 Evaluation Protocol
+--- Page 19 ---
+facility that does not regularly participate in weekly EWARN reporting per
+sub-central administrative unit in which an EWARN reporting site has been
+selected for evaluation
+Questionnaires Reporting site, clinician, peripheral laboratory, community, non-EWARN
+needed facilities (see Appendix 1 for questionnaire templates)
+surveillance and outbreak detection and response in the area, and are also included in Table 4.
+Tool adaptation and piloting
+Lastly, adapt evaluation tools (interview forms, questionnaires and other data collection
+tools) for the evaluation setting. Although standardized templates are provided in this
+guidance document, each evaluation will need to be modified based on the context, setting
+and accessibility. The tools must be piloted and finalized in-country or after discussion with
+in-country partners if conducted remotely, prior to the evaluation. Piloting evaluation tools
+involves testing adapted forms with 1–2 EWARN staff to ensure readability and usability, in
+particular to ensure language and content are appropriate, relevant, and comprehensive;
+and making any necessary changes (adding or removing questions, rephrasing, correcting
+translations, etc.) based on pilot test prior to conducting the evaluation.
+Evaluation
+System review
+This section focuses on describing the system design and intended operation. Information
+obtained during the pre-evaluation or planning stage provides insight into describing the
+system. This includes the setting and context, implementation strategy, operational plan and
+transition or exit strategy. Information obtained during the evaluation should describe the
+actual operations. The system description should capture information from the time of initial
+implementation to its current status and include changes that have taken place over time
+possible sources. These sources are not exhaustive and any additional relevant documents
+should be included in the review.
+Evaluation Protocol 17
+--- Page 20 ---
+· Relevant documents: system proposal, funding proposal, letters of intent or
+memorandums of understanding, standard operating procedures, field manuals,
+protocols, data collection and reporting tools, previous evaluations, etc.
+name of the system
+purpose and objectives
+- responsible personnel at each level
+- development or modification of reporting forms, case definitions
+18 Evaluation Protocol
+--- Page 21 ---
+Resources
+· Relevant documents: system proposal, funding proposal, standard operating procedures,
+previous evaluations, progress reports, etc.
+personnel assigned to implement and maintain the system
+logistical resources, including tablets, computers and communication equipment
+mechanism of IHR (2005) notification and any notifications over the preceding 12
+months.
+System evaluation
+There are often differences between intended and actual operation, and it is important these
+differences are captured by the evaluation. Review of the system processes via stakeholder
+interviews, direct observation, and document review will provide information on the actual
+operation and function of the system. Key topics to evaluate are listed below.
+Evaluation Protocol 19
+--- Page 22 ---
+It is important to observe data flow at the various levels and to interview relevant staff in
+order to understand the actual process.
+20 Evaluation Protocol
+--- Page 23 ---
+Fig. 1. Weekly reporting (PHCC = primary health care centre; PHCU = primary health
+care unit)
+Evaluation Protocol 21
+--- Page 24 ---
+threshold exceeded
+Fig 2. Outbreak alert and response
+22 Evaluation Protocol
+--- Page 25 ---
+staff who accurately provide case definitions
+staff who accurately provide alert thresholds
+Evaluation Protocol 23
+--- Page 26 ---
+· Stability:
+functioning tools/equipment and resources for weekly surveillance and outbreak
+24 Evaluation Protocol
+--- Page 27 ---
+overall PVP (Question F2)
+by disease, if feasible (Question F2).
+Evaluation Protocol 25
+--- Page 28 ---
+legibility of laboratory registers (Question 14a)
+completeness of laboratory registers (Question 14a)
+diagnostic tests for which standard operating procedures are available
+diagnostic tests for which quality control is performed
+specimen collection:
+§ specimens received with a label, with a unique identifier (ID) (Question 9a)
+samples expected to be analysed within 24 hours, within 48 hours
+time from specimen arrival at laboratory to results from referral laboratory
+26 Evaluation Protocol
+--- Page 29 ---
+time from specimen collection until results reported (Questions 15a and 15b).
+staff reporting resources for specimen storage and diagnostic testing.
+Conclusions and recommendations
+Share preliminary results of the evaluation with relevant country stakeholders (ministry
+of health, the health cluster, WHO offices, etc.) prior to departure. A final report should be
+disseminated to all relevant stakeholders within 4 weeks of completing the evaluation or, if
+done remotely, within 4 weeks of receipt of all data.
+1. Determine whether the system is meeting its objectives based on your evaluation.
+Ensure all areas outlined in this guidance document have been addressed and system
+attributes have been adequately reviewed. Please see Appendix 8 for a checklist for
+2. Results and conclusions may be reported separately for weekly surveillance and for
+outbreak detection and response as system performance may vary greatly between these
+objectives. Appendix 9 contains common evaluation findings and causes to consider.
+3. Summarize strengths and weaknesses of the system and provide recommendations
+on how the system may be improved, including sustainability issues (funding sources,
+systems and programmes and transition to a routine surveillance system) and/or
+continued monitoring of the system. Key indicators for monitoring EWARN are outlined
+in Appendix 4. For ease of understanding the findings of the evaluation presented in the
+report, each attribute should be ranked as a Likert score, such as good, fair or poor.
+4. Include 3 months and 6 months post-evaluation follow-up of recommendations, person
+responsible for each recommendation and a timeline for completion of specific activities.
+The suggested times to the next evaluation based on the current evaluation and overall
+scores are: 24–36 months for a score of ‘good’, 13–23 months for a score of ‘fair’, and 6–12
+months for a score of ‘poor’.
+Evaluation Protocol 27
+--- Page 31 ---
+Name of interviewer:
+Date of interview (dd/mm/yy):
+Evaluation Protocol 31
+--- Page 34 ---
+to respondents
+(usefulness)
+32 Evaluation Protocol
+--- Page 35 ---
+tell you about the topics, ask, “Is there anything else” a couple of
+times; do not read responses aloud)
+a. assessment
+b. identification of potential partners
+c. development and adaptation of tools
+d. other (specify):
+Evaluation Protocol 33
+--- Page 36 ---
+(simplicity, stability)
+once the emergency phase is over?
+34 Evaluation Protocol
+--- Page 37 ---
+suggestions
+Evaluation Protocol 35
+--- Page 38 ---
+working on EWARN
+(stability)
+36 Evaluation Protocol
+--- Page 39 ---
+a. Assessment
+b. Identification of potential partners
+c. Development and adaptation of tools
+(acceptability,
+usefulness)
+Evaluation Protocol 37
+--- Page 40 ---
+What do you do if you find something wrong?
+If you do nothing, why not?
+38 Evaluation Protocol
+--- Page 41 ---
+f. Workshops/trainings
+g. Other (specify):
+Evaluation Protocol 39
+--- Page 42 ---
+e. Outbreak investigation and response
+f. Other (specify):
+40 Evaluation Protocol
+--- Page 43 ---
+v. Never provided training
+vi. Other (specify):
+Evaluation Protocol 41
+--- Page 44 ---
+23. What interventions or control measures have been (usefulness)
+implemented based on data from EWARN?
+42 Evaluation Protocol
+--- Page 45 ---
+e. Other (specify):
+f. If no, why not?
+Evaluation Protocol 43
+--- Page 46 ---
+VI. System maintenance
+31. Have there been any changes to EWARN requirements or Main EWARN
+needs in the past (specify evaluation period, e.g. 3 changes (flexibility)
+months)? YES/NO
+If yes, describe the changes. (Circle all that apply; do not read
+d. Surveillance staff added/removed
+44 Evaluation Protocol
+--- Page 47 ---
+e. Know what is going on in various geographic areas
+Evaluation Protocol 45
+--- Page 48 ---
+46 Evaluation Protocol
+--- Page 49 ---
+province/district? YES/NO
+If no, skip to Q 6.
+Evaluation Protocol 47
+--- Page 50 ---
+vii. Other (specify):
+b. Other non-EWARN related duties (specify):
+48 Evaluation Protocol
+--- Page 51 ---
+that provide data to you have been functioning (able to facilities regularly
+see patients without disruption/closures) within the last functioning within
+(specify evaluation period, e.g. 3 months)? the last 6 months
+II. Supervision, feedback and training
+visited in previous 8
+weeks (data quality)
+Evaluation Protocol 49
+--- Page 52 ---
+g. Unable to provide supervision
+h. Other (specify):
+50 Evaluation Protocol
+--- Page 53 ---
+Evaluation Protocol 51
+--- Page 54 ---
+c. Monthly
+d. Other (specify):
+52 Evaluation Protocol
+--- Page 55 ---
+vii. Preparedness
+viii. Other (specify):
+Evaluation Protocol 53
+--- Page 56 ---
+thresholds (data
+quality)
+54 Evaluation Protocol
+--- Page 57 ---
+alert notification
+Evaluation Protocol 55
+--- Page 58 ---
+c. Transportation (specify): YES/NO
+56 Evaluation Protocol
+--- Page 59 ---
+Evaluation Protocol 57
+--- Page 60 ---
+e. Verbal summary
+58 Evaluation Protocol
+--- Page 61 ---
+Evaluation Protocol 59
+--- Page 62 ---
+60 Evaluation Protocol
+--- Page 63 ---
+numbers?
+What do you do if there is anything unusual or unexpected?
+Evaluation Protocol 61
+--- Page 64 ---
+bulletin)?
+Who reviews the bulletin before it is disseminated?
+62 Evaluation Protocol
+--- Page 65 ---
+Have you ever received training on data management or
+analysis for EWARN? YES/NO
+Evaluation Protocol 63
+--- Page 66 ---
+64 Evaluation Protocol
+--- Page 67 ---
+a. How many months have you had that role?
+position (stability)
+Evaluation Protocol 65
+--- Page 68 ---
+alert log (data
+66 Evaluation Protocol
+--- Page 69 ---
+On what topic?
+If no, why not?
+Evaluation Protocol 67
+--- Page 70 ---
+iv. Personal protection (gloves, others if needed)
+YES/NO
+v. Rapid diagnostic tests (if applicable) YES/NO
+vi. Sharps containers (if applicable) YES/NO
+c. Communication equipment YES/NO
+68 Evaluation Protocol
+--- Page 71 ---
+usefulness, data
+Evaluation Protocol 69
+--- Page 72 ---
+70 Evaluation Protocol
+--- Page 73 ---
+(acceptability, data
+quality, usefulness)
+Evaluation Protocol 71
+--- Page 74 ---
+72 Evaluation Protocol
+--- Page 75 ---
+Evaluation Protocol 73
+--- Page 76 ---
+74 Evaluation Protocol
+--- Page 77 ---
+confirm participation)
+(data quality)
+Evaluation Protocol 75
+--- Page 78 ---
+definitions (data
+76 Evaluation Protocol
+--- Page 79 ---
+alert log at reporting
+site (data quality)
+Evaluation Protocol 77
+--- Page 80 ---
+d. Transportation (specify): YES/NO
+78 Evaluation Protocol
+--- Page 81 ---
+Evaluation Protocol 79
+--- Page 82 ---
+80 Evaluation Protocol
+--- Page 83 ---
+(simplicity,
+d. Other non-EWARN related duties (specify): acceptability)
+Evaluation Protocol 81
+--- Page 84 ---
+skip to Q8
+82 Evaluation Protocol
+--- Page 85 ---
+j. Viral haemorrhagic fever
+k. Other (specify):
+Evaluation Protocol 83
+--- Page 86 ---
+84 Evaluation Protocol
+--- Page 87 ---
+Evaluation Protocol 85
+--- Page 88 ---
+86 Evaluation Protocol
+--- Page 89 ---
+surveillance? suggestions
+Evaluation Protocol 87
+--- Page 90 ---
+apply)?
+Sun Mon Tues Wed Thurs Fri Sat
+88 Evaluation Protocol
+--- Page 91 ---
+notification of outbreak specimens (e.g. for measles,
+cholera)? YES/NO (Ask to see it to verify)
+Evaluation Protocol 89
+--- Page 92 ---
+specimen collection
+90 Evaluation Protocol
+--- Page 93 ---
+reporting resources
+for specimen storage
+and diagnostic
+testing (stability)
+Evaluation Protocol 91
+--- Page 94 ---
+Balance/scale YES/NO YES/NO / / Percentage of staff
+Incubator YES/NO YES/NO / / Percentage of staff
+Plates YES/NO YES/NO / / Percentage of staff
+Media YES/NO YES/NO / / Percentage of staff
+Reagents YES/NO YES/NO / / Percentage of staff
+Generator YES/NO YES/NO / / Percentage of staff
+Trained and certified / / Percentage of staff
+for shipping14 YES/NO (date trained) reporting resources
+13. What is lacking in the laboratory for effective and efficient (stability)
+sample testing?
+14 IATA training and certification, https://www.iata.org/training/courses/Pages/dgr-initial-cat-3tcgp13.aspx
+92 Evaluation Protocol
+--- Page 95 ---
+Sample No. 4
+Sample No. 5
+Evaluation Protocol 93
+--- Page 96 ---
+Total days
+Average
+94 Evaluation Protocol
+--- Page 97 ---
+Sample No. 3
+Evaluation Protocol 95
+--- Page 98 ---
+Total hours
+VII. Diagnostics (see the Excel spreadsheet “Lab Worksheet EWARN EMRO”, which can be accessed
+at www.emro.who.int/pandemic-epidemic-diseases/information-resources/index.html. The
+following indicators are in the spreadsheet: diagnostic tests for which SOPs are available (data
+quality) and diagnostic tests for which quality control is performed.)
+96 Evaluation Protocol
+--- Page 99 ---
+Evaluation Protocol 97
+--- Page 100 ---
+98 Evaluation Protocol
+--- Page 101 ---
+form completed
+Evaluation Protocol 99
+--- Page 102 ---
+13. What is lacking in the laboratory for effective and efficient sample testing?
+15 IATA training and certification, https://www.iata.org/training/courses/Pages/dgr-initial-cat-3tcgp13.aspx
+100 Evaluation Protocol
+--- Page 103 ---
+Sample No. 6
+Evaluation Protocol 101
+--- Page 104 ---
+Sample No. 8
+Sample No. 9
+102 Evaluation Protocol
+--- Page 105 ---
+Sample No. 10
+Evaluation Protocol 103
+--- Page 106 ---
+104 Evaluation Protocol
+--- Page 107 ---
+xidneppA
+VII. Diagnostics (See the Introduction sheet in the Excel spreadsheet “Lab Worksheet EWARN
+EMRO” for explanation of requested information. This can be accessed at www.emro.who.int/
+pandemic-epidemic-diseases/information-resources/index.html . The following indicators are in
+the spreadsheet: diagnostic tests for which SOPs are available (data quality) and diagnostic tests for
+which quality control is performed.)
+16. Enter all relevant tests performed in the laboratory (one test/line) and provide requested
+S. typhi (Tubex)
+Microscopic
+examination
+for ova and
+parasites
+Other
+Evaluation Protocol 105
+--- Page 108 ---
+special)
+Rapid
+diagnostic
+test for
+dengue
+Note: SOP = standard operating procedure.
+CSF = cerebrospinal fluid.
+106 Evaluation Protocol
+--- Page 109 ---
+Evaluation Protocol 107
+--- Page 110 ---
+d. Power issues
+108 Evaluation Protocol
+--- Page 111 ---
+g. Landline
+h. In person (specify location):
+Evaluation Protocol 109
+--- Page 112 ---
+v. Form completion
+110 Evaluation Protocol
+--- Page 113 ---
+agency/organization participated in.
+(simplicity)
+Evaluation Protocol 111
+--- Page 114 ---
+112 Evaluation Protocol
+--- Page 115 ---
+Evaluation Protocol 113
+--- Page 116 ---
+114 Evaluation Protocol
+--- Page 117 ---
+3. What area(s) are you responsible for (catchment area or (representativeness)
+population)?
+Evaluation Protocol 115
+--- Page 118 ---
+116 Evaluation Protocol
+--- Page 119 ---
+procedure (data
+Evaluation Protocol 117
+--- Page 120 ---
+c. Individual meetings
+118 Evaluation Protocol
+--- Page 121 ---
+response in the community? suggestions
+Evaluation Protocol 119
+--- Page 122 ---
+workers, members, etc.)
+120 Evaluation Protocol
+--- Page 123 ---
+If yes, explain how the data are used?
+Evaluation Protocol 121
+--- Page 124 ---
+response in your catchment area(s)? suggestions
+122 Evaluation Protocol
+--- Page 125 ---
+Name of reviewer:
+Date (dd/mm/yy):
+Evaluation Protocol 125
+--- Page 128 ---
+A. From the facility patient register, arbitrarily go to 10 different pages within the 5 selected
+epidemiologic weeks (epi weeks) and review the following fields: age, sex, diagnosis, and signs
+and symptoms for legibility and completeness.
+A1. Legibility A2. Completeness
+Question
+P 9
+Total
+126 Evaluation Protocol
+--- Page 129 ---
+location location
+Evaluation Protocol 127
+--- Page 130 ---
+3) For the same 5 selected epi weeks of the database, enter the total counts for each selected
+condition from the selected site into columns 3 below.
+128 Evaluation Protocol
+--- Page 131 ---
+between columns 2 and 3,
+divided by larger total)
+Evaluation Protocol 129
+--- Page 132 ---
+Required documents: none (health facility observation)
+E. Optional, only if feasible, directly observe health facility staff during patient visits. Review
+the signs and symptoms presented by the patient and recorded by the staff. Compare the
+diagnosis with the standardized case definition to calculate the percent of cases complying
+with the case definition.
+observed compliant with case complying with case
+definition definition
+130 Evaluation Protocol
+--- Page 133 ---
+(ND = not
+done)
+Evaluation Protocol 131
+--- Page 134 ---
+Average time from alert investigation to receipt of results
+(sum of [F–E] for all alerts divided by total No. of alerts)
+132 Evaluation Protocol
+--- Page 135 ---
+below) actually reporting reporting
+Average (total ÷ 5)
+Evaluation Protocol 133
+--- Page 136 ---
+on time: reporting on time
+134 Evaluation Protocol
+--- Page 137 ---
+Appendix 3. Supplementary questions
+The following tables include supplemental questions, used in previous surveillance
+evaluation tools14, which may be asked during the evaluation if additional information
+beyond the core questions and indicators is desired. They are organized by the attributes
+to which they apply, the appropriate respondent(s), appropriate indicators, and whether
+additional attributes are indicated in parentheses after the question.
+The respondents are defined below:
+· evaluator – individual(s) conducting the evaluation;
+· central level staff – staff at the central level of the ministry/agency/organization
+responsible for EWARN;
+14 Sudan EWARS 2004, South Sudan EWARN 2009, Sudan EWARS 2009, Pakistan DEWS 2011, South Sudan EWARN 2012, and Somalia
+Communicable Disease Surveillance and Response 2014
+Evaluation Protocol 137
+--- Page 140 ---
+If no, what specific areas would you
+like more training on?
+138 Evaluation Protocol
+--- Page 141 ---
+system is when it is (not) showing a X X
+problem? (data quality)
+Evaluation Protocol 139
+--- Page 142 ---
+X X
+programme planning?
+140 Evaluation Protocol
+--- Page 143 ---
+Nongovernmental
+diagnostic test (if applicable)?
+organizations/ministry of health
+supporting health facilities
+Evaluation Protocol 141
+--- Page 145 ---
+Evaluation Protocol 143
+Appendix 4
+--- Page 147 ---
+Evaluation Protocol 145
+Appendix 4. Key monitoring indicators
+--- Page 149 ---
+Evaluation Protocol 147
+Appendix 5
+--- Page 151 ---
+Evaluation Protocol 149
+Appendix 5. Remote evaluation
+Due to the changing dynamics of humanitarian emergencies, access to affected areas
+may be restricted, not possible or change during the evaluation process. Therefore, if an
+in-country or on-site evaluation is not feasible, conduct the evaluation remotely. While
+it is recommended to follow the same guidance outlined for the on-site evaluation (i.e.
+representative site selection, key informant interviews and document review of selected epi
+weeks), remote evaluation will require some advance planning and flexibility on the part of
+both the evaluation team and staff being surveilled.
+Below are some suggestions and challenges to consider based on recently conducted
+remote EWARN evaluations15. One or several of these options may be applicable, depending
+on the situation and available resources.
+Key informant interviews
+· Using an interpreter is essential when evaluating EWARN systems in different languages,
+not only for communicating with key personnel but also for the document review
+component of the evaluation.
+· Ensure there are translation services available for the duration of the evaluation, which
+includes the planning phase (identifying sites, obtaining relevant documents and
+organizing logistics), the evaluation phase (key informant interviews and document
+review) and the post-evaluation phase (sharing key findings and recommendations).
+It is ideal to have a professional interpreter, but this is not always available or necessary.
+Based on recent experiences, it is more efficient and helpful to have someone who is familiar
+lot of time may be spent trying to decipher medical terminology or information may be
+misinterpreted if the interpreter is unfamiliar with basic health or EWARN concepts.
+150 Evaluation Protocol
+--- Page 153 ---
+--- Page 155 ---
+Evaluation Protocol 153
+xxiiddnneeppppAA
+Appendix 6. Administration and logistics
+Complete the following administrative and logistic tasks prior to planning and beginning
+evaluation.
+· Identify and confirm funding source and available amount.
+· Coordinate evaluation dates.
+· Identify members of the evaluation team.
+· Plan itinerary, including travel to country and accommodation (if applicable).
+· Coordinate transportation within country (if applicable).
+--- Page 159 ---
+Evaluation Protocol 157
+Appendix 7. Data analysis and example calculations
+· Percent overall PVP (Question F2)
+· Percent PVP by disease, if feasible (Question F2)
+158 Evaluation Protocol
+--- Page 161 ---
+Evaluation Protocol 159
+Timeliness
+· Average score for legibility of laboratory registers (Question 15a)
+· Average score for completeness of laboratory registers (Question 15a)
+· Number of diagnostic tests for which standard operating procedures are available
+· Number of diagnostic tests for which quality control is performed
+· Specimen collection
+Percent received with a label, with a unique identifier (ID) (Question 7a)
+· Average time from specimen collection until results reported (Questions 16a and 16b)
+Stability
+· Percentage of staff reporting adequate resources for specimen storage and diagnostic
+testing.
+Example calculations
+= (No. of facilities visited in past 4 weeks)/(total no. of facilities for which
+responsible) × 100
+160 Evaluation Protocol
+--- Page 163 ---
+Evaluation Protocol 161
+Percentage of health facilities visited in past 4 weeks
+Table A7.2 is based on a review of the outbreak alert log/register used for the following
+calculations of sensitivity, PVP and timeliness.
+162 Evaluation Protocol
+--- Page 165 ---
+Evaluation Protocol 163
+Table A7.2. Example of information on an outbreak alert log/register used for
+100 = 63%
+63% of the alerts detected by the system are true outbreaks.
+164 Evaluation Protocol
+--- Page 167 ---
+Evaluation Protocol 165
+9. Average time from alert notification to investigation
+--- Page 171 ---
+Appendix 8. Evaluation checklist
+I. Pre-evaluation preparation and planning
+Evaluation component YES NO
+Review all pertinent documents from initial implementation
+Review templates of data collection and reporting tools
+Identify key stakeholders by organization/agency and role within EWARN
+Select facilities to evaluate (and visit, if possible)
+Adapt and pilot evaluation tools
+II. Evaluation
+Describe the emergency/context
+Describe the system
+Are the data valid, accurate and reliable?
+Is it acceptable to partners, staff, data users and consumers?
+Evaluation Protocol 169
+--- Page 172 ---
+Is it simple?
+Is it flexible?
+Is the system missing certain groups or areas?
+Do the data result in any public health action?
+III. Post-evaluation conclusions and recommendations
+Analysis of indicators
+Results and conclusions for weekly surveillance objective
+Recommendations for system improvement
+Follow-up recommendations (3 months and 6 months)
+170 Evaluation Protocol
+--- Page 173 ---
+--- Page 175 ---
+Appendix 9. Common evaluation findings and
+causes
+Finding Causes
+limited resources
+large number of participating organizations limiting flexibility
+Evaluation Protocol 173
+--- Page 176 ---
+limited supplies, funding and logistical support
+insufficient guidance to implement control measures
+174 Evaluation Protocol
+--- Page 177 ---
+to sound an early warning, launch an investigation at the start of an epidemic and prepare
+to respond to the epidemic.
+Alert verification Systematic assessment of the validity of an alert.
+Assessment A systematic or non-systematic way of gathering relevant information,
+analysing and making judgements on the basis of the available information.
+Case An instance of a particular disease, chronic condition or type of injury. A variety of
+criteria may be used to identify cases.
+Case definition A set of diagnostic criteria that must be fulfilled in order to identify a case
+of a particular disease. A surveillance case definition is one that is standardized and used
+to obtain the accurate detection of all cases of the targeted disease or condition in a given
+Endemic health condition A disease, chronic condition or type of injury that is constantly
+present in a given geographic area or population group; may also refer to the usual prevalence
+Evaluation Protocol 175
+--- Page 178 ---
+the disease, and time and place of occurrence.
+Epidemic-prone disease A disease likely to cause an epidemic or disease outbreak.
+Evaluation A process that attempts to determine as systematically and objectively as
+possible, the relevance, effectiveness and impact of activities in light of the objectives.
+Several evaluations can be distinguished, e.g. evaluation of structure, process, and outcome.
+Flexibility Ability of the surveillance system to adapt to changing information needs or
+operating conditions (e.g. incorporate new diseases, leave out less important diseases,
+Outbreak (synonym: epidemic) Because the public sometimes perceives “outbreak” as less
+sensational than “epidemic”, the former is sometimes the preferred word. Sometimes, the
+176 Evaluation Protocol
+--- Page 179 ---
+identification of population subgroups that might be systematically excluded from the
+reporting system through inadequate methods of monitoring.
+Evaluation Protocol 177
+--- Page 180 ---
+Zero reporting Reporting the absence of cases of a disease under surveillance; this ensures
+that participants have not merely forgotten to report.
+178 Evaluation Protocol
+--- Page 181 ---

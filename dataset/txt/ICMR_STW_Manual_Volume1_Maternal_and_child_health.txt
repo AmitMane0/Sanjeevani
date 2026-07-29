@@ -1,0 +1,874 @@
+======================================================================
+  Topic: Maternal and child health
+======================================================================
+  Source Document: STW Manual Volume 1 - Standard Treatment Workflows
+  Source: ICMR
+  Document URL: https://www.icmr.gov.in/icmrobject/custom_data/pdf/downloadable-books/STW_Manual_v1.pdf
+  Keywords: maternal, pregnancy, antenatal, postnatal, child, paediatric, neonatal, newborn, infant, IMCI, obstetric, gynecological, prenatal, perinatal
+  Extracted: 2026-07-21 07:23:32
+======================================================================
+
+STROKE
+OBG
+ANTENATAL MANAGEMENT
+DILATATION AND CURETTAGE
+HEAVY MENSTRUAL BLEEDING
+POSTPARTUM HAEMORRHAGE
+UTERINE FIBROIDS AND POLYPS
+PAEDIATRICS
+ACUTE ENCEPHALITIS SYNDROME
+ACUTE DIARRHEA
+DENGUE FEVER
+FEVER IN CHILDREN
+SEPSIS AND SEPTIC SHOCK IN CHILDREN
+SEVERE ACUTE MALNUTRITION
+SEVERE PNEUMONIA IN CHILDREN
+PSYCHIATRY
+ALCOHOL USE DISORDERS
+ANXIETY DISORDERS
+CHILDHOOD BEHAVIOURAL DISORDERS
+CHILDHOOD EMOTIONAL DISORDERS
+CHILDREN WITH DEVELOPMENTAL DISORDERS
+DEPRESSION
+PSYCHOSIS
+1. Dyspnea/ orthopnea/ PND Pulmonary Cardiomegaly • Known patient of CHF/ similar illness in
+2. Pink frothy sputum Oedema past with response to therapy
+3. Dependent pedal edema • Prior history of RHD, CAD, pregnancy,
+4. Recent weight gain cancer chemotherapy
+5. Easy fatiguability Pleural • Risk factors: HT, DM, smoking,
+STABLE ANGINA: GENERAL MANAGEMENT
+1. Manage factors potentaiting angina
+- Anemia, Thyrotoxicosis, Pregnancy, febrille illness
+- Hypertension, Ventricular hypertrophy, CHF
+- Tachy or brady-arrhythmia
+(maximum upto 3 months) the following are present: facial hyposthesia, facial skin/palatal/ turbinate
+discoloration and proptosis/ diplopia/ reduced or loss of vision
+Children may present with acute febrile illness/cough
+associated with these symptoms.
+ALTERNATIVE CLINICAL SCENARIOS
+∙ Consider alternate diagnosis if: Unilateral symptoms/ Bleeding/ Crusting/ Cacosmia (foul smell)
+∙ Rule out other contributory factors: Allergy/ upper alveolar dental caries/ DNS/ LPR/ smoking.
+∙ Rhinorrhoea and nasal congestion in second trimester of pregnancy is considered hormonal in etiology and is to be managed with
+saline irrigation/ drops
+RED FLAGS FOR REFERRAL TO DISTRICT HOSPITAL
+bottle feeding, passive d. Altered sensorium
+nasal obstruction/
+smoking in children e. Vomiting
+nasal discharge and • Medications and RED Orbital symptoms
+facial pain/ reduced hormones associated a. Periorbital edema/ erythema
+3. Oral hematinics to be considered if needed
+POINTS TO PONDER WHILE MANAGING EPISTAXIS
+1. Epistaxis in children is almost always anterior and from Little’s area, consequent to mucosal drying by dry air.
+2. Epistaxis in adults is often related to hypertension and arises posteriorly from the posterior end of inferior turbinate
+3. Initial non-invasive methods may suffice in a large majority of patients.
+Disabling hearing impairment (31 or more dB HL in better ear) may affect language development and learning outcomes and
+hence needs urgent intervention
+WHEN TO SUSPECT IN CHILDREN
+UNIVERSAL HEARING SCREENING FOR
+CONGENITAL DEAFNESS
+2. Family history of Hearing Loss (HL). i. May be co-ordinated with
+3. Exposure to ototoxic drugs/ hyperbilirubinemia requiring immunization schedule
+exchange transfusion/ Neonatal ICU stay for > 3days. ii. By primary health care workers.
+4. In-utero infections (CMV/ rubella/ syphilis/ herpes/ iii. Using calibrated noisemakers/
+toxoplasmosis) toys
+5. Syndromes (NF) Or neurodegenerative disorders (Hunter
+syndrome, FA) associated with HL. • All children who fail preliminary
+6. Post-natal infection known to cause HL (Meningitis) screen to undergo detailed evaluation
+7. Head Trauma at health care facility.
+• Initial evaluation 3. Rehabilitation by speech therapist
+• Referral if initial evaluation is suggestive of HL 4. Appropriate surgery for CHL
+• Follow up of rehabilitated/ treated patients with HL 5. Training programme for parents of hearing impaired children
+• Prevention of HL to enhance pre-school language development
+QUALITY ASSESSMENT PARAMETERS
+• Surgical intervention options : Cochlear implant / BAHA (as per ADIP electroacoustic objective measures and culturally
+guidelines) appropriate subjective questionnaire tools
+• Interdisciplinary team based interventions in children with multiple • Long term (Desirable) : Use CBR matrix based
+disabilities. measurement for ensuring holistic rehabilitation
+FOLLOW UP SERVICES
+1. Home visits by Health Worker/ASHA to ensure utilization of assistive devices and support parents to enhance language development.
+2. School visits to educate teachers and normally hearing children to include their peers with hearing disability in the school environment
+3. Home/ school visit by social worker for evaluation of social/ educational/ livelihood/ justice and empowerment domains of the child
+KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES
+ADIP : Assistance to disabled BAHA : Bone Anchored Hearing Aid FA : Friedreich Ataxia
+• Indian Council of Medical Research. Audiological evaluation protocols. Task force project on prevalence and etiology of hearing impairment, New Delhi. 2015
+• Ramesh A, Jagdish C, Suman Rao PN et al. Low cost calibrated mechanical noisemaker for hearing screening in resource constrained settings. Indian Journal of Medical Research. 2012, 135: 170 - 176.
+• Rathna.B.Shetty. Manual for training parents of hearing impaired children (Kannada : Kivudu makkalige kalisuva vidhana). Parents association of deaf children. Mysore.
+• Chapal Mkhasnabis, Karen Heinicke Motsch (eds.) Towards community based inclusive development. World Health Organisation: 2010.
+• Margaret Lavina Fernandes. Guidelines to establish a community based rehabilitation program for hearing impaired children in medically underserved areas. St. John’s Medical Journal, 2018 (1), 5 : 14 - 27
+• ADIP Guidelines : http://disabilityaffairs.gov.in/content/page/adip-scheme.php
+October/
+1: Furunculosis
+2: Otomycosis
+• URI with severe ear pain (manifested in children as inconsolable
+3: Resolving AOM
+crying and ear tugging), relieved with episode of mucopurulent blood
+forks tests examine adenoid enlargement in defecits (Skull base osteomyelitis)
+• Physical trauma with bloody/ watery discharge
+• General and systemic clinical children)
+(suspected CSF leak)
+examination • Culture & sensitivity of aural secretions.
+WHAT IS AKI? exposure or heat stroke
+• Ultrasound of KUB region
+Increase in Serum • Pregnancy-related
+• Assessment for infection
+creatinine by >0.3 complications
+for 6–12 hours
+birth asphyxia, respiratory AKI IN SPECIFIC SETTINGS
+distress • Neonatal - refer to paediatrician
+• Pregnancy - manage complications
+• Envenomations - antivenin, hemodynamic
+correction
+• Give anti-snake venom if indicated edema and pulmonary oedema
+• Identify hyperkalemia and start • Identify and correct urinary tract • Detailed investigation for infections
+treatment obstruction (USG, CT) • Manage pregnancy complications- deliver if indicated
+• Identify pulmonary edema- start • Detailed investigation for infections • Look for underlying CKD
+intravenous furosemide and • Manage pregnancy complications - • Investigations for specific cause (including imaging,
+oxygen deliver if indicated genetic tests)
+• PD if indicated • Look for underlying CKD • Kidney biopsy
+• Systemic disease
+products life
+• Complicated pregnancy
+ABBREVIATIONS
+AKI: Acute Kidney Injury PD: Peritoneal dialysis CKD: Chronic Kidney Disease UO: Urine output
+kidney structure or deltoid at 0,1,2 and 6 months
+• HBsAg, anti-HCV
+function, present for >3 • In children - complete primary
+months, with vaccination schedule
+implications for health
+LIFESTYLE MEASURES FOR ALL CKD PATIENTS:
+• Start with Ca-containing binders
+• Weight control/ weight gain monitoring in children
+• Non Ca-binders can be used if
+• Regular physical activity
+• Restrict green leafy vegetables if eGFR <30 ml/min plum, cabbage, carrot, cauliflower, with oral sodium
+• Avoid fruit juices, coconut water and carbonated beverages onion, radish, peppers, chillies, bicarbonate
+• For children: ensure adequate protein intake appropriate brinjal, cucumber, green beans, • Activated vitamin D if
+for age. peas, rice, bread hyperparathyroidism
+MANAGEMENT
+• For PD catheter placement or initiation • Vaccination
+• Initiation on HD and for kidney transplant • Identify and correct acute factors
+• Counseling: nutrition, lifestyle, pregnancy in women of child-bearing age
+• Discussion regarding RRT
+• Vascular access creation or PD Catheter insertion
+• Identify and manage complications • eGFR < 30 : discuss RRT options.
+• Vaccination • eGFR < 15 : May need dialysis soon, counsel for AV fistula, list for transplant
+• Counseling: nutrition, lifestyle, pregnancy in • Dialysis start : depends on symptoms or eGFR <5 ml/min
+women of child-bearing age • Look for contraindications to HD or PD : discuss choice in those suitable for either
+• Vascular access creation/PD catheter insertion
+disease, its proteinuria (>3.5 • Age <1 y or >12 y
+presentation depends g/1.73m2/d; 50 mg/kg/d in • Steroid resistant state
+on the specific children), edema, • Family history of kidney disease
+disease entity. It may hypoalbuminemia, • Features suggestive of systemic disease
+present as hyperlipidemia • Diagnosis unclear, therapeutic uncertainty
+weeks
+TREATMENT
+IN CHILDREN <12 Y WITH NEPHROTIC SYNDROME
+Lifestyle modifications Avoid nephrotoxic agents
+DO NOT
+Sodium restriction (not
+• Prescribe bed rest unless indicated in adults, <95th centile for
+in children)
+• Restrict salt in children with nephrotic syndrome age in children)
+• Restrict fluids
+Diuretics - loop needed, ACE inhibition (see
+• Use ACE inhibition in children with renal dysfunction,
+reverse edema slowly exceptions under DO NOT)
+or in steroid sensitive nephrotic syndrome
+RECOMMENDED PHARMACOLOGICAL TREATMENT
+CHILDREN ADULTS
+BEFORE STARTING STEROIDS IN CHILDREN,
+• Prednisolone 2 • Treatment Depends on diagnosis (biopsy,
+REMEMBER TO
+PHC/CHC INDICATIONS FOR REFERRAL DISTRICT HOSPITALS
+• Detailed history and • All cases >12 years old and less than 1 year old • Detailed history and clinical examination
+clinical examination • In children: • 24-hr urinary protein estimation
+• Serum creatinine, electrolytes, serum albumin, lipid profile
+• Urine dipstick test • Frequent relapses (=>3 per year)
+• Start general treatment
+• Start or treatment • Can treat
+antihypertensives • Pregnancy • Uncomplicated NS in 1-12 y old
+and diuretics if • Persistent asymptomatic urinary abnormalities • Infrequent relapses
+needed (>6 months) • Prepare treatment plan and refer back to primary care
+indicate contamination) • All males (except simple • Acute cystitis is not to be referred PO BD x 5d
+cystitis) ALL OTHER UTI IN MALES-REFER • TMP/SMX 1 DS tab
+• Children • Pyelonephritis or complicated UTI PO BD x 3d
+• Pregnancy • Pelvic/perineal pain (prostatitis) • If no response refer
+• Recurrent UTI (> 2 to higher centre
+episodes/ 6 months)
+water - Avoid if patient on nitrofurantoin 200mg tid for 2 days UTI in post menopausal women for pain can be used
+RED FLAG SIGNS - REFER
+• Pyelonephritis • Special situations (Children, pregnancy, • Non response within 3 days of AB
+• Complicated UTI males except simple cystitis, catheter UTI) • Recurrent UTI
+TERTIARY LEVEL
+• Send for culture Rx Rx Rx all male UTI Rx Rx
+• Imaging if no response to antibiotics in 48 hrs Pyelonephritis/ pregnancy including recurrent non-resolving
+• Urology services if obstruction complicated UTI UTI prostatitis UTI UTI
+PYELONEPHRITIS PREGNANCY UTI CATHETER UTI MALES WITH PROSTATITIS RECURRENT UTI
+Empiric Outpatient: • Urine culture at 1st • Rx of asymptomatic • UTI symptoms+ pelvic • Uncomplicated
+• Urine c/s antenatal visit CAUTI NOT pain/ fever RUTI
+• Consider initial dose of a parenteral • For asymptomatic recommended • Refer - post coital voiding
+agent bacteriuria/acute cystitis: • Urinary catheters • Urine culture & MSU and post coital
+• Others as per c/s- Carbapenem, after Rx to confirm clearing - Rx as complicated of Ceftrioxone 250mg IM post menopausal
+Piperacillin Tazo • Repeat urine culture in each UTI for gonorrhoea • Complicated RUTI
+antenatal visit • No role of routine • Rx- 6 weeks - Urology referral
+IV therapy required until afebrile x • If recurrent- Antibiotic antibiotic prophylaxis • Imaging to rule out - Cystoscopy,
+48 hrs, then switch to PO If no prophylaxis till term for prevention abscess urodynamics (post
+menopausal)
+response in 3 days imaging
+CHILDREN
+ASYMPTOMATIC BACTERIURIA
+• No symptoms
+• Bacteria in urine culture SYMPTOMS
+• Neonates and Infants < 1yr FIRST URINARY TRACT INFECTION*
+>105CFU/ml
+- Fever,vomiting, diarrhoea, jaundice, Poor
+• No treatment required
+stream
+- Older children same as adults
+• Exceptions when you
+should treat - Infants <3months as upper UTI (PN) with
+Age >5 yr
+Age <1 yr
+- Pregnancy IV antibiotics
+• Ultrasound
+- Before any urological - Urinary bladder catheterisation for infants
+If ultrasound
+• MCU
+abnormal:
+• DMSA renal scan
+- Older children
+MCU and DMSA
+• Upper UTI- IV antibiotics
+scan
+gentamicin, amikacin, ceftriax
+* Pregnancy UTI, one
+Age 1-5 yr
+Catheter UTI may also be • Lower UTI- oral cefixime, oflox,
+• Renal scars REFER
+All patients with recurrent UTI need
+Upper UTI(PN), infants UTI, recurrent UTI
+• Hypertension
+detailed evaluation with
+Folic Acid 5 mg/day to be added along with AEDs in all women of child bearing age. Polytherapy and valproate to be avoided in women with epilepsy
+This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are
+based on expert opinions and available scientific evidence. There may be variations in the management of an individual patient based on his/her specific condition, as decided by the
+PRIMARY HEALTH CENTRE (MEDICAL OFFICER) REASONS FOR REFERRAL DISTRICT HOSPITALS
+• Clinical diagnosis of epilepsy: detailed history from an eyewitness (centres with specialists like • Careful evaluation of all
+• Differentiate between provoked seizures and epilepsy (provoked due to fever, paediatrician, referral patients, provide
+acute CNS insult, antibiotics, and metabolic causes) neurologist) specialized management
+• Laboratory investigations: CBC, liver function tests, routine biochemistry,
+• Alert to signs of abuse and neglect from PHC/UPHC
+• Severe Giddiness
+• Maintain upward referrals with paediatrician/physician at DH
+• Loss of function of body
+AED– BROAD SPECTRUM (GENERALIZED SEIZURES) DOSE (MAINTENANCE: MG/D) ADVERSE EFFECTS
+Sodium Valproate (avoid in women of child Starting dose :200mg TDS Anorexia, wt gain, nausea, vomiting, tremors,
+bearing age unless non responsive to other drugs) Maintenance Dose: 600-2400 hair loss, PCOS, thrombocytopenia
+Starting dose: 25mg HS (Lower dose with VPA) Sedation, ataxia, dizziness, skin rash, SJS (lower
+Maintenance dose: 600 to 1800 hyponateremia, skin rash
+Phenobarbitone Starting dose: 30mg HS Sedation, ataxia, depression, memory
+Can be used for generalized also Maintenance dose: 60-180 problems, hyperactivity in children, skin rash
+Ataxia, sedation, gum hyperplasia, coarsening
+Starting dose: 200mg HS
+Maintenance dose:200-400
+problems, osteomalacia & bone loss, skin rash
+IMPENDING SE ESTABLISHED SE REFRACTORY SE
+5 MIN 30 MIN 60 MIN 2 IV drugs fail (Benzo + IV AED)
+• Focal neurologic signs • Fever, neck stiffness or meningism thunderclap headache) headaches
+(not typical aura) • New onset of severe headache in • New headache type in a patient • Headaches with danger
+• Severe headache pregnancy or postpartum or while with malignancy or signs should be
+awakening from sleep on hormone treatment immunosuppression immediately referred and
+investigated for
+THROMBOSIS MENINGIOENCEPHALITIS BRAIN TUMORS
+HEMORRHAGE HEMORRHAGE
+Angiogram, Stroke unit Intravenous UFH /
+Surgery,
+• Serum electrolytes/renal function tests • Toxicology screen
+• Complete blood count, including platelet count • Blood alcohol level
+• Markers of cardiac ischemia • Pregnancy test
+• BT, CT, Prothrombin time/INR • Arterial blood gas test (if hypoxia is suspected)
+• Activated partial thromboplastin time • Chest radiography (if lung disease is suspected)
+Ministry of Health and Family Welfare, Government of India
+Standard Treatment Workflow (STW) for
+ANTE-NATAL MANAGEMENT OF NORMAL PREGNANCY
+FIRST VISIT (PREFERABLY IN FIRST TRIMESTER)
+ASK EXAMINE INVESTIGATIONS DO
+• Age • Height, weight ESSENTIAL TESTS • UPT if in doubt
+• LMP • Calculate BMI • Hemoglobin • Fill up MCH
+• Parity & obstetric history • Pallor, Jaundice, Pedal edema • Urine R & M protection card or
+• Any complaints especially excessive • Pulse, BP, RR, temperature • ABO & Rh grouping ANC card, make entry
+nausea & vomiting/ bleeding PV • Thyroid DESIRABLE TESTS on RCH portal &
+hypertension, cardiac problem, • Respiratory and CVS exam- • HIV number (in public
+epilepsy or any other chronic illness ination • HBsAg sector)
+• Consanguinity, multiple pregnancy • P/A examination, P/S and P/V • WHO OGTT/ DIPSI test for diagnosis of • Give filled MCH
+• H/o blood transfusion and H/o prior examination GDM protection card & safe
+surgical intervention # If woman presents with • TSH in high risk cases (BOH, goiter, obesity motherhood booklet
+• Family history : diabetes, hypertension, bleeding & rule out local OPTIONAL TESTS* daily
+genetic disorders/ congenital causes. All such cases to be Aneuploidy screen* by USG & double • Give first dose of
+problems, multiple pregnancy, referred to CHC or higher marker tetanus toxoid
+infections including tuberculosis centre
+SECOND VISIT (SECOND TRIMESTER)
+and Symphysiofundal growth and liquor • Refer to higher centre if any discrepancy between fundal height and period of
+Height gestation
+HIGH RISK PREGNANCY
+DANGER SIGNALS FOR PATIENT TO REPORT TO HEALTH
+FACILITY
+• Any H/o medical illness, previous caesarean section, past obstetric
+• Fever
+mishap or congenital malformation
+• Leaking of watery fluid per vaginum (P/V)
+• GDM/ overt DM
+• Severe headache/ blurring of vision/ convulsion * High risk pregnancy to be
+• Multiple pregnancy
+delivered at district
+• Passing lesser amounts of urine and/ or burning sensation during
+micturition
+• Previous uterine surgery
+* Preferably to have antenatal
+• Itching all over the body
+care also at these centres
+DILATATION AND CURETTAGE (D&C)
+• Mostly done for gynaecological indications, but may also be considered in early pregnancy complications
+traditional D&C in gynaecological cases, it still has a place when other modalities are not available or do not yield adequate tissue
+GYNAECOLOGICAL
+PROCEDURES FOR
+with excessive / prolonged vaginal
+INDICATIONS : bleeding EARLY PREGNANCY
+COMPLICATIONS
+DIFFERENTIAL
+sampling
+D & C
+EARLY PREGNANCY COMPLICATIONS
+Evacuation (with or without suction)
+Retained products of conception- as a
+missed, septic or induced abortion.
+CONTRAINDICATION
+Molar pregnancy
+Acute pelvic and vaginal infections
+WHERE CAN IT BE PERFORMED?
+Adolescents Women of Reproductive Age Age > 40 years
+Refer to
+Higher centre R/o pregnancy*
+INVESTIGATIONS Any Refer to higher
+Supportive
+No Relief - Progestogens**
+centre
+* R/o Pregnancy in doubt especially in all women of reproductive age group after appropriate consent
+** Amongst progestogens Norethisterone provides the best hemostasis
+MANAGEMENT OF HMB AT SECONDARY LEVEL (CHC)
+IN WOMEN AGED LESS THAN 40 AND/OR LOW PARITY IT IS MANDATORY TO HAVE A SECOND
+OPINION FROM A QUALIFIED GYNAECOLOGIST
+HYSTERECTOMY TO BE CONSIDERED ONLY WHEN CHILD BEARING IS COMPLETED & RARELY IN YOUNGER PATIENTS
+• Symptomatic fibroids especially if not responding to medical
+management
+--- Page 43 ---
+--- Page 44 ---
+Standard Treatment Workflow (STW) for the Management of
+ACUTE ENCEPHALITIS SYNDROME (AES) IN CHILDREN
+ICD-10-G04
+SYMPTOMS
+lethargy, unconsciousness
+Acute onset of fever • Rash, vesicles, past history of chicken pox
+( </= 5-7 days) with • Residence of child: rural/urban, endemic for cerebral malaria, any
+altered sensorium epidemic of AES in neighborhood
+Seizures
+• Recurrent episodes of encephalopathy
+• Past or concurrent systemic illness
+• Pre-morbid developmental/ neurological status of the child
+Paucity of limb movements
+EXAMINATION
+All patients need to be admitted.
+If any of the following signs are present, the child should be referred to tertiary care facility with PICU and facilities for mechanical ventilation:
+• Glasgow Coma Scale < 8 • Abnormal breathing pattern • Shock not responding to fluid bolus • Decerebrate or decorticate posturing
+• Seizures persisting despite benzodiazepine and phenytoin
+• Artesunate combination therapy (stop if peripheral smear and RDT are
+• Temperature: treat fever and hypothermia
+negative) : 3mg/kg in child <20 kg, and 2.4mg/kg in child > 20kg IV/IM at 0,12
+• Treat ongoing seizures- Benzodiazepine, followed by
+and 24 hours, followed by once daily parental/oral X 3-7 days
+exposure keratitis • Treat raised intracranial pressure#, mild head-end elevation–15-30°
+• Complications: aspiration pneumonia, nosocomial • Treat seizures##; Give anticonvulsant if: history of seizures / GCS <8 /
+infections, coagulation disturbances child has features of raised ICP
+• Nutrition: early feeding • Steroids: Pulse steroids (methylprednisolone) to be given in children with
+• Psychological support to patient and family suspected acute disseminated encephalomyelitis or autoimmune
+encephalitis
+2. National Program for Prevention and Control of Japanese Encephalitis/Acute Encephalitis Syndrome 2014. Government of India Ministry of Health & Family Welfare Directorate General of Health Services National Vector
+Borne Disease Control Programme.
+3. Sharma S, Mishra D, Aneja S, Kumar R, Jain A, Vashishtha VM. Consensus guidelines on evaluation and management of suspected acute viral encephalitis in children in India. Indian Pediatr. Nov 2012;49(11):897-910.
+4. Sankhyan N, Vykunta Raju KN, Sharma S, Gulati S. Management of raised intracranial pressure. Indian J Pediatr. 2010 Dec;77(12):1409-16.
+ICD-10-R19.7
+ASK FOR SKIN PINCH TEST REFER TO HOSPITAL
+• Duration • Locate the area on the child’s • Severe malnutrition/ HIV
+• Blood in stool abdomen halfway between the • Severe dehydration
+• Vomiting, fever, cough, recent umbilicus and the side of the • Hypernatremic (Na >145mmol/L) /
+• Fluids/ food/ drugs and other • The fold of the skin should be in a line in past 6 weeks/ dehydration/ sick
+stools/ day
+remedies taken during illness up and down the child’s body. • Dysentery with no improvement
+• Acute Diarrhea <14
+• Firmly pick up all layers of the skin and on antibiotics
+EXAMINATION release it. Look to see if the skin pinch • Persistent diarrhea with serious
+• Dysentery – blood
+• General condition of child
+goes back: systemic infection such as
+in stools
+• Nutritional status (weight/
+• Very slowly (longer than 2 seconds) pneumonia, sepsis, infants <4
+weight for height / MUAC)
+• Slowly (skin stays up even for a months of age, or when there is
+NO DEHYDRATION: PLAN A SOME DEHYDRATION: PLAN B SEVERE DEHYDRATION: PLAN C
+• Fluids • Manage in clinic /daycare facility with recommended • Urgent referral to hospital
+• Give extra fluids (as much as child amount of ORS (75ml /kg) over 4 hour period • Mother to continue rehydration by giving
+will take) until diarrhea stops. • If weight is not known frequent sips of ORS during transport or use
+• Use WHO ORS after each loose NG tube when possible in patients with
+• On ORS packet check whether IN mL 400 600 800 1200 2200 4000
+200ml or 1 litre of clean water is NO
+needed • After 4 hours reassess the child, classify dehydration • Start IV fluid immediately
+• Frequent small sips with spoon or and select appropriate plan (A /B/C) • Ideal fluid is Ringer lactate solution / Normal
+cup. saline (DNS in malnourished)
+• Give extra fluids, zinc supplement, feeding advise and
+• If child vomits, wait 10 minutes
+counselling regarding danger signs* as in plan A
+FIRST GIVE THEN GIVE 70
+then continue slowly. • Follow up in 5 days if no improvement AGE 30 ML/KG IN ML/KG IN
+• Homemade fluids- salted rice
+Infant (< 12
+water, salted yogurt drink, 1 hour 5 hours
+months)
+and clean water, unsweetened fresh
+• Danger signs*
+fruit juice and coconut water • If child can drink, give ORS by mouth while
+• Hygiene practices
+• Unsuitable fluids - carbonated the drip is set up
+carbonate / acetate) Doxycycline single dose 300mg or
+• 2-6 months → 10mg/day x 2 weeks Tetracycline 12.5mg/kg 4 times a day x 3 days.
+• >6 months → 20mg/day x 2 weeks For young children Erythromycin 12.5mg/kg
+INVESTIGATIONS
+• Counsel Mother/ Attender 4 times a day x 3 days
+• Feeding advise • Associated vomitings –
+Preferable Tests- electrolytes
+• Infants on breast feed, to Ondanstetron 0.15 mg/kg/dose IV/oral in
+• Severe dehydration:
+continue more frequent breast addition to rehydration therapy
+formula at least once in 3 hours. drip more rapidly
+stool culture
+• Give age appropriate foods to >6 • After 6 hours (infants) and 3 hours (older
+• Dysentery: (no response to antibiotic in 2
+months old based on their pre patients) - evaluate for dehydration and
+• Give ORS (about 5 ml/kg/hour) as soon as
+• Danger signs (return immediately) Preferable test- stool routine microscopy,
+the child can drink: usually after 3-4 hours
+• Passing many watery stools urine routine microscopy, urine culture ,
+(infants) or 1-2 hours (children)
+• Repeated vomitings / very thirsty sepsis screen
+• Observe for 6 hours after the child has been
+• Eating / drinking poorly
+fully rehydrated.
+• Develops fever / blood in stools
+• In hypernatremic and hyponatremic
+WHEN CONSIDERING ALTERNATIVE DIAGNOSIS OF dehydration child appears relatively less ill /
+• Follow up in 5 days if no improvement PERSISTENT DIARRHEA AND DYSENTRY more ill respectively and needs to be
+referred for hospitalization
+• Other milk: replace with increased breastfeeding, or with fermented milk • Medical f/u available
+products, such as yogurt, or half the milk with nutrient-rich semi-solid food.
+• For other foods, follow feeding recommendations for the child’s age: give
+small, frequent meals (at least 6 times a day), and avoid very sweet foods or
+DYSENTERY
+• Refer to hospital (See box) • Refer to hospital (See box)
+REFERENCES
+1. IMCI (WHO) module on Diarrhea 2014.
+2. WHO Treatment for Diarrhea - A manual for physicians and other senior health workers 2005.
+3. WHO GLOBAL TASK FORCE ON CHOLERA CONTROL 2010.
+ICD-10-R50
+FEVER IS Core (rectal) temperature ≥ 38.0ºC (100.4ºF) or axillary temperature > 37.5ºC (100.4ºF).
+lymphadenopathy, conjunctival
+CNS, CVS injection: Kawasaki disease
+INVESTIGATION OF THE FEBRILE CHILD
+(Consider if one or more of the following are warranted. Perform investigations only where result impacts management)
+<7 DAYS AND LOCALIZING <7 DAYS AND NON >7 DAYS AND FEVER ALONE >7 DAYS AND LOCALIZING
+ESSENTIAL: ESSENTIAL: As given in the ESSENTIAL: As given before ESSENTIAL: All mentioned in ESSENTIAL: All investigations
+If fever <72 hours and first box Essential & Desirable list in the mentioned in the prior
+child not looking sick: No DESIRABLE: As given prior boxes. Additionally boxes
+investigations before. Additionally consider Widal test.
+DESIRABLE: All
+MANAGEMENT IN
+Manage urgent issues • All neonates (after appropriate • Consider based on • Afebrile > 48 hours or
+• Decrease body • Young infants with toxic stabilization and/or likely diagnosis, fever is showing
+temperature with appearance. initial management) : sickness status, and defervescence
+Paracetamol (15mg/kg • Severe malnutrition, toxic • Need for intensive care availability of • Feeding well
+1. World Health Organization. Integrated Management of Childhood Illness: distance learning course.
+http://apps.who.int/iris/bitstream/handle/10665/104772/9789241506823_Module-5_eng.pdf;jsessionid=942F89F89671BA396EC7F46C9B5C1158?sequence=7
+2. Mahajan P, et al. Consensus Guidelines on Evaluation and Management of the Febrile Child Presenting to the Emergency Department in India. Indian Pediatr 2017; 54: 652-60.
+3. World Health Organization 2015. Government of India National Guidelines for Clinical Management of Dengue Fever.
+4. Kliegman RM (ed). Nelson Textbook of Pediatrics 20th edition, 2016.
+ICD-A41.9, R65.21
+WHEN TO SUSPECT (2-59 MONTHS)? CHECK FOR HISTORY OF
+to be suspected: Decreased Prior treatment
+Poor Feeding Lethargy Unconsciousness
+in children with any responsiveness
+Previous recurrent infections
+infections (fever with
+Per abdomen: Abdominal distension
+Pallor Chest in drawing seconds (saturation <95%) CNS: *AVPU scale, signs of meningitis,
+>1 year child if seizures
+Cyanosis Cold peripheries Blood pressure*
+systolic BP < 70+ Age Skin: Rashes
+DIAGNOSTIC ALGORITHM
+CHILD (2-59 MONTHS OF AGE WITH FEBRILE ILLNESS (WITH WARNING SIGNS)
+GOOD PERIPHERAL PERFUSION POOR PERIPHERAL PERFUSION**
+With fast pulse, cold peripheries, poor pulse volume, CRT >3 seconds
+Admit or initiate treatment as per IMNCI guidelines2
+(Fast pulse: HR> 180 in < 12 month old child,
+HR >120 in >12 month old child)
+Admit, initiate treatment, refer to centre with facility of ICU,
+ventilation, 24 hour monitoring (if required)
+history of diarrhea present then:
+Start O with face mask @ 4-6 lit/min, or hood @8-10
+Give 70 ml/kg over 5 hours in infants and 2
+lit if not available nasal prongs 1-2 lit/min to main-
+over 2 ½ hours in a child with hypovolemic
+tain SpO >95%, Insert two IV cannulas, give first
+shock. Give additional fluids if losses 2
+as per culture sensitivity for age >1ml/kg/hr
+A Is the child Alert? If not; V Is the child responding to Voice? If not; P Is the child responding to Pain?; U The child who is Unresponsive to voice (or being
+*DISABILITY (AVPU SCALE)
+shaken) AND to pain is Unconscious *Anything below A should be classify as danger sign
+NO IMPROVEMENT treat as shock
+Facilities for supportive
+Skin to skin care with mother (infants)
+monitoring, investigations and
+Warming under warmer, incandescent lamp or warmer
+distress with close monitoring and hy. Furosemide (1 mg/kg) at start of transfusion
+investigations and IVF
+B. REHABILITATION PHASE (Transfer to NRC when child meets criteria for discharge* & accepts home available foods)
+FEEDING ELECTROLYTES VITAMINS
+Place of treatment: Facilities for supportive monitoring Place of treatment: Facilities for supportive Place of treatment: Nutritional
+PRIMARY FAILURE OF TREATMENT: (a.) Failure to regain appetite by day 4 (b.) Failure to lose oedema by day 4 (c.) Oedema still present Day 10 (d.) Failure to gain at least 5g/Kg/day for 3
+consecutive days on catchup diet. Look for unrecognized congenital abnormality, inborn errors of metabolism, immune deficiency, other major organ dysfunction, and malignancy.
+APPETITE TEST: Passed if, a child not fed for last 2 hours, when fed by mother in a quiet place consumes HOW TO PREPARE F75 AND F100 F75 F100
+in 1 hour:
+FRESH WHOLE CREAM MILK 300 ml 900 ml
+1. The WHO growth standards. Available at http://www.who.int/childgrowth/standards/en/
+2. Management of severe acute malnutrition in children 6–59 months of age with oedema. Available at http://www.who.int/elena/titles/oedema_sam/en/
+3. Operational guidelines on Facility Based Management of Children with Severe Acute Malnutrition.Available at
+http://nhm.gov.in/nrhm-components/rmnch-a/child-health-immunization/child-health/guidelines.html
+4. Kumar R, Kumar P, Aneja S, Kumar V, Rehan HS. Safety and Efficacy of Low-osmolarity ORS vs. Modified Rehydration Solution for Malnourished Children
+for Treatment of Children with Severe Acute Malnutrition and Diarrhea: A Randomized Controlled Trial. J Trop Pediatr. 2015 Dec;61(6):435-41.
+ICD10-J18.9
+ADDITIONAL INFORMATION
+or unconscious, stridor in a
+SUSPECT?
+calm child or severe
+malnutrition.
+Influenza like illness in
+alertness, cyanosis, clubbing, refill time, pulse oximetry. Severe Acute Malnutrition rhonchi.
+stridor, grunting. (SAM).
+DIAGNOSTIC ALGORITHM Child age 2–59 months RED FLAG SIGNS
+with cough and/or Irregular or gasping respiration,
+difficult breathing. cold extremities, altered
+and/or chest indrawing vomiting, convulsions, lethargic or unconscious,
+difficulty.
+oxygen saturation>92%. stridor in a calm child or severe malnutrition).
+NO PNEUMONIA PNEUMONIA SEVERE PNEUMONIA
+Red flag signs positive
+Hemogram, random maintain oxygen saturation> 95%. NON RESPONDERS: persistence
+blood sugar, CRP, IV ANTIBIOTICS: of symptoms and/or signs
+chest X-ray. • For children 2-59 months: Ampicillin 100-200mg/kg in four divided doses + 48-72 hours after initiation of
+DESIRABLE: Blood Gentamicin + 5-7.5 mg/kg as single dose daily. appropriate
+culture, pleural tap, • For children >5 years: Ampicillin/Amoxicillin, add macrolide treatment-change
+serum electrolytes, (Azythromycin/Erythromycin) if atypical pneumonia is suspected. antimicrobials.
+renal and liver • If suspected Staphylococcal pneumonia in any age (Pneumatocele on PLEURAL EFFUSION: diagnostic
+tracheal aspirate (inhaled) as needed. antibiotics for longer duration
+(gram stain with WHEN AND WHAT TO SWITCH TO ORAL AND DURATION: (4-6 weeks).
+culture), • Child is afebrile, RR has returned to below age specific cutoffs, no chest PNEUMOTHORAX: Intercostal
+bronchoscopy/BAL, indrawing and accepting orally: switch to oral Amoxicillin to complete a drainage.
+microbiology total of 5-7 days duration (include duration of IV also in it). RESPIRATORY FAILURE: consider
+culture, • If getting Doxacillin/Amoxyclav: continue oral Cloxacillin or Amoxclav for 2 ventilation.
+investigations for weeks. INFECTION IN OTHER SITES:
+atypical organisms, • Start feeding as soon as possible when child shows improvement. identify and treat
+PCR for viral etiology. IF ASSOCIATED SAM: follow treatment guidelines for SAM. appropriately.
+ADDITIONAL First and second line FIRST LINE ALTERNATE FIRST LINE SECOND LINE
+HIGHER CENTERS? INFECTION WITH H1N1 BRONCHIOLITIS? ASTHMA? RESPIRATORY PROBLEM?
+VIRUS?
+Facilities (as described A child below 2 years of A child of age >3 years Child has any of the
+above) for treatment or Child with cold, cough, age fulfilling case with history of recurrent following: severe
+complications (if fever with similar illness definition of first episode cough, cold, wheezing malnutrition, clubbing,
+develops) are not in any family members, of severe pneumonia with or without fever with feeding difficulty, family
+problems. national guideline). auscultation. personal or family history infections (diarrhea, ear
+of asthma. discharge oral thrush).
+Discharge when child is switched to oral medications, accepting oral for 24 to 48 hours
+1. Integrated Management of Childhood Illness (IMCI) (revised). Geneva, World Health Organization/The United Nation Children’s Fund (UNICEF), 2014
+(http://www.who.int/maternal_child_adolescent/documents/IMCI_chartbooklet/en/).
+2. Revised WHO classification and treatment of childhood pneumonia at health facilities.
+http://apps.who.int/iris/bitstream/handle/10665/137319/9789241507813_eng.pdf;jsessionid=8BF6F1C94BD7BA81B8F464D4CBA40249?sequence=1
+3. Bradley JS, Byington CL, Shah SS, et al. Executive summary: the management of community-acquired pneumonia in infants and children older than 3 months of age: clinical practice guidelines by the Pediatric
+Infectious Diseases Society and the Infectious Diseases Society of America. Clin Infect Dis 2011;53:617-30.
+4. Lodha R, Kabra SK, Pandey RM. Antibiotics for community-acquired pneumonia in children. Cochrane Database Syst Rev. 2013 Jun 4;(6):CD004874
+CHILDHOOD BEHAVIORAL DISORDERS
+ICD10- F90-98
+DIAGNOSIS
+• Aggressive – angry, abusive, fights, hits or hurts
+• Attempt further
+people, bullies other children, damages articles
+classification into ADHD,
+• Stealing, lying, threatening or misbehaving with
+complaints about behaviour from school
+ASSESSMENT (History From Multiple Sources)
+PARENT INTERVIEW FAMILY SITUATION SCHOOLING CHILD INTERVIEW
+• Symptoms- onset, duration, • Health (including mental health) and • Attendance • Develop rapport( discuss neutral topics; avoid direct
+type(ODD, Conduct, ADHD-as wellbeing of family members • Performance tackling of misbehaviors)
+above) and severity • Cohesion, mutual understanding and • Learning • Observe:
+• Developmental problems, harmony in the family problems, - Features of ADHD (restless, fidgety, easily distracted,
+emotional disturbances and • Parenting and childrearing practices: • Classroom attention keeps shifting)
+- Speech and language ability, intelligence, academic
+stress caring and disciplining, criticism, unfair behaviors
+skills and mood
+• Alcohol and substance use comparison and physical punishments, • Recent changes
+• Enquire about any stress or difficulties child is facing at
+/misuse mutual blaming of parents for child’s in syllabus and/or
+home, school, and with peers and anger control
+• Impact on child and family problem school
+WORK WITH FAMILY WORK WITH THE CHILD WORK WITH THE
+• PSYCHOEDUCATION
+SCHOOL
+- Explain the child’s behaviours are not intentional
+• Avoid advice
+• Feedback to school
+- Not child’s fault, do not blame the child
+• Anger management ( count
+- Multifactorial causes-lack of self-regulation, and adverse environment regarding child’s
+from 10 -1 backwards, move
+- Can be improved with proper management condition
+away from situation, deep
+- Parents can directly contribute to the child’s improvement • Teachers to give extra
+breaths, relax, self-talk to
+• Help parents deal with their own worries and stress (listening, giving space to attention, help and
+cool down)
+ventilate, validate and empathize their difficulties, reassure) support for the child
+• Children with ADHD:
+• Recognize and manage mental health problems such as depression and alcohol • Extra coaching, if
+problem in parents “stop-think-act” or “halt and
+• Analyse the problem behaviors and understand patterns : time of occurance, triggers, • Severe and persistant aggression:
+duration and consequencies - T. Risperidone under close supervision (starting
+• Engage with child in mutually enjoyable, pleasurable activities (playing games, dose-0.25 mg, single daily morning dose after
+discussing interesting things or doing activities together) breakfast. Based on response, increase by 0.25 mg
+• Set clear do’s and don’ts and explain to child in clear, simple, short instructions the weekly up to 1 mg single daily dose).
+consequencies (like withholding privileges following misbehavior; use star-charting Not to exceed 1 mg/day
+(contingency management) and rewards based on number of stars earned - Response + : continue 3 months f/b slow taper
+• In children with ADHD, develop clear daily routines, supervise activities and appreciate - Response - : 4 weeks trial, then refer
+on completion of taks - Monitor adverse effects: weight gain,
+• Limit screen time/ monitor use of electronic devices extra-pyramidal symptoms (EPS)
+– Consistency in enforcing rules – Bribe
+- T. Clonidine (starting dose-25 µg single daily
+– Catch the child being good and praise – False promises and threats
+dose before sleep, increase by 25 µg weekly up
+– Ignore negative behaviours – Harsh punishments
+to100 µg per day in 2-3 divided doses
+– Child can be put in a boring place till he/ – Excessive criticism and blaming
+- Monitor BP and drowsiness
+she becomes quiet for a few minutes especially in front of others
+T. Atomoxetine (starting dose-10 mg single daily • Recognize and treat comorbid disorders such as bipolar disorder, substance use disorder, and
+morning dose after breakfast. Increase up to internalizing disorders and manage
+1mg/ kg/day under close supervision). • Pharmacological management of older children / adolescents with severe aggression /
+Monitor adverse effects and response impulsivity with Risperidone and/or Lithium
+• Systematic parent management training / • Family therapy for dysfunctional / discordant families, contributing to child’s condition
+behavioral management and individual therapy • Management of children in difficult circumstances with mental health issues (children in need of
+(as given above) care and protection; children in conflict with law)
+• World Health Organization. mhGAP intervention Guide–Version 2.0 for mental, neurological and substance user disorders in non-specialized health settings. Geneva: WHO. 2016.
+• Pliszka S, AACAP Work Group on Quality Issues. Practice parameter for the assessment and treatment of children and adolescents with attention-deficit/hyperactivity disorder. Journal of the American
+Academy of Child & Adolescent Psychiatry. 2007 Jul 1;46(7):894-921.
+• Steiner H, Remsing L. Practice parameter for the assessment and treatment of children and adolescents with oppositional defiant disorder. Journal of the American Academy of Child & Adolescent Psychiatry.
+2007 Jan 1;46(1):126-41.
+SOMATIC (PHYSICALLY UNEXPLAINED) SYMPTOMS
+• Headache for several weeks,
+• Non-epileptic attacks of fainting significantly affecting
+• Chest pain and stomach pain the child’s life
+• Hyperventilation- often triggered by stress or distress • Unexplained by medical
+condition such as
+and a plan of action is
+• Always worrying, tense
+important in children with
+• Exam tension, performance anxiety, worries about emotional disorders,
+marks and ranks especially depression (refer
+• Elicit h/o hypomania/mania
+situations (insects, animals, ghosts)
+in children with moderate
+• Reluctance or refusal to go to school
+to severe depression
+disturbance)
+ASSESSMENT
+PARENT INTERVIEW AND HISTORY TAKING CHILD INTERVIEW PHYSICAL EXAMINATION
+• Onset, duration, severity and full range of • Develop rapport (Rule out)
+• Ask subjective distress (low mood, irritability, sadness, lack of
+PCOD or thyroid
+bullying experiences, peer relations and any
+• Explore parent-child relations and interactions and any undue
+disturbance
+recent change
+punishment or criticism
+WORK WITH PARENTS WORK WITH THE CHILD WORK WITH SCHOOL
+• PSYCHOEDUCATION: • Psycho-education of the child- explain they are • Give feedback to the school about
+- Child is emotionally disturbed and not able to suffering from an emotional problem and it is not their child’s condition and stress, need
+function well fault and they will get better with proper treatment for support, encouragement and
+- Not the child’s fault • Anxiety management and emotional regulation skills school’s cooperation.
+- Avoid undue criticism, over expectation, unfair - Muscle relaxation • If school refusal, graded return to
+comparison, scolding and punishment - Deep breathing exercises school: encourage child to return
+- Parents’ support, encouragement and - Praanaayaama / yoga to school gradually with the
+understanding is important - Substituting distressing thoughts with more support of family and cooperation
+• Counsel about suicidal risk in depression and to be comforting thoughts of school (e.g. initially for a few
+alert to pointers to suicidality • Counsel the child to confide any distressing thoughts, minutes in school compound,
+• Evaluation and management of the mental health including thoughts of death and dying later for 1 period in school and
+issues in parents • Encourage the child to gradually return to the usual moving on to longer duration
+• Discuss about specific steps to reduce undue stress life and activities in a step-by step manner with
+the child is facing parental support and encouragement
+MEDICATION (MODERATE CASE OF DEPRESSION OR ANXIETY IN ADOLESCENTS)
+• Frequent expression of suicidal ideation/
+• Review the treatment received and plan multi-modal treatment. • Manage severe mental disorders – psychoses, recurrent
+• Reconsider medications, and augmentation strategies mood disorders, adolescents with severe depression, &
+• Review child’s and family’s awareness of the illness and do psycho-education treatment resistant cases, persistent suicidality,
+• Ascertain the presence of psychosocial factors : disturbed home environment, recurrent self-cutting, if necessary in inpatient setting
+parent-child relationships and severe stressors • Family therapy for dysfunctional / discordant families
+• Screen parents for mental health problems and manage accordingly contributing to child’s condition
+• Individual therapy focussing on identifying and challenging negative thoughts, • Cognitive behavior therapy for older children with
+anxiety management and coping with stress, helping them face difficult situations severe OCD, depression, and anxiety disorders
+in small steps, improving interpersonal relationships • ECT on case to case basis (older adolescents with
+CHILDREN WITH DEVELOPMENTAL PROBLEMS
+ICD10-F70-89
+compared to other stereotyped behaviors *in
+intelligence with poor
+children children under 5 years, avoid
+academic skills (reading,
+diagnosis of ID, name it as
+DETAILED DEVELOPMENTAL PHYSICAL EXAMINATION: BEHAVIOURAL PROBLEMS: OTHERS:
+ASSESSMENT: • Height and weight, • Hyperactive • Family situation
+• Assess if child is lagging behind • Head circumference, • Impulsive behaviors • Parents’ awareness of
+in developmental attainments • Vision and hearing • Sleeping and feeding problems the child’s problems
+compared to same-age children • Any noticeable physical anomalies • Aggression • Quality of attention
+• Ask mother to estimate the (club-foot) or unusual facial appearance and care being given
+mental age of child • Motor abnormalities (stiffness / spasticity or EMOTIONAL PROBLEMS: to the child,
+• Ascertain if delay is global (all weakness of limbs, unsteady gait) • Excessive crying • Past consultations and
+milestones) or restricted to one • Any other problems (heart murmurs, • Irritability treatment
+PSYCHO-EDUCATION OF PARENTS EARLY INTERVENTION / SENSORY-MOTOR STIMULATION FOR HOME-BASED PARENT MEDIATED SKILLS TRAINING
+YOUNG CHILDREN – UNDER 3 YEARS
+• Normal – reassure parents • Create opportunities for the child to learn with • Develop and maintain regular, stimulating daily
+• Mild delay (“at risk”) – early interset and attention routines
+intervention and follow-up •Engaging and spending time with child in activities • Teach parent to teach child : simple imitation,
+• Explain causation due to some • Offer appreciation pointing, pretend-play; self-help skills (eating,
+damage to brain before, during or • Engage the child to use eyes and ears (different toilet training, bathing, dressing), doing simple
+after birth types of sounds and sights), touch (eg., tickling, household chores (washing utensils, helping in
+• No medication can improve stroking, gentle massaging), movements (gentle cleaning house), social skills – skills of interaction,
+Teaching and training to improve movement exercises) and improving hand functions helping in kitchen under supervision,
+skills and gaining independence (taking, holding, giving, pushing, pulling) self-protection
+• Systematic, persistent and repetitive • Use play materials–rattles, paper balls, rubber balls, • Find current level of adaptive abilities of the child
+training as per the child’s ability clay, soft dough, water play, soap bubbles, and choose a target skill
+• Treatment of associated problems vegetables. • Tell and show how to do things (modelling),
+(vitamin or mineral deficiency or • Parallel vocalization to improve utterances (making make the tasks simpler, break activities in simple
+epilepsy, ADHD, vision/ hearing the same sound as the child immediately). steps and teach one step at a time, notice and
+issues,) – refer to appropriate STW • Improve conceptual skills by classifying, arranging, praise even minor efforts and improvements
+• Avoid overprotection, sorting, and recognizing and naming activities (for (rewarding or reinforcing), using hand-on-hand
+overindulgence and eg., vegetable sorting, grain sorting, arranging techniques (keeping your hand on the child’s
+understimulation vessels by their size and shape) hand and making them do the activity)
+EDUCATION AND TRAINING SOCIAL WELFARE / LIAISON MEASURES
+• Liaise with schools and ensure child attends school that is most appropriate • IQ testing and certification for social welfare benefits
+• Assist in enrolment to special school • Help parents to link with other agencies/ services that deal with
+• Consider training in vocational skills (informal and formal) for older adolescents such children such as CBR programs or parent associations
+• Severe or multiple developmental
+• Co-occuring severe behavioral or
+• Help parents access relevant services such as District Early intervention centres (DEIC’s), parent organizations, and benefits
+TERTIARY CARE (MEDICAL COLLEGE / REGIONAL REFERRAL CENTRE)
+• Evaluate and manage children with severe IDD, ASD, multiple disabilities, and those with severe comorbid disorders such as ADHD, aggression,
+bipolar disorder, and psychotic disorders through multi-disciplinary approach
+• Investigate for the cause – review tests already done; imaging, genetic tests, metabolic tests (as per requirement) ;arrange for genetic counselling
+• Manage treatable disorders (like hypothyroidism and inherited metabolic disorders)
+• Manage comorbid physical health problems (like epilepsy, visual /hearing impairment, locomotor/ orthopaedic problems)
+• Assessment and management for SLD – psychoeducation of the child and parents, liaison with school, teaching basic remediation techniques to
+parents, helping parents access relevant organizations, issue of exemption certificates, and decisions about further schooling such as open
+schooling
+• World Health Organization. mhGAP intervention Guide–Version 2.0 for mental, neurological and substance user disorders in non-specialized health settings. Geneva: WHO.
+2016.
+• Szymanski L, King BH. Practice parameters for the assessment and treatment of children, adolescents, and adults with mental retardation and comorbid mental disorders.
+Journal of the American Academy of Child & Adolescent Psychiatry. 1999 Dec 1;38(12):5S-31S.
+• Girimaji SC.(2008) Clinical Practice Guidelines for the Diagnosis and Management of Children With Mental Retardation. Retrieved from
+www.indianjpsychiatry.org/cpg/cpg2008/CPG-CAP_05.pdf
+population: Elderly /
+and Gradual tapering of medication advised for first • Non Responder - Switch over to SNRI
+Pregnancy / Lactation /
+episode (Venlafaxine 75 – 150 mg, Mirtazapine
+Children / Adolescents • Restart SSRI , In case of resurgence and recurrence 30 mg) or TCA (Amitriptyline 75 -
+• Comorbid medical illness / of depressive symptoms 225mg / Imipramine 75 -225mg)
+Substance use • Observe for switch / activation with Antidepressants • Cognitive Behavioral Therapy /
+Imipramine) and Mirtazapine • Add on Yoga Therapy / Meditation
+REFERRAL TO TERTIARY CARE SPECIAL POPULATION AT TERTIARY CARE
+• No improvement in 2nd • Pregnancy / Lactation period - • Reconfirm Diagnosis
+line treatment Pre Conception counselling and • Assess other psychiatric comorbidities
+• Immediate risk for preferred drug is • Partial Responder - Optimise the SNRI /TCA or Augment
+- Liaise with social welfare build hope weight-gain, menstrual/sexual dysfunction); metabolic adverse effects, tardive
+department for disability - inform about adjust the dose of Risperidone (range: 2 – 8 dyskinesia
+certification & welfare benefits if possible adverse mg/day) and THP (range 2 – 6 mg/day); liaise • Questions regarding marriage, pregnancy,
+continued poor outcomes effects of with wellness center for ensuring continuity of sexual dysfunction
+medications care
+INDICATION Intolerance Poor
+Diagnostic Poor response Comorbid Challenging Rehabilitation
+FOR REFERRAL confusion to Risperidone to adherence to conditions situations needs Pregnancy
+FROM PHC Risperidone treatment
+MANAGEMENT Clarify Positive symptoms: Follow • Assessment • Depression/ • Suicidality: • Assess disability & counsel • Proactively
+symptoms; depot anti- Detoxification -Consider ECT interfering with about risk of
+adverse
+• Family counseling if psychotics and brief functioning obstetric
+effects as
+understimulated/ • Liaise with interventions • Violence: - Brief interventions for outcomes,
+Interventions for substance-use
+interventions may be offered in disorder
+isolation or in combination Pre-pregnancy, pregnancy and post-partum
+depending on the context in advise and interventions Pre-pregnancy,
+Pregnancy – puerperium services
+inpatient, outpatient or pregnancy and post-partum advise and
+day-boarding settings interventions
+ALGORITHM FOR CHOOSING ANTIPSYCHOTIC MEDICATION (AP) FOR TREATMENT OF SCHIZOPHRENIA
+Severity: 4. Sexual and menstrual complaints
+Mild – only one of the symptoms specified in criterion B is fulfilled (ejaculatory or erectile dysfunction,
+Moderate – Two or more of the symptoms specified in criterion B is fulfilled hyperemesis of pregnancy, irregular menses,
+menorrhagia, sexual indifference) are also
+Severe – Two or more of the symptoms specified in criterion B are fulfilled, plus there are multiple
+∙ World Health Organization. ((cid:31)2017)(cid:31). mhGAP training manuals for the mhGAP intervention guide for mental, neurological and substance use disorders in non-specialized health settings - version 2.0 ((cid:31)for field
+testing)(cid:31). World Health Organization. http://www.who.int/iris/handle/10665/259161.
+∙ Agarwal V, Srivastava C & Sitholey P. Clinical Practice Guidelines for the Management of Paediatric Somatoform disorders. Indian Psychiatric Society – Practice guidelines 2018.
+∙ Guidance for health professionals on medically unexplained symptoms (MUS) - https://www.rcpsych.ac.uk/pdf/CHECKED%20MUS%20Guidance_A4_4pp_6.pdf
+∙ Jacob KS. A simple protocol to manage patients with unexplained somatic symptoms in medical practice. Natl. Med. J. India. 2004; 17: 326-8
+ASTHMA PHARMACOTHERAPY AIRWAY DISEASE (COPD)
+Asthma COPD
+More often in childhood or Usually later in life
+Levosalbutamol Age of Onset
+early adulthood; variable (4th or 5th decade)
+Breath • Fall in SPO2 • Increase in • Hypercarbia Breath • Tachypnea
+• Chest Tightness • Use of Accessory Sputum • Confusion • Wheezing • Paradoxical Breathing
+• Cough Muscle Production • Drowsy (children)
+• Increased Cough • Peripheral Edema • Crackles and or Rattling
+sounds in Lung
+not be the preferred test in emergency settings
+suspected renal stones (90% of renal stones are
+Readily available, no radiation, safe test in pregnancy, detects radio-opaque).
+USG
+radiolucent stones, high sensitivity for hydronephrosis. Can miss a ureteric calulus • In acute colic NCCT should be preferred if
+METABOLIC EVALUATION
+To be done in recurrent stone former, stone in
+children, bilateral stones, family history of stone,
+history of gut surgery, solitary kidney and cysteine
+stones. Typically to be done at 3-4 weeks after stone
+Dr. T. Sunderraman, School of Health System Studies, TISS, Mumbai - Member
+Dr. J.V. Peter, Dept. of ICU and Trauma, CMC, Vellore - Member
+Dr. Ashok Deorari, Dept. of Paediatrics, AIIMS, New Delhi - Member
+Dr. Naveet Wig, Dept. of Medicine, AIIMS, New Delhi - Member
+Dr. C. H. Arun Kumar, Dept. of Orthopaedics, RIMS, Imphal – Member
+Dr. Binod Khaitan, Dept. of Dermatology, AIIMS, New Delhi- Member
+Dr. Amlesh Seth, Dept. of Urology, AIIMS, New Delhi- Member
+Dr. Shally Avasthi, Dept. of Paediatrics, KGMC, Lucknow- Member
+Dr. B.N. Gangadhar, NIMHANS Bangalore – Member.
+Dr. Anil Bhansali, Dept. of Endocrinology, PGIMER, Chandigarh- Member.
+Prof. Sanjay Jain, Dept. of Medicine, PGIMER, Chandigarh.
+Prof. S.K. Dwivedi, Dept. of Cardiology, KGMC, Lucknow.
+Prof. Sushil Kabra, Dept. ofPaediatrics, AIIMS, New Delhi.
+Prof. Vivekanand Jha, Executive Director, The George Institute for Public Health, New Delhi
+MEMBER SECRETARY
+Department of Health Research
+Dr. Shally Awasthi, KGMC, Lucknow Chair
+Dr. Sushil Kabra, AIIMS, New Delhi Co-Chair

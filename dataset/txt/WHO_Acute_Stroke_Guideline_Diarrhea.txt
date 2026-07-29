@@ -1,0 +1,124 @@
+======================================================================
+  Topic: Diarrhea
+======================================================================
+  Source Document: Clinical Guideline of Acute Stroke Management
+  Source: WHO
+  Document URL: https://extranet.who.int/ncdccs/Data/MNG_D1_1.%20Clinical%20guideline%20of%20Acute%20Stroke%20.pdf
+  Keywords: diarrhea, diarrhoea, dysentery, dehydration, ORS, oral rehydration, gastroenteritis, watery stool
+  Extracted: 2026-07-21 07:24:30
+======================================================================
+
+Nov,2012 (6 times)
+Meeting of Mongolian Neurology Association’s President of Mongolian Neurology Association
+governors 27th Aug,2011 D.Baasanjav
+MOH, Board of Neurology; 16thFebruary, 2012 MOH, Board of Neurology; G.Tsagaankhuu
+HSUM, Council of terminology; 17th February, HSUM, Council of terminology;
+Watch for complications of stroke and fibrinolytic therapy
+Transfer patient to intensive care if indicated
+Patients with acute ischemic stroke who are hypoglycemic tend to have worse clinical outcomes, but
+there is no direct evidence that active glucose control improves outcomes. Consider giving IV or
+subcutaneous insulin to patients whose serum glucose levels are greater than 10 mmol/L (about 200
+• Neurological examination should be repeated during rt-PA infusion in every15
+min, following 6hrs in each 30 min, and next 24hrs in every 1 h
+• If patient’s condition worsens during infusion of rt-PA, the infusion should be
+discontinued and send for rapid brain CT scan to detect possible bleeding;
+• Frequent checking of BP: after starting infusion for 2hrs in each 15 min, following
+6hrs in each 30 min, next 24hrs in each 1 h
+• Other precautions see table 10
+• CT scan to detect possible bleeding for any patient with neurological worsening
+after administration of rt-PA;
+• Management life-threatening hemorrhagic complications by (1) discontinuing
+if hypertensive, treatment neurologic exam, blood and
+diathesis, hemophilia, brain
+of increase d ICP, and urine studies, ECG, head tumors, head trauma, etc.
+treatment of secondary CT or MR scan, consider
+complications (pneumonia, cerebral angiography, chest Workup and treatment as
+neurologically normal
+Initial symptoms, its progression
+Vascular risk factors High blood pressure, diabetes mellitus, hyperlipidemia, smoking
+Drug consumption Anticoagulants (heparin, warfarin), antiplatelet drugs (aspirin,
+clopidogrel), decongestives, hypotensive drugs, weight lowering,
+Alcohol and narcotic substances cocaine and other sympathomimetic substances
+Seizures
+Liver disorders Changes in coagulation factors
+Cancer and hematological Changes in coagulation factors
+disorders
+Examination
+Blood cell count, electrolytes, High creatinine and glucose levels may potentiate volume
+creatinine, urea, glucose, nitrogen expanding hematoma and poor outcome
+Coagulation factors: PT, INR, Warfarin associated hemorrhage may rapidly expand,so is high
+pATT risk factor of morbidity and mortality
+Toxicology test: check cocaine, Cocaine and other sympathomimetic substances mostly caused
+C.2.2. Medical treatment
+- In the ICH associated with coagulopathies and severe thrombocytopenia should be
+administrated appropriate coagulation factors and platelets concentrate (6-8 unit, IV
+infusion),
+- In patients with ICH associated with warfarin therapy (increased INR) for cardioembolic
+Volume replenishment is the first line of approach. Isotonic saline or colloids can be used and
+monitored with central venous pressure or pulmonary artery wedge pressure. If hypotension
+persists after correction of volume deficit, continuous infusions of pressors should be
+considered, particularly for low systolic blood pressure such as <90 mm Hg.
+Phenylephrine 2–10 µg/kg/min
+Subarachnoid hemorrhage occurs when the site of hemorrhage in the subarachnoid spaces
+surrounding the brain. Aneurysmal SAH is caused by rupture of arterial and AVM, and other
+etiological factors. Therefore SAH is divided into clinical forms: Aneurysmal SAH and non-
+aneurysmal SAH.
+• Arterial aneurysm -80%,
+with suspected elevated ICP and deteriorating level of consciousness are candidates for
+invasive ICP monitoring. The GCS level that requires ICP monitoring should be based on rate of
+decline and other clinical factors such as CT evidence of mass effect and hydrocephalus. In
+general, ICP monitors should be placed in patients with a GCS score of <9 and all patients
+whose condition is thought to be deteriorating due to elevated ICP. The type of device depends
+on availability, experience, and situation. Intraventricular ICP monitors and
+intraparenchymalfiberoptic ICP devices are 2 commonly used methods of monitoring ICP.
+In addition to the mass effect of the hematoma, secondary hydrocephalus may contribute to
+established, The beneficial effect of sustained hyperventilation on ICP is unresolved. In theory,
+reduction of ICP by hyperventilation ceases when the pH of cerebrospinal fluid (CSF) reaches
+equilibrium. In practice, this may not occur for many hours. Some authors believe that prolonged
+hyperventilation has a beneficial effect on brain water volume. As with osmotherapy, adverse
+rebound effects can occur if normal ventilation is resumed too quickly. When hyperventilation is
+bolus administration, and possible predisposition to infection. Systemic hypotension mainly
+results from decreased venous tone, baroreflex tone, and sympathetic activity.
+Cardiovascular side effects may be aggravated by concomitant dehydration promoted by
+osmotherapy and diminished cardiac filling pressures. Maximal reduction in cerebral
+metabolism is accompanied by electrocerebral silence (continuous EEG recording). Since
+post-hemorrhagic period
+• The routine long-term use of anticonvulsants is not recommended but may be
+considered for patients with risk factors such as prior seizure, parenchymal hematoma,
+infarct, or middle cerebral artery aneurysms
+• Avoid increased use of hypotonic solutions
+• Test forany changes in antidiuretic hormone level and sodium loss syndromes.
+(Hypotonic hyponatremia, extracellular dehydration)
+• If sodium loss syndromes caused by hypovolemia: for correcting hyponatremia use
+isotonic sodium solution, Ringer lactate or colloid solutions (central vein pressure must
+H.1. Primary prevention
+The aim of primary prevention is to reduce the risk of stroke in asymptomatic people.
+Management of vascular risk factors
+• Provide educational programs to increase awareness of stroke at the population level;
+• Provide educational programs to increase stroke awareness among professionals
+prevention;
+• Aspirin may be recommended for patients with non-valvular AF who are younger
+than 65 years and free of vascular risk factors;
+• Unless contraindicated, either aspirin or an oral anticoagulant (international
+normalized ratio [INR] 2.0-3.0) is recommended for patients with non-valvular AF
+who are aged 65-75 years and free of vascular risk factors;
+• Unless contraindicated, an oral anticoagulant (INR 2.0–3.0) is recommended for
+patients with non-valvular AF who are aged >75, or who are younger but have risk
+factors such as high blood pressure, left ventricular dysfunction, or diabetes mellitus;
+• It is recommended that patients with AF who are unable to receive oral
+anticoagulants should be offered aspirin;
+• It is recommended that patients should take aspirin before and after surgery;
+H. 2. Secondary prevention
+Optimal management of vascular risk factors
+• It is recommended that blood pressure be checked regularly. Blood pressure
+lowering is recommended after the acute phase of strokes;
+months after the event;
+• It is recommended that patients who have a stroke on antiplatelet therapy should be
+re-evaluated for pathophysiology and risk factors;
+• Oral anticoagulation (Warfarin 5mg; INR 2.0–3.0) is recommended after ischemic
+stroke associated with AF. Oral anticoagulation is not recommended in patients with
+Stroke Scale score strongly predicts outcome after stroke: A report of the Trial of Org 10172 in
+Acute Stroke Treatment (TOAST). Neurology. Jul 13 1999;53(1):126-31.
+6. Adams and Victors Principles of Neurology. 8-th edition. A.H.Ropper, R.H.Brown New York,
+McGaw-Hill, 2005,p. 660-746
+7. Alan Guberman, An Introduction to Clinical Neurology. Boston, New York, Toronto, London,

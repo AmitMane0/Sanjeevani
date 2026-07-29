@@ -1,0 +1,22 @@
+{
+  "id": "31f05821",
+  "timestamp": "2026-07-21T21:46:48.924031",
+  "triage_level": "emergency",
+  "symptoms": [
+    "I have chest pain and difficult to breathe."
+  ],
+  "emergency_flags": [
+    "chest pain"
+  ],
+  "recommendation_summary": "EMERGENCY: Your symptoms (I have chest pain and difficult to breathe.) include recognized emergency warning signs: chest pain.\n\nIMMEDIATE ACTION REQUIRED:\n1. Call your local emergency services immedia",
+  "evidence_sources": [
+    "NHM_Emergency_Care_District_Hospital",
+    "NHM_Emergency_OGs_HWC",
+    "Standard Treatment Protocol of Emergency Health Service Package",
+    "WHO_Emergency_Treatment_Protocol",
+    "AIIMS_NITI_Emergency_Care_Study"
+  ],
+  "num_nodes": 10,
+  "num_edges": 9,
+  "visualization_path": "knowledge_graph_data/triage_graph_31f05821.html"
+}

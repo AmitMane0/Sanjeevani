@@ -1,0 +1,180 @@
+======================================================================
+  Topic: Symptom assessment
+======================================================================
+  Source Document: National Treatment Guidelines for Antimicrobial Use in Infectious Diseases
+  Source: NCDC
+  Document URL: https://ncdc.mohfw.gov.in/uploads/resource/1769332642_File622.pdf
+  Keywords: symptom, assessment, evaluation, clinical signs, history, examination, presentation, complaint, clinical assessment, diagnostic
+  Extracted: 2026-07-21 07:23:44
+======================================================================
+
+the public and health-care professionals. One needs to develop and improve the surveillance system for antimicrobial
+resistance and infectious diseases in general, particularly through improved linkage of data. Nothing will work unless we
+improve diagnostic testing to ensure more tailored interventions and respond to the opportunities afforded by advances in
+genomic technologies and point of care testing.
+Since ‘post antibiotic era’ is reported to be “discovery void”; antimicrobial resistance is considered to be the most serious
+Empirical or presumptive anti-infective therapy is based on a clinical diagnosis combined with evidence from the literature
+and from the educated experience of the probable pathogens causing the infection. To optimize an accurate microbiological
+diagnosis, clinicians should ensure that diagnostic specimens are properly obtained and promptly submitted to the
+microbiology laboratory, preferably before the institution of antimicrobial therapy. All attempts should be made to establish
+diagnosis of the patients based on the facilities available to the treating doctor and affordability of the patients.
+these tests is not available, is difficult or not cost effective or is impractical. However in certain situations the empirical
+therapy prescribed as prophylaxis also (e.g surgical prophylaxis, high prevalence, repeated risk of exposure).
+The syndromic approach is based on the presence of consistent groups of symptoms and easily recognized signs caused by a
+single pathogen or a mixture of pathogens.
+Before starting presumptive therapy ensure the following
+The timing of initial therapy should be guided by the patient’s condition and urgency of the situation. In critically ill patients
+e.g. patients in septic shock or bacterial meningitis therapy should be initiated immediately after or concurrently with
+collection of diagnostic specimens. In other conditions wehere patient is stable, antimicrobial therapy should be deliberately
+withheld until appropriate specimens have been collected and submitted to the microbiology laboratory e.g when treating a
+patient of osteomyelitis or sub-acute endocarditis. Premature usage of antimicrobial in such cases can preclude opportunity to
+Merits and limitations of empiric vs definitive antimicrobial therapy should be very clear to the treating doctor prescribing
+antimicrobials.As the laboratory results pertaining to microbiological tests do not become available for 24 to 72 hours, initial
+therapy for infection is often empiric and guided by the clinical presentation. Therefore, a common approach is to use broad-
+spectrum antimicrobial agents as initial empiric therapy with the intent to cover multiple possible pathogens commonly
+associated with the specific clinical syndrome. However, once laboratory results of microbiology tests are available with
+--- Page 17 ---
+F. URINARY TRACT INFECTIONS
+Asymptomatic bacteriuria NOT to be treated except pregnant women and immunocompromised patients. All cases of
+dysuria may not be UTI. Refer to Obstetrics and gynaecology infections for treatment of asymptomatic bacteriuira in
+pregnant women.
+Condition Likely Causative Empiric antibiotics Alternative Comments
+(presumptive treatment
+antibiotics)
+Asymptomatic Nitrofurantoin 100 Oral Screen in 1st trimester.
+Bacteriuria mg Oral, BD for 7 cephalosporins, Can cause pylonephritis
+> 1,00,000 cfu/ ml of days TMP-SMX or TMP in upto 25% of all
+for 5 days 2. Treatment should Preterm delivery and
+The best begin within 48 hrs of pregnancy loss.
+preventive onset of symptoms.
+strategy is
+administration of 3. Higher doses
+Cunjuctival infections
+No antibiotics required treat Highly contagious.
+Viral conjunctivitis for symptoms If pain &
+(pink eye) photophobia the
+suggestive of
+ Neutropenic patients may not have usual signs of infection. Redness, tenderness and fever may be the only signs.
+Protocol:
+ Critical examination of areas usually harboring infections, including but not limited to, oral cavity, axillary region,
+scalp, groin, perineal region.
+ Send blood Cultures 2 sets (each bottle 10ml x 4 bottles)
+Macrolide antibiotics should be considered in following clinical scenarios where the likelihood of mycoplasma pneumonia is
+high:
+a. Children with a subacute presentation with prolonged low grade fever, persistent cough, chest signs out of
+proportion to the radiographic abnormality (usually showing perihilar streaky infiltrates).
+b. Children with CAP (acute pneumonia like presentation with radiological evidence of patchy or lobar
+consolidation) who also have or develop extrapulmonary manifestations like myocarditis, hemolytic
+anemias, glomeruonephritis, aseptic arthritis, CNS problems (aseptic meningitis, encephalitis, ataxia), etc.
+Primary prophylaxis for rheumatic fever (Treatment of group A streptococcal tonsillo-pharyngitis)
+The primary goal of treating an ARF attack is to eradicate streptococcal organisms and bacterial antigens from the
+pharyngeal region. The antibiotic therapy is very effective if started within 9 days after onset of symptoms to prevent
+rheumatic fever specially carditis.
+Benzathine Penicillin G* weight ≥ 27 kg :- 1.2 million units Deep Only once Single dose
+P. NEONATAL INFECTIONS
+a. SEPTICEMIA OR PNEUMONIA
+1. In asymptomatic babies at high risk of sepsis eg. presence of foul smelling liquor or two or more risk factors listed
+below warrants the initiation of antibiotic therapy.
+Risk factors for Early onset sepsis are :
+(a) Maternal fever (Temperature > 380C) before delivery or during labor
+(b) Membranes ruptured for more than 24 hours before delivery.
+(c) More than three vaginal examinations during labor.
+(d) Low birth weight (<2500 gms) or preterm babies.
+(e) Prolonged and difficult delivery with instrumentation.
+(g) Meconium stained liquor.
+2. A sepsis screen should be done in such infants. If two sepsis screens (NNF protocols) done at 12 hours interval or a
+single sepsis screen is negative and infant remains asymptomatic at 48 -72 hours, the antibiotics may be
+discontinued.
+Antibiotic Each dose Frequency Route Duration(Days)
+prescribing consider the following:
+a. Which organism is likely to cause the disease?
+b. What is the clinical diagnosis and what other steps should be taken to reach diagnostic precision?
+c. Which antimicrobial agents are available and active against the presumed cause of the illness? Is their range of
+antimicrobial activity appropriate and what information is available about the likelihood of drug resistance?
+and drug intolerance.
+ Clinical features suggestive of drug allergy:
+One or more symptoms developed during or following drug administration including difficulty breathing, swelling,
+itching, rash, and anaphylaxis, swelling of the lips, loss of consciousness, seizures or congestion involving mucous
+membranes of eyes, nose and mouth.
+--- Page 46 ---
+ Clinical features suggestive of drug intolerance:
+One or more symptoms developed during or following drug administration including gastrointestinal symptoms e.g.
+nausea, vomiting, diarrhoea, abdominal pain and feeling faint.
+If patients are unable to give an allergy history, the doctor caring in the patient should take reasonable steps to contact
+someone who can provide a reliable allergy history. It is the prime responsibility of the prescribing doctor to ensure that:
+i. The allergy box on the patient’s drug chart is completed, when a new prescription chart is written or transcribed. If
+no allergy - specify "No known allergy". The box should be signed and dated. If allergy history cannot be obtained,
+then specify "history not available." Under no circumstances should the allergy box be left blank. A pharmacist or
+nurse may complete the allergy box if the allergy status is documented in the clerking in notes.
+ii. The allergy box is completed before prescribing a new drug, except in exceptional circumstances. If patients have a
+ serious infected diabetic ulcers infected burn wounds with coliforms or Pseudomonas infection present
+ treatment of documented or presumed gram-ve bacilli resistant to penicillins or cephalosporins or when the patient is
+allergic (history of anaphylactic reaction or rash) to these agents
+ selected haematology patients requiring prophylaxis
+ severe acute pelvic inflammatory disease
+drug utilization research in order to improve quality of drug use. It is an international language for grouping of drugs and
+measuring consumption of drug use. The WHO recommends this methodology of classification as their international standard
+for drug utilization studies. This methodology is widely used in drug catalogues, drug safety assessment and drug utilization
+and pharmacoepidemiology. The ATC/DDD system is a tool for exchanging and comparing data on drug use at international,
+national or local levels. When monitoring antimicrobial consumption in pediatric setting, tota antibiotic events
+frequency of stools. A decrease in consistency (i.e., soft or liquid) and an increase in frequency of bowel movements to ⩾3
+stools per day have often been used as a definition for epidemiological investigations.
+“Infectious diarrhea” is diarrhea due to an infectious etiology, often accompanied by symptoms of nausea, vomiting, or
+abdominal cramps.
+“Acute diarrhea” is an episode of diarrhea of <14 days in duration. “Persistent diarrhea” is diarrhea of >14 days in
+ACUTE BACTERIAL MENINGITIS
+Acute bacterial meningitis (ABM) is a potentially life-threatening neurological emergency.
+Patients generally presents with short history of high-grade fever with prominent headache, neck stiffness, photophobia,
+nausea, vomiting and altered mental status (lethargy to coma). Infants, elderly, and immunocompromised patients may show
+only mild behavioural changes with low-grade fever and little clinical evidence of meningeal inflammation.
+Ideally, patients should have fast-track brain imaging before LP, but initiation of antibiotic therapy should not be delayed
+beyond 3 h after first contact of patient with health service.
+CSF examination reveals elevated pressure (200-500 mm H O) and protein (100- 500 mg/dl, normal 15-45 mg/dl), decreased
+glucose (<40% of serum glucose) and marked pleocytosis (100-10,000 white blood cells/μl, (normal <5) with 60% or greater
+polymorphonuclear leucocytes.
+Pyogenic meningitis should be differentiated from tubercular meningitis, which has relatively longer history of low to high
+grade of fever, constitutional symptoms, and CSF shows lymphocytic predominance, normal to mildly reduced sugar and
+raised proteins.
+BRAIN ABSCESS
+vascularized capsule. The most important investigation to diagnose brain abscesses is cranial imaging, either cranial
+tomography (CT) or magnetic resonance imaging (MRI).
+Headache is the most common presenting symptom of brain abscess. Fever is generally present but its absence does not rule
+out the diagnosis. Mostly patients have a focal neurologic deficit such as hemiparesis, apahasia, visual field defects depending
+on the location of abscess.
+Definite IE
+Pathological criteria
+ Microorganisms demonstrated by culture or on histological examination of a vegetation, vegetation that has
+embolized, or an intracardiac abscess specimen; or
+ Pathological lesions; vegetation or intracardiac abscess confirmed by histological examination showing active
+endocarditis
+Clinical criteria
+Rejected IE
+ Firm alternate diagnosis; or
+ Resolution of symptoms suggesting IE with antibiotic therapy for ≤4 days; or
+ No pathological evidence of IE at surgery or autopsy, with antibiotic therapy for ≤4 days; or
+ Does not meet criteria for possible IE, as above
+and staph aureus. Trauma and underlying skin lesion can lead to the development of cellulitis. Cellulitis may also develop due
+to the spread of adjacent infections like osteomyelitis.
+Clinical findings: Clinically rapidly intensifying pain and redness is a common presentation. Fever and lymphadenopathy may
+be present. The borders in cellulitis are not well demarcated. Though group A streptococci and staphylococcus are the most
+common organisms rarely organisms like H influenza, pneumococcus may also cause cellulitis.
+multiple follicles.
+URINARY TRACT INFECTIONS
+The term UTI encompasses a variety of clinical entities viz asymptomatic bacteriuria (ASB), cystitis, prostatitis and
+pyelonephritis.
+Uncomplicated UTI refers to acute cystitis or pyelonephritis in non pregnant outpatient women without anatomic abnormalities
+or instrumentation of urinary tract. Complicated UTI includes all other types of UTI.
+Cystitis: The typical symptoms of cystitis are dysuria, urinary frequency, and urgency. Other symptoms are nocturia,
+hematuria, suprapubic discomfort, and hesitancy.
+Pyelonephritis : severe pyelonephritis present as high fever, rigors, nausea, vomiting, flank or loin pain.symptoms are acute in
+onset and symptoms of cystitis may not be present. Fever is the main distinguishing feature between cystitis and
+Prostatitis: Acute bacterial prostatitis presents as dysuria, frequency and pain in pelvis or perineal area. Fever and chills are
+usually present and symptoms of bladder outlet obstruction are common.
+PNEUMONIA
+Pneumonia is an inflammation in alveolar tissue, most often caused by a microbial agent. The community acquired pneumonia
+--- Page 62 ---
+Sudden onset of fever, productive cough, chest pain, shortness of breath and (in some cases) pleuritic chest pain; systemic
+symptoms like headache, bodyache and delirium are more severe with atypical pneumonia.
+For assessment of the severity of pneumonia “CURB- 65” severity score can be used-
+Confusion,
+Urea >7 mmol/l,

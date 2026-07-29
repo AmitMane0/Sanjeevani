@@ -1,0 +1,107 @@
+======================================================================
+  Topic: Home-care advice
+======================================================================
+  Source Document: Clinical Guideline of Acute Stroke Management
+  Source: WHO
+  Document URL: https://extranet.who.int/ncdccs/Data/MNG_D1_1.%20Clinical%20guideline%20of%20Acute%20Stroke%20.pdf
+  Keywords: home care, self-care, home management, home remedy, oral rehydration, rest, monitoring, follow-up, home treatment, conservative management
+  Extracted: 2026-07-21 07:24:30
+======================================================================
+
+B. Management of Ischemic Stroke (Cerebral Infarction)
+Cerebral ischemia is caused by blockage vascular supply in the local region of the brain, except
+during the general circulatory failure due to cardiac arrest and systemic hypotension. Occlusion
+of the cerebral artery typically results in an area (the “core”) so severely ischemic that will be
+damaged irreversibly within minutes or hours, surrounded by a less ischemic penumbra of
+B.1. Evaluation and management of acute stroke
+Any patient suspected of having a stroke should be transported as quickly and safely as
+possible to the nearest hospital with staff experienced in acute stroke management and
+emergency brain imaging. The emergency aid to the stroke patients can be taken in a
+short time in following orders:
+--- Page 15 ---
+Monitoring of blood pressure, ECG, oxygen Automated monitoring of pulse oxymetry,
+saturation, blood glucose, body temperature blood pressure
+Automated ECG monitoring at bedside Established network of rehabilitation
+facilities to provide a continuous process of
+care, including collaboration with outside
+status can be monitored using validated neurological scales such as the NIH Stroke Scale
+or the Scandinavian Stroke Scale. There is little direct evidence from randomized clinical
+trials to indicate how intensively monitoring should be carried out, but in stroke unit trials it
+was a common practice to have a minimum of 4-hourly observations for the first 72 hours
+after stroke. Close monitoring is also required for the first 24 hours after thrombolysis. More
+invasive monitoring procedures, such as central venous catheters or intracranial pressure
+monitoring, are used only in highly selected patient groups.
+General principles of caring for patients with Ischemic stroke
+1. Provide ongoing monitoring of neurologic status (level of consciousness, focal deficit, GCS);
+2. Establish cardiac monitoring;
+3. Airway and oxygenation; Oxygen should be administered if the oxygen saturation falls
+below 95%;
+liters/day solutions of 0.9 normal saline;
+9. Treat increased ICP as needed;
+10. Monitoring serum glucose levels is recommended;Treat if serum glucose levels >180
+mg/dl (>10mmol/l) with insulin titration; Severe hypoglycaemia (<50 mg/dl [<2.8mmol/l])
+should be treated with intravenous dextrose or infusion of 10–20% glucose;
+review the risks and benefits of therapy with the patient and family (the main complication of IV tPA is
+intracranial hemorrhage) and give the tissue plasminogen activator.
+Do not give anticoagulants or antiplatelet treatment for 24 hours after tPA until a follow-up CT scan at
+24 hrs does not show intracranial hemorrhage.
+If the patient is NOT a candidate for thrombolytic therapy, give the patient aspirin.
+Nitroprusside 0.5 µg/kg per min IV infusion as initial dose
+Diastolic > 140
+with continuous blood pressure monitoring
+Aim for a 10% to 15% reduction in blood pressure
+C.2. Treatment of acute ICH
+General principles of caring for patients with ICH
+1. Place patient on bed rest in quiet room
+2. Provide ongoing monitoring of neurologic status (level of consciousness, focal deficit, GCS)
+3. Consider cardiac monitoring
+4. Elevate head end of bed to 30 degrees
+5. Prevent straining (stool softeners and antitussive agents as needed)
+10. Control mild pain with acetaminophen or propoxyphene and severe pain with codeine(60mg,
+IM or PO,every 3-4 hr); use morphine (1-2 mg IV) only as last resort
+Reduce BP conservatively and careful monitoring if patient has extremely increasedBP
+12. Treat increased ICP as needed
+C.2.1. Airway and Oxygenation
+D.2. Medical management of SAH
+General principles of caring for patients with SAH
+4. Elevate head end of bed 30 degrees
+10. Control mild pain with acetaminophen or propoxyphene and severe pain with
+codeine(60mg, IM or PO, every 3-4 hr); use morphine (1-2 mg IV) only as last resort
+11. Reduce BP conservatively and careful monitoring if patient has extremely increased BP
+The following algorithm shows a general guidance of treatment in SAH
+Treatment algorithm
+ED care, CPR, FBC, Urine test, ECG
+- Bed rest, head lift 30 degrees Diagnosis of level (Hunt-Hess grade or
+- Monitoring: neurologic examination, WFNS)
+CVS, RS, fluid balance (intravenous 0.9%
+NaCl) and ICP managing
+iv in first two hours 1mg/hr, next 2mg/hr
+(keeping dosage: 1~3mg/hr)
+- Monitoring BPNicardipine or Labetalol
+Surgical therapy:
+iv 10-20 mg in 10-20 min if bradicardy
+2. Wrapped or coated aneurysms and incompletely clipped or coiled aneurysms have an
+increased risk of re-hemorrhage compared with those that are completely occluded and
+therefore require long-term follow-up angiography. Complete obliteration of the
+aneurysm is recommended whenever possible.
+3. For patients with ruptured aneurysms judged by an experienced team of
+• Blood pressure should be monitored and controlled to balance the risk of stroke,
+hypertension-related re-bleeding, and maintenance of cerebral perfusion pressure.
+• Bed rest alone is not enough to prevent re-bleeding after SAH. It may be considered a
+component of a broader treatment strategy, along with more definitive measures.
+• Although older studies demonstrated an overall negative effect of antifibrinolytics, recent
+mm Hg. Optimal head position (raised 15-30) can be adjusted according to ICP values. Patients
+with suspected elevated ICP and deteriorating level of consciousness are candidates for
+invasive ICP monitoring. The GCS level that requires ICP monitoring should be based on rate of
+decline and other clinical factors such as CT evidence of mass effect and hydrocephalus. In
+general, ICP monitors should be placed in patients with a GCS score of <9 and all patients
+whose condition is thought to be deteriorating due to elevated ICP. The type of device depends
+on availability, experience, and situation. Intraventricular ICP monitors and
+intraparenchymalfiberoptic ICP devices are 2 commonly used methods of monitoring ICP.
+In addition to the mass effect of the hematoma, secondary hydrocephalus may contribute to
+elevated ICP. Ventricular drains should be used in patients with or at risk for hydrocephalus.
+surgery;
+• Carotid percutaneous transluminal angioplasty and/or stenting (CAS) is only
+recommended in selected patients. It should be restricted to the following subgroups
+of patients with severe symptomatic carotid artery stenosis: those with contra-
+indications to CEA, stenosis at a surgically inaccessible site, re-stenosis after earlier

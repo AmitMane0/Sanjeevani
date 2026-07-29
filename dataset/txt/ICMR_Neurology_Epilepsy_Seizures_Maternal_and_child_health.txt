@@ -1,0 +1,33 @@
+======================================================================
+  Topic: Maternal and child health
+======================================================================
+  Source Document: Neurology STWs - Epilepsy / Seizures
+  Source: ICMR
+  Document URL: https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952345_neurology_epilepsy.pdf
+  Keywords: maternal, pregnancy, antenatal, postnatal, child, paediatric, neonatal, newborn, infant, IMCI, obstetric, gynecological, prenatal, perinatal
+  Extracted: 2026-07-21 07:22:30
+======================================================================
+
+PRIMARY HEALTH CENTRE (MEDICAL OFFICER) REASONS FOR REFERRAL DISTRICT HOSPITALS
+• Clinical diagnosis of epilepsy: detailed history from an eyewitness (centres with specialists like • Careful evaluation of all
+• Differentiate between provoked seizures and epilepsy (provoked due to fever, paediatrician, referral patients, provide
+acute CNS insult, antibiotics, and metabolic causes) neurologist) specialized management
+• Laboratory investigations: CBC, liver function tests, routine biochemistry,
+• Alert to signs of abuse and neglect from PHC/UPHC
+o Severe Giddiness
+• Maintain upward referrals with paediatrician/physician at DH
+o Loss of function of body
+AED– BROAD SPECTRUM (GENERALIZED SEIZURES) DOSE (MAINTENANCE: MG/D) ADVERSE EFFECTS
+Sodium Valproate (avoid in women of child Starting dose :200mg TDS Anorexia, wt gain, nausea, vomiting, tremors,
+bearing age unless non responsive to other drugs) Maintenance Dose: 600-2400 hair loss, PCOS, thrombocytopenia
+Starting dose: 25mg HS (Lower dose with VPA) Sedation, ataxia, dizziness, skin rash, SJS (lower
+Maintenance dose: 600 to 1800 hyponateremia, skin rash
+Phenobarbitone Starting dose: 30mg HS Sedation, ataxia, depression, memory
+Can be used for generalized also Maintenance dose: 60-180 problems, hyperactivity in children, skin rash
+Ataxia, sedation, gum hyperplasia, coarsening
+Starting dose: 200mg HS
+Maintenance dose:200-400
+problems, osteomalacia & bone loss, skin rash
+Folic Acid 5 mg/day to be added along with AEDs in all women of child bearing age. Polytherapy and valproate to be avoided in women with epilepsy
+IMPENDING SE ESTABLISHED SE REFRACTORY SE
+5 MIN 30 MIN 60 MIN 2 IV drugs fail (Benzo + IV AED)

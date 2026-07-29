@@ -1,0 +1,44 @@
+======================================================================
+  Topic: Abdominal pain
+======================================================================
+  Source Document: IPHS Guidelines for District Hospitals (101-500 beds)
+  Source: NHM
+  Document URL: https://nhm.gov.in/images/pdf/guidelines/iphs/iphs-revised-guidlines-2012/district-hospital.pdf
+  Keywords: abdominal pain, acute abdomen, abdomen, belly pain, epigastric, appendicitis, gastrointestinal
+  Extracted: 2026-07-21 07:24:17
+======================================================================
+
+15 Sigmoidoscopy 8 RecurrentIncisionalHerniaRepair
+16 Colposcopy 9 Diaphragmatic Hernia Repair
+17 Hysteroscopy Abdomen
+18 Arthroscopy 1 Exploratory Laparotomy
+19 Tonsillectomy 2 Gastrostomy or Jejunostomy
+10 Intussuception (Simple Reduction)
+27 Vasectomy
+11 Burst Abdomen Repair
+28 D&C
+SpleenandPortalHypertension
+2 Ingunial Hernia repair with mesh BiliarySystem
+3 FemoralHerniarepair 1 Cholecystostomy
+4 epigastric/VentralHerniarepair 2 Cholecystectomy: Open and Laparoscopic
+1 Indian Public Health Standards (IPHS): Guidelines forDIstRICtHosPItAls
+10 Neonatal Intestinal Obstruction/Resection/Atresia 1 Shoulder dislocation, knee dislocation
+11 Gastrostomy, colostomy 2 Acromiocalvicular or stemoclavicular Jt., Clavicle
+12 umbilicalHernia/epigastricHernia 3 Ankle Bimalleolar Open reduction, Ankle
+Trimalleolar open reduction
+13 Sacrocaccygeal Teratoma
+2 Elective Surgeries a.GenitourinarytractHydrocele, Hernia, treat
+Circumcision, Supra pubic cysostomy
+b. Gastrointestinal disorder Appendicitis/ treat
+Anorectalabcesses/Rectalprolapse/liver
+abscess/Haemorrhoids/Fistula
+6 Dental x-ray machine 1 1 1
+7 Color Doppler Ultrasound machine with 4 probes: 1 + 1 2 + 1 3 + 1
+Abdomen, Paediatric, Soft Parts and Intra-cavitory
+Ultra Sonogram (Obs & Gyne. department should be
+having a separate ultra-sound machine of its own)
+IX ENT Audiometry
+  Endoscopy for ENT
+X Radiology a) x-ray for Chest, Skull, Spine, Abdomen, bones
+ 
+b) Barium swallow, Barium meal, Barium enema, IVP

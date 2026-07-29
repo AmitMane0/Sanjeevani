@@ -1,0 +1,54 @@
+======================================================================
+  Topic: Pregnancy emergencies
+======================================================================
+  Source Document: Intrapartum Care for Women with Medical Conditions (NG121)
+  Source: NICE
+  Document URL: https://www.ncbi.nlm.nih.gov/books/NBK576723/bin/bm1.pdf
+  Keywords: pregnancy emergency, eclampsia, preeclampsia, haemorrhage, abortion, ectopic, ante partum, post partum, obstetric emergency, labor
+  Extracted: 2026-07-21 07:24:23
+======================================================================
+
+o thresholds for platelet count and/or function requiring plans for the birth to be
+modified
+ Intrapartum care for women with a history of subarachnoid haemorrhage or
+arterio-venous malformation of the brain:
+o mode of birth
+o antimicrobial therapy
+o management for the woman immediately after the birth
+ Intrapartum care for women with intrapartum haemorrhage:
+o management of intrapartum haemorrhage
+ Intrapartum care for women with breech presenting in labour:
+prostaglandins and other
+uterotonics for treating
+postpartum haemorrhage?
+[E] Intrapartum Steroid What steroid replacement Intervention
+care for women replacement regimen should be used during
+disorders haemostatic disorders?
+[G] Intrapartum Mode of birth Which women with a history of Intervention
+care for women intracranial haemorrhage or a
+with a history of cerebrovascular malformation
+subarachnoid should avoid labour?
+haemorrhage
+or arterio-
+venous
+care for women second stage of of labour be managed for
+with a history of labour women with a history of
+subarachnoid intracranial haemorrhage or
+haemorrhage with a cerebrovascular
+or arterio- malformation?
+[N] Intrapartum Management of What is the optimal Intervention
+care for women intrapartum management for intrapartum
+with haemorrhage haemorrhage?
+intrapartum
+[O] Intrapartum Mode of birth What is the optimal mode of Intervention
+care for women birth (emergency caesarean
+For review questions related to information provision, PsycInfo and Maternity and
+Infant Care Database (MIDIRS) were also searched. Except for the review question
+about management of intrapartum haemorrhage (for which the search had been
+completed during March 2018) all searches were updated at least 6–8 weeks in
+advance of the final guideline committee meetings before consultation on the draft
+Higgins 2011
+Higgins JPT, Green S (editors) (2011) Cochrane Handbook for Systematic Reviews
+of Interventions Version 5.1.0 [updated March 2011] The Cochrane Collaboration.
+Available from www.handbook.cochrane.org (accessed 15 June 2018)
+Lewin 2015

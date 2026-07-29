@@ -1,0 +1,258 @@
+======================================================================
+  Topic: Chest pain
+======================================================================
+  Source Document: STW Manual Volume 1 - Standard Treatment Workflows
+  Source: ICMR
+  Document URL: https://www.icmr.gov.in/icmrobject/custom_data/pdf/downloadable-books/STW_Manual_v1.pdf
+  Keywords: chest pain, cardiac, angina, myocardial infarction, heart attack, cardiovascular, cardiac pain
+  Extracted: 2026-07-21 07:23:32
+======================================================================
+
+BRADYARRTHYMIAS
+HEART FAILURE
+STABLE ANGINA
+STEMI
+UNSTABLE ANGINA/ NSTEMI
+ENT
+ACUTE RHINOSINUSITIS
+FACTORS:
+• General fatigue or weakness or • Paroxysmal AF: Episodes of AF for
+exhaustion • Post (cardiac) surgery less than 7 days
+• Dizziness, near syncope or syncope • Alcoholism or binge drinking • Persistent AF: AF lasing from 7 days
+• Shortness of breath • Myo-pericarditis or ACS to 1 year
+WHEN TO • Chest pain • Pneumonitis or pulmonary • Long standing persistent AF: AF
+- More marked on exertion embolism lasting for > 1 year
+SUSPECT ?
+CHF or MI • Assess stroke risk & need for • Systolic BP 90 mmHg, HR > 150 or
+• Prior TIA or stroke or embolic anti-coagulation <50/min
+episode • Assess bleeding risk • Ongoing Angina
+• Hypertension, DM, COPD,CKD, • Need for rate control • CHF or TIA or stroke
+Obesity • Consideration for rhythm control • Major bleed on Oral Anti-coagulants
+Blocker
+OPTIONAL INVESTIGATIONS:
+Refer HR uncontrolled or CHF or angina
+Long Term Rhythm Control
+AT TERTIARY CENTRE: • Prolonged ECG monitoring
+• Consider need of NOAC
+• CT scan
+• Optimise management of underlying cardiac disease
+• MRI Amiodarone Flecainide Amiodarone
+• Stress life style and AF risk factor modification
+rate < 50bpm:
+(persistent)
+Breathlessness/ chest pain on
+exertion
+BASIC EVALUATION
+HISTORY EXAMINATION TESTS TO BE DONE
+• Syncope/ presyncope: frequency, associated fall/ injury/ incontinence • Drowsiness/ impaired Patient presenting to PHC/CHC:
+• Exertional angina or known coronary artery disease consciousness • 12-lead ECG
+• Known hypothyroidism or kidney disease • BP, heart rate • Blood urea, serum creatinine
+• On beta-blockers, Calcium Channel Blockers or digoxin • Electrolytes
+INDICATIONS FOR URGENT TREATMENT/REFERRAL GENERAL APPROACH TO PATIENTS WITH SYMPTOMATIC BRADYCARDIA
+• Hypotension (SBP <90 mmHg), impaired consciousness or 1. Rule out associated conditions
+ongoing chest pain - Renal dysfunction, hyperkalemia
+• Recurrent or ongoing syncope/presyncope - Drug toxicity (BB, CCB, clonidine, Lithium)
+• Associated headache with or without neurologic deficit (suspect - Sleep apnea (clinical scoring systems such as Epworth
+ABBREVIATIONS
+CABG: Coronary Artery Bypass Graft HFpEF: Heart Failure with preserved Ejection Fraction
+ICD: Implantable Cardioverter defibrillator CVD: Cardiovascular Diseases STEMI: ST elevation Myocardial Infarction
+BiV: Bi-Ventricular Pacing RHD: Rheumatic Heart Disease LV: Left Ventricle
+PND: Paroxysmal Nocturnal Dyspnea CAD: Coronary Artery Disease COPD: Chronic Obstructive Pulmonary Disease
+--- Page 13 ---
+Standard Treatment Workflow (STW) for the Management of
+ICD-10-I20.9
+CONSIDER ANGINA IF
+• Diffuse retrosternal pain, ACUTE CORONARY SYNDROME
+heaviness or constriction, • Angina at rest or lasting more than 20 minutes
+radiating to arms or neck • Recent worsening of stable angina (crescendo) to
+or back CCS class III
+• Associated with sweating • New onset effort angina of less than 1 month in
+• Easily reproduced with CCS class II/ III
+post-meal exertion • Post infarction angina
+• Consider atypical
+For management: refer to STEMI/ NSTEMI STW
+epigastric discomfort
+Likelihood more if known
+patient of CAD
+Any effort related pain fitting in previous category,
+relieved by rest or NTG in 1-2 min
+ANGINA UNLIKELY IF
+• Variable location or
+characteristic
+MANAGEMENT AT PHC/ CHC MANAGEMENT AT DISTRICT HOSPITAL LEVEL MANAGEMENT AT TERTIARY LEVEL
+LEVEL
+1. Optimise anti-anginal treatment 1. Reassess and optimise drug therapy: If
+1. Control angina : 2. Echocardiography for LV function or structural heart uncontrolled choose from trimetazidine,
+Metoprolol disease nicorandil ranolazine and ivabid
+Add nitrates if symptoms 3. Risk stratify by exercise treadmill test in low, intermediate 2. Risk stratify with exercise treadmill test if not
+2. ECG for Q waves, ST - T patient is ambulatory and ECG is interpretable 3. Stress imaging if following:
+changes, BBB or chamber 4. Refer to tertiary centres if: • Non ambulatory patient
+enlargement • Angina uncontrolled on optimal medical therapy • Abnormal or uninterpretable baseline
+3. Aspirin & high intensity • Echo reveals abnormality ECG
+statins • Non-ambulatory patient or un-interpretable ECG • Exercise treadmill test result is
+Ministry of Health and Family Welfare, Government of India
+PATIENT PRESENTING
+WITH CHEST PAIN
+STABLE ANGINA: GENERAL MANAGEMENT
+1. Manage factors potentaiting angina
+- Anemia, Thyrotoxicosis, Pregnancy, febrille illness
+- Hypertension, Ventricular hypertrophy, CHF
+Low/ Intermediate Risk High Risk Group 2. Prefer CABG over PCI in DM with
+Group 1. Discuss pros and cons of possible multivessel disease or left main disease
+1. Optimal anti-anginal therapy revascularization and dual anti-platelet therapy 3. Complete re-vascularization is preferable
+2. Follow up 3-6 monthly at 2. Angiography, if any of following 4. Use invasive functional and imaging
+primary/ secondary care - Angina not controlled on optimal medical modalities (FFR, IVUS, OCT) when
+centre therapy indicated
+3. Refer to tertiary centre when - High risk on non-invasive testing 5. Stress on continuing dual anti-platelets
+change in symptomatic status - Cardiac arrest survivor or documented VT (aspirin and clopidogrel) after PCI
+This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are
+based on expert opinions and available scientific evidence. There may be variations in the management of an individual patient based on his/her specific condition, as decided by the
+ST ELEVATION MYOCARDIAL INFARCTION (STEMI)
+ICD-10-I21.3
+CONSIDER ANGINA IF ACUTE CORONARY SYNDROME:
+• Diffuse retrosternal pain, heaviness or
+constriction
+1. Angina at rest or lasting more than 20 minutes
+• Radiation to arms or neck or back
+2. Recent worsening of stable angina (crescendo) to CCS
+• Associated with sweating
+class III
+• Easily reproduced with post-meal exertion
+3. New onset effort angina of less than 1 month in CCS class II/
+• Consider atypical presentation: Exertional
+fatigue or breathlessness or profuse III
+sweating or epigastric discomfort/ syncope 4. Post infarction angina
+More likelihood if known patient of CAD/ ECG: If ST Elevation: Follow ST Elevation MI (STEMI) protocol
+multiple risk factors If no ST Elavation: UA/NSTEMI
+ANGINA UNLIKELY IF:
+Variable Long lasting (hours to Restricted to areas Localized Pricking or piercing Precipitated by movement
+location or days) or short lasting above jaw or to a point or stabbing type of of neck or arms or
+ECG REVEALS ST ELEVATION MI* GENERAL MEASURES
+Refer to primary angioplasty/ 1. Admit in ICU equipped with continuous ECG monitoring & defibrillation
+thrombolysis capable hospital 2. Routine bio-chemistry and serial cardiac enzymes (troponin)
+3. Pain relief by opioid
+4. O2 if saturation less than 90%
+PATIENT WITH STEMI AFTER 24 HOURS
+Angiography with a view to PCI only if any of following/ Contra indications of angiography:
+Recurrent anginal Mecahnical Dynamic ST-T Life threatening
+Cardiogenic shock Acute LVF
+pain not controlled complication changes ventricular
+ICD-10-I20.0
+• Diffuse retrosternal pain, heaviness or 1.Angina at rest or lasting more than 20 minutes
+constriction. Radiation to arms or neck or back 2.Recent worsening of stable angina (crescendo) to
+• Associated with sweating CCS class III
+• Easily reproduced with post-meal exertion 3.New onset effort angina of less than 1 month in
+• Consider atypical presentation: Exertional CCS class II/ III
+fatigue or breathlessness or profuse sweating 4.Post infarction angina
+or epigastric discomfort
+ECG:
+LOOK FOR OTHER Pericardial Neuralgia or
+CAUSES OF PROLONGED (unequal/ absent peripheral Pleuritis/ pneumonitis/ rub herpes
+CHEST PAIN pulses) embolism/ pneumothorax
+Variable Long lasting (hours to Restricted to areas Localized Pricking or piercing Precipitated by
+location or days) or short lasting above jaw or to a point or stabbing type of movement of neck or
+2. More than 3 risk factors
+I 0 <80 58 <50 0 <30 0 0-0.39 1 3. Known CAD (>50% lesion)
+II 20 80-99 53 50-69 3 30-39 8 0.40-0.79 4 4. Recurrence of angina in 24 hrs
+III 39 100-119 43 70-89 9 40-49 25 0.80-1.19 7 5. Aspirin use within 7 days
+IV 59 120-139 34 90-109 15 50-59 41 1.20-1.59 10 6. ST deviation >0.5 mV
+140-159 24 110-149 24 60-69 58 1.60-1.99 13 7. Raised cardiac markerss
+160-199 10 150-199 38 70-79 75 2.00-3.99 21
+>200 0 >200 46 80-89 91 >4.0 28 Sum total = TIMI score of patient
+>90 100
+UNSTABLE ANGINA OR NSTEMI DIAGNOSIS
+Other risk factors Points
+Cardiac arrest at admission 39
+Very high risk High risk Intermediate risk Low risk
+ST-Segment Deviation 28
+Clinical instability GRACE > 140, TIMI >4 GRACE 109-140, TIMI2-3 GRACE <109, TIMI <1
+Elevated Cardiac Enzyme Levels 14
+Immediate invasive Early invasive Delayed invasive Medical/ non-invasive
+Sum Total= GRACE score of patient <2 h 2-24 h 25-72 h strategy
+5. Stretching exercises and yoga are very effective for nasal congestion 1. Consider allergen
+6. Topical (oxymetazoline/ xylometazoline) and oral decongestants are avoidance
+associated with cardiovascular risks and rebound phenomenon. 2. Skin prick test
+Hence, careful patient selection and short course treatment to be 3. Co-existing bronchial
+followed. asthma needs to be
+• Congested nasal mucosa as in URTI
+• General physical examination to evaluate other systems
+(Cardiovascular/Lower Respiratory/Neurological) clinically.
+SYSTEMIC ASSESSMENT
+Acute bleeding from the
+CLINICAL SCENARIOS (carotid) space.
+They usually present as
+• Ludwig’s angina
+(submandibular space infection)
+• Peritonsillar abscess
+Centor lymphadenopathy
+• Palpate for cervical and generalized lymphadenopathy
+• Cardiac murmurs
+criteria
+• Rheumatic fever and acute glomerulonephritis are potential systemic complications of
+PRELIMINARY MANAGEMENT INVESTIGATIONS
+• Assess and manage ABCs
+• Initiate cardiac monitoring ESSENTIAL DESIRABLE OPTIONAL
+• Maintain O2 saturation >94%
+• Establish IV access • CT Scan head • CTA • MRI/MRA
+• Serum electrolytes/renal function tests • Toxicology screen
+• Complete blood count, including platelet count • Blood alcohol level
+• Markers of cardiac ischemia • Pregnancy test
+• BT, CT, Prothrombin time/INR • Arterial blood gas test (if hypoxia is suspected)
+• Activated partial thromboplastin time • Chest radiography (if lung disease is suspected)
+nausea & vomiting/ bleeding PV • Thyroid DESIRABLE TESTS on RCH portal &
+• H/o medical illness : diabetes, • Breast • VDRL/ RPR generate RCH
+hypertension, cardiac problem, • Respiratory and CVS exam- • HIV number (in public
+epilepsy or any other chronic illness ination • HBsAg sector)
+• Consanguinity, multiple pregnancy • P/A examination, P/S and P/V • WHO OGTT/ DIPSI test for diagnosis of • Give filled MCH
+Look for blood loss, acidosis
+No Improvement if the discharge criteria is
+cardiac dysfunction and treat
+fulfilled
+accordingly
+BP: Blood pressure CT: Computed tomography JIA: Juvenile idiopathic arthritis TLC: Total leukocyte count
+CFT: Capillary filling time DLC: Differential leukocyte count PET: Positron emission tomography URTI: Upper respiratory tract infection
+CMV: Cytomegalovirus CVS: Cardiovascular system PS: Peripheral smear UTI: Urinary tract infection
+CNS: Central nervous system GI: Gastro-intestinal RR: Respiratory rate
+KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES
+#For severe acute malnutrition – consider SAM STW
+#For suspected Dengue follow Dengue Fever STW
+When to refer When to Suspect Cardiac Failure Complications
+• Shock does not improve after 2nd • History of underlying heart disease • Respiratory failure ( excessive increase in the respiratory
+fluid bolus • History of forehead sweating/ suck rest suck cycle rates and inability to maintain saturation> 94% with
+thoughts
+Unexplained physical symptoms
+like chest pain, abdominal pain,
+muscular tension, headache,
+nausea
+attacks of intense fear/ anxiety along with ASSESSMENT
+Generalized Anxiety Disorder physical symptoms (palpitations, feelings of
+(GAD): Chronic feeling of tension, “choking”, trembling, chest pain feeling • Duration of anxiety
+apprehension, anxiety or worrying dizzy/faint etc.)
+• Degree of distress, and
+• Reassurance • Review diagnosis and treatment
+• Explain symptoms are of anxiety/ fear and mimic history if there is no improvement • Evaluate reasons for treatment resistance like
+symptoms of physical illnesses (e.g., heart attack) with a trial of Escitalopram. • Wrong diagnosis
+• Do not investigate excessively. Few investigations • Check whether the patient has • Inadequate drug treatment,
+like ECG, ECHO maybe necessary in some patients taken medication at prescribed • Poor adherence to treatment
+• Headache for several weeks,
+• Non-epileptic attacks of fainting significantly affecting
+• Chest pain and stomach pain the child’s life
+• Hyperventilation- often triggered by stress or distress • Unexplained by medical
+condition such as
+yellow/rusty sputum
+• Breathlessness
+• Pleuritic chest pain
+• Malaise, myalgia,
+arthralgia
+3. Failure of an exacerbation to respond to
+• Oral prednisolone 30 mg daily X • High risk comorbid conditions (arrhythmia, initial medical management.
+5 days congestive cardiac failure, poorly controlled 4. Presence of serious comorbidities (heart
+diabetes, renal or liver failure) failure, newly occurring arrhythmias, etc.)
+SEVERE EXACERBATION
+• Dyspnea or • Tachycardia • Cough with or • Tachypnea • Sudden Shortness • Syncope
+exertion or rest • Pulsus Alterans without Sputum • Tachycardia of Breath • Arrhythmia
+• Chest Pain • Weak Rapid Thready Pulse • Chest Pain • Crackles and Rhonchi • Chest Pain • Tachycardia
+• Wheezing • Pink Frothy Sputum • Fever with Chills, • Hypoxemia • Calf Pain & or
+• Fatigue • Cyanosis Fatigue, Malaise • Pleuritic Chest Pain Swelling
+• Pallor • Hemoptysis
+• Distended Neck Veins

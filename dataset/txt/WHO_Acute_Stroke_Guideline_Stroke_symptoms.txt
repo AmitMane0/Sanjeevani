@@ -1,0 +1,627 @@
+======================================================================
+  Topic: Stroke symptoms
+======================================================================
+  Source Document: Clinical Guideline of Acute Stroke Management
+  Source: WHO
+  Document URL: https://extranet.who.int/ncdccs/Data/MNG_D1_1.%20Clinical%20guideline%20of%20Acute%20Stroke%20.pdf
+  Keywords: stroke, CVA, cerebrovascular, FAST, hemiplegia, paralysis, aphasia, ischaemic, haemorrhagic, transient ischaemic
+  Extracted: 2026-07-21 07:24:30
+======================================================================
+
+--- Page 1 ---
+Guidelines for Management of
+Stroke
+Ulaanbaatar 2012
+Introduction 5
+А. General Part 6-8
+А.1. Definition of Stroke
+А.2. International Classification Disease Codes
+А.3. Users of this Guideline
+А.8. Used terminology
+A.9. Epidemiology
+B. Management of Ischemic Stroke 8-20
+B.1. Evaluation and management of acute stroke
+B.1.1. Orders and steps of emergency medical services
+B.1.2. Referral and patient transfer
+B.1.3. Emergency room management of Acute Stroke
+B.1.4. Diagnosis of Stroke
+B.1.5. Treatment decisions by stroke team
+B.1.6. Treatment for Ischemic Stroke
+B.1.6.1. General stroke treatment
+B.1.6.2. Specific treatment
+B.1.6.3. Thrombolytic therapy
+D.4. Medical measures to prevent re-bleeding after SAH
+D.5. Management of cerebral vasospasm
+E. Management of complications in Strokes 31-34
+E.1. Therapy of elevated Intracranial pressure and Hydrocephalus
+E.1.1. Management of intracranial pressure
+E.2. Prevention and management of other complications in Strokes
+F. Rehabilitation 34-35
+H. Prevention of Stroke 35-39
+H.1. Primary prevention
+H.2. Secondary prevention
+I. Application of the guidelines for management of stroke
+in each level of medical organizations 40
+References 41
+ICH Intracerebral hemorrhage
+iv intravenous
+IS Ischemic stroke
+LDL low density lipoprotein
+MCA middle cerebral artery
+mRS modified Rankin score
+NASCET North American Symptomatic Carotid Endarterectomy Trial
+NIHSS National Institutes of Health Stroke Scale
+NINDS National Institute of Neurological Disorders and Stroke
+OSA obstructive sleep apnoea
+PE pulmonary embolism
+--- Page 5 ---
+Introduction
+Stroke is one of the leading causes of morbidity and mortality worldwide. WHO statistics indicate
+that all types of stroke ranked cause of death (13-15%) as the third and surpassed only by heart
+disease and cancer. Each year 15.000.000 persons suffer from stroke worldwide out of which
+5.000.000 and up with mortality and the remaining 10.000.000 have been deeply disabled. Each
+year, Mongolia registered 270-290 cases of stroke in 100.000 populations ,thereby belonging to
+countries with higher incidence of stroke.
+Many advances have been made in stroke prevention, treatment, and rehabilitation. For
+example, thrombolytic therapy can limit the extent of neurologic damage from stroke and
+improve outcome, but the time available for treatment is limited. Healthcare providers, hospitals,
+and communities must develop systems to increase the efficiency and effectiveness of stroke
+care. The “7 D’s of Stroke Care”— detection, dispatch, delivery, door (arrival and urgent triage in
+the emergency department [ED]), data, decision, and drug administration — highlight the major
+steps in diagnosis and treatment and the key points at which delays can occur.
+The goal of stroke care is to minimize brain injury and maximize patient recovery. The
+community-oriented “Stroke Chain of Survival” that links actions to be taken by patients, family
+members, and healthcare providers to maximize stroke recovery are the following:
+- Rapid recognition and reaction to stroke warning signs;
+- Rapid emergency medical services (EMS) dispatch;
+- Rapid EMS system transport and hospital pre-notification;
+- Primary prevention;
+- Secondary prevention;
+The guidelines summarize the management of 3 types of acute strokes: (1) Ischemic Stroke and
+Transient Ischemic Attack; (2) Intracerebral Hemorrhages; and (3) Aneurysmal Subarachnoid
+Hemorrhage in the adult patients.
+The guidelines for management of strokes developed by leading experts of Mongolia were
+approved by the Council of Neurology at Ministry of Health Mongolia and recommended to
+introduce into out-of-hospital and ED assessment and In-hospital stroke management.
+--- Page 6 ---
+A. General
+A1. Definition of Stroke
+Stroke is an acute focal neurological deficit caused by a vascular lesion; The onset is sudden
+and the symptoms last longer than 24 hours, if the patient survives.
+Ischemic stroke is an acute focal neurological deficit caused by a vascular occlusive lesion with
+sudden onset and symptoms lasting longer than 24 hours.
+Transient ischemic attack is a neurological deficit lasting less than 24 hours, with complete
+I60-I60.9: Subarachnoid Hemorrhage
+A.3. Users of this Guideline
+The guidelines would be used by personnel of Emergency Aid, Stroke Units, Neurological Clinics
+and Neurosurgery and Rehabilitation specialists.
+A.4. Objective
+These guidelines are directed to emergency room personnel sand stroke specialists for
+management of acute ischemic stroke, TIAs, Intracerebral and subarachnoid hemorrhages and
+their prevention in the modern era.
+A.5. Processed Date: From June to September 2011
+personnel
+S.R.Govind PMO/Team Leader HSD, NCD, MCH, ENH WHO Mongolia
+D.Narantuya WHO, Project of “Stroke and Heart Infarction”
+Review and confirmation of guidelines:
+Organizations Responsible for completion
+A.8. Used terminology:
+- Aneurysm
+- Ischemic stroke or cerebral Infarction
+- Transient ischemic attack
+- Reversible ischemic neurologic deficit (RIND)
+- Antithrombotic therapy
+- Thrombolysis
+- Stroke unit
+- Carotid endarterectomy
+- Angioplasty
+--- Page 8 ---
+In the Western industrialized countries age-adjusted stroke incidence rates range between 100-
+300 per 100.000 people per year. Every year, in the United States about 700.000 people of all
+ages suffer a new or repeat stroke. Approximately 158.000 of these people will die, making
+stroke the third leading cause of death in the United States. Each year, Mongolia registered 270-
+290 cases of stroke in 100.000 populations, thereby indicating that Mongolia has high rate of
+stroke incidence as compared with average stroke incidence rates in the world. In the developed
+countries, cerebral infarction accounted for 87% of all stroke types. In Mongolia, the ratio of brain
+infarction versus intracerebral hemorrhage is 1:1 thereby showing that adequate control of
+hypertension and preventive measures against stroke are not optimal in Mongolia.
+Epidemiological studies suggest that ischemic strokes account for 80-85%, hemorrhagic strokes
+for 15-20% and subarachnoid hemorrhages for 10%. Of ischemic strokes, cardioembolism
+account for 15-30%, atherosclerotic infarction accounts for 15-40%.
+B. Management of Ischemic Stroke (Cerebral Infarction)
+Cerebral ischemia is caused by blockage vascular supply in the local region of the brain, except
+during the general circulatory failure due to cardiac arrest and systemic hypotension. Occlusion
+• Cardioembolism
+• Small artery disease (microangiopathy)
+About one-third of the sources of stroke remain undiagnosed even if carefully investigated.
+Atherosclerotic large artery disease is the presumed cause of cerebral infarcts in 15-40% of
+patients. The principal sites of atherosclerotic plaque are in the internal carotid artery at the
+In the posterior circulation similar lesions occur in the proximal and distal vertebral arteries, and
+in the basilar artery.
+Ischemic stroke is also classified into subgroups based on the postulated mechanisms of
+infarction and duration of progressing ischemia:
+• Embolic stroke occurs when thrombus from heart (cardioembolic stroke) or another
+blood vessel (artery-to artery embolism) breaks and occludes more distal cerebral artery.
+• Lacunar infarct or small vessel disease develops when focal atherosclerotic lesion
+• Transient ischemic attack (TIA) is defined as temporary episode of focal ischemic
+neurologic dysfunction that completely resolves within 24 hours.
+• Reversible ischemic neurologic deficit (RIND) or a minor stroke is considered when
+focal ischemic deficit persists for longer than 24 hours but resolves within 3 weeks.
+• Cerebral infarctions(Ischemic strokes) is characterized by persisting of focal
+neurologic deficits longer than 3 weeks.
+• Progressing cerebral infarction is considered when rapid evolution of ischemic
+cerebral vascular events occurs in patients who have increasing neurologic deficit for as
+long as 72 hours after the onset symptoms. This stroke syndrome is more common in the
+territory of vertebrobasilar system.
+Defined diagnosis of stroke and the differentiation between ischemic and hemorrhagic stroke
+cannot be made on clinical grounds alone. Specific treatments can be initiated only after the
+diagnosis of an ischemic or hemorrhagic stroke has been established with an adequate
+radiological examination.
+--- Page 10 ---
+Goals for management of patients with suspected stroke algorithm
+Recognition of stroke symptoms
+Emergency medical service:
+- Support ABC; give oxygen if needed by nasal cannula
+- Perform pre-hospital assessment of stroke
+Time goals - Establish time when patient last known normal(Note: thrombolysis
+therapy available within 3 hours from onset!)
+- Transport to a hospital with stroke unit;take a witness and caregiver
+- Notification to the receiving hospital
+- Check blood sugar if possible
+- Check blood sugar, treat if needed
+- Perform neurologic screening assessment
+- Activate stroke team
+Aft er arrival to
+- Order Immediate brain CT scan
+E mergency
+depa rtment: 25min
+Immediate neurological assessment by stroke team or specialist of stroke:
+- Review patient history
+- Establish symptomsonset
+department: 45min
+No hemorrhage Hemorrhage
+6 Possible acute ischemic stroke: consider iv thrombolysis Consult neurologist or neurosurgeon;
+therapy consider transfer if not available
+- Establishcontraindications
+Emergency
+depart ment: 60min Candidate
+1 0 11 - Start general stroke treatment
+Review with patient and family about
+- Admit to stroke unit if available
+the superiority and risk:
+- Monitor BP; treat if indicated
+--- Page 11 ---
+Any patient suspected of having a stroke should be transported as quickly and safely as
+possible to the nearest hospital with staff experienced in acute stroke management and
+emergency brain imaging. The emergency aid to the stroke patients can be taken in a
+short time in following orders:
+• Pre-hospital recognition stroke symptoms;
+• Transportation to the hospital with stroke unit;
+• Evaluation of general condition and neurological status of patients in stroke unit;
+• Immediate clinical and neuroimaging diagnosis;
+• Immediate starting of general and specific appropriate treatment;
+Step 1: Identify signs of a possible stroke
+Step 2: Call 103 immediately (activate EMS system)
+This is an important step because EMS responders can transport the patient to a hospital that
+provides acute stroke care and notify the hospital that the patient is coming. The hospital staff
+can then prepare for efficient evaluation and management of the patient. Currently, half of all
+stroke victims are driven to the ED by family members or friends.
+Step 3. Emergency medical service assessments and actions
+Assessments Actions
+Support the ABCs (airway, breathing,
+Define and recognize the signs of stroke
+and circulation)
+Assess the patient using the “Face-Arm-Speech Test” Give oxygen as needed
+symptoms, time zero is the last time
+the patient was seen to be normal
+Consider triage at a stroke center, if possible Transport the patient quickly.
+Assess neurologic status while the patient is being Bring a family member or witness to
+transported confirm time zero
+--- Page 12 ---
+Table 2. Prehospital stroke Scale (Cincinnati criteria)
+Facial Droop (have patient show teeth or smile):
+• Normal—both sides of face move equally
+• Normal—patient uses correct words with no slurring
+• Abnormal—patient slurs words, uses the wrong words, or is unable to speak
+Interpretation: If any 1 of these 3 signs is abnormal, the probability of a stroke is 72%.
+Table 3. Prehospital stroke Scale (Los Angeles criteria)
+Criteria Yes Unknown No
+1. Age >45 years □ □ □
+Time goal: 10 min
+Step 4: Within 10 minutes of the patient's arrival in the ED, take the following actions
+Table 4. Stroke unit services
+Actions
+Assess ABCs and evaluate vital signs.
+the patient's serum glucose is more than 300. Give thiamine if the patient is an alcoholic or
+malnourished.
+Assess the patient using a neurologic screening assessment, such as the NIH Stroke Scale
+(NIHSS).
+Order a CT brain scan and have it read quickly by a qualified specialist.
+Obtain a 12-lead ECG and assess for arrhythmias.
+Do not delay the CT scan to obtain the ECG. The ECG is taken to identify a recent or ongoing
+acute MI or arrhythmia (such as atrial fibrillation) as a cause of embolic stroke. Life-threatening
+arrhythmias can happen with or follow a stroke.
+B.1.4. Diagnosisof stroke
+Time goal: 25 min
+Step 5. Within 25 minutes of the patient's arrival, take the following actions:
+Table 5. Stroke team actions
+Review the patient's history, including past medical history.
+--- Page 14 ---
+Table 6. Emergency diagnostic tests in acute stroke patients
+In all patients
+1 Brain Imaging: CT or MRI
+10 Lumbar puncture
+11 EEG
+Table 7. Recommended requirements for centers managing acute stroke patients
+Primary stroke center Comprehensive stroke center
+Availability of 24-hour CT scanning MRI / MRA / CTA
+Established stroke treatment guidelines and Transoesophageal echocardiography
+operational procedures, including intra-
+venous rtPA protocols
+internists and rehabilitation experts
+Specially trained nursing personnel Transcranial Doppler sonography
+Early multidisciplinary stroke unit rehabili- Extracranial and intracranial colour-coded
+tation including speech therapy, occupa- duplex sonography
+tional therapy and physical therapy
+care, including collaboration with outside
+rehabilitation center
+Table 8. National Institutes of Health Stroke Scale (NIHSS)
+Stroke scale
+Assess level of consciousness Movement of legs:
+Alert 0 (elevate both legs to30° for 5 seconds)
+Follow finger (gaze) Language (аphasia)
+Normal 0 Normal 0
+Partial gaze palsy 1 Mild to moderate aphasia 1
+Forced deviation 2 Severe aphasia 2
+Mute/ Complete -Global aphasia 3
+Visual field Speech clarity
+Normal 0 Normal articulation 0
+--- Page 16 ---
+Time goal: 45 min
+Step 6. Within 45 minutes of the patient's arrival, the specialist must decide, based on the CT scan or
+MRI, if a hemorrhage is present.
+Table 9. Stroke unit specialist actions
+Take these actions if a hemorrhage is
+Take these actions if a hemorrhage is present
+Consider transfer, if available.
+If the patient is rapidly improving and moving to normal, thrombolytics may not be necessary.
+B.1.6. Treatment of Ischemic Stroke
+The term “general treatment” refers to treatment strategies aimed at stabilizing the critically
+ill patient in order to control systemic problems that may impair stroke recovery; the
+management of such problems is a central part of stroke treatment. General treatment
+includes respiratory and cardiac care, fluid and metabolic management, blood pressure
+control, the prevention and treatment of conditions such as seizures, venous
+practice to actively manage neurological status and vital physiological functions such as
+blood pressure, pulse, oxygen saturation, blood glucose and temperature. Neurological
+status can be monitored using validated neurological scales such as the NIH Stroke Scale
+or the Scandinavian Stroke Scale. There is little direct evidence from randomized clinical
+trials to indicate how intensively monitoring should be carried out, but in stroke unit trials it
+was a common practice to have a minimum of 4-hourly observations for the first 72 hours
+after stroke. Close monitoring is also required for the first 24 hours after thrombolysis. More
+invasive monitoring procedures, such as central venous catheters or intracranial pressure
+monitoring, are used only in highly selected patient groups.
+General principles of caring for patients with Ischemic stroke
+1. Provide ongoing monitoring of neurologic status (level of consciousness, focal deficit, GCS);
+2. Establish cardiac monitoring;
+--- Page 17 ---
+4. Elevate head of bed 30 degrees;
+5. Routine blood pressure lowering is not recommended following acute stroke; Cautious
+blood pressure lowering is recommended in patients with extremely high blood
+pressures (>220/120 mmHg) on repeated measurements, or with severe cardiac failure,
+aortic dissection, or hypertensive encephalopathy;
+6. It is recommended that low blood pressure secondary to hypovolemia or associated with
+neurological deterioration in acute stroke should be treated with volume expanders;
+7. Provide enteral nutrition with nasogastric tube for patients with decreased level of
+consciousness or impaired gag reflex;
+mg/dl (>10mmol/l) with insulin titration; Severe hypoglycaemia (<50 mg/dl [<2.8mmol/l])
+should be treated with intravenous dextrose or infusion of 10–20% glucose;
+11. Give therapy directed at specific aspects of stroke pathogenesis (recanalization of
+vessel occlusion or prevention of mechanisms leading to expansion the infarct size).
+12. No maintenance dextrose / lactate drip should be given in acute stroke. Only normal
+saline infusions should be given as maintenance infusion.
+Time goal: 60 min (from onset of stroke symptoms)
+If the patient is a candidate for thrombolytic therapy (recombinant tissue plasminogen activator),
+review the risks and benefits of therapy with the patient and family (the main complication of IV tPA is
+24 hrs does not show intracranial hemorrhage.
+If the patient is NOT a candidate for thrombolytic therapy, give the patient aspirin.
+For both groups (those treated with tPA and those given aspirin), give the following basic stroke care:
+Begin stroke pathway
+Support patient's airway, breathing, and circulation
+Check blood glucose
+Watch for complications of stroke and fibrinolytic therapy
+Transfer patient to intensive care if indicated
+Patients with acute ischemic stroke who are hypoglycemic tend to have worse clinical outcomes, but
+there is no direct evidence that active glucose control improves outcomes. Consider giving IV or
+subcutaneous insulin to patients whose serum glucose levels are greater than 10 mmol/L (about 200
+• Platelet count < 100,000/mm3
+Diagnosis of an Clinical presentation suggestive • Heparin received within 48 hours
+ischemic stroke with of a subarachnoid hemorrhage, prior to onset of stroke, with elevated
+neurologic deficit even with normal CT activated partial thromboplastin time
+(aPTT)
+> 1.7
+Time from onset of Evidence of multilobar infarction Intraspinal surgery, serious head
+symptoms is within 3 in more than one-third of the trauma, or previous stroke within the
+hours cerebral hemisphere on CT past 3 months
+History of intracranial Arterial puncture at a non- compressible
+Known AV malformation,
+neoplasm, or aneurysm
+Witnessed seizure at stroke
+onset
+Relative Contraindications/Precautions
+Minor or rapidly improving stroke symptoms
+Major surgery or serious trauma within the past 14 days
+Recent gastrointestinal or urinary tract hemorrhage within the past 3 weeks
+hypotension also can occur.
+Research. Several studies have shown that good to excellent outcomes are more likely when tPA is
+given to adults with acute ischemic stroke within 3 hrs of onset of symptoms. However, these results
+happened when tPA was given in hospitals with a stroke protocol that adheres closely to the
+therapeutic regimen and eligibility requirements of the NINDS protocol. Evidence from prospective
+randomized studies in adults documented a greater likelihood of benefit when early treatment is
+started.
+Table 11. Intravenous infusion recombinant tissue plasminogen activator (rt-PA) in
+patients with an acute Ischemic stroke
+Intravenous infusion of rt-PA
+• Alteplase (actilyse) 0.9 mg/kg, with 10% of the dose given as a bolus followed by
+a60 min infusion, maximum dose is 90 mg;
+• Patient should be admitted to stroke unit or emergency department with a skilled
+care facility and close observation unit;
+• Neurological examination should be repeated during rt-PA infusion in every15
+Observe patient unless there is other end-organ
+involvement.
+Treat the patient's other symptoms of stroke (headache,
+Systolic ≤220 or diastolic ≤120 pain, nausea, etc).
+Treat other acute complications of stroke, including
+hypoxia, increased intracranial pressure, seizures, or
+hypoglycemia.
+vertebrobasilar system, or extracranial carotid artery, if not candidate for warfarin or
+operation
+• Initial treatment in selected patients with transient ischemic attack (TIA) or minor stroke
+(nonsurgical candidate in anterior circulation ischemia)
+2. Clopidogrel (75 mg/day)
+in setting of high grade arterial stenosis (nonsurgical candidate in anterior circulation
+ischemia) or cardiac source emboli
+• Allergic or sensitive to aspirin, requiring antiplatelet therapy
+should be monitored every 6 hours until the therapeutic value has been documented and
+then daily during the time of infusion (hemorrhagic complications 1-7% in large ischemic
+stroke)
+• Treatment sometimes includes low-molecular-weight heparins (flaxiparine, calciparine),
+which have less side effects for causing complications than usual unfractionated heparin.
+• ICH is a medical emergency of the highest degree with frequent early neurological
+deterioration or death. Vomiting, early change in level of consciousness and high
+elevation of blood pressure in a patient with acute stroke suggest ICH.
+• CT of the head is the imaging procedure of choice in the initial evaluation of suspected
+ICH.
+Examination
+General condition and vital Fever associated with early deterioration and complications
+functions The risk of stroke its complications and mortality is directly
+related to the degree of hypertension
+Immediate and accurate Needed assessment of severity of speech and motor
+aneurysm is recommended whenever possible.
+3. For patients with ruptured aneurysms judged by an experienced team of
+cerebrovascular surgeons and endovascular practitioners to be technically amenable to
+both endovascular coiling and neurosurgical clipping, endovascular coiling can be
+beneficial. Nevertheless, it is reasonable to consider individual characteristics of the
+cases.
+D.4. Medical Measures to Prevent Re-bleeding After SAH
+• Blood pressure should be monitored and controlled to balance the risk of stroke,
+hypertension-related re-bleeding, and maintenance of cerebral perfusion pressure.
+• Bed rest alone is not enough to prevent re-bleeding after SAH. It may be considered a
+--- Page 32 ---
+E. Management of complications in Strokes
+E.1. Therapy of elevated Intracranial Pressure and Hydrocephalus
+ICP is considered a major contributor to mortality after Stroke; thus, its control is essential. ICP
+may be managed through osmotherapy, controlled hyperventilation, and barbiturate coma.
+Elevated ICP is defined as intracranial pressure ≥20 mm Hg for >5 minutes. A therapeutic goal
+maintained between 30 and 35 mm Hg until ICP is controlled. In addition, most patients will
+require sedation with agents such as propofol, benzodiazepines, or morphine and treatment with
+intermittent muscular paralysis.
+E.1.2. Management of ICP
+• Osmotherapy: The first medical line of defense is osmotherapy. However, it should not be
+solutions (NaCL 23.4%, 30ml) are probably similarly effective. Serum osmolality should be
+measured twice daily in patients receiving osmotherapy and targeted to ≤310 mOsm/L.
+• Corticosteroids in stroke are generally avoided because multiple potential side effects must
+be considered and clinical studies have not shown benefit.
+constant tidal volume (12–14 mL/kg), lowers ICP 25% to 30% in most patients. Failure of
+elevated ICP to respond to hyperventilation indicates a poor prognosis.
+• Muscle relaxants: Neuromuscular paralysis in combination with adequate sedation can
+reduce elevated ICP by preventing increases in intrathoracic and venous pressure associated
+with coughing, straining, suctioning, or "bucking" the ventilator. Nondepolarizing agents, such
+induced barbiturate coma may be instituted. However, high-dose barbiturate therapy should
+be viewed as an option and not part of a standardized algorithm in the treatment of elevated
+ICP in patients with stroke. Short-acting barbiturates such as thiopental are known to
+effectively reduce elevated ICP. The effect is presumably mediated through reduction of
+cerebral blood flow and volume. In addition to reducing the volume of the normal brain,
+2mEq/l/hr) , to avoid potential danger of central pontinemyelinolysis (CPM) with rapid
+correction.
+• Infections after strokes should be treated with appropriate antibiotics. Prophylactic
+administration of antibiotics is not recommended;
+• Early rehydration and graded compression stockings / pneumatic compression devices
+• It is recommended that low-dose subcutaneous heparin or low molecular weight
+heparins should be considered for patients at high risk of DVT or pulmonary embolism;
+• Administration of anticonvulsants is recommended to prevent recurrent post-stroke
+seizures. Prophylactic administration of anticonvulsants to patients with recent stroke
+who have not had seizures is not recommended;
+• An assessment of falls risk is recommended for every stroke patient;
+• Calcium/vitamin-D supplements are recommended in stroke patients at risk of falls;
+• In stroke patients with urinary incontinence, specialist assessment and management is
+recommended;
+• Swallowing assessment is recommended as a routine, but there are insufficient data to
+recommend a specific approach for treatment;
+• Oral dietary supplements are only recommended for non-dysphagic stroke patients who
+are malnourished;
+• Early commencement of nasogastric (NG) feeding (within 48 hours) is recommended in
+stroke patients with impaired swallowing;
+• It is recommended that percutaneous enteral gastrostomy (PEG) feeding should not be
+considered in stroke patients in the first 2 weeks.
+F. Rehabilitation (see special guideline worked out on it)
+Even with optimal stroke unit care including thrombolysis, fewer than one third of patients
+recover fully from stroke. Rehabilitation aims to enable people with disabilities to reach and
+maintain optimal physical, intellectual, psychological and/or social function. Goals of
+rehabilitation can shift from initial input to minimize impairment to more complex
+interventions designed to encourage active participation.
+Setting for rehabilitation
+• Admission to a stroke unit with rehabilitation facility is recommended for acute stroke
+patients to receive coordinated multidisciplinary rehabilitation;
+• Early initiation of rehabilitation is recommended;
+--- Page 36 ---
+• It is recommended that early discharge from stroke unit is possible in medically stable
+patients with mild or moderate impairment provided that rehabilitation is delivered in
+the community by a multidisciplinary team with stroke expertise;
+• Tricyclic or anticonvulsant therapy are recommended to treat post-stroke neuropathic
+pain in selected patients;
+• Drug therapy and non-drug interventions are recommended to improve cognitive
+function and mood in depressive patients;
+• It is recommended to continue rehabilitation after discharge during the first year after
+stroke;
+• It is recommended to increase the duration and intensity of rehabilitation;
+The results from stroke unit trials favor coordinated multidisciplinary teams of staff with
+expertise in stroke care. The composition of these teams is not formally prescribed, but
+usually includes stroke physicians, neurosurgeons, physiatrists, neuroradiologists (including
+interventionists), vascular surgeons, nutritionists, cardiologists, nursing staff,
+physiotherapists, occupational therapists, and speech and language therapists.
+H. Prevention
+The aim of primary prevention is to reduce the risk of stroke in asymptomatic people.
+Management of vascular risk factors
+• Provide educational programs to increase awareness of stroke at the population level;
+• Provide educational programs to increase stroke awareness among professionals
+(paramedics/emergency physicians);
+• Provide a community awareness for prevention of stroke and urgent referral to
+emergency medical service if stroke occurs;
+• Blood pressure should be checked regularly. It is recommended that high blood
+pressure should be managed with lifestyle modification and individualized
+• The relationship between hypertension and aneurysmal SAH is uncertain. However,
+treatment of high blood pressure with antihypertensive medication is recommended to
+prevent ischemic stroke, intracerebral hemorrhage, and cardiac, renal, and other end-organ
+injury.
+• Careful control of the anticoagulation level in patient’s warfarin therapy reduces the risk of
+subsequent ICH.
+• Careful selection of patients for thrombolytic treatment for acute myocardial infarction and
+acute ischemic stroke should result in a decline in ICH rates.
+• Blood glucose should be checked regularly. It is recommended that diabetes should be
+managed with lifestyle modification and individualized pharmacological therapy. In
+diet;
+• Antioxidant vitamin supplements are not recommended;
+• Hormone replacement therapy is not recommended for the primary prevention of stroke;
+A healthy lifestyle, consisting of abstinence from smoking, low-normal body mass index,
+regular exercise and healthy diet, is associated with a reduction in strokes.
+Antithrombotic therapy
+• Low-dose aspirin is recommended in women aged 45 years or more who are not at
+• It is recommended that low-dose aspirin may be considered in men for the primary
+prevention of myocardial infarction; however, it does not reduce the risk of ischemic
+• Antiplatelet agents other than aspirin are not recommended for primary stroke
+prevention;
+• Aspirin may be recommended for patients with non-valvular AF who are younger
+Carotid surgery and angioplasty
+• Carotid surgery is not recommended for asymptomatic individuals with significant
+carotid stenosis (60-99%), except in those at high risk of stroke;
+• Carotid surgery is recommended for symptomatic individuals with significant carotid
+stenosis (>70%),
+Optimal management of vascular risk factors
+• It is recommended that blood pressure be checked regularly. Blood pressure
+lowering is recommended after the acute phase of strokes;
+• It is recommended that blood glucose should be checked regularly. It is
+recommended that diabetes should be managed with lifestyle modification and
+individualized pharmacological therapy;
+• In patients with type 2 diabetes who do not need insulin, treatment with pioglitazone
+is recommended after stroke;
+• Statin therapy is recommended in subjects with non-cardioembolic stroke;
+• It is recommended to quit cigarette smoking;
+• It is recommended that heavy use of alcohol be discouraged;
+treated with continuous positive airway pressure breathing;
+• It is recommended that endovascular closure of PFO be considered in patients with
+cryptogenic stroke and high risk PFO;
+• It is recommended that patients receive antithrombotic therapy;
+clopidogrel alone, should be given;
+• The combination of aspirin and clopidogrel is not recommended in patients with
+recent ischemic stroke, except in patients with specific indications (e.g. unstable
+angina or non-Q-wave MI, or recent stenting); treatment should be given for up to 9
+months after the event;
+• It is recommended that patients who have a stroke on antiplatelet therapy should be
+re-evaluated for pathophysiology and risk factors;
+• Oral anticoagulation (Warfarin 5mg; INR 2.0–3.0) is recommended after ischemic
+stroke associated with AF. Oral anticoagulation is not recommended in patients with
+co-morbid conditions such as falls, poor compliance, uncontrolled epilepsy, or
+gastrointestinal bleeding. Increasing age alone is not a contraindication to oral
+anticoagulation;
+• It is recommended that patients with cardioembolic stroke unrelated to AF should
+receive anticoagulants (INR 2.0-3.0) if the risk of recurrence is high;
+--- Page 39 ---
+• It is recommended that anticoagulation should not be used after non-cardio-embolic
+ischemic stroke, except in some specific situations, such as aortic atheromas,
+fusiform aneurysms of the basilar artery, cervical artery dissection, or patent foramen
+ovale in the presence of proven deep vein thrombosis (DVT) or atrial septal
+• Carotid endarterectomy (CEA) is recommended for patients with 70–99% stenosis.
+CEA should only be performed in centers with a perioperative complication rate (all
+strokes and death) of less than 6%;
+• It is recommended that CEA be performed as soon as possible after the last
+ischemic event, ideally within 2 weeks;
+50–69%; males with very recent hemispheric symptoms are most likely to benefit.
+CEA for stenosis of 50–69% should only be performed in centers with a perioperative
+complication rate (all stroke and death) of less than 3%;
+• CEA is not recommended for patients with stenosis of less than 50%;
+• It is recommended that patients remain on antiplatelet therapy both before and after
+--- Page 40 ---
+In each level of medical organizations
+The using of the guidelines for management of acute stroke into each level of medical
+organizations should be needed to provide the next requirements (table 17).
+Table 17. Requirements for managing acute stroke patients in each hospital level
+Requirements for State central Zonal diagnostic Soumon
+managing acute hospitals centers, aimag and hospitals
+stroke patients (3rdlevel) district hospitals (1st level)
+(2nd level)
+Emergency medical Transport the patient Transport the patient Transport the
+service quickly to stroke unit or quickly to patient to primary
+(Recognize the emergency department neurological or care unit
+signs of stroke using emergency
+the “Face-Arm- department
+Speech Test)
+Investigation and Perform neurologic Perform neurologic Recognize the
+diagnostic actions and cardiologic and cardiologic signs of stroke
+assessments; Brain CT assessments; Brain using the “Face-
+or MRI, ECG, TCD; CT, ECG, TCD; Arm-Speech Test;
+electrolytes, blood electrolytes, blood Order general
+glucose, CRP or ESR, glucose, CRP or treatment for
+Hepatic and renal ESR, Hepatic and stroke; Obtain
+chemical analysis renal chemical neurologist
+analysis consultation and
+establish close
+observation
+Acute therapy Depending on stroke Depending on stroke Depending on
+type and time of type and time of stroke type and
+symptoms onset start symptoms onset start time of symptoms
+general and specific general and specific onset start general
+and neurosurgery neurosurgery therapy)
+intervention) intervention)
+Primary and second Perform by the guidelines for management of stroke
+prevention
+References
+1. Баасанжав Д.Улаанбаатар хотын хүн амын дунд тархины харвалтын эпидемиологи:
+судалгааны дүн, сүүлийн 30 жилийн хандлага, Baasanjav D. Epidemiology of stroke in
+population of Ulaanbaatar, Улаанбаатар, 2005, 81 p.
+2. Цагаанхүү Г.Мэдрэл судлал (эмч нарын сурах бичиг), TsagaankhuuG.Textbook of Neurology,
+допплерографийн үзүүлэлтүүдийн насны хамаарал. Монголын анагаах ухаан, 2005, 2, х3-6.
+5. Adams HP Jr, Davis PH, Leira EC, Chang KC, Bendixen BH, Clarke WR, et al. Baseline NIH
+Stroke Scale score strongly predicts outcome after stroke: A report of the Trial of Org 10172 in
+Acute Stroke Treatment (TOAST). Neurology. Jul 13 1999;53(1):126-31.
+6. Adams and Victors Principles of Neurology. 8-th edition. A.H.Ropper, R.H.Brown New York,
+McGaw-Hill, 2005,p. 660-746
+8. David A.Greenberg, Michael J. Aminoff, Roger P. Simon. Clinical Neurology. New York, Chicago,
+London, McGaw-Hill, 2002, p. 381-425
+9. David O.Wiebers, Valery L.Feigin, Robert D.Brown. Handbook of Stroke (Russian translated
+version). Rochester, Minnesota, 1997, Бином, Мoscow.,2005, 608 p.
+10. Guidelines for Management of Ischemic Stroke and Transient Ischemic Attack 2008. The
+European Stroke Organization (ESO), Executive Committee and the ESO Writing Committee.
+Version 16.03.2008.
+11. Guidelines for the Management of Spontaneous Intracerebral Hemorrhage. A Guideline for
+Healthcare Professionals From the American Heart Association/American Stroke Association
+(Stroke. 2010;41:00-00.)
+12. Joshua B. Bederson, E. Sander Connolly,et cetera. Guidelines for the Management of
+Aneurysmal Subarachnoid Hemorrhage: A Statement for Healthcare Professionals From a
+Special Writing Group of the Stroke Council, American Heart Association.Stroke.2009; 40:994-
+1025.
+13. Lehmon-Horn A., Ludolph A. NeurologischTherapie. ELSEVIER, 2005, p. 393-430
+14. Luis R. Caplan. Stroke. AAN Press, NewYork, 2005, 255 p.
+15. Michael G Hennereci, JulienBogousslavsky, Ralph LSacco. Stroke, ELSEVIER, Churchill
+Livingston, 2005, 200 p.
+16. The world health report 2002 - Reducing Risks, Promoting Healthy Life 10172 in Acute Stroke
+Treatment (TOAST). Neurology. Jul 13 1999;53(1):126-31.

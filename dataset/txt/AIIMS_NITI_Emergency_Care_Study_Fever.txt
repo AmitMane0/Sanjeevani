@@ -1,0 +1,61 @@
+======================================================================
+  Topic: Fever
+======================================================================
+  Source Document: Emergency and Injury Care at District Hospitals (NITI/AIIMS Study)
+  Source: AIIMS
+  Document URL: https://www.niti.gov.in/sites/default/files/2023-02/AIIMS_STUDY_2_0.pdf
+  Keywords: fever, pyrexia, hyperthermia, temperature, febrile, febrile child, fever management
+  Extracted: 2026-07-21 07:22:27
+======================================================================
+
+3.Active seizures (Head/Neck/Chest/Abdomen/Groin) 2. Roll over vehicle
+4. H/o Fainting / Syncope 4. Multiple injuries 3.Co-passenger death
+5. Fever with Delirium 5. Open fractures excluding fractures of 4. Ejection from vehicle
+R R
+6. Poisoning with unstable vital sign hand and feet 5. Railway track injuries
+• Alcohol
+L 5. Pallor/ Known Anaemia for Transfusion L • Anticoagulant
+6. Fever with Headache/ chest Pain / Jaundice
+• LOC and vomiting
+7. Fever in patient on chemotherapy / HIV Patients /
+L L • Nasal & ENT bleed
+Diabetic patients
+1. Minor symptoms of existing illness G 1. Abrasions
+G 2. Fitness urticaria / Skin rash 2. Lacerations
+3. Fever 3. Isolated fracture of small bones of hand and foot
+R 4. For medico-legal examination R 4. Contusions and Bruises
+5. Minor conditions and low risk conditions (cough, cold,
+ During live observations conducted for 24 hours at the study centres, the following
+were the most common spectrum of cases encountered at the EDs:
+ Adult patients (n=1312): Fever (29%), Pain Abdomen (22%), Trauma and road-
+traffic injuries (18%), Respiratory Distress (9%), Chest Pain (8%), Pregnancy-related
+(7%), altered mental status (6%), Stroke (5%), Snake bite (5%) and Poisoning (3%).
+ Pediatric patients (n=250): Diarrhoea (6%), Trauma and road traffic injuries (5%),
+Fever (5%), Pain abdomen (4%), Respiratory distress (3%), Seizures (3%), Snake
+bite (2%) and altered mental status (1%).
+Ambulance Services
+Observations and Results with Suggestions
+8 [9] 12 [16]
+Fever 132 12.4% 246 16.3%
+1-25 2-80
+5 [5] 2 [0]
+2-10 1-5
+*n: number of hospitals, N: total number of patients recorded in 24 hours from district hospitals, IQR: Interquartile range
+In district hospital >300 beds, the complaint of fever accounted for the maximum number of
+patients visiting in hospital emergency department followed by those with trauma patients.
+In district hospitals <300 beds, the complaint of fever accounted for the maximum number of
+patients visiting in hospital emergency department followed by those with complaint of pain in
+abdomen.
+3-3
+3 [2] 2 [2]
+Fever 35 2.8% 34 2.1%
+1-7 0-11
+DISCUSSION
+In district hospitals >300 beds, it was observed that the maximum number of patients visiting in
+hospital emergency accounted for complaint of fever followed by those with diarrheal diseases
+along with seizure patients.
+In district hospitals <300 beds, it was observed that the maximum number of patients visiting in
+7. Poisoning 7. Poisoning
+8. Snake Bite 8. Snake Bite
+9. Fever 9. Fever
+--- Page 193 ---

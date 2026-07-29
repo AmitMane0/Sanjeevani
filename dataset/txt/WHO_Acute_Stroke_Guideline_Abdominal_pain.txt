@@ -1,0 +1,20 @@
+======================================================================
+  Topic: Abdominal pain
+======================================================================
+  Source Document: Clinical Guideline of Acute Stroke Management
+  Source: WHO
+  Document URL: https://extranet.who.int/ncdccs/Data/MNG_D1_1.%20Clinical%20guideline%20of%20Acute%20Stroke%20.pdf
+  Keywords: abdominal pain, acute abdomen, abdomen, belly pain, epigastric, appendicitis, gastrointestinal
+  Extracted: 2026-07-21 07:24:30
+======================================================================
+
+Minor or rapidly improving stroke symptoms
+Major surgery or serious trauma within the past 14 days
+Recent gastrointestinal or urinary tract hemorrhage within the past 3 weeks
+Post-myocardial infarction pericarditis
+Recent acute myocardial infarction within the past 3 months
+stroke associated with AF. Oral anticoagulation is not recommended in patients with
+co-morbid conditions such as falls, poor compliance, uncontrolled epilepsy, or
+gastrointestinal bleeding. Increasing age alone is not a contraindication to oral
+anticoagulation;
+• It is recommended that patients with cardioembolic stroke unrelated to AF should

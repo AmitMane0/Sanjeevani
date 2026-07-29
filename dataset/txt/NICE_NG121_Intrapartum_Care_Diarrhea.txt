@@ -1,0 +1,72 @@
+======================================================================
+  Topic: Diarrhea
+======================================================================
+  Source Document: Intrapartum Care for Women with Medical Conditions (NG121)
+  Source: NICE
+  Document URL: https://www.ncbi.nlm.nih.gov/books/NBK576723/bin/bm1.pdf
+  Keywords: diarrhea, diarrhoea, dysentery, dehydration, ORS, oral rehydration, gastroenteritis, watery stool
+  Extracted: 2026-07-21 07:24:23
+======================================================================
+
+criteria in the review protocol (see Appendix A of each evidence report).
+ Key information was extracted from each article on study methods and results, in
+accordance with factors specified in the review protocol. The information was
+presented in a summary table in the corresponding evidence report and in a more
+detailed evidence table (see Appendix E of each evidence report).
+ poor: 0.61–0.70
+ very poor: 0.50–0.60
+ the index test is worse than chance: lower than 0.50.
+Meta-analysis of diagnostic test accuracy parameters was planned if there was data
+from three or more studies that could be pooled. However, this was not the case in
+was not performed.
+Data synthesis for prognostic reviews
+Determining risk factors for complications during labour and birth could aid early
+identification and subsequent management. Odds ratios (ORs) or RRs with 95% CIs
+Intrapartum care for women with existing medical conditions or obstetric complications
+and their babies: Supplement 1: Methods
+Supplement 1: Methods
+reported in published studies were extracted or calculated by the NGA technical team
+to examine relationships between risk factors and outcomes of interest. Ideally
+analyses would have adjusted for key confounders (such as age or parity) to be
+considered for inclusion. Recognising variation across studies in terms of
+populations, risk factors, outcomes and statistical analysis methods (including
+adjustments for confounding factors), prognostic data were not pooled, but results
+from individual studies were presented in the evidence reports.
+When case series were included, descriptive data from the studies were included and
+When GRADE was applied, software developed by the GRADE working group
+(GRADEpro) was used to assess the quality of each outcome, taking account of
+individual study quality factors and any meta-analysis results. Results were
+presented in GRADE profiles (GRADE tables).
+The selection of outcomes for each review question was agreed during development
+Inconsistency This refers to unexplained heterogeneity in the results
+Indirectness This refers to differences in study populations,
+interventions, comparators or outcomes between the
+available evidence and inclusion criteria specified in the
+review protocol
+Inconsistency This refers to unexplained heterogeneity between studies looking
+at the same prognostic/risk factor, resulting in wide variability in
+estimates of association (such as RRs or ORs), with little or no
+overlap in confidence intervals
+Indirectness This refers to any departure from inclusion criteria listed in the
+review protocol (such as differences in study populations or
+prognostic/risk factors), that may affect the generalisability of
+results
+Imprecision This occurs when a study has relatively few participants and also
+Assessing indirectness in prognostic reviews
+Indirectness in prognostic reviews was assessed by comparing the populations,
+prognostic factors and outcomes in the evidence to those defined in the review
+protocol.
+Assessing imprecision and clinical importance in prognostic reviews
+evaluations
+Inclusion criteria
+Intervention or comparators in accordance with the guideline scope
+Study population in accordance with the guideline scope
+Full economic evaluations (cost-utility, cost-effectiveness, cost-benefit or cost-consequence
+Hayden 2013
+Jill A. Hayden, Danielle A. van der Windt, Jennifer L. Cartwright, Pierre Côté, Claire
+Bombardier. Assessing Bias in Studies of Prognostic Factors. Ann Intern Med.
+2013;158:280–286. doi: 10.7326/0003-4819-158-4-201302190-00009
+Higgins 2011
+Higgins JPT, Green S (editors) (2011) Cochrane Handbook for Systematic Reviews
+of Interventions Version 5.1.0 [updated March 2011] The Cochrane Collaboration.
+Available from www.handbook.cochrane.org (accessed 15 June 2018)

@@ -1,0 +1,26 @@
+======================================================================
+  Topic: Difficulty breathing
+======================================================================
+  Source Document: Intrapartum Care for Women with Medical Conditions (NG121)
+  Source: NICE
+  Document URL: https://www.ncbi.nlm.nih.gov/books/NBK576723/bin/bm1.pdf
+  Keywords: breathing, dyspnea, shortness of breath, respiratory distress, tachypnea, wheezing, stridor, asthma, respiratory failure
+  Extracted: 2026-07-21 07:24:23
+======================================================================
+
+o anaesthesia and analgesia
+o management of the third stage of labour
+ Intrapartum care for women with asthma:
+o analgesia
+o use of prostaglandins and other uterotonics
+[D] Intrapartum Analgesia What are the risks and benefits Intervention
+care for women of central neuraxial analgesia
+with asthma compared with systemic
+analgesia, inhaled analgesia or
+no analgesia for women with
+asthma in labour?
+[D] Intrapartum Use of What is the safety of drugs Intervention
+care for women prostaglandins and commonly used in labour in
+with asthma other uterotonics women with difficult asthma,
+including prostaglandins for
+Intrapartum care for women with existing medical conditions or obstetric complications

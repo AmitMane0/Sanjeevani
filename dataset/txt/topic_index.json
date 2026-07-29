@@ -1,0 +1,3379 @@
+{
+  "generated": "2026-07-21T07:25:41.814217",
+  "total_topics": 18,
+  "topics": {
+    "Emergency warning signs (red flags)": {
+      "keywords": [
+        "emergency",
+        "red flag",
+        "warning sign",
+        "life-threatening",
+        "critical",
+        "urgent",
+        "danger",
+        "emergency department",
+        "triage",
+        "red flags",
+        "escalation",
+        "immediate",
+        "critical care"
+      ],
+      "matching_documents": [
+        {
+          "title": "Emergency and Injury Care at District Hospitals (NITI/AIIMS Study)",
+          "source": "AIIMS",
+          "full_text_file": "AIIMS_NITI_Emergency_Care_Study.txt",
+          "topic_files": [
+            "AIIMS_NITI_Emergency_Care_Study_Emergency_warning_signs_red_flags.txt"
+          ]
+        },
+        {
+          "title": "Consensus Guidelines: Febrile Child in Emergency Department",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Febrile_Child_Guidelines.txt",
+          "topic_files": [
+            "ICMR_Febrile_Child_Guidelines_Emergency_warning_signs_red_flags.txt"
+          ]
+        },
+        {
+          "title": "Neurology STWs - Epilepsy / Seizures",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Neurology_Epilepsy_Seizures.txt",
+          "topic_files": [
+            "ICMR_Neurology_Epilepsy_Seizures_Emergency_warning_signs_red_flags.txt"
+          ]
+        },
+        {
+          "title": "Neurology STWs - Headache",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Neurology_Headache.txt",
+          "topic_files": [
+            "ICMR_Neurology_Headache_Emergency_warning_signs_red_flags.txt"
+          ]
+        },
+        {
+          "title": "Neurology STWs - Neuro-infections",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Neurology_Neuroinfections.txt",
+          "topic_files": [
+            "ICMR_Neurology_Neuroinfections_Emergency_warning_signs_red_flags.txt"
+          ]
+        },
+        {
+          "title": "Neurology STWs - Stroke",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Neurology_Stroke.txt",
+          "topic_files": [
+            "ICMR_Neurology_Stroke_Emergency_warning_signs_red_flags.txt"
+          ]
+        },
+        {
+          "title": "OBG STWs - Antenatal Management",
+          "source": "ICMR",
+          "full_text_file": "ICMR_OBG_Antenatal_Management.txt",
+          "topic_files": [
+            "ICMR_OBG_Antenatal_Management_Emergency_warning_signs_red_flags.txt"
+          ]
+        },
+        {
+          "title": "OBG STWs - Post Partum Haemorrhage (PPH)",
+          "source": "ICMR",
+          "full_text_file": "ICMR_OBG_Postpartum_Haemorrhage.txt",
+          "topic_files": [
+            "ICMR_OBG_Postpartum_Haemorrhage_Emergency_warning_signs_red_flags.txt"
+          ]
+        },
+        {
+          "title": "Paediatrics STWs - Dengue Fever",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Paediatrics_Dengue_Fever.txt",
+          "topic_files": [
+            "ICMR_Paediatrics_Dengue_Fever_Emergency_warning_signs_red_flags.txt"
+          ]
+        },
+        {
+          "title": "Paediatrics STWs - Diarrhea Management",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Paediatrics_Diarrhea.txt",
+          "topic_files": [
+            "ICMR_Paediatrics_Diarrhea_Emergency_warning_signs_red_flags.txt"
+          ]
+        },
+        {
+          "title": "Paediatrics STWs - Sepsis and Septic Shock",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Paediatrics_Sepsis.txt",
+          "topic_files": [
+            "ICMR_Paediatrics_Sepsis_Emergency_warning_signs_red_flags.txt"
+          ]
+        },
+        {
+          "title": "STW Manual Volume 1 - Standard Treatment Workflows",
+          "source": "ICMR",
+          "full_text_file": "ICMR_STW_Manual_Volume1.txt",
+          "topic_files": [
+            "ICMR_STW_Manual_Volume1_Emergency_warning_signs_red_flags.txt"
+          ]
+        },
+        {
+          "title": "National Treatment Guidelines for Antimicrobial Use in Infectious Diseases",
+          "source": "NCDC",
+          "full_text_file": "NCDC_National_Treatment_Guidelines.txt",
+          "topic_files": [
+            "NCDC_National_Treatment_Guidelines_Emergency_warning_signs_red_flags.txt"
+          ]
+        },
+        {
+          "title": "Operational and Technical Guidelines on Emergency Care Services at District Hospital",
+          "source": "NHM",
+          "full_text_file": "NHM_Emergency_Care_District_Hospital.txt",
+          "topic_files": [
+            "NHM_Emergency_Care_District_Hospital_Emergency_warning_signs_red_flags.txt"
+          ]
+        },
+        {
+          "title": "Operational Guidelines for Management of Common Emergencies at HWC",
+          "source": "NHM",
+          "full_text_file": "NHM_Emergency_OGs_HWC.txt",
+          "topic_files": [
+            "NHM_Emergency_OGs_HWC_Emergency_warning_signs_red_flags.txt"
+          ]
+        },
+        {
+          "title": "IPHS Guidelines for District Hospitals (101-500 beds)",
+          "source": "NHM",
+          "full_text_file": "NHM_IPHS_District_Hospital.txt",
+          "topic_files": [
+            "NHM_IPHS_District_Hospital_Emergency_warning_signs_red_flags.txt"
+          ]
+        },
+        {
+          "title": "Intrapartum Care for Women with Medical Conditions (NG121)",
+          "source": "NICE",
+          "full_text_file": "NICE_NG121_Intrapartum_Care.txt",
+          "topic_files": [
+            "NICE_NG121_Intrapartum_Care_Emergency_warning_signs_red_flags.txt"
+          ]
+        },
+        {
+          "title": "Acute Abdominal Pain in Pregnancy",
+          "source": "NICE",
+          "full_text_file": "NICE_RCP_Pregnancy_Abdominal_Pain.txt",
+          "topic_files": [
+            "NICE_RCP_Pregnancy_Abdominal_Pain_Emergency_warning_signs_red_flags.txt"
+          ]
+        },
+        {
+          "title": "Clinical Guideline of Acute Stroke Management",
+          "source": "WHO",
+          "full_text_file": "WHO_Acute_Stroke_Guideline.txt",
+          "topic_files": [
+            "WHO_Acute_Stroke_Guideline_Emergency_warning_signs_red_flags.txt"
+          ]
+        },
+        {
+          "title": "Antibiotic Guidelines (Copenhagen)",
+          "source": "WHO",
+          "full_text_file": "WHO_Antibiotic_Guidelines.txt",
+          "topic_files": [
+            "WHO_Antibiotic_Guidelines_Emergency_warning_signs_red_flags.txt"
+          ]
+        },
+        {
+          "title": "Early Warning Alert and Response in Emergencies (EWAR)",
+          "source": "WHO",
+          "full_text_file": "WHO_EWAR_Emergencies.txt",
+          "topic_files": [
+            "WHO_EWAR_Emergencies_Emergency_warning_signs_red_flags.txt"
+          ]
+        },
+        {
+          "title": "Standard Treatment Protocol of Emergency Health Service Package",
+          "source": "WHO",
+          "full_text_file": "WHO_Emergency_Treatment_Protocol.txt",
+          "topic_files": [
+            "WHO_Emergency_Treatment_Protocol_Emergency_warning_signs_red_flags.txt"
+          ]
+        },
+        {
+          "title": "IMCI - Integrated Management of Childhood Illness (Booklet)",
+          "source": "WHO",
+          "full_text_file": "WHO_IMCI_Booklet_AFG.txt",
+          "topic_files": [
+            "WHO_IMCI_Booklet_AFG_Emergency_warning_signs_red_flags.txt"
+          ]
+        },
+        {
+          "title": "Integrated Management of Childhood Illness (IMCI) Chart Booklet",
+          "source": "WHO",
+          "full_text_file": "WHO_IMCI_Chart_Booklet.txt",
+          "topic_files": [
+            "WHO_IMCI_Chart_Booklet_Emergency_warning_signs_red_flags.txt"
+          ]
+        },
+        {
+          "title": "Integrated Management of Childhood Illness (ECU Edition)",
+          "source": "WHO",
+          "full_text_file": "WHO_IMCI_ECU_Edition.txt",
+          "topic_files": [
+            "WHO_IMCI_ECU_Edition_Emergency_warning_signs_red_flags.txt"
+          ]
+        }
+      ],
+      "document_count": 25
+    },
+    "Symptom assessment": {
+      "keywords": [
+        "symptom",
+        "assessment",
+        "evaluation",
+        "clinical signs",
+        "history",
+        "examination",
+        "presentation",
+        "complaint",
+        "clinical assessment",
+        "diagnostic"
+      ],
+      "matching_documents": [
+        {
+          "title": "Emergency and Injury Care at District Hospitals (NITI/AIIMS Study)",
+          "source": "AIIMS",
+          "full_text_file": "AIIMS_NITI_Emergency_Care_Study.txt",
+          "topic_files": [
+            "AIIMS_NITI_Emergency_Care_Study_Symptom_assessment.txt"
+          ]
+        },
+        {
+          "title": "Consensus Guidelines: Febrile Child in Emergency Department",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Febrile_Child_Guidelines.txt",
+          "topic_files": [
+            "ICMR_Febrile_Child_Guidelines_Symptom_assessment.txt"
+          ]
+        },
+        {
+          "title": "Neurology STWs - Acute Paralysis",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Neurology_Acute_Paralysis.txt",
+          "topic_files": [
+            "ICMR_Neurology_Acute_Paralysis_Symptom_assessment.txt"
+          ]
+        },
+        {
+          "title": "Neurology STWs - Epilepsy / Seizures",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Neurology_Epilepsy_Seizures.txt",
+          "topic_files": [
+            "ICMR_Neurology_Epilepsy_Seizures_Symptom_assessment.txt"
+          ]
+        },
+        {
+          "title": "Neurology STWs - Headache",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Neurology_Headache.txt",
+          "topic_files": [
+            "ICMR_Neurology_Headache_Symptom_assessment.txt"
+          ]
+        },
+        {
+          "title": "Neurology STWs - Neuro-infections",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Neurology_Neuroinfections.txt",
+          "topic_files": [
+            "ICMR_Neurology_Neuroinfections_Symptom_assessment.txt"
+          ]
+        },
+        {
+          "title": "Neurology STWs - Stroke",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Neurology_Stroke.txt",
+          "topic_files": [
+            "ICMR_Neurology_Stroke_Symptom_assessment.txt"
+          ]
+        },
+        {
+          "title": "OBG STWs - Antenatal Management",
+          "source": "ICMR",
+          "full_text_file": "ICMR_OBG_Antenatal_Management.txt",
+          "topic_files": [
+            "ICMR_OBG_Antenatal_Management_Symptom_assessment.txt"
+          ]
+        },
+        {
+          "title": "OBG STWs - Post Partum Haemorrhage (PPH)",
+          "source": "ICMR",
+          "full_text_file": "ICMR_OBG_Postpartum_Haemorrhage.txt",
+          "topic_files": [
+            "ICMR_OBG_Postpartum_Haemorrhage_Symptom_assessment.txt"
+          ]
+        },
+        {
+          "title": "Paediatrics STWs - Dengue Fever",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Paediatrics_Dengue_Fever.txt",
+          "topic_files": [
+            "ICMR_Paediatrics_Dengue_Fever_Symptom_assessment.txt"
+          ]
+        },
+        {
+          "title": "Paediatrics STWs - Diarrhea Management",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Paediatrics_Diarrhea.txt",
+          "topic_files": [
+            "ICMR_Paediatrics_Diarrhea_Symptom_assessment.txt"
+          ]
+        },
+        {
+          "title": "Paediatrics STWs - Sepsis and Septic Shock",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Paediatrics_Sepsis.txt",
+          "topic_files": [
+            "ICMR_Paediatrics_Sepsis_Symptom_assessment.txt"
+          ]
+        },
+        {
+          "title": "STW Manual Volume 1 - Standard Treatment Workflows",
+          "source": "ICMR",
+          "full_text_file": "ICMR_STW_Manual_Volume1.txt",
+          "topic_files": [
+            "ICMR_STW_Manual_Volume1_Symptom_assessment.txt"
+          ]
+        },
+        {
+          "title": "National Treatment Guidelines for Antimicrobial Use in Infectious Diseases",
+          "source": "NCDC",
+          "full_text_file": "NCDC_National_Treatment_Guidelines.txt",
+          "topic_files": [
+            "NCDC_National_Treatment_Guidelines_Symptom_assessment.txt"
+          ]
+        },
+        {
+          "title": "Operational and Technical Guidelines on Emergency Care Services at District Hospital",
+          "source": "NHM",
+          "full_text_file": "NHM_Emergency_Care_District_Hospital.txt",
+          "topic_files": [
+            "NHM_Emergency_Care_District_Hospital_Symptom_assessment.txt"
+          ]
+        },
+        {
+          "title": "Operational Guidelines for Management of Common Emergencies at HWC",
+          "source": "NHM",
+          "full_text_file": "NHM_Emergency_OGs_HWC.txt",
+          "topic_files": [
+            "NHM_Emergency_OGs_HWC_Symptom_assessment.txt"
+          ]
+        },
+        {
+          "title": "IPHS Guidelines for District Hospitals (101-500 beds)",
+          "source": "NHM",
+          "full_text_file": "NHM_IPHS_District_Hospital.txt",
+          "topic_files": [
+            "NHM_IPHS_District_Hospital_Symptom_assessment.txt"
+          ]
+        },
+        {
+          "title": "Intrapartum Care for Women with Medical Conditions (NG121)",
+          "source": "NICE",
+          "full_text_file": "NICE_NG121_Intrapartum_Care.txt",
+          "topic_files": [
+            "NICE_NG121_Intrapartum_Care_Symptom_assessment.txt"
+          ]
+        },
+        {
+          "title": "Acute Abdominal Pain in Pregnancy",
+          "source": "NICE",
+          "full_text_file": "NICE_RCP_Pregnancy_Abdominal_Pain.txt",
+          "topic_files": [
+            "NICE_RCP_Pregnancy_Abdominal_Pain_Symptom_assessment.txt"
+          ]
+        },
+        {
+          "title": "Clinical Guideline of Acute Stroke Management",
+          "source": "WHO",
+          "full_text_file": "WHO_Acute_Stroke_Guideline.txt",
+          "topic_files": [
+            "WHO_Acute_Stroke_Guideline_Symptom_assessment.txt"
+          ]
+        },
+        {
+          "title": "Antibiotic Guidelines (Copenhagen)",
+          "source": "WHO",
+          "full_text_file": "WHO_Antibiotic_Guidelines.txt",
+          "topic_files": [
+            "WHO_Antibiotic_Guidelines_Symptom_assessment.txt"
+          ]
+        },
+        {
+          "title": "Early Warning Alert and Response in Emergencies (EWAR)",
+          "source": "WHO",
+          "full_text_file": "WHO_EWAR_Emergencies.txt",
+          "topic_files": [
+            "WHO_EWAR_Emergencies_Symptom_assessment.txt"
+          ]
+        },
+        {
+          "title": "Standard Treatment Protocol of Emergency Health Service Package",
+          "source": "WHO",
+          "full_text_file": "WHO_Emergency_Treatment_Protocol.txt",
+          "topic_files": [
+            "WHO_Emergency_Treatment_Protocol_Symptom_assessment.txt"
+          ]
+        },
+        {
+          "title": "IMCI - Integrated Management of Childhood Illness (Booklet)",
+          "source": "WHO",
+          "full_text_file": "WHO_IMCI_Booklet_AFG.txt",
+          "topic_files": [
+            "WHO_IMCI_Booklet_AFG_Symptom_assessment.txt"
+          ]
+        },
+        {
+          "title": "Integrated Management of Childhood Illness (IMCI) Chart Booklet",
+          "source": "WHO",
+          "full_text_file": "WHO_IMCI_Chart_Booklet.txt",
+          "topic_files": [
+            "WHO_IMCI_Chart_Booklet_Symptom_assessment.txt"
+          ]
+        },
+        {
+          "title": "Integrated Management of Childhood Illness (ECU Edition)",
+          "source": "WHO",
+          "full_text_file": "WHO_IMCI_ECU_Edition.txt",
+          "topic_files": [
+            "WHO_IMCI_ECU_Edition_Symptom_assessment.txt"
+          ]
+        }
+      ],
+      "document_count": 26
+    },
+    "Primary care guidance": {
+      "keywords": [
+        "primary care",
+        "general practice",
+        "community health",
+        "outpatient",
+        "clinic",
+        "general practitioner",
+        "HWC",
+        "health centre",
+        "first line",
+        "initial management"
+      ],
+      "matching_documents": [
+        {
+          "title": "Emergency and Injury Care at District Hospitals (NITI/AIIMS Study)",
+          "source": "AIIMS",
+          "full_text_file": "AIIMS_NITI_Emergency_Care_Study.txt",
+          "topic_files": [
+            "AIIMS_NITI_Emergency_Care_Study_Primary_care_guidance.txt"
+          ]
+        },
+        {
+          "title": "Consensus Guidelines: Febrile Child in Emergency Department",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Febrile_Child_Guidelines.txt",
+          "topic_files": [
+            "ICMR_Febrile_Child_Guidelines_Primary_care_guidance.txt"
+          ]
+        },
+        {
+          "title": "Neurology STWs - Epilepsy / Seizures",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Neurology_Epilepsy_Seizures.txt",
+          "topic_files": [
+            "ICMR_Neurology_Epilepsy_Seizures_Primary_care_guidance.txt"
+          ]
+        },
+        {
+          "title": "Neurology STWs - Neuro-infections",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Neurology_Neuroinfections.txt",
+          "topic_files": [
+            "ICMR_Neurology_Neuroinfections_Primary_care_guidance.txt"
+          ]
+        },
+        {
+          "title": "Paediatrics STWs - Dengue Fever",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Paediatrics_Dengue_Fever.txt",
+          "topic_files": [
+            "ICMR_Paediatrics_Dengue_Fever_Primary_care_guidance.txt"
+          ]
+        },
+        {
+          "title": "Paediatrics STWs - Diarrhea Management",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Paediatrics_Diarrhea.txt",
+          "topic_files": [
+            "ICMR_Paediatrics_Diarrhea_Primary_care_guidance.txt"
+          ]
+        },
+        {
+          "title": "STW Manual Volume 1 - Standard Treatment Workflows",
+          "source": "ICMR",
+          "full_text_file": "ICMR_STW_Manual_Volume1.txt",
+          "topic_files": [
+            "ICMR_STW_Manual_Volume1_Primary_care_guidance.txt"
+          ]
+        },
+        {
+          "title": "National Treatment Guidelines for Antimicrobial Use in Infectious Diseases",
+          "source": "NCDC",
+          "full_text_file": "NCDC_National_Treatment_Guidelines.txt",
+          "topic_files": [
+            "NCDC_National_Treatment_Guidelines_Primary_care_guidance.txt"
+          ]
+        },
+        {
+          "title": "Operational and Technical Guidelines on Emergency Care Services at District Hospital",
+          "source": "NHM",
+          "full_text_file": "NHM_Emergency_Care_District_Hospital.txt",
+          "topic_files": [
+            "NHM_Emergency_Care_District_Hospital_Primary_care_guidance.txt"
+          ]
+        },
+        {
+          "title": "Operational Guidelines for Management of Common Emergencies at HWC",
+          "source": "NHM",
+          "full_text_file": "NHM_Emergency_OGs_HWC.txt",
+          "topic_files": [
+            "NHM_Emergency_OGs_HWC_Primary_care_guidance.txt"
+          ]
+        },
+        {
+          "title": "IPHS Guidelines for District Hospitals (101-500 beds)",
+          "source": "NHM",
+          "full_text_file": "NHM_IPHS_District_Hospital.txt",
+          "topic_files": [
+            "NHM_IPHS_District_Hospital_Primary_care_guidance.txt"
+          ]
+        },
+        {
+          "title": "Intrapartum Care for Women with Medical Conditions (NG121)",
+          "source": "NICE",
+          "full_text_file": "NICE_NG121_Intrapartum_Care.txt",
+          "topic_files": [
+            "NICE_NG121_Intrapartum_Care_Primary_care_guidance.txt"
+          ]
+        },
+        {
+          "title": "Acute Abdominal Pain in Pregnancy",
+          "source": "NICE",
+          "full_text_file": "NICE_RCP_Pregnancy_Abdominal_Pain.txt",
+          "topic_files": [
+            "NICE_RCP_Pregnancy_Abdominal_Pain_Primary_care_guidance.txt"
+          ]
+        },
+        {
+          "title": "Clinical Guideline of Acute Stroke Management",
+          "source": "WHO",
+          "full_text_file": "WHO_Acute_Stroke_Guideline.txt",
+          "topic_files": [
+            "WHO_Acute_Stroke_Guideline_Primary_care_guidance.txt"
+          ]
+        },
+        {
+          "title": "Antibiotic Guidelines (Copenhagen)",
+          "source": "WHO",
+          "full_text_file": "WHO_Antibiotic_Guidelines.txt",
+          "topic_files": [
+            "WHO_Antibiotic_Guidelines_Primary_care_guidance.txt"
+          ]
+        },
+        {
+          "title": "Early Warning Alert and Response in Emergencies (EWAR)",
+          "source": "WHO",
+          "full_text_file": "WHO_EWAR_Emergencies.txt",
+          "topic_files": [
+            "WHO_EWAR_Emergencies_Primary_care_guidance.txt"
+          ]
+        },
+        {
+          "title": "Standard Treatment Protocol of Emergency Health Service Package",
+          "source": "WHO",
+          "full_text_file": "WHO_Emergency_Treatment_Protocol.txt",
+          "topic_files": [
+            "WHO_Emergency_Treatment_Protocol_Primary_care_guidance.txt"
+          ]
+        },
+        {
+          "title": "IMCI - Integrated Management of Childhood Illness (Booklet)",
+          "source": "WHO",
+          "full_text_file": "WHO_IMCI_Booklet_AFG.txt",
+          "topic_files": [
+            "WHO_IMCI_Booklet_AFG_Primary_care_guidance.txt"
+          ]
+        },
+        {
+          "title": "Integrated Management of Childhood Illness (IMCI) Chart Booklet",
+          "source": "WHO",
+          "full_text_file": "WHO_IMCI_Chart_Booklet.txt",
+          "topic_files": [
+            "WHO_IMCI_Chart_Booklet_Primary_care_guidance.txt"
+          ]
+        },
+        {
+          "title": "Integrated Management of Childhood Illness (ECU Edition)",
+          "source": "WHO",
+          "full_text_file": "WHO_IMCI_ECU_Edition.txt",
+          "topic_files": [
+            "WHO_IMCI_ECU_Edition_Primary_care_guidance.txt"
+          ]
+        }
+      ],
+      "document_count": 20
+    },
+    "Referral recommendations": {
+      "keywords": [
+        "referral",
+        "transfer",
+        "specialist",
+        "hospital",
+        "secondary care",
+        "tertiary care",
+        "higher centre",
+        "consultation",
+        "escalation",
+        "admission"
+      ],
+      "matching_documents": [
+        {
+          "title": "Emergency and Injury Care at District Hospitals (NITI/AIIMS Study)",
+          "source": "AIIMS",
+          "full_text_file": "AIIMS_NITI_Emergency_Care_Study.txt",
+          "topic_files": [
+            "AIIMS_NITI_Emergency_Care_Study_Referral_recommendations.txt"
+          ]
+        },
+        {
+          "title": "Consensus Guidelines: Febrile Child in Emergency Department",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Febrile_Child_Guidelines.txt",
+          "topic_files": [
+            "ICMR_Febrile_Child_Guidelines_Referral_recommendations.txt"
+          ]
+        },
+        {
+          "title": "Neurology STWs - Acute Paralysis",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Neurology_Acute_Paralysis.txt",
+          "topic_files": [
+            "ICMR_Neurology_Acute_Paralysis_Referral_recommendations.txt"
+          ]
+        },
+        {
+          "title": "Neurology STWs - Epilepsy / Seizures",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Neurology_Epilepsy_Seizures.txt",
+          "topic_files": [
+            "ICMR_Neurology_Epilepsy_Seizures_Referral_recommendations.txt"
+          ]
+        },
+        {
+          "title": "Neurology STWs - Headache",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Neurology_Headache.txt",
+          "topic_files": [
+            "ICMR_Neurology_Headache_Referral_recommendations.txt"
+          ]
+        },
+        {
+          "title": "Neurology STWs - Neuro-infections",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Neurology_Neuroinfections.txt",
+          "topic_files": [
+            "ICMR_Neurology_Neuroinfections_Referral_recommendations.txt"
+          ]
+        },
+        {
+          "title": "Neurology STWs - Stroke",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Neurology_Stroke.txt",
+          "topic_files": [
+            "ICMR_Neurology_Stroke_Referral_recommendations.txt"
+          ]
+        },
+        {
+          "title": "OBG STWs - Antenatal Management",
+          "source": "ICMR",
+          "full_text_file": "ICMR_OBG_Antenatal_Management.txt",
+          "topic_files": [
+            "ICMR_OBG_Antenatal_Management_Referral_recommendations.txt"
+          ]
+        },
+        {
+          "title": "OBG STWs - Post Partum Haemorrhage (PPH)",
+          "source": "ICMR",
+          "full_text_file": "ICMR_OBG_Postpartum_Haemorrhage.txt",
+          "topic_files": [
+            "ICMR_OBG_Postpartum_Haemorrhage_Referral_recommendations.txt"
+          ]
+        },
+        {
+          "title": "Paediatrics STWs - Dengue Fever",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Paediatrics_Dengue_Fever.txt",
+          "topic_files": [
+            "ICMR_Paediatrics_Dengue_Fever_Referral_recommendations.txt"
+          ]
+        },
+        {
+          "title": "Paediatrics STWs - Diarrhea Management",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Paediatrics_Diarrhea.txt",
+          "topic_files": [
+            "ICMR_Paediatrics_Diarrhea_Referral_recommendations.txt"
+          ]
+        },
+        {
+          "title": "Paediatrics STWs - Sepsis and Septic Shock",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Paediatrics_Sepsis.txt",
+          "topic_files": [
+            "ICMR_Paediatrics_Sepsis_Referral_recommendations.txt"
+          ]
+        },
+        {
+          "title": "STW Manual Volume 1 - Standard Treatment Workflows",
+          "source": "ICMR",
+          "full_text_file": "ICMR_STW_Manual_Volume1.txt",
+          "topic_files": [
+            "ICMR_STW_Manual_Volume1_Referral_recommendations.txt"
+          ]
+        },
+        {
+          "title": "National Treatment Guidelines for Antimicrobial Use in Infectious Diseases",
+          "source": "NCDC",
+          "full_text_file": "NCDC_National_Treatment_Guidelines.txt",
+          "topic_files": [
+            "NCDC_National_Treatment_Guidelines_Referral_recommendations.txt"
+          ]
+        },
+        {
+          "title": "Operational and Technical Guidelines on Emergency Care Services at District Hospital",
+          "source": "NHM",
+          "full_text_file": "NHM_Emergency_Care_District_Hospital.txt",
+          "topic_files": [
+            "NHM_Emergency_Care_District_Hospital_Referral_recommendations.txt"
+          ]
+        },
+        {
+          "title": "Operational Guidelines for Management of Common Emergencies at HWC",
+          "source": "NHM",
+          "full_text_file": "NHM_Emergency_OGs_HWC.txt",
+          "topic_files": [
+            "NHM_Emergency_OGs_HWC_Referral_recommendations.txt"
+          ]
+        },
+        {
+          "title": "IPHS Guidelines for District Hospitals (101-500 beds)",
+          "source": "NHM",
+          "full_text_file": "NHM_IPHS_District_Hospital.txt",
+          "topic_files": [
+            "NHM_IPHS_District_Hospital_Referral_recommendations.txt"
+          ]
+        },
+        {
+          "title": "Intrapartum Care for Women with Medical Conditions (NG121)",
+          "source": "NICE",
+          "full_text_file": "NICE_NG121_Intrapartum_Care.txt",
+          "topic_files": [
+            "NICE_NG121_Intrapartum_Care_Referral_recommendations.txt"
+          ]
+        },
+        {
+          "title": "Acute Abdominal Pain in Pregnancy",
+          "source": "NICE",
+          "full_text_file": "NICE_RCP_Pregnancy_Abdominal_Pain.txt",
+          "topic_files": [
+            "NICE_RCP_Pregnancy_Abdominal_Pain_Referral_recommendations.txt"
+          ]
+        },
+        {
+          "title": "Clinical Guideline of Acute Stroke Management",
+          "source": "WHO",
+          "full_text_file": "WHO_Acute_Stroke_Guideline.txt",
+          "topic_files": [
+            "WHO_Acute_Stroke_Guideline_Referral_recommendations.txt"
+          ]
+        },
+        {
+          "title": "Antibiotic Guidelines (Copenhagen)",
+          "source": "WHO",
+          "full_text_file": "WHO_Antibiotic_Guidelines.txt",
+          "topic_files": [
+            "WHO_Antibiotic_Guidelines_Referral_recommendations.txt"
+          ]
+        },
+        {
+          "title": "Early Warning Alert and Response in Emergencies (EWAR)",
+          "source": "WHO",
+          "full_text_file": "WHO_EWAR_Emergencies.txt",
+          "topic_files": [
+            "WHO_EWAR_Emergencies_Referral_recommendations.txt"
+          ]
+        },
+        {
+          "title": "Standard Treatment Protocol of Emergency Health Service Package",
+          "source": "WHO",
+          "full_text_file": "WHO_Emergency_Treatment_Protocol.txt",
+          "topic_files": [
+            "WHO_Emergency_Treatment_Protocol_Referral_recommendations.txt"
+          ]
+        },
+        {
+          "title": "IMCI - Integrated Management of Childhood Illness (Booklet)",
+          "source": "WHO",
+          "full_text_file": "WHO_IMCI_Booklet_AFG.txt",
+          "topic_files": [
+            "WHO_IMCI_Booklet_AFG_Referral_recommendations.txt"
+          ]
+        },
+        {
+          "title": "Integrated Management of Childhood Illness (IMCI) Chart Booklet",
+          "source": "WHO",
+          "full_text_file": "WHO_IMCI_Chart_Booklet.txt",
+          "topic_files": [
+            "WHO_IMCI_Chart_Booklet_Referral_recommendations.txt"
+          ]
+        },
+        {
+          "title": "Integrated Management of Childhood Illness (ECU Edition)",
+          "source": "WHO",
+          "full_text_file": "WHO_IMCI_ECU_Edition.txt",
+          "topic_files": [
+            "WHO_IMCI_ECU_Edition_Referral_recommendations.txt"
+          ]
+        }
+      ],
+      "document_count": 26
+    },
+    "Home-care advice": {
+      "keywords": [
+        "home care",
+        "self-care",
+        "home management",
+        "home remedy",
+        "oral rehydration",
+        "rest",
+        "monitoring",
+        "follow-up",
+        "home treatment",
+        "conservative management"
+      ],
+      "matching_documents": [
+        {
+          "title": "Emergency and Injury Care at District Hospitals (NITI/AIIMS Study)",
+          "source": "AIIMS",
+          "full_text_file": "AIIMS_NITI_Emergency_Care_Study.txt",
+          "topic_files": [
+            "AIIMS_NITI_Emergency_Care_Study_Home-care_advice.txt"
+          ]
+        },
+        {
+          "title": "Neurology STWs - Acute Paralysis",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Neurology_Acute_Paralysis.txt",
+          "topic_files": [
+            "ICMR_Neurology_Acute_Paralysis_Home-care_advice.txt"
+          ]
+        },
+        {
+          "title": "Neurology STWs - Epilepsy / Seizures",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Neurology_Epilepsy_Seizures.txt",
+          "topic_files": [
+            "ICMR_Neurology_Epilepsy_Seizures_Home-care_advice.txt"
+          ]
+        },
+        {
+          "title": "Neurology STWs - Neuro-infections",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Neurology_Neuroinfections.txt",
+          "topic_files": [
+            "ICMR_Neurology_Neuroinfections_Home-care_advice.txt"
+          ]
+        },
+        {
+          "title": "Neurology STWs - Stroke",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Neurology_Stroke.txt",
+          "topic_files": [
+            "ICMR_Neurology_Stroke_Home-care_advice.txt"
+          ]
+        },
+        {
+          "title": "OBG STWs - Antenatal Management",
+          "source": "ICMR",
+          "full_text_file": "ICMR_OBG_Antenatal_Management.txt",
+          "topic_files": [
+            "ICMR_OBG_Antenatal_Management_Home-care_advice.txt"
+          ]
+        },
+        {
+          "title": "OBG STWs - Post Partum Haemorrhage (PPH)",
+          "source": "ICMR",
+          "full_text_file": "ICMR_OBG_Postpartum_Haemorrhage.txt",
+          "topic_files": [
+            "ICMR_OBG_Postpartum_Haemorrhage_Home-care_advice.txt"
+          ]
+        },
+        {
+          "title": "Paediatrics STWs - Dengue Fever",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Paediatrics_Dengue_Fever.txt",
+          "topic_files": [
+            "ICMR_Paediatrics_Dengue_Fever_Home-care_advice.txt"
+          ]
+        },
+        {
+          "title": "Paediatrics STWs - Diarrhea Management",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Paediatrics_Diarrhea.txt",
+          "topic_files": [
+            "ICMR_Paediatrics_Diarrhea_Home-care_advice.txt"
+          ]
+        },
+        {
+          "title": "Paediatrics STWs - Sepsis and Septic Shock",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Paediatrics_Sepsis.txt",
+          "topic_files": [
+            "ICMR_Paediatrics_Sepsis_Home-care_advice.txt"
+          ]
+        },
+        {
+          "title": "STW Manual Volume 1 - Standard Treatment Workflows",
+          "source": "ICMR",
+          "full_text_file": "ICMR_STW_Manual_Volume1.txt",
+          "topic_files": [
+            "ICMR_STW_Manual_Volume1_Home-care_advice.txt"
+          ]
+        },
+        {
+          "title": "National Treatment Guidelines for Antimicrobial Use in Infectious Diseases",
+          "source": "NCDC",
+          "full_text_file": "NCDC_National_Treatment_Guidelines.txt",
+          "topic_files": [
+            "NCDC_National_Treatment_Guidelines_Home-care_advice.txt"
+          ]
+        },
+        {
+          "title": "Operational and Technical Guidelines on Emergency Care Services at District Hospital",
+          "source": "NHM",
+          "full_text_file": "NHM_Emergency_Care_District_Hospital.txt",
+          "topic_files": [
+            "NHM_Emergency_Care_District_Hospital_Home-care_advice.txt"
+          ]
+        },
+        {
+          "title": "Operational Guidelines for Management of Common Emergencies at HWC",
+          "source": "NHM",
+          "full_text_file": "NHM_Emergency_OGs_HWC.txt",
+          "topic_files": [
+            "NHM_Emergency_OGs_HWC_Home-care_advice.txt"
+          ]
+        },
+        {
+          "title": "IPHS Guidelines for District Hospitals (101-500 beds)",
+          "source": "NHM",
+          "full_text_file": "NHM_IPHS_District_Hospital.txt",
+          "topic_files": [
+            "NHM_IPHS_District_Hospital_Home-care_advice.txt"
+          ]
+        },
+        {
+          "title": "Intrapartum Care for Women with Medical Conditions (NG121)",
+          "source": "NICE",
+          "full_text_file": "NICE_NG121_Intrapartum_Care.txt",
+          "topic_files": [
+            "NICE_NG121_Intrapartum_Care_Home-care_advice.txt"
+          ]
+        },
+        {
+          "title": "Acute Abdominal Pain in Pregnancy",
+          "source": "NICE",
+          "full_text_file": "NICE_RCP_Pregnancy_Abdominal_Pain.txt",
+          "topic_files": [
+            "NICE_RCP_Pregnancy_Abdominal_Pain_Home-care_advice.txt"
+          ]
+        },
+        {
+          "title": "Clinical Guideline of Acute Stroke Management",
+          "source": "WHO",
+          "full_text_file": "WHO_Acute_Stroke_Guideline.txt",
+          "topic_files": [
+            "WHO_Acute_Stroke_Guideline_Home-care_advice.txt"
+          ]
+        },
+        {
+          "title": "Antibiotic Guidelines (Copenhagen)",
+          "source": "WHO",
+          "full_text_file": "WHO_Antibiotic_Guidelines.txt",
+          "topic_files": [
+            "WHO_Antibiotic_Guidelines_Home-care_advice.txt"
+          ]
+        },
+        {
+          "title": "Early Warning Alert and Response in Emergencies (EWAR)",
+          "source": "WHO",
+          "full_text_file": "WHO_EWAR_Emergencies.txt",
+          "topic_files": [
+            "WHO_EWAR_Emergencies_Home-care_advice.txt"
+          ]
+        },
+        {
+          "title": "Standard Treatment Protocol of Emergency Health Service Package",
+          "source": "WHO",
+          "full_text_file": "WHO_Emergency_Treatment_Protocol.txt",
+          "topic_files": [
+            "WHO_Emergency_Treatment_Protocol_Home-care_advice.txt"
+          ]
+        },
+        {
+          "title": "IMCI - Integrated Management of Childhood Illness (Booklet)",
+          "source": "WHO",
+          "full_text_file": "WHO_IMCI_Booklet_AFG.txt",
+          "topic_files": [
+            "WHO_IMCI_Booklet_AFG_Home-care_advice.txt"
+          ]
+        },
+        {
+          "title": "Integrated Management of Childhood Illness (IMCI) Chart Booklet",
+          "source": "WHO",
+          "full_text_file": "WHO_IMCI_Chart_Booklet.txt",
+          "topic_files": [
+            "WHO_IMCI_Chart_Booklet_Home-care_advice.txt"
+          ]
+        },
+        {
+          "title": "Integrated Management of Childhood Illness (ECU Edition)",
+          "source": "WHO",
+          "full_text_file": "WHO_IMCI_ECU_Edition.txt",
+          "topic_files": [
+            "WHO_IMCI_ECU_Edition_Home-care_advice.txt"
+          ]
+        }
+      ],
+      "document_count": 24
+    },
+    "Maternal and child health": {
+      "keywords": [
+        "maternal",
+        "pregnancy",
+        "antenatal",
+        "postnatal",
+        "child",
+        "paediatric",
+        "neonatal",
+        "newborn",
+        "infant",
+        "IMCI",
+        "obstetric",
+        "gynecological",
+        "prenatal",
+        "perinatal"
+      ],
+      "matching_documents": [
+        {
+          "title": "Emergency and Injury Care at District Hospitals (NITI/AIIMS Study)",
+          "source": "AIIMS",
+          "full_text_file": "AIIMS_NITI_Emergency_Care_Study.txt",
+          "topic_files": [
+            "AIIMS_NITI_Emergency_Care_Study_Maternal_and_child_health.txt"
+          ]
+        },
+        {
+          "title": "Consensus Guidelines: Febrile Child in Emergency Department",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Febrile_Child_Guidelines.txt",
+          "topic_files": [
+            "ICMR_Febrile_Child_Guidelines_Maternal_and_child_health.txt"
+          ]
+        },
+        {
+          "title": "Neurology STWs - Epilepsy / Seizures",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Neurology_Epilepsy_Seizures.txt",
+          "topic_files": [
+            "ICMR_Neurology_Epilepsy_Seizures_Maternal_and_child_health.txt"
+          ]
+        },
+        {
+          "title": "Neurology STWs - Headache",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Neurology_Headache.txt",
+          "topic_files": [
+            "ICMR_Neurology_Headache_Maternal_and_child_health.txt"
+          ]
+        },
+        {
+          "title": "Neurology STWs - Stroke",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Neurology_Stroke.txt",
+          "topic_files": [
+            "ICMR_Neurology_Stroke_Maternal_and_child_health.txt"
+          ]
+        },
+        {
+          "title": "OBG STWs - Antenatal Management",
+          "source": "ICMR",
+          "full_text_file": "ICMR_OBG_Antenatal_Management.txt",
+          "topic_files": [
+            "ICMR_OBG_Antenatal_Management_Maternal_and_child_health.txt"
+          ]
+        },
+        {
+          "title": "Paediatrics STWs - Diarrhea Management",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Paediatrics_Diarrhea.txt",
+          "topic_files": [
+            "ICMR_Paediatrics_Diarrhea_Maternal_and_child_health.txt"
+          ]
+        },
+        {
+          "title": "Paediatrics STWs - Sepsis and Septic Shock",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Paediatrics_Sepsis.txt",
+          "topic_files": [
+            "ICMR_Paediatrics_Sepsis_Maternal_and_child_health.txt"
+          ]
+        },
+        {
+          "title": "STW Manual Volume 1 - Standard Treatment Workflows",
+          "source": "ICMR",
+          "full_text_file": "ICMR_STW_Manual_Volume1.txt",
+          "topic_files": [
+            "ICMR_STW_Manual_Volume1_Maternal_and_child_health.txt"
+          ]
+        },
+        {
+          "title": "National Treatment Guidelines for Antimicrobial Use in Infectious Diseases",
+          "source": "NCDC",
+          "full_text_file": "NCDC_National_Treatment_Guidelines.txt",
+          "topic_files": [
+            "NCDC_National_Treatment_Guidelines_Maternal_and_child_health.txt"
+          ]
+        },
+        {
+          "title": "Operational and Technical Guidelines on Emergency Care Services at District Hospital",
+          "source": "NHM",
+          "full_text_file": "NHM_Emergency_Care_District_Hospital.txt",
+          "topic_files": [
+            "NHM_Emergency_Care_District_Hospital_Maternal_and_child_health.txt"
+          ]
+        },
+        {
+          "title": "Operational Guidelines for Management of Common Emergencies at HWC",
+          "source": "NHM",
+          "full_text_file": "NHM_Emergency_OGs_HWC.txt",
+          "topic_files": [
+            "NHM_Emergency_OGs_HWC_Maternal_and_child_health.txt"
+          ]
+        },
+        {
+          "title": "IPHS Guidelines for District Hospitals (101-500 beds)",
+          "source": "NHM",
+          "full_text_file": "NHM_IPHS_District_Hospital.txt",
+          "topic_files": [
+            "NHM_IPHS_District_Hospital_Maternal_and_child_health.txt"
+          ]
+        },
+        {
+          "title": "Intrapartum Care for Women with Medical Conditions (NG121)",
+          "source": "NICE",
+          "full_text_file": "NICE_NG121_Intrapartum_Care.txt",
+          "topic_files": [
+            "NICE_NG121_Intrapartum_Care_Maternal_and_child_health.txt"
+          ]
+        },
+        {
+          "title": "Acute Abdominal Pain in Pregnancy",
+          "source": "NICE",
+          "full_text_file": "NICE_RCP_Pregnancy_Abdominal_Pain.txt",
+          "topic_files": [
+            "NICE_RCP_Pregnancy_Abdominal_Pain_Maternal_and_child_health.txt"
+          ]
+        },
+        {
+          "title": "Antibiotic Guidelines (Copenhagen)",
+          "source": "WHO",
+          "full_text_file": "WHO_Antibiotic_Guidelines.txt",
+          "topic_files": [
+            "WHO_Antibiotic_Guidelines_Maternal_and_child_health.txt"
+          ]
+        },
+        {
+          "title": "Early Warning Alert and Response in Emergencies (EWAR)",
+          "source": "WHO",
+          "full_text_file": "WHO_EWAR_Emergencies.txt",
+          "topic_files": [
+            "WHO_EWAR_Emergencies_Maternal_and_child_health.txt"
+          ]
+        },
+        {
+          "title": "Standard Treatment Protocol of Emergency Health Service Package",
+          "source": "WHO",
+          "full_text_file": "WHO_Emergency_Treatment_Protocol.txt",
+          "topic_files": [
+            "WHO_Emergency_Treatment_Protocol_Maternal_and_child_health.txt"
+          ]
+        },
+        {
+          "title": "IMCI - Integrated Management of Childhood Illness (Booklet)",
+          "source": "WHO",
+          "full_text_file": "WHO_IMCI_Booklet_AFG.txt",
+          "topic_files": [
+            "WHO_IMCI_Booklet_AFG_Maternal_and_child_health.txt"
+          ]
+        },
+        {
+          "title": "Integrated Management of Childhood Illness (IMCI) Chart Booklet",
+          "source": "WHO",
+          "full_text_file": "WHO_IMCI_Chart_Booklet.txt",
+          "topic_files": [
+            "WHO_IMCI_Chart_Booklet_Maternal_and_child_health.txt"
+          ]
+        },
+        {
+          "title": "Integrated Management of Childhood Illness (ECU Edition)",
+          "source": "WHO",
+          "full_text_file": "WHO_IMCI_ECU_Edition.txt",
+          "topic_files": [
+            "WHO_IMCI_ECU_Edition_Maternal_and_child_health.txt"
+          ]
+        }
+      ],
+      "document_count": 21
+    },
+    "Common infectious diseases": {
+      "keywords": [
+        "infectious",
+        "infection",
+        "bacterial",
+        "viral",
+        "antimicrobial",
+        "antibiotic",
+        "epidemic",
+        "outbreak",
+        "sepsis",
+        "dengue",
+        "malaria",
+        "typhoid",
+        "cholera"
+      ],
+      "matching_documents": [
+        {
+          "title": "Emergency and Injury Care at District Hospitals (NITI/AIIMS Study)",
+          "source": "AIIMS",
+          "full_text_file": "AIIMS_NITI_Emergency_Care_Study.txt",
+          "topic_files": [
+            "AIIMS_NITI_Emergency_Care_Study_Common_infectious_diseases.txt"
+          ]
+        },
+        {
+          "title": "Consensus Guidelines: Febrile Child in Emergency Department",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Febrile_Child_Guidelines.txt",
+          "topic_files": [
+            "ICMR_Febrile_Child_Guidelines_Common_infectious_diseases.txt"
+          ]
+        },
+        {
+          "title": "Neurology STWs - Epilepsy / Seizures",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Neurology_Epilepsy_Seizures.txt",
+          "topic_files": [
+            "ICMR_Neurology_Epilepsy_Seizures_Common_infectious_diseases.txt"
+          ]
+        },
+        {
+          "title": "Neurology STWs - Headache",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Neurology_Headache.txt",
+          "topic_files": [
+            "ICMR_Neurology_Headache_Common_infectious_diseases.txt"
+          ]
+        },
+        {
+          "title": "Neurology STWs - Neuro-infections",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Neurology_Neuroinfections.txt",
+          "topic_files": [
+            "ICMR_Neurology_Neuroinfections_Common_infectious_diseases.txt"
+          ]
+        },
+        {
+          "title": "OBG STWs - Antenatal Management",
+          "source": "ICMR",
+          "full_text_file": "ICMR_OBG_Antenatal_Management.txt",
+          "topic_files": [
+            "ICMR_OBG_Antenatal_Management_Common_infectious_diseases.txt"
+          ]
+        },
+        {
+          "title": "Paediatrics STWs - Dengue Fever",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Paediatrics_Dengue_Fever.txt",
+          "topic_files": [
+            "ICMR_Paediatrics_Dengue_Fever_Common_infectious_diseases.txt"
+          ]
+        },
+        {
+          "title": "Paediatrics STWs - Diarrhea Management",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Paediatrics_Diarrhea.txt",
+          "topic_files": [
+            "ICMR_Paediatrics_Diarrhea_Common_infectious_diseases.txt"
+          ]
+        },
+        {
+          "title": "Paediatrics STWs - Sepsis and Septic Shock",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Paediatrics_Sepsis.txt",
+          "topic_files": [
+            "ICMR_Paediatrics_Sepsis_Common_infectious_diseases.txt"
+          ]
+        },
+        {
+          "title": "STW Manual Volume 1 - Standard Treatment Workflows",
+          "source": "ICMR",
+          "full_text_file": "ICMR_STW_Manual_Volume1.txt",
+          "topic_files": [
+            "ICMR_STW_Manual_Volume1_Common_infectious_diseases.txt"
+          ]
+        },
+        {
+          "title": "National Treatment Guidelines for Antimicrobial Use in Infectious Diseases",
+          "source": "NCDC",
+          "full_text_file": "NCDC_National_Treatment_Guidelines.txt",
+          "topic_files": [
+            "NCDC_National_Treatment_Guidelines_Common_infectious_diseases.txt"
+          ]
+        },
+        {
+          "title": "Operational and Technical Guidelines on Emergency Care Services at District Hospital",
+          "source": "NHM",
+          "full_text_file": "NHM_Emergency_Care_District_Hospital.txt",
+          "topic_files": [
+            "NHM_Emergency_Care_District_Hospital_Common_infectious_diseases.txt"
+          ]
+        },
+        {
+          "title": "Operational Guidelines for Management of Common Emergencies at HWC",
+          "source": "NHM",
+          "full_text_file": "NHM_Emergency_OGs_HWC.txt",
+          "topic_files": [
+            "NHM_Emergency_OGs_HWC_Common_infectious_diseases.txt"
+          ]
+        },
+        {
+          "title": "IPHS Guidelines for District Hospitals (101-500 beds)",
+          "source": "NHM",
+          "full_text_file": "NHM_IPHS_District_Hospital.txt",
+          "topic_files": [
+            "NHM_IPHS_District_Hospital_Common_infectious_diseases.txt"
+          ]
+        },
+        {
+          "title": "Intrapartum Care for Women with Medical Conditions (NG121)",
+          "source": "NICE",
+          "full_text_file": "NICE_NG121_Intrapartum_Care.txt",
+          "topic_files": [
+            "NICE_NG121_Intrapartum_Care_Common_infectious_diseases.txt"
+          ]
+        },
+        {
+          "title": "Acute Abdominal Pain in Pregnancy",
+          "source": "NICE",
+          "full_text_file": "NICE_RCP_Pregnancy_Abdominal_Pain.txt",
+          "topic_files": [
+            "NICE_RCP_Pregnancy_Abdominal_Pain_Common_infectious_diseases.txt"
+          ]
+        },
+        {
+          "title": "Clinical Guideline of Acute Stroke Management",
+          "source": "WHO",
+          "full_text_file": "WHO_Acute_Stroke_Guideline.txt",
+          "topic_files": [
+            "WHO_Acute_Stroke_Guideline_Common_infectious_diseases.txt"
+          ]
+        },
+        {
+          "title": "Antibiotic Guidelines (Copenhagen)",
+          "source": "WHO",
+          "full_text_file": "WHO_Antibiotic_Guidelines.txt",
+          "topic_files": [
+            "WHO_Antibiotic_Guidelines_Common_infectious_diseases.txt"
+          ]
+        },
+        {
+          "title": "Early Warning Alert and Response in Emergencies (EWAR)",
+          "source": "WHO",
+          "full_text_file": "WHO_EWAR_Emergencies.txt",
+          "topic_files": [
+            "WHO_EWAR_Emergencies_Common_infectious_diseases.txt"
+          ]
+        },
+        {
+          "title": "Standard Treatment Protocol of Emergency Health Service Package",
+          "source": "WHO",
+          "full_text_file": "WHO_Emergency_Treatment_Protocol.txt",
+          "topic_files": [
+            "WHO_Emergency_Treatment_Protocol_Common_infectious_diseases.txt"
+          ]
+        },
+        {
+          "title": "IMCI - Integrated Management of Childhood Illness (Booklet)",
+          "source": "WHO",
+          "full_text_file": "WHO_IMCI_Booklet_AFG.txt",
+          "topic_files": [
+            "WHO_IMCI_Booklet_AFG_Common_infectious_diseases.txt"
+          ]
+        },
+        {
+          "title": "Integrated Management of Childhood Illness (IMCI) Chart Booklet",
+          "source": "WHO",
+          "full_text_file": "WHO_IMCI_Chart_Booklet.txt",
+          "topic_files": [
+            "WHO_IMCI_Chart_Booklet_Common_infectious_diseases.txt"
+          ]
+        },
+        {
+          "title": "Integrated Management of Childhood Illness (ECU Edition)",
+          "source": "WHO",
+          "full_text_file": "WHO_IMCI_ECU_Edition.txt",
+          "topic_files": [
+            "WHO_IMCI_ECU_Edition_Common_infectious_diseases.txt"
+          ]
+        }
+      ],
+      "document_count": 23
+    },
+    "Fever": {
+      "keywords": [
+        "fever",
+        "pyrexia",
+        "hyperthermia",
+        "temperature",
+        "febrile",
+        "febrile child",
+        "fever management"
+      ],
+      "matching_documents": [
+        {
+          "title": "Emergency and Injury Care at District Hospitals (NITI/AIIMS Study)",
+          "source": "AIIMS",
+          "full_text_file": "AIIMS_NITI_Emergency_Care_Study.txt",
+          "topic_files": [
+            "AIIMS_NITI_Emergency_Care_Study_Fever.txt"
+          ]
+        },
+        {
+          "title": "Consensus Guidelines: Febrile Child in Emergency Department",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Febrile_Child_Guidelines.txt",
+          "topic_files": [
+            "ICMR_Febrile_Child_Guidelines_Fever.txt"
+          ]
+        },
+        {
+          "title": "Neurology STWs - Acute Paralysis",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Neurology_Acute_Paralysis.txt",
+          "topic_files": [
+            "ICMR_Neurology_Acute_Paralysis_Fever.txt"
+          ]
+        },
+        {
+          "title": "Neurology STWs - Epilepsy / Seizures",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Neurology_Epilepsy_Seizures.txt",
+          "topic_files": [
+            "ICMR_Neurology_Epilepsy_Seizures_Fever.txt"
+          ]
+        },
+        {
+          "title": "Neurology STWs - Headache",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Neurology_Headache.txt",
+          "topic_files": [
+            "ICMR_Neurology_Headache_Fever.txt"
+          ]
+        },
+        {
+          "title": "Neurology STWs - Neuro-infections",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Neurology_Neuroinfections.txt",
+          "topic_files": [
+            "ICMR_Neurology_Neuroinfections_Fever.txt"
+          ]
+        },
+        {
+          "title": "OBG STWs - Antenatal Management",
+          "source": "ICMR",
+          "full_text_file": "ICMR_OBG_Antenatal_Management.txt",
+          "topic_files": [
+            "ICMR_OBG_Antenatal_Management_Fever.txt"
+          ]
+        },
+        {
+          "title": "OBG STWs - Post Partum Haemorrhage (PPH)",
+          "source": "ICMR",
+          "full_text_file": "ICMR_OBG_Postpartum_Haemorrhage.txt",
+          "topic_files": [
+            "ICMR_OBG_Postpartum_Haemorrhage_Fever.txt"
+          ]
+        },
+        {
+          "title": "Paediatrics STWs - Dengue Fever",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Paediatrics_Dengue_Fever.txt",
+          "topic_files": [
+            "ICMR_Paediatrics_Dengue_Fever_Emergency_warning_signs_red_flags.txt",
+            "ICMR_Paediatrics_Dengue_Fever_Symptom_assessment.txt",
+            "ICMR_Paediatrics_Dengue_Fever_Primary_care_guidance.txt",
+            "ICMR_Paediatrics_Dengue_Fever_Referral_recommendations.txt",
+            "ICMR_Paediatrics_Dengue_Fever_Home-care_advice.txt",
+            "ICMR_Paediatrics_Dengue_Fever_Common_infectious_diseases.txt",
+            "ICMR_Paediatrics_Dengue_Fever_Fever.txt",
+            "ICMR_Paediatrics_Dengue_Fever_Chest_pain.txt",
+            "ICMR_Paediatrics_Dengue_Fever_Abdominal_pain.txt",
+            "ICMR_Paediatrics_Dengue_Fever_Difficulty_breathing.txt",
+            "ICMR_Paediatrics_Dengue_Fever_Vomiting.txt",
+            "ICMR_Paediatrics_Dengue_Fever_Headache.txt",
+            "ICMR_Paediatrics_Dengue_Fever_Pregnancy_emergencies.txt"
+          ]
+        },
+        {
+          "title": "Paediatrics STWs - Diarrhea Management",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Paediatrics_Diarrhea.txt",
+          "topic_files": [
+            "ICMR_Paediatrics_Diarrhea_Fever.txt"
+          ]
+        },
+        {
+          "title": "Paediatrics STWs - Sepsis and Septic Shock",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Paediatrics_Sepsis.txt",
+          "topic_files": [
+            "ICMR_Paediatrics_Sepsis_Fever.txt"
+          ]
+        },
+        {
+          "title": "STW Manual Volume 1 - Standard Treatment Workflows",
+          "source": "ICMR",
+          "full_text_file": "ICMR_STW_Manual_Volume1.txt",
+          "topic_files": [
+            "ICMR_STW_Manual_Volume1_Fever.txt"
+          ]
+        },
+        {
+          "title": "National Treatment Guidelines for Antimicrobial Use in Infectious Diseases",
+          "source": "NCDC",
+          "full_text_file": "NCDC_National_Treatment_Guidelines.txt",
+          "topic_files": [
+            "NCDC_National_Treatment_Guidelines_Fever.txt"
+          ]
+        },
+        {
+          "title": "Operational and Technical Guidelines on Emergency Care Services at District Hospital",
+          "source": "NHM",
+          "full_text_file": "NHM_Emergency_Care_District_Hospital.txt",
+          "topic_files": [
+            "NHM_Emergency_Care_District_Hospital_Fever.txt"
+          ]
+        },
+        {
+          "title": "Operational Guidelines for Management of Common Emergencies at HWC",
+          "source": "NHM",
+          "full_text_file": "NHM_Emergency_OGs_HWC.txt",
+          "topic_files": [
+            "NHM_Emergency_OGs_HWC_Fever.txt"
+          ]
+        },
+        {
+          "title": "IPHS Guidelines for District Hospitals (101-500 beds)",
+          "source": "NHM",
+          "full_text_file": "NHM_IPHS_District_Hospital.txt",
+          "topic_files": [
+            "NHM_IPHS_District_Hospital_Fever.txt"
+          ]
+        },
+        {
+          "title": "Intrapartum Care for Women with Medical Conditions (NG121)",
+          "source": "NICE",
+          "full_text_file": "NICE_NG121_Intrapartum_Care.txt",
+          "topic_files": [
+            "NICE_NG121_Intrapartum_Care_Fever.txt"
+          ]
+        },
+        {
+          "title": "Acute Abdominal Pain in Pregnancy",
+          "source": "NICE",
+          "full_text_file": "NICE_RCP_Pregnancy_Abdominal_Pain.txt",
+          "topic_files": [
+            "NICE_RCP_Pregnancy_Abdominal_Pain_Fever.txt"
+          ]
+        },
+        {
+          "title": "Clinical Guideline of Acute Stroke Management",
+          "source": "WHO",
+          "full_text_file": "WHO_Acute_Stroke_Guideline.txt",
+          "topic_files": [
+            "WHO_Acute_Stroke_Guideline_Fever.txt"
+          ]
+        },
+        {
+          "title": "Antibiotic Guidelines (Copenhagen)",
+          "source": "WHO",
+          "full_text_file": "WHO_Antibiotic_Guidelines.txt",
+          "topic_files": [
+            "WHO_Antibiotic_Guidelines_Fever.txt"
+          ]
+        },
+        {
+          "title": "Early Warning Alert and Response in Emergencies (EWAR)",
+          "source": "WHO",
+          "full_text_file": "WHO_EWAR_Emergencies.txt",
+          "topic_files": [
+            "WHO_EWAR_Emergencies_Fever.txt"
+          ]
+        },
+        {
+          "title": "Standard Treatment Protocol of Emergency Health Service Package",
+          "source": "WHO",
+          "full_text_file": "WHO_Emergency_Treatment_Protocol.txt",
+          "topic_files": [
+            "WHO_Emergency_Treatment_Protocol_Fever.txt"
+          ]
+        },
+        {
+          "title": "IMCI - Integrated Management of Childhood Illness (Booklet)",
+          "source": "WHO",
+          "full_text_file": "WHO_IMCI_Booklet_AFG.txt",
+          "topic_files": [
+            "WHO_IMCI_Booklet_AFG_Fever.txt"
+          ]
+        },
+        {
+          "title": "Integrated Management of Childhood Illness (IMCI) Chart Booklet",
+          "source": "WHO",
+          "full_text_file": "WHO_IMCI_Chart_Booklet.txt",
+          "topic_files": [
+            "WHO_IMCI_Chart_Booklet_Fever.txt"
+          ]
+        },
+        {
+          "title": "Integrated Management of Childhood Illness (ECU Edition)",
+          "source": "WHO",
+          "full_text_file": "WHO_IMCI_ECU_Edition.txt",
+          "topic_files": [
+            "WHO_IMCI_ECU_Edition_Fever.txt"
+          ]
+        }
+      ],
+      "document_count": 25
+    },
+    "Chest pain": {
+      "keywords": [
+        "chest pain",
+        "cardiac",
+        "angina",
+        "myocardial infarction",
+        "heart attack",
+        "cardiovascular",
+        "cardiac pain"
+      ],
+      "matching_documents": [
+        {
+          "title": "Emergency and Injury Care at District Hospitals (NITI/AIIMS Study)",
+          "source": "AIIMS",
+          "full_text_file": "AIIMS_NITI_Emergency_Care_Study.txt",
+          "topic_files": [
+            "AIIMS_NITI_Emergency_Care_Study_Chest_pain.txt"
+          ]
+        },
+        {
+          "title": "Consensus Guidelines: Febrile Child in Emergency Department",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Febrile_Child_Guidelines.txt",
+          "topic_files": [
+            "ICMR_Febrile_Child_Guidelines_Chest_pain.txt"
+          ]
+        },
+        {
+          "title": "Neurology STWs - Stroke",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Neurology_Stroke.txt",
+          "topic_files": [
+            "ICMR_Neurology_Stroke_Chest_pain.txt"
+          ]
+        },
+        {
+          "title": "OBG STWs - Antenatal Management",
+          "source": "ICMR",
+          "full_text_file": "ICMR_OBG_Antenatal_Management.txt",
+          "topic_files": [
+            "ICMR_OBG_Antenatal_Management_Chest_pain.txt"
+          ]
+        },
+        {
+          "title": "Paediatrics STWs - Dengue Fever",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Paediatrics_Dengue_Fever.txt",
+          "topic_files": [
+            "ICMR_Paediatrics_Dengue_Fever_Chest_pain.txt"
+          ]
+        },
+        {
+          "title": "Paediatrics STWs - Sepsis and Septic Shock",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Paediatrics_Sepsis.txt",
+          "topic_files": [
+            "ICMR_Paediatrics_Sepsis_Chest_pain.txt"
+          ]
+        },
+        {
+          "title": "STW Manual Volume 1 - Standard Treatment Workflows",
+          "source": "ICMR",
+          "full_text_file": "ICMR_STW_Manual_Volume1.txt",
+          "topic_files": [
+            "ICMR_STW_Manual_Volume1_Chest_pain.txt"
+          ]
+        },
+        {
+          "title": "National Treatment Guidelines for Antimicrobial Use in Infectious Diseases",
+          "source": "NCDC",
+          "full_text_file": "NCDC_National_Treatment_Guidelines.txt",
+          "topic_files": [
+            "NCDC_National_Treatment_Guidelines_Chest_pain.txt"
+          ]
+        },
+        {
+          "title": "Operational and Technical Guidelines on Emergency Care Services at District Hospital",
+          "source": "NHM",
+          "full_text_file": "NHM_Emergency_Care_District_Hospital.txt",
+          "topic_files": [
+            "NHM_Emergency_Care_District_Hospital_Chest_pain.txt"
+          ]
+        },
+        {
+          "title": "Operational Guidelines for Management of Common Emergencies at HWC",
+          "source": "NHM",
+          "full_text_file": "NHM_Emergency_OGs_HWC.txt",
+          "topic_files": [
+            "NHM_Emergency_OGs_HWC_Chest_pain.txt"
+          ]
+        },
+        {
+          "title": "IPHS Guidelines for District Hospitals (101-500 beds)",
+          "source": "NHM",
+          "full_text_file": "NHM_IPHS_District_Hospital.txt",
+          "topic_files": [
+            "NHM_IPHS_District_Hospital_Chest_pain.txt"
+          ]
+        },
+        {
+          "title": "Intrapartum Care for Women with Medical Conditions (NG121)",
+          "source": "NICE",
+          "full_text_file": "NICE_NG121_Intrapartum_Care.txt",
+          "topic_files": [
+            "NICE_NG121_Intrapartum_Care_Chest_pain.txt"
+          ]
+        },
+        {
+          "title": "Acute Abdominal Pain in Pregnancy",
+          "source": "NICE",
+          "full_text_file": "NICE_RCP_Pregnancy_Abdominal_Pain.txt",
+          "topic_files": [
+            "NICE_RCP_Pregnancy_Abdominal_Pain_Chest_pain.txt"
+          ]
+        },
+        {
+          "title": "Clinical Guideline of Acute Stroke Management",
+          "source": "WHO",
+          "full_text_file": "WHO_Acute_Stroke_Guideline.txt",
+          "topic_files": [
+            "WHO_Acute_Stroke_Guideline_Chest_pain.txt"
+          ]
+        },
+        {
+          "title": "Antibiotic Guidelines (Copenhagen)",
+          "source": "WHO",
+          "full_text_file": "WHO_Antibiotic_Guidelines.txt",
+          "topic_files": [
+            "WHO_Antibiotic_Guidelines_Chest_pain.txt"
+          ]
+        },
+        {
+          "title": "Standard Treatment Protocol of Emergency Health Service Package",
+          "source": "WHO",
+          "full_text_file": "WHO_Emergency_Treatment_Protocol.txt",
+          "topic_files": [
+            "WHO_Emergency_Treatment_Protocol_Chest_pain.txt"
+          ]
+        }
+      ],
+      "document_count": 16
+    },
+    "Abdominal pain": {
+      "keywords": [
+        "abdominal pain",
+        "acute abdomen",
+        "abdomen",
+        "belly pain",
+        "epigastric",
+        "appendicitis",
+        "gastrointestinal"
+      ],
+      "matching_documents": [
+        {
+          "title": "Emergency and Injury Care at District Hospitals (NITI/AIIMS Study)",
+          "source": "AIIMS",
+          "full_text_file": "AIIMS_NITI_Emergency_Care_Study.txt",
+          "topic_files": [
+            "AIIMS_NITI_Emergency_Care_Study_Abdominal_pain.txt"
+          ]
+        },
+        {
+          "title": "Consensus Guidelines: Febrile Child in Emergency Department",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Febrile_Child_Guidelines.txt",
+          "topic_files": [
+            "ICMR_Febrile_Child_Guidelines_Abdominal_pain.txt"
+          ]
+        },
+        {
+          "title": "Paediatrics STWs - Dengue Fever",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Paediatrics_Dengue_Fever.txt",
+          "topic_files": [
+            "ICMR_Paediatrics_Dengue_Fever_Abdominal_pain.txt"
+          ]
+        },
+        {
+          "title": "Paediatrics STWs - Diarrhea Management",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Paediatrics_Diarrhea.txt",
+          "topic_files": [
+            "ICMR_Paediatrics_Diarrhea_Abdominal_pain.txt"
+          ]
+        },
+        {
+          "title": "Paediatrics STWs - Sepsis and Septic Shock",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Paediatrics_Sepsis.txt",
+          "topic_files": [
+            "ICMR_Paediatrics_Sepsis_Abdominal_pain.txt"
+          ]
+        },
+        {
+          "title": "STW Manual Volume 1 - Standard Treatment Workflows",
+          "source": "ICMR",
+          "full_text_file": "ICMR_STW_Manual_Volume1.txt",
+          "topic_files": [
+            "ICMR_STW_Manual_Volume1_Abdominal_pain.txt"
+          ]
+        },
+        {
+          "title": "National Treatment Guidelines for Antimicrobial Use in Infectious Diseases",
+          "source": "NCDC",
+          "full_text_file": "NCDC_National_Treatment_Guidelines.txt",
+          "topic_files": [
+            "NCDC_National_Treatment_Guidelines_Abdominal_pain.txt"
+          ]
+        },
+        {
+          "title": "Operational and Technical Guidelines on Emergency Care Services at District Hospital",
+          "source": "NHM",
+          "full_text_file": "NHM_Emergency_Care_District_Hospital.txt",
+          "topic_files": [
+            "NHM_Emergency_Care_District_Hospital_Abdominal_pain.txt"
+          ]
+        },
+        {
+          "title": "Operational Guidelines for Management of Common Emergencies at HWC",
+          "source": "NHM",
+          "full_text_file": "NHM_Emergency_OGs_HWC.txt",
+          "topic_files": [
+            "NHM_Emergency_OGs_HWC_Abdominal_pain.txt"
+          ]
+        },
+        {
+          "title": "IPHS Guidelines for District Hospitals (101-500 beds)",
+          "source": "NHM",
+          "full_text_file": "NHM_IPHS_District_Hospital.txt",
+          "topic_files": [
+            "NHM_IPHS_District_Hospital_Abdominal_pain.txt"
+          ]
+        },
+        {
+          "title": "Clinical Guideline of Acute Stroke Management",
+          "source": "WHO",
+          "full_text_file": "WHO_Acute_Stroke_Guideline.txt",
+          "topic_files": [
+            "WHO_Acute_Stroke_Guideline_Abdominal_pain.txt"
+          ]
+        },
+        {
+          "title": "Antibiotic Guidelines (Copenhagen)",
+          "source": "WHO",
+          "full_text_file": "WHO_Antibiotic_Guidelines.txt",
+          "topic_files": [
+            "WHO_Antibiotic_Guidelines_Abdominal_pain.txt"
+          ]
+        },
+        {
+          "title": "Standard Treatment Protocol of Emergency Health Service Package",
+          "source": "WHO",
+          "full_text_file": "WHO_Emergency_Treatment_Protocol.txt",
+          "topic_files": [
+            "WHO_Emergency_Treatment_Protocol_Abdominal_pain.txt"
+          ]
+        },
+        {
+          "title": "IMCI - Integrated Management of Childhood Illness (Booklet)",
+          "source": "WHO",
+          "full_text_file": "WHO_IMCI_Booklet_AFG.txt",
+          "topic_files": [
+            "WHO_IMCI_Booklet_AFG_Abdominal_pain.txt"
+          ]
+        },
+        {
+          "title": "Integrated Management of Childhood Illness (IMCI) Chart Booklet",
+          "source": "WHO",
+          "full_text_file": "WHO_IMCI_Chart_Booklet.txt",
+          "topic_files": [
+            "WHO_IMCI_Chart_Booklet_Abdominal_pain.txt"
+          ]
+        },
+        {
+          "title": "Integrated Management of Childhood Illness (ECU Edition)",
+          "source": "WHO",
+          "full_text_file": "WHO_IMCI_ECU_Edition.txt",
+          "topic_files": [
+            "WHO_IMCI_ECU_Edition_Abdominal_pain.txt"
+          ]
+        }
+      ],
+      "document_count": 16
+    },
+    "Cough": {
+      "keywords": [
+        "cough",
+        "respiratory tract",
+        "bronchitis",
+        "pneumonia",
+        "respiratory infection",
+        "cough management"
+      ],
+      "matching_documents": [
+        {
+          "title": "Emergency and Injury Care at District Hospitals (NITI/AIIMS Study)",
+          "source": "AIIMS",
+          "full_text_file": "AIIMS_NITI_Emergency_Care_Study.txt",
+          "topic_files": [
+            "AIIMS_NITI_Emergency_Care_Study_Cough.txt"
+          ]
+        },
+        {
+          "title": "Consensus Guidelines: Febrile Child in Emergency Department",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Febrile_Child_Guidelines.txt",
+          "topic_files": [
+            "ICMR_Febrile_Child_Guidelines_Cough.txt"
+          ]
+        },
+        {
+          "title": "Neurology STWs - Stroke",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Neurology_Stroke.txt",
+          "topic_files": [
+            "ICMR_Neurology_Stroke_Cough.txt"
+          ]
+        },
+        {
+          "title": "Paediatrics STWs - Diarrhea Management",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Paediatrics_Diarrhea.txt",
+          "topic_files": [
+            "ICMR_Paediatrics_Diarrhea_Cough.txt"
+          ]
+        },
+        {
+          "title": "Paediatrics STWs - Sepsis and Septic Shock",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Paediatrics_Sepsis.txt",
+          "topic_files": [
+            "ICMR_Paediatrics_Sepsis_Cough.txt"
+          ]
+        },
+        {
+          "title": "STW Manual Volume 1 - Standard Treatment Workflows",
+          "source": "ICMR",
+          "full_text_file": "ICMR_STW_Manual_Volume1.txt",
+          "topic_files": [
+            "ICMR_STW_Manual_Volume1_Cough.txt"
+          ]
+        },
+        {
+          "title": "National Treatment Guidelines for Antimicrobial Use in Infectious Diseases",
+          "source": "NCDC",
+          "full_text_file": "NCDC_National_Treatment_Guidelines.txt",
+          "topic_files": [
+            "NCDC_National_Treatment_Guidelines_Cough.txt"
+          ]
+        },
+        {
+          "title": "Operational and Technical Guidelines on Emergency Care Services at District Hospital",
+          "source": "NHM",
+          "full_text_file": "NHM_Emergency_Care_District_Hospital.txt",
+          "topic_files": [
+            "NHM_Emergency_Care_District_Hospital_Cough.txt"
+          ]
+        },
+        {
+          "title": "Operational Guidelines for Management of Common Emergencies at HWC",
+          "source": "NHM",
+          "full_text_file": "NHM_Emergency_OGs_HWC.txt",
+          "topic_files": [
+            "NHM_Emergency_OGs_HWC_Cough.txt"
+          ]
+        },
+        {
+          "title": "IPHS Guidelines for District Hospitals (101-500 beds)",
+          "source": "NHM",
+          "full_text_file": "NHM_IPHS_District_Hospital.txt",
+          "topic_files": [
+            "NHM_IPHS_District_Hospital_Cough.txt"
+          ]
+        },
+        {
+          "title": "Acute Abdominal Pain in Pregnancy",
+          "source": "NICE",
+          "full_text_file": "NICE_RCP_Pregnancy_Abdominal_Pain.txt",
+          "topic_files": [
+            "NICE_RCP_Pregnancy_Abdominal_Pain_Cough.txt"
+          ]
+        },
+        {
+          "title": "Clinical Guideline of Acute Stroke Management",
+          "source": "WHO",
+          "full_text_file": "WHO_Acute_Stroke_Guideline.txt",
+          "topic_files": [
+            "WHO_Acute_Stroke_Guideline_Cough.txt"
+          ]
+        },
+        {
+          "title": "Antibiotic Guidelines (Copenhagen)",
+          "source": "WHO",
+          "full_text_file": "WHO_Antibiotic_Guidelines.txt",
+          "topic_files": [
+            "WHO_Antibiotic_Guidelines_Cough.txt"
+          ]
+        },
+        {
+          "title": "Standard Treatment Protocol of Emergency Health Service Package",
+          "source": "WHO",
+          "full_text_file": "WHO_Emergency_Treatment_Protocol.txt",
+          "topic_files": [
+            "WHO_Emergency_Treatment_Protocol_Cough.txt"
+          ]
+        },
+        {
+          "title": "IMCI - Integrated Management of Childhood Illness (Booklet)",
+          "source": "WHO",
+          "full_text_file": "WHO_IMCI_Booklet_AFG.txt",
+          "topic_files": [
+            "WHO_IMCI_Booklet_AFG_Cough.txt"
+          ]
+        },
+        {
+          "title": "Integrated Management of Childhood Illness (IMCI) Chart Booklet",
+          "source": "WHO",
+          "full_text_file": "WHO_IMCI_Chart_Booklet.txt",
+          "topic_files": [
+            "WHO_IMCI_Chart_Booklet_Cough.txt"
+          ]
+        },
+        {
+          "title": "Integrated Management of Childhood Illness (ECU Edition)",
+          "source": "WHO",
+          "full_text_file": "WHO_IMCI_ECU_Edition.txt",
+          "topic_files": [
+            "WHO_IMCI_ECU_Edition_Cough.txt"
+          ]
+        }
+      ],
+      "document_count": 17
+    },
+    "Difficulty breathing": {
+      "keywords": [
+        "breathing",
+        "dyspnea",
+        "shortness of breath",
+        "respiratory distress",
+        "tachypnea",
+        "wheezing",
+        "stridor",
+        "asthma",
+        "respiratory failure"
+      ],
+      "matching_documents": [
+        {
+          "title": "Emergency and Injury Care at District Hospitals (NITI/AIIMS Study)",
+          "source": "AIIMS",
+          "full_text_file": "AIIMS_NITI_Emergency_Care_Study.txt",
+          "topic_files": [
+            "AIIMS_NITI_Emergency_Care_Study_Difficulty_breathing.txt"
+          ]
+        },
+        {
+          "title": "Neurology STWs - Acute Paralysis",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Neurology_Acute_Paralysis.txt",
+          "topic_files": [
+            "ICMR_Neurology_Acute_Paralysis_Difficulty_breathing.txt"
+          ]
+        },
+        {
+          "title": "Neurology STWs - Neuro-infections",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Neurology_Neuroinfections.txt",
+          "topic_files": [
+            "ICMR_Neurology_Neuroinfections_Difficulty_breathing.txt"
+          ]
+        },
+        {
+          "title": "OBG STWs - Post Partum Haemorrhage (PPH)",
+          "source": "ICMR",
+          "full_text_file": "ICMR_OBG_Postpartum_Haemorrhage.txt",
+          "topic_files": [
+            "ICMR_OBG_Postpartum_Haemorrhage_Difficulty_breathing.txt"
+          ]
+        },
+        {
+          "title": "Paediatrics STWs - Dengue Fever",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Paediatrics_Dengue_Fever.txt",
+          "topic_files": [
+            "ICMR_Paediatrics_Dengue_Fever_Difficulty_breathing.txt"
+          ]
+        },
+        {
+          "title": "Paediatrics STWs - Sepsis and Septic Shock",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Paediatrics_Sepsis.txt",
+          "topic_files": [
+            "ICMR_Paediatrics_Sepsis_Difficulty_breathing.txt"
+          ]
+        },
+        {
+          "title": "STW Manual Volume 1 - Standard Treatment Workflows",
+          "source": "ICMR",
+          "full_text_file": "ICMR_STW_Manual_Volume1.txt",
+          "topic_files": [
+            "ICMR_STW_Manual_Volume1_Difficulty_breathing.txt"
+          ]
+        },
+        {
+          "title": "National Treatment Guidelines for Antimicrobial Use in Infectious Diseases",
+          "source": "NCDC",
+          "full_text_file": "NCDC_National_Treatment_Guidelines.txt",
+          "topic_files": [
+            "NCDC_National_Treatment_Guidelines_Difficulty_breathing.txt"
+          ]
+        },
+        {
+          "title": "Operational and Technical Guidelines on Emergency Care Services at District Hospital",
+          "source": "NHM",
+          "full_text_file": "NHM_Emergency_Care_District_Hospital.txt",
+          "topic_files": [
+            "NHM_Emergency_Care_District_Hospital_Difficulty_breathing.txt"
+          ]
+        },
+        {
+          "title": "Operational Guidelines for Management of Common Emergencies at HWC",
+          "source": "NHM",
+          "full_text_file": "NHM_Emergency_OGs_HWC.txt",
+          "topic_files": [
+            "NHM_Emergency_OGs_HWC_Difficulty_breathing.txt"
+          ]
+        },
+        {
+          "title": "IPHS Guidelines for District Hospitals (101-500 beds)",
+          "source": "NHM",
+          "full_text_file": "NHM_IPHS_District_Hospital.txt",
+          "topic_files": [
+            "NHM_IPHS_District_Hospital_Difficulty_breathing.txt"
+          ]
+        },
+        {
+          "title": "Intrapartum Care for Women with Medical Conditions (NG121)",
+          "source": "NICE",
+          "full_text_file": "NICE_NG121_Intrapartum_Care.txt",
+          "topic_files": [
+            "NICE_NG121_Intrapartum_Care_Difficulty_breathing.txt"
+          ]
+        },
+        {
+          "title": "Acute Abdominal Pain in Pregnancy",
+          "source": "NICE",
+          "full_text_file": "NICE_RCP_Pregnancy_Abdominal_Pain.txt",
+          "topic_files": [
+            "NICE_RCP_Pregnancy_Abdominal_Pain_Difficulty_breathing.txt"
+          ]
+        },
+        {
+          "title": "Clinical Guideline of Acute Stroke Management",
+          "source": "WHO",
+          "full_text_file": "WHO_Acute_Stroke_Guideline.txt",
+          "topic_files": [
+            "WHO_Acute_Stroke_Guideline_Difficulty_breathing.txt"
+          ]
+        },
+        {
+          "title": "Antibiotic Guidelines (Copenhagen)",
+          "source": "WHO",
+          "full_text_file": "WHO_Antibiotic_Guidelines.txt",
+          "topic_files": [
+            "WHO_Antibiotic_Guidelines_Difficulty_breathing.txt"
+          ]
+        },
+        {
+          "title": "Standard Treatment Protocol of Emergency Health Service Package",
+          "source": "WHO",
+          "full_text_file": "WHO_Emergency_Treatment_Protocol.txt",
+          "topic_files": [
+            "WHO_Emergency_Treatment_Protocol_Difficulty_breathing.txt"
+          ]
+        },
+        {
+          "title": "IMCI - Integrated Management of Childhood Illness (Booklet)",
+          "source": "WHO",
+          "full_text_file": "WHO_IMCI_Booklet_AFG.txt",
+          "topic_files": [
+            "WHO_IMCI_Booklet_AFG_Difficulty_breathing.txt"
+          ]
+        },
+        {
+          "title": "Integrated Management of Childhood Illness (IMCI) Chart Booklet",
+          "source": "WHO",
+          "full_text_file": "WHO_IMCI_Chart_Booklet.txt",
+          "topic_files": [
+            "WHO_IMCI_Chart_Booklet_Difficulty_breathing.txt"
+          ]
+        },
+        {
+          "title": "Integrated Management of Childhood Illness (ECU Edition)",
+          "source": "WHO",
+          "full_text_file": "WHO_IMCI_ECU_Edition.txt",
+          "topic_files": [
+            "WHO_IMCI_ECU_Edition_Difficulty_breathing.txt"
+          ]
+        }
+      ],
+      "document_count": 19
+    },
+    "Diarrhea": {
+      "keywords": [
+        "diarrhea",
+        "diarrhoea",
+        "dysentery",
+        "dehydration",
+        "ORS",
+        "oral rehydration",
+        "gastroenteritis",
+        "watery stool"
+      ],
+      "matching_documents": [
+        {
+          "title": "Emergency and Injury Care at District Hospitals (NITI/AIIMS Study)",
+          "source": "AIIMS",
+          "full_text_file": "AIIMS_NITI_Emergency_Care_Study.txt",
+          "topic_files": [
+            "AIIMS_NITI_Emergency_Care_Study_Diarrhea.txt"
+          ]
+        },
+        {
+          "title": "Consensus Guidelines: Febrile Child in Emergency Department",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Febrile_Child_Guidelines.txt",
+          "topic_files": [
+            "ICMR_Febrile_Child_Guidelines_Diarrhea.txt"
+          ]
+        },
+        {
+          "title": "Neurology STWs - Epilepsy / Seizures",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Neurology_Epilepsy_Seizures.txt",
+          "topic_files": [
+            "ICMR_Neurology_Epilepsy_Seizures_Diarrhea.txt"
+          ]
+        },
+        {
+          "title": "Neurology STWs - Headache",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Neurology_Headache.txt",
+          "topic_files": [
+            "ICMR_Neurology_Headache_Diarrhea.txt"
+          ]
+        },
+        {
+          "title": "Neurology STWs - Stroke",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Neurology_Stroke.txt",
+          "topic_files": [
+            "ICMR_Neurology_Stroke_Diarrhea.txt"
+          ]
+        },
+        {
+          "title": "OBG STWs - Antenatal Management",
+          "source": "ICMR",
+          "full_text_file": "ICMR_OBG_Antenatal_Management.txt",
+          "topic_files": [
+            "ICMR_OBG_Antenatal_Management_Diarrhea.txt"
+          ]
+        },
+        {
+          "title": "Paediatrics STWs - Diarrhea Management",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Paediatrics_Diarrhea.txt",
+          "topic_files": [
+            "ICMR_Paediatrics_Diarrhea_Emergency_warning_signs_red_flags.txt",
+            "ICMR_Paediatrics_Diarrhea_Symptom_assessment.txt",
+            "ICMR_Paediatrics_Diarrhea_Primary_care_guidance.txt",
+            "ICMR_Paediatrics_Diarrhea_Referral_recommendations.txt",
+            "ICMR_Paediatrics_Diarrhea_Home-care_advice.txt",
+            "ICMR_Paediatrics_Diarrhea_Maternal_and_child_health.txt",
+            "ICMR_Paediatrics_Diarrhea_Common_infectious_diseases.txt",
+            "ICMR_Paediatrics_Diarrhea_Fever.txt",
+            "ICMR_Paediatrics_Diarrhea_Abdominal_pain.txt",
+            "ICMR_Paediatrics_Diarrhea_Cough.txt",
+            "ICMR_Paediatrics_Diarrhea_Diarrhea.txt",
+            "ICMR_Paediatrics_Diarrhea_Vomiting.txt"
+          ]
+        },
+        {
+          "title": "Paediatrics STWs - Sepsis and Septic Shock",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Paediatrics_Sepsis.txt",
+          "topic_files": [
+            "ICMR_Paediatrics_Sepsis_Diarrhea.txt"
+          ]
+        },
+        {
+          "title": "STW Manual Volume 1 - Standard Treatment Workflows",
+          "source": "ICMR",
+          "full_text_file": "ICMR_STW_Manual_Volume1.txt",
+          "topic_files": [
+            "ICMR_STW_Manual_Volume1_Diarrhea.txt"
+          ]
+        },
+        {
+          "title": "National Treatment Guidelines for Antimicrobial Use in Infectious Diseases",
+          "source": "NCDC",
+          "full_text_file": "NCDC_National_Treatment_Guidelines.txt",
+          "topic_files": [
+            "NCDC_National_Treatment_Guidelines_Diarrhea.txt"
+          ]
+        },
+        {
+          "title": "Operational and Technical Guidelines on Emergency Care Services at District Hospital",
+          "source": "NHM",
+          "full_text_file": "NHM_Emergency_Care_District_Hospital.txt",
+          "topic_files": [
+            "NHM_Emergency_Care_District_Hospital_Diarrhea.txt"
+          ]
+        },
+        {
+          "title": "Operational Guidelines for Management of Common Emergencies at HWC",
+          "source": "NHM",
+          "full_text_file": "NHM_Emergency_OGs_HWC.txt",
+          "topic_files": [
+            "NHM_Emergency_OGs_HWC_Diarrhea.txt"
+          ]
+        },
+        {
+          "title": "IPHS Guidelines for District Hospitals (101-500 beds)",
+          "source": "NHM",
+          "full_text_file": "NHM_IPHS_District_Hospital.txt",
+          "topic_files": [
+            "NHM_IPHS_District_Hospital_Diarrhea.txt"
+          ]
+        },
+        {
+          "title": "Intrapartum Care for Women with Medical Conditions (NG121)",
+          "source": "NICE",
+          "full_text_file": "NICE_NG121_Intrapartum_Care.txt",
+          "topic_files": [
+            "NICE_NG121_Intrapartum_Care_Diarrhea.txt"
+          ]
+        },
+        {
+          "title": "Acute Abdominal Pain in Pregnancy",
+          "source": "NICE",
+          "full_text_file": "NICE_RCP_Pregnancy_Abdominal_Pain.txt",
+          "topic_files": [
+            "NICE_RCP_Pregnancy_Abdominal_Pain_Diarrhea.txt"
+          ]
+        },
+        {
+          "title": "Clinical Guideline of Acute Stroke Management",
+          "source": "WHO",
+          "full_text_file": "WHO_Acute_Stroke_Guideline.txt",
+          "topic_files": [
+            "WHO_Acute_Stroke_Guideline_Diarrhea.txt"
+          ]
+        },
+        {
+          "title": "Antibiotic Guidelines (Copenhagen)",
+          "source": "WHO",
+          "full_text_file": "WHO_Antibiotic_Guidelines.txt",
+          "topic_files": [
+            "WHO_Antibiotic_Guidelines_Diarrhea.txt"
+          ]
+        },
+        {
+          "title": "Early Warning Alert and Response in Emergencies (EWAR)",
+          "source": "WHO",
+          "full_text_file": "WHO_EWAR_Emergencies.txt",
+          "topic_files": [
+            "WHO_EWAR_Emergencies_Diarrhea.txt"
+          ]
+        },
+        {
+          "title": "Standard Treatment Protocol of Emergency Health Service Package",
+          "source": "WHO",
+          "full_text_file": "WHO_Emergency_Treatment_Protocol.txt",
+          "topic_files": [
+            "WHO_Emergency_Treatment_Protocol_Diarrhea.txt"
+          ]
+        },
+        {
+          "title": "IMCI - Integrated Management of Childhood Illness (Booklet)",
+          "source": "WHO",
+          "full_text_file": "WHO_IMCI_Booklet_AFG.txt",
+          "topic_files": [
+            "WHO_IMCI_Booklet_AFG_Diarrhea.txt"
+          ]
+        },
+        {
+          "title": "Integrated Management of Childhood Illness (IMCI) Chart Booklet",
+          "source": "WHO",
+          "full_text_file": "WHO_IMCI_Chart_Booklet.txt",
+          "topic_files": [
+            "WHO_IMCI_Chart_Booklet_Diarrhea.txt"
+          ]
+        },
+        {
+          "title": "Integrated Management of Childhood Illness (ECU Edition)",
+          "source": "WHO",
+          "full_text_file": "WHO_IMCI_ECU_Edition.txt",
+          "topic_files": [
+            "WHO_IMCI_ECU_Edition_Diarrhea.txt"
+          ]
+        }
+      ],
+      "document_count": 22
+    },
+    "Vomiting": {
+      "keywords": [
+        "vomiting",
+        "emesis",
+        "nausea",
+        "gastritis",
+        "food poisoning",
+        "enteric"
+      ],
+      "matching_documents": [
+        {
+          "title": "Emergency and Injury Care at District Hospitals (NITI/AIIMS Study)",
+          "source": "AIIMS",
+          "full_text_file": "AIIMS_NITI_Emergency_Care_Study.txt",
+          "topic_files": [
+            "AIIMS_NITI_Emergency_Care_Study_Vomiting.txt"
+          ]
+        },
+        {
+          "title": "Neurology STWs - Epilepsy / Seizures",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Neurology_Epilepsy_Seizures.txt",
+          "topic_files": [
+            "ICMR_Neurology_Epilepsy_Seizures_Vomiting.txt"
+          ]
+        },
+        {
+          "title": "Neurology STWs - Headache",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Neurology_Headache.txt",
+          "topic_files": [
+            "ICMR_Neurology_Headache_Vomiting.txt"
+          ]
+        },
+        {
+          "title": "Neurology STWs - Neuro-infections",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Neurology_Neuroinfections.txt",
+          "topic_files": [
+            "ICMR_Neurology_Neuroinfections_Vomiting.txt"
+          ]
+        },
+        {
+          "title": "Neurology STWs - Stroke",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Neurology_Stroke.txt",
+          "topic_files": [
+            "ICMR_Neurology_Stroke_Vomiting.txt"
+          ]
+        },
+        {
+          "title": "OBG STWs - Antenatal Management",
+          "source": "ICMR",
+          "full_text_file": "ICMR_OBG_Antenatal_Management.txt",
+          "topic_files": [
+            "ICMR_OBG_Antenatal_Management_Vomiting.txt"
+          ]
+        },
+        {
+          "title": "Paediatrics STWs - Dengue Fever",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Paediatrics_Dengue_Fever.txt",
+          "topic_files": [
+            "ICMR_Paediatrics_Dengue_Fever_Vomiting.txt"
+          ]
+        },
+        {
+          "title": "Paediatrics STWs - Diarrhea Management",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Paediatrics_Diarrhea.txt",
+          "topic_files": [
+            "ICMR_Paediatrics_Diarrhea_Vomiting.txt"
+          ]
+        },
+        {
+          "title": "Paediatrics STWs - Sepsis and Septic Shock",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Paediatrics_Sepsis.txt",
+          "topic_files": [
+            "ICMR_Paediatrics_Sepsis_Vomiting.txt"
+          ]
+        },
+        {
+          "title": "STW Manual Volume 1 - Standard Treatment Workflows",
+          "source": "ICMR",
+          "full_text_file": "ICMR_STW_Manual_Volume1.txt",
+          "topic_files": [
+            "ICMR_STW_Manual_Volume1_Vomiting.txt"
+          ]
+        },
+        {
+          "title": "National Treatment Guidelines for Antimicrobial Use in Infectious Diseases",
+          "source": "NCDC",
+          "full_text_file": "NCDC_National_Treatment_Guidelines.txt",
+          "topic_files": [
+            "NCDC_National_Treatment_Guidelines_Vomiting.txt"
+          ]
+        },
+        {
+          "title": "Operational and Technical Guidelines on Emergency Care Services at District Hospital",
+          "source": "NHM",
+          "full_text_file": "NHM_Emergency_Care_District_Hospital.txt",
+          "topic_files": [
+            "NHM_Emergency_Care_District_Hospital_Vomiting.txt"
+          ]
+        },
+        {
+          "title": "Operational Guidelines for Management of Common Emergencies at HWC",
+          "source": "NHM",
+          "full_text_file": "NHM_Emergency_OGs_HWC.txt",
+          "topic_files": [
+            "NHM_Emergency_OGs_HWC_Vomiting.txt"
+          ]
+        },
+        {
+          "title": "IPHS Guidelines for District Hospitals (101-500 beds)",
+          "source": "NHM",
+          "full_text_file": "NHM_IPHS_District_Hospital.txt",
+          "topic_files": [
+            "NHM_IPHS_District_Hospital_Vomiting.txt"
+          ]
+        },
+        {
+          "title": "Acute Abdominal Pain in Pregnancy",
+          "source": "NICE",
+          "full_text_file": "NICE_RCP_Pregnancy_Abdominal_Pain.txt",
+          "topic_files": [
+            "NICE_RCP_Pregnancy_Abdominal_Pain_Vomiting.txt"
+          ]
+        },
+        {
+          "title": "Clinical Guideline of Acute Stroke Management",
+          "source": "WHO",
+          "full_text_file": "WHO_Acute_Stroke_Guideline.txt",
+          "topic_files": [
+            "WHO_Acute_Stroke_Guideline_Vomiting.txt"
+          ]
+        },
+        {
+          "title": "Antibiotic Guidelines (Copenhagen)",
+          "source": "WHO",
+          "full_text_file": "WHO_Antibiotic_Guidelines.txt",
+          "topic_files": [
+            "WHO_Antibiotic_Guidelines_Vomiting.txt"
+          ]
+        },
+        {
+          "title": "Standard Treatment Protocol of Emergency Health Service Package",
+          "source": "WHO",
+          "full_text_file": "WHO_Emergency_Treatment_Protocol.txt",
+          "topic_files": [
+            "WHO_Emergency_Treatment_Protocol_Vomiting.txt"
+          ]
+        },
+        {
+          "title": "IMCI - Integrated Management of Childhood Illness (Booklet)",
+          "source": "WHO",
+          "full_text_file": "WHO_IMCI_Booklet_AFG.txt",
+          "topic_files": [
+            "WHO_IMCI_Booklet_AFG_Vomiting.txt"
+          ]
+        },
+        {
+          "title": "Integrated Management of Childhood Illness (IMCI) Chart Booklet",
+          "source": "WHO",
+          "full_text_file": "WHO_IMCI_Chart_Booklet.txt",
+          "topic_files": [
+            "WHO_IMCI_Chart_Booklet_Vomiting.txt"
+          ]
+        },
+        {
+          "title": "Integrated Management of Childhood Illness (ECU Edition)",
+          "source": "WHO",
+          "full_text_file": "WHO_IMCI_ECU_Edition.txt",
+          "topic_files": [
+            "WHO_IMCI_ECU_Edition_Vomiting.txt"
+          ]
+        }
+      ],
+      "document_count": 21
+    },
+    "Headache": {
+      "keywords": [
+        "headache",
+        "migraine",
+        "tension headache",
+        "intracranial",
+        "meningitis",
+        "encephalitis"
+      ],
+      "matching_documents": [
+        {
+          "title": "Emergency and Injury Care at District Hospitals (NITI/AIIMS Study)",
+          "source": "AIIMS",
+          "full_text_file": "AIIMS_NITI_Emergency_Care_Study.txt",
+          "topic_files": [
+            "AIIMS_NITI_Emergency_Care_Study_Headache.txt"
+          ]
+        },
+        {
+          "title": "Consensus Guidelines: Febrile Child in Emergency Department",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Febrile_Child_Guidelines.txt",
+          "topic_files": [
+            "ICMR_Febrile_Child_Guidelines_Headache.txt"
+          ]
+        },
+        {
+          "title": "Neurology STWs - Epilepsy / Seizures",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Neurology_Epilepsy_Seizures.txt",
+          "topic_files": [
+            "ICMR_Neurology_Epilepsy_Seizures_Headache.txt"
+          ]
+        },
+        {
+          "title": "Neurology STWs - Headache",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Neurology_Headache.txt",
+          "topic_files": [
+            "ICMR_Neurology_Headache_Emergency_warning_signs_red_flags.txt",
+            "ICMR_Neurology_Headache_Symptom_assessment.txt",
+            "ICMR_Neurology_Headache_Referral_recommendations.txt",
+            "ICMR_Neurology_Headache_Maternal_and_child_health.txt",
+            "ICMR_Neurology_Headache_Common_infectious_diseases.txt",
+            "ICMR_Neurology_Headache_Fever.txt",
+            "ICMR_Neurology_Headache_Diarrhea.txt",
+            "ICMR_Neurology_Headache_Vomiting.txt",
+            "ICMR_Neurology_Headache_Headache.txt",
+            "ICMR_Neurology_Headache_Stroke_symptoms.txt",
+            "ICMR_Neurology_Headache_Seizures.txt"
+          ]
+        },
+        {
+          "title": "Neurology STWs - Neuro-infections",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Neurology_Neuroinfections.txt",
+          "topic_files": [
+            "ICMR_Neurology_Neuroinfections_Headache.txt"
+          ]
+        },
+        {
+          "title": "Neurology STWs - Stroke",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Neurology_Stroke.txt",
+          "topic_files": [
+            "ICMR_Neurology_Stroke_Headache.txt"
+          ]
+        },
+        {
+          "title": "OBG STWs - Antenatal Management",
+          "source": "ICMR",
+          "full_text_file": "ICMR_OBG_Antenatal_Management.txt",
+          "topic_files": [
+            "ICMR_OBG_Antenatal_Management_Headache.txt"
+          ]
+        },
+        {
+          "title": "Paediatrics STWs - Dengue Fever",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Paediatrics_Dengue_Fever.txt",
+          "topic_files": [
+            "ICMR_Paediatrics_Dengue_Fever_Headache.txt"
+          ]
+        },
+        {
+          "title": "Paediatrics STWs - Sepsis and Septic Shock",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Paediatrics_Sepsis.txt",
+          "topic_files": [
+            "ICMR_Paediatrics_Sepsis_Headache.txt"
+          ]
+        },
+        {
+          "title": "STW Manual Volume 1 - Standard Treatment Workflows",
+          "source": "ICMR",
+          "full_text_file": "ICMR_STW_Manual_Volume1.txt",
+          "topic_files": [
+            "ICMR_STW_Manual_Volume1_Headache.txt"
+          ]
+        },
+        {
+          "title": "National Treatment Guidelines for Antimicrobial Use in Infectious Diseases",
+          "source": "NCDC",
+          "full_text_file": "NCDC_National_Treatment_Guidelines.txt",
+          "topic_files": [
+            "NCDC_National_Treatment_Guidelines_Headache.txt"
+          ]
+        },
+        {
+          "title": "Operational and Technical Guidelines on Emergency Care Services at District Hospital",
+          "source": "NHM",
+          "full_text_file": "NHM_Emergency_Care_District_Hospital.txt",
+          "topic_files": [
+            "NHM_Emergency_Care_District_Hospital_Headache.txt"
+          ]
+        },
+        {
+          "title": "Operational Guidelines for Management of Common Emergencies at HWC",
+          "source": "NHM",
+          "full_text_file": "NHM_Emergency_OGs_HWC.txt",
+          "topic_files": [
+            "NHM_Emergency_OGs_HWC_Headache.txt"
+          ]
+        },
+        {
+          "title": "IPHS Guidelines for District Hospitals (101-500 beds)",
+          "source": "NHM",
+          "full_text_file": "NHM_IPHS_District_Hospital.txt",
+          "topic_files": [
+            "NHM_IPHS_District_Hospital_Headache.txt"
+          ]
+        },
+        {
+          "title": "Intrapartum Care for Women with Medical Conditions (NG121)",
+          "source": "NICE",
+          "full_text_file": "NICE_NG121_Intrapartum_Care.txt",
+          "topic_files": [
+            "NICE_NG121_Intrapartum_Care_Headache.txt"
+          ]
+        },
+        {
+          "title": "Acute Abdominal Pain in Pregnancy",
+          "source": "NICE",
+          "full_text_file": "NICE_RCP_Pregnancy_Abdominal_Pain.txt",
+          "topic_files": [
+            "NICE_RCP_Pregnancy_Abdominal_Pain_Headache.txt"
+          ]
+        },
+        {
+          "title": "Clinical Guideline of Acute Stroke Management",
+          "source": "WHO",
+          "full_text_file": "WHO_Acute_Stroke_Guideline.txt",
+          "topic_files": [
+            "WHO_Acute_Stroke_Guideline_Headache.txt"
+          ]
+        },
+        {
+          "title": "Antibiotic Guidelines (Copenhagen)",
+          "source": "WHO",
+          "full_text_file": "WHO_Antibiotic_Guidelines.txt",
+          "topic_files": [
+            "WHO_Antibiotic_Guidelines_Headache.txt"
+          ]
+        },
+        {
+          "title": "Early Warning Alert and Response in Emergencies (EWAR)",
+          "source": "WHO",
+          "full_text_file": "WHO_EWAR_Emergencies.txt",
+          "topic_files": [
+            "WHO_EWAR_Emergencies_Headache.txt"
+          ]
+        },
+        {
+          "title": "Standard Treatment Protocol of Emergency Health Service Package",
+          "source": "WHO",
+          "full_text_file": "WHO_Emergency_Treatment_Protocol.txt",
+          "topic_files": [
+            "WHO_Emergency_Treatment_Protocol_Headache.txt"
+          ]
+        },
+        {
+          "title": "Integrated Management of Childhood Illness (IMCI) Chart Booklet",
+          "source": "WHO",
+          "full_text_file": "WHO_IMCI_Chart_Booklet.txt",
+          "topic_files": [
+            "WHO_IMCI_Chart_Booklet_Headache.txt"
+          ]
+        },
+        {
+          "title": "Integrated Management of Childhood Illness (ECU Edition)",
+          "source": "WHO",
+          "full_text_file": "WHO_IMCI_ECU_Edition.txt",
+          "topic_files": [
+            "WHO_IMCI_ECU_Edition_Headache.txt"
+          ]
+        }
+      ],
+      "document_count": 22
+    },
+    "Stroke symptoms": {
+      "keywords": [
+        "stroke",
+        "CVA",
+        "cerebrovascular",
+        "FAST",
+        "hemiplegia",
+        "paralysis",
+        "aphasia",
+        "ischaemic",
+        "haemorrhagic",
+        "transient ischaemic"
+      ],
+      "matching_documents": [
+        {
+          "title": "Emergency and Injury Care at District Hospitals (NITI/AIIMS Study)",
+          "source": "AIIMS",
+          "full_text_file": "AIIMS_NITI_Emergency_Care_Study.txt",
+          "topic_files": [
+            "AIIMS_NITI_Emergency_Care_Study_Stroke_symptoms.txt"
+          ]
+        },
+        {
+          "title": "Neurology STWs - Acute Paralysis",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Neurology_Acute_Paralysis.txt",
+          "topic_files": [
+            "ICMR_Neurology_Acute_Paralysis_Stroke_symptoms.txt"
+          ]
+        },
+        {
+          "title": "Neurology STWs - Headache",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Neurology_Headache.txt",
+          "topic_files": [
+            "ICMR_Neurology_Headache_Stroke_symptoms.txt"
+          ]
+        },
+        {
+          "title": "Neurology STWs - Neuro-infections",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Neurology_Neuroinfections.txt",
+          "topic_files": [
+            "ICMR_Neurology_Neuroinfections_Stroke_symptoms.txt"
+          ]
+        },
+        {
+          "title": "Neurology STWs - Stroke",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Neurology_Stroke.txt",
+          "topic_files": [
+            "ICMR_Neurology_Stroke_Stroke_symptoms.txt"
+          ]
+        },
+        {
+          "title": "Paediatrics STWs - Sepsis and Septic Shock",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Paediatrics_Sepsis.txt",
+          "topic_files": [
+            "ICMR_Paediatrics_Sepsis_Stroke_symptoms.txt"
+          ]
+        },
+        {
+          "title": "STW Manual Volume 1 - Standard Treatment Workflows",
+          "source": "ICMR",
+          "full_text_file": "ICMR_STW_Manual_Volume1.txt",
+          "topic_files": [
+            "ICMR_STW_Manual_Volume1_Stroke_symptoms.txt"
+          ]
+        },
+        {
+          "title": "National Treatment Guidelines for Antimicrobial Use in Infectious Diseases",
+          "source": "NCDC",
+          "full_text_file": "NCDC_National_Treatment_Guidelines.txt",
+          "topic_files": [
+            "NCDC_National_Treatment_Guidelines_Stroke_symptoms.txt"
+          ]
+        },
+        {
+          "title": "Operational and Technical Guidelines on Emergency Care Services at District Hospital",
+          "source": "NHM",
+          "full_text_file": "NHM_Emergency_Care_District_Hospital.txt",
+          "topic_files": [
+            "NHM_Emergency_Care_District_Hospital_Stroke_symptoms.txt"
+          ]
+        },
+        {
+          "title": "Operational Guidelines for Management of Common Emergencies at HWC",
+          "source": "NHM",
+          "full_text_file": "NHM_Emergency_OGs_HWC.txt",
+          "topic_files": [
+            "NHM_Emergency_OGs_HWC_Stroke_symptoms.txt"
+          ]
+        },
+        {
+          "title": "IPHS Guidelines for District Hospitals (101-500 beds)",
+          "source": "NHM",
+          "full_text_file": "NHM_IPHS_District_Hospital.txt",
+          "topic_files": [
+            "NHM_IPHS_District_Hospital_Stroke_symptoms.txt"
+          ]
+        },
+        {
+          "title": "Intrapartum Care for Women with Medical Conditions (NG121)",
+          "source": "NICE",
+          "full_text_file": "NICE_NG121_Intrapartum_Care.txt",
+          "topic_files": [
+            "NICE_NG121_Intrapartum_Care_Stroke_symptoms.txt"
+          ]
+        },
+        {
+          "title": "Acute Abdominal Pain in Pregnancy",
+          "source": "NICE",
+          "full_text_file": "NICE_RCP_Pregnancy_Abdominal_Pain.txt",
+          "topic_files": [
+            "NICE_RCP_Pregnancy_Abdominal_Pain_Stroke_symptoms.txt"
+          ]
+        },
+        {
+          "title": "Clinical Guideline of Acute Stroke Management",
+          "source": "WHO",
+          "full_text_file": "WHO_Acute_Stroke_Guideline.txt",
+          "topic_files": [
+            "WHO_Acute_Stroke_Guideline_Stroke_symptoms.txt"
+          ]
+        },
+        {
+          "title": "Antibiotic Guidelines (Copenhagen)",
+          "source": "WHO",
+          "full_text_file": "WHO_Antibiotic_Guidelines.txt",
+          "topic_files": [
+            "WHO_Antibiotic_Guidelines_Stroke_symptoms.txt"
+          ]
+        },
+        {
+          "title": "Early Warning Alert and Response in Emergencies (EWAR)",
+          "source": "WHO",
+          "full_text_file": "WHO_EWAR_Emergencies.txt",
+          "topic_files": [
+            "WHO_EWAR_Emergencies_Stroke_symptoms.txt"
+          ]
+        },
+        {
+          "title": "Standard Treatment Protocol of Emergency Health Service Package",
+          "source": "WHO",
+          "full_text_file": "WHO_Emergency_Treatment_Protocol.txt",
+          "topic_files": [
+            "WHO_Emergency_Treatment_Protocol_Stroke_symptoms.txt"
+          ]
+        },
+        {
+          "title": "IMCI - Integrated Management of Childhood Illness (Booklet)",
+          "source": "WHO",
+          "full_text_file": "WHO_IMCI_Booklet_AFG.txt",
+          "topic_files": [
+            "WHO_IMCI_Booklet_AFG_Stroke_symptoms.txt"
+          ]
+        },
+        {
+          "title": "Integrated Management of Childhood Illness (IMCI) Chart Booklet",
+          "source": "WHO",
+          "full_text_file": "WHO_IMCI_Chart_Booklet.txt",
+          "topic_files": [
+            "WHO_IMCI_Chart_Booklet_Stroke_symptoms.txt"
+          ]
+        },
+        {
+          "title": "Integrated Management of Childhood Illness (ECU Edition)",
+          "source": "WHO",
+          "full_text_file": "WHO_IMCI_ECU_Edition.txt",
+          "topic_files": [
+            "WHO_IMCI_ECU_Edition_Stroke_symptoms.txt"
+          ]
+        }
+      ],
+      "document_count": 20
+    },
+    "Seizures": {
+      "keywords": [
+        "seizure",
+        "convulsion",
+        "epilepsy",
+        "status epilepticus",
+        "febrile seizure",
+        "tonic-clonic"
+      ],
+      "matching_documents": [
+        {
+          "title": "Emergency and Injury Care at District Hospitals (NITI/AIIMS Study)",
+          "source": "AIIMS",
+          "full_text_file": "AIIMS_NITI_Emergency_Care_Study.txt",
+          "topic_files": [
+            "AIIMS_NITI_Emergency_Care_Study_Seizures.txt"
+          ]
+        },
+        {
+          "title": "Neurology STWs - Epilepsy / Seizures",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Neurology_Epilepsy_Seizures.txt",
+          "topic_files": [
+            "ICMR_Neurology_Epilepsy_Seizures_Emergency_warning_signs_red_flags.txt",
+            "ICMR_Neurology_Epilepsy_Seizures_Symptom_assessment.txt",
+            "ICMR_Neurology_Epilepsy_Seizures_Primary_care_guidance.txt",
+            "ICMR_Neurology_Epilepsy_Seizures_Referral_recommendations.txt",
+            "ICMR_Neurology_Epilepsy_Seizures_Home-care_advice.txt",
+            "ICMR_Neurology_Epilepsy_Seizures_Maternal_and_child_health.txt",
+            "ICMR_Neurology_Epilepsy_Seizures_Common_infectious_diseases.txt",
+            "ICMR_Neurology_Epilepsy_Seizures_Fever.txt",
+            "ICMR_Neurology_Epilepsy_Seizures_Diarrhea.txt",
+            "ICMR_Neurology_Epilepsy_Seizures_Vomiting.txt",
+            "ICMR_Neurology_Epilepsy_Seizures_Headache.txt",
+            "ICMR_Neurology_Epilepsy_Seizures_Seizures.txt",
+            "ICMR_Neurology_Epilepsy_Seizures_Pregnancy_emergencies.txt"
+          ]
+        },
+        {
+          "title": "Neurology STWs - Headache",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Neurology_Headache.txt",
+          "topic_files": [
+            "ICMR_Neurology_Headache_Seizures.txt"
+          ]
+        },
+        {
+          "title": "Neurology STWs - Neuro-infections",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Neurology_Neuroinfections.txt",
+          "topic_files": [
+            "ICMR_Neurology_Neuroinfections_Seizures.txt"
+          ]
+        },
+        {
+          "title": "Neurology STWs - Stroke",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Neurology_Stroke.txt",
+          "topic_files": [
+            "ICMR_Neurology_Stroke_Seizures.txt"
+          ]
+        },
+        {
+          "title": "OBG STWs - Antenatal Management",
+          "source": "ICMR",
+          "full_text_file": "ICMR_OBG_Antenatal_Management.txt",
+          "topic_files": [
+            "ICMR_OBG_Antenatal_Management_Seizures.txt"
+          ]
+        },
+        {
+          "title": "Paediatrics STWs - Sepsis and Septic Shock",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Paediatrics_Sepsis.txt",
+          "topic_files": [
+            "ICMR_Paediatrics_Sepsis_Seizures.txt"
+          ]
+        },
+        {
+          "title": "STW Manual Volume 1 - Standard Treatment Workflows",
+          "source": "ICMR",
+          "full_text_file": "ICMR_STW_Manual_Volume1.txt",
+          "topic_files": [
+            "ICMR_STW_Manual_Volume1_Seizures.txt"
+          ]
+        },
+        {
+          "title": "National Treatment Guidelines for Antimicrobial Use in Infectious Diseases",
+          "source": "NCDC",
+          "full_text_file": "NCDC_National_Treatment_Guidelines.txt",
+          "topic_files": [
+            "NCDC_National_Treatment_Guidelines_Seizures.txt"
+          ]
+        },
+        {
+          "title": "Operational and Technical Guidelines on Emergency Care Services at District Hospital",
+          "source": "NHM",
+          "full_text_file": "NHM_Emergency_Care_District_Hospital.txt",
+          "topic_files": [
+            "NHM_Emergency_Care_District_Hospital_Seizures.txt"
+          ]
+        },
+        {
+          "title": "Operational Guidelines for Management of Common Emergencies at HWC",
+          "source": "NHM",
+          "full_text_file": "NHM_Emergency_OGs_HWC.txt",
+          "topic_files": [
+            "NHM_Emergency_OGs_HWC_Seizures.txt"
+          ]
+        },
+        {
+          "title": "IPHS Guidelines for District Hospitals (101-500 beds)",
+          "source": "NHM",
+          "full_text_file": "NHM_IPHS_District_Hospital.txt",
+          "topic_files": [
+            "NHM_IPHS_District_Hospital_Seizures.txt"
+          ]
+        },
+        {
+          "title": "Intrapartum Care for Women with Medical Conditions (NG121)",
+          "source": "NICE",
+          "full_text_file": "NICE_NG121_Intrapartum_Care.txt",
+          "topic_files": [
+            "NICE_NG121_Intrapartum_Care_Seizures.txt"
+          ]
+        },
+        {
+          "title": "Acute Abdominal Pain in Pregnancy",
+          "source": "NICE",
+          "full_text_file": "NICE_RCP_Pregnancy_Abdominal_Pain.txt",
+          "topic_files": [
+            "NICE_RCP_Pregnancy_Abdominal_Pain_Seizures.txt"
+          ]
+        },
+        {
+          "title": "Clinical Guideline of Acute Stroke Management",
+          "source": "WHO",
+          "full_text_file": "WHO_Acute_Stroke_Guideline.txt",
+          "topic_files": [
+            "WHO_Acute_Stroke_Guideline_Seizures.txt"
+          ]
+        },
+        {
+          "title": "Standard Treatment Protocol of Emergency Health Service Package",
+          "source": "WHO",
+          "full_text_file": "WHO_Emergency_Treatment_Protocol.txt",
+          "topic_files": [
+            "WHO_Emergency_Treatment_Protocol_Seizures.txt"
+          ]
+        },
+        {
+          "title": "IMCI - Integrated Management of Childhood Illness (Booklet)",
+          "source": "WHO",
+          "full_text_file": "WHO_IMCI_Booklet_AFG.txt",
+          "topic_files": [
+            "WHO_IMCI_Booklet_AFG_Seizures.txt"
+          ]
+        },
+        {
+          "title": "Integrated Management of Childhood Illness (IMCI) Chart Booklet",
+          "source": "WHO",
+          "full_text_file": "WHO_IMCI_Chart_Booklet.txt",
+          "topic_files": [
+            "WHO_IMCI_Chart_Booklet_Seizures.txt"
+          ]
+        },
+        {
+          "title": "Integrated Management of Childhood Illness (ECU Edition)",
+          "source": "WHO",
+          "full_text_file": "WHO_IMCI_ECU_Edition.txt",
+          "topic_files": [
+            "WHO_IMCI_ECU_Edition_Seizures.txt"
+          ]
+        }
+      ],
+      "document_count": 19
+    },
+    "Pregnancy emergencies": {
+      "keywords": [
+        "pregnancy emergency",
+        "eclampsia",
+        "preeclampsia",
+        "haemorrhage",
+        "abortion",
+        "ectopic",
+        "ante partum",
+        "post partum",
+        "obstetric emergency",
+        "labor"
+      ],
+      "matching_documents": [
+        {
+          "title": "Emergency and Injury Care at District Hospitals (NITI/AIIMS Study)",
+          "source": "AIIMS",
+          "full_text_file": "AIIMS_NITI_Emergency_Care_Study.txt",
+          "topic_files": [
+            "AIIMS_NITI_Emergency_Care_Study_Pregnancy_emergencies.txt"
+          ]
+        },
+        {
+          "title": "Neurology STWs - Epilepsy / Seizures",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Neurology_Epilepsy_Seizures.txt",
+          "topic_files": [
+            "ICMR_Neurology_Epilepsy_Seizures_Pregnancy_emergencies.txt"
+          ]
+        },
+        {
+          "title": "Neurology STWs - Stroke",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Neurology_Stroke.txt",
+          "topic_files": [
+            "ICMR_Neurology_Stroke_Pregnancy_emergencies.txt"
+          ]
+        },
+        {
+          "title": "OBG STWs - Antenatal Management",
+          "source": "ICMR",
+          "full_text_file": "ICMR_OBG_Antenatal_Management.txt",
+          "topic_files": [
+            "ICMR_OBG_Antenatal_Management_Pregnancy_emergencies.txt"
+          ]
+        },
+        {
+          "title": "Paediatrics STWs - Dengue Fever",
+          "source": "ICMR",
+          "full_text_file": "ICMR_Paediatrics_Dengue_Fever.txt",
+          "topic_files": [
+            "ICMR_Paediatrics_Dengue_Fever_Pregnancy_emergencies.txt"
+          ]
+        },
+        {
+          "title": "STW Manual Volume 1 - Standard Treatment Workflows",
+          "source": "ICMR",
+          "full_text_file": "ICMR_STW_Manual_Volume1.txt",
+          "topic_files": [
+            "ICMR_STW_Manual_Volume1_Pregnancy_emergencies.txt"
+          ]
+        },
+        {
+          "title": "National Treatment Guidelines for Antimicrobial Use in Infectious Diseases",
+          "source": "NCDC",
+          "full_text_file": "NCDC_National_Treatment_Guidelines.txt",
+          "topic_files": [
+            "NCDC_National_Treatment_Guidelines_Pregnancy_emergencies.txt"
+          ]
+        },
+        {
+          "title": "Operational and Technical Guidelines on Emergency Care Services at District Hospital",
+          "source": "NHM",
+          "full_text_file": "NHM_Emergency_Care_District_Hospital.txt",
+          "topic_files": [
+            "NHM_Emergency_Care_District_Hospital_Pregnancy_emergencies.txt"
+          ]
+        },
+        {
+          "title": "Operational Guidelines for Management of Common Emergencies at HWC",
+          "source": "NHM",
+          "full_text_file": "NHM_Emergency_OGs_HWC.txt",
+          "topic_files": [
+            "NHM_Emergency_OGs_HWC_Pregnancy_emergencies.txt"
+          ]
+        },
+        {
+          "title": "IPHS Guidelines for District Hospitals (101-500 beds)",
+          "source": "NHM",
+          "full_text_file": "NHM_IPHS_District_Hospital.txt",
+          "topic_files": [
+            "NHM_IPHS_District_Hospital_Pregnancy_emergencies.txt"
+          ]
+        },
+        {
+          "title": "Intrapartum Care for Women with Medical Conditions (NG121)",
+          "source": "NICE",
+          "full_text_file": "NICE_NG121_Intrapartum_Care.txt",
+          "topic_files": [
+            "NICE_NG121_Intrapartum_Care_Pregnancy_emergencies.txt"
+          ]
+        },
+        {
+          "title": "Acute Abdominal Pain in Pregnancy",
+          "source": "NICE",
+          "full_text_file": "NICE_RCP_Pregnancy_Abdominal_Pain.txt",
+          "topic_files": [
+            "NICE_RCP_Pregnancy_Abdominal_Pain_Pregnancy_emergencies.txt"
+          ]
+        },
+        {
+          "title": "Clinical Guideline of Acute Stroke Management",
+          "source": "WHO",
+          "full_text_file": "WHO_Acute_Stroke_Guideline.txt",
+          "topic_files": [
+            "WHO_Acute_Stroke_Guideline_Pregnancy_emergencies.txt"
+          ]
+        },
+        {
+          "title": "Antibiotic Guidelines (Copenhagen)",
+          "source": "WHO",
+          "full_text_file": "WHO_Antibiotic_Guidelines.txt",
+          "topic_files": [
+            "WHO_Antibiotic_Guidelines_Pregnancy_emergencies.txt"
+          ]
+        },
+        {
+          "title": "Early Warning Alert and Response in Emergencies (EWAR)",
+          "source": "WHO",
+          "full_text_file": "WHO_EWAR_Emergencies.txt",
+          "topic_files": [
+            "WHO_EWAR_Emergencies_Pregnancy_emergencies.txt"
+          ]
+        },
+        {
+          "title": "Standard Treatment Protocol of Emergency Health Service Package",
+          "source": "WHO",
+          "full_text_file": "WHO_Emergency_Treatment_Protocol.txt",
+          "topic_files": [
+            "WHO_Emergency_Treatment_Protocol_Pregnancy_emergencies.txt"
+          ]
+        },
+        {
+          "title": "Integrated Management of Childhood Illness (IMCI) Chart Booklet",
+          "source": "WHO",
+          "full_text_file": "WHO_IMCI_Chart_Booklet.txt",
+          "topic_files": [
+            "WHO_IMCI_Chart_Booklet_Pregnancy_emergencies.txt"
+          ]
+        },
+        {
+          "title": "Integrated Management of Childhood Illness (ECU Edition)",
+          "source": "WHO",
+          "full_text_file": "WHO_IMCI_ECU_Edition.txt",
+          "topic_files": [
+            "WHO_IMCI_ECU_Edition_Pregnancy_emergencies.txt"
+          ]
+        }
+      ],
+      "document_count": 18
+    }
+  }
+}

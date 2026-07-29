@@ -1,0 +1,30 @@
+======================================================================
+  Topic: Fever
+======================================================================
+  Source Document: Paediatrics STWs - Sepsis and Septic Shock
+  Source: ICMR
+  Document URL: https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952338_paediatrics_sepsis_and_septic_shock_in_children.pdf
+  Keywords: fever, pyrexia, hyperthermia, temperature, febrile, febrile child, fever management
+  Extracted: 2026-07-21 07:22:36
+======================================================================
+
+in children with any responsiveness
+Previous recurrent infections
+infections (fever with
+Cold/ Rapid or
+or without rashes/ Chest
+MANAGEMENT
+DIAGNOSTIC ALGORITHM
+CHILD (2-59 MONTHS OF AGE WITH FEBRILE ILLNESS (WITH WARNING SIGNS)
+GOOD PERIPHERAL PERFUSION POOR PERIPHERAL PERFUSION**
+With fast pulse, cold peripheries, poor pulse volume, CRT >3 seconds
+@0.1 microgram/kg/min and refer to higher center
+#For severe acute malnutrition – consider SAM STW
+#For suspected Dengue follow Dengue Fever STW
+When to refer When to Suspect Cardiac Failure Complications
+• Shock does not improve after 2nd • History of underlying heart disease • Respiratory failure ( excessive increase in the respiratory
+DISCHARGE CRITERIA
+Completion of antibiotics Vitals within normal limit Adequate urin output
+Afebrile for 48 hours Good oral intake
+as per culture sensitivity for age >1ml/kg/hr
+KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES

@@ -1,0 +1,85 @@
+======================================================================
+  Topic: Referral recommendations
+======================================================================
+  Source Document: Early Warning Alert and Response in Emergencies (EWAR)
+  Source: WHO
+  Document URL: https://applications.emro.who.int/docs/EMRPUB_2018_20364_EN.pdf
+  Keywords: referral, transfer, specialist, hospital, secondary care, tertiary care, higher centre, consultation, escalation, admission
+  Extracted: 2026-07-21 07:24:53
+======================================================================
+
+5 Early warning surveillance and response in emergencies: report of the second WHO technical workshop. 11–10 May 2011. Geneva:
+World Health Organization; 2011.
+6 Review and consultation meeting on EWARN in humanitarian crisis: EWARN thematic and electronic tool discussion. 19–17 March
+2014. Early warning surveillance and response in emergencies: report of the second WHO technical workshop. 11–10 May.
+7 Sudan EWARS 2004, South Sudan EWARN 2009, Sudan EWARS 2009, Pakistan DEWS 2011, South Sudan EWARN 2012, and Somalia
+· outbreak detection and response: alert notification, verification, and investigation forms,
+laboratory registers, and outbreak logbook/register;
+· laboratory: list of laboratory facilities, specimen referral and reporting forms, registers,
+laboratory standard operating procedures;
+· outputs (e.g. reports, epi bulletins, etc.);
+good quality data from these sites, therefore it is better to focus on fewer sites if time and
+resources are limited. The suggested number of sites to select are:
+· all EWARN hospitals
+· all other reporting sites if < 25 total
+if 25–50 sites, then select 75%
+or additional members participating in alert verification and outbreak
+investigation and response at central level, central level data manager,
+central public health laboratory technician or infectious disease specialist
+Questionnaires Technical lead and implementation, central level surveillance staff, rapid
+needed response team, data manager, central laboratory (see Appendix 1 for
+investigation and response at the sub-central level, at least one laboratory
+technician or infectious disease specialist per state or region public health
+laboratory, at least one partner organization supporting health facilities
+that participates in EWARN per sub-central administrative unit
+§ motivators and barriers to implement including:
+- selection of priority conditions and consensus process
+- selection of sites, referral laboratory and criteria used
+- timeline for weekly reporting (epi week)
+- alert notification, verification, and investigation process
+§ staff role at each level
+§ quality control procedures
+§ time intervals for data transfer for both alert notification and weekly reporting
+§ mode of outbreak detection (formal, informal)
+§ methods of feedback
+· Timeliness:
+samples expected to be analysed within 24 hours, within 48 hours
+time from specimen arrival at laboratory to results from referral laboratory
+26 Evaluation Protocol
+Name of interviewer:
+Date of interview (dd/mm/yy):
+Laboratory location: hospital Stand-alone laboratory
+Central laboratory questionnaire
+Question Indicator
+(data quality)
+III. Referrals
+10. From the prior material received, choose 2 (two) immediately Time from specimen
+notifiable conditions for which the laboratory routinely refers arrival to results from
+to another laboratory for confirmation. What is the expected referral laboratory
+time from receipt of a sample at your laboratory until you get
+(timeliness)
+the results back from the referral laboratory?
+a. Test 1 (disease/ test/ days):
+/ / days
+b. Test 2 (disease/ test/ and days):
+11. Do you use a standardized referral form to transfer specimens Use of standardized
+to another laboratory? (Ask to see it to verify) YES/NO forms
+Laboratory location:
+· Hospital Health post Health centre (clinic)
+· Mobile Other medical point
+Peripheral laboratory questionnaire
+laboratory recorded
+10. From the prior material received, choose 2 (two) immediately notifiable conditions for
+which the laboratory routinely refers to another laboratory for confirmation. What is the
+expected time from receipt of a sample at your laboratory until you get the results back
+from the referral laboratory? IF NONE referred, skip to question 10.
+a. Test 1 (disease/test/days): / / days
+b. Test 2 (disease/test/days): / / days
+11. Do you use a standardized referral form to transfer specimens to another laboratory? Ask
+to see it to verify. YES/NO
+a. What is the system in place for tracking specimens from collection to return of
+desired registers or other documents to describe information you are trying to obtain.
+· Obtain hard copies of older health facility/laboratory registers, if time and logistics allow.
+· Plan additional time and logistics for transfer of documents – i.e. how to pick-up
+photocopies or have them delivered, how to scan large files and send via email, etc.
+· Where feasible, train local teams who may have access and who are not directly involved

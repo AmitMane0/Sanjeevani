@@ -1,0 +1,517 @@
+======================================================================
+  Topic: Symptom assessment
+======================================================================
+  Source Document: Operational and Technical Guidelines on Emergency Care Services at District Hospital
+  Source: NHM
+  Document URL: https://nhsrcindia.org/sites/default/files/OT_emergency%20services%20at%20DH_inside_dt%2003%20march%202023_revised.pdf
+  Keywords: symptom, assessment, evaluation, clinical signs, history, examination, presentation, complaint, clinical assessment, diagnostic
+  Extracted: 2026-07-21 07:23:56
+======================================================================
+
+SMS Short Message Service
+SNCU Sick Newborn Care Unit
+SOFA Sequential Organ Failure Assessment
+SOP Standard Operating Procedures
+SPO2 Oxygen saturation
+Introduction
+An emergency condition is defined as “a condition manifesting itself by acute symptoms of
+sufficient severity (including severe pain) such that the absence of immediate medical attention
+could reasonably be expected to result in placing the individual’s health or life [or the health
+related to infant and children or ‘undifferentiated’ patients- for which the cause may not be
+known immediately.
+Emergency presentations constitute the 15 leading causes of death and disability-adjusted life
+years (DALYs) globally. It is to note that the emergency usage rate in low-income countries is
+about 8 visits per 1000 population as compared to high-income countries with 264 visits per
+comprehensive emergency services should be made available at primary, secondary and
+tertiary level with robust referral and transport network.
+Comprehensive emergency services include rapid assessment and triage, timely provision of
+appropriate interventions including resuscitation and stabilization, and prompt referral to the
+nearest appropriate health facility where indicated. . As per one of the estimates, more than
+conditions.
+y To strengthen Emergency Services at secondary care level by providing Infrastructure,
+HR, Drugs and Equipment as per the need assessment.
+y Implementing quality assurance through a robust mechanism of governance for
+effective provision of emergency services.
+Radiology
+y There should be proximity between the Triage, Resuscitation area, Procedure rooms,
+Diagnostic services and Operation Theatre for patients coming in ambulances, as staff
+and patients may need to be swiftly moved from one place to another.
+dna
+lanoitarepO
+y Blood bank, Radiological imaging, Laboratory and other diagnostic services must be
+readily accessible from Emergency.
+y There should be an elevator (if required) next to emergency for taking patients to OT/
+bright colors or cartoon characters. However, while coloring, it should be kept in mind
+that some colors like red/pink, yellow and blue are inappropriate and can interfere with
+the clinician’s assessment of patients’ pallor (anemia), icterus (jaundice) and cyanosis etc.
+y Separate well-equipped resuscitation bay for each bed should be maintained in the red
+zone.
+3. Registration
+y Every patient coming to emergency needs to be registered. Registration however can be
+done after initial assessment of the patient.
+y Registration desk should also handle visitors & their enquiries.
+y The registration clerk should be proficient in entry of various data elements for the
+files etc., and provision of writing and work benches.
+8. Counseling room
+y An area designated for examination, evidence collection, counseling and treatment/
+management of survivors of gender-based violence/Medico-legal cases such as Rape
+should be present. This area should have 2 rooms i.e. one for counseling and another
+for examination and evidence collection with facility for washroom and changing room.
+Adequate privacy should be maintained for such sensitive areas.
+9. Isolation Room
+Clinical Support Services Other Support Services
+Lab facility – Readily available Point of Care test For maintaining appropriate supplies of sterile
+as per “Free Diagnostic Service Initiative” (FDSI) equipment, instruments and linen, every
+guidelines by GoI with an assured linkages for emergency should have assured linkages with
+essential round the clock lab services through CSSD & laundry services.
+The precise details of security features should
+be designed in conjunction with a security risk
+assessment for the specific site.
+--- Page 33 ---
+‘safer and functional hospitals’, mitigation measures (as presented in NBC) need to be
+undertaken in a timely manner.
+9 Post-Earthquake Assessment of Hospital Structures Hospital buildings shall be
+inspected by competent licensed engineers after every damaging earthquake to
+document damages (if any) to Structural Element (SEs) and Non-structural Element
+monitor, which should include ECG, Non-Invasive Blood Pressure (NIBP), Temperature
+and SpO .
+y Lighting: Each examination light should have a power output of 30,000 lux to illuminate
+a field size of at least 150mm.
+y Service Panels: Service panels should be equipped with Centralized oxygen and suction
+Managing Emergencies
+Triage
+y Triage is a process of sorting patients after their initial assessment and prioritizing them
+for treatment according to their clinical condition.
+y Quick initial assessment of patients coming to Emergency is vital for saving lives and
+reducing morbidity.
+y A dedicated staff nurse trained in triage and resuscitation should be available 24*7 in
+the triage area. They should be working under the supervision of a Medical Officer. They
+should possess quick assessment skills and seek help when patients requiring urgent
+resuscitation arrive in the emergency.
+y Hospitals having more than 300 beds should also have Polytrauma Units for specialized
+units are functional. Each functional SNCU should organise a space for receiving neonates
+with emergencies. This area should have a radiant warmer and an emergency trolley with
+required set of equipment and essential drugs. Those babies with symptoms of gasping/
+apnea/cardiac arrest needs to be resuscitated in the emergency area and ensure the
+baby is warm throughout the transfer.
+or to HDU/ICU or referred to a higher centre (if required). If the patient is dead, the dead
+body should be shifted to mortuary.
+y Patients who may not have presented with severe symptoms but deteriorated (Respiratory
+distress, Hypotension, Excessive bleeding, decrease in level of consciousness, Loss of
+pulses after limb injury) while receiving the treatment may also require to be shifted to
+discussion with concerned specialists on duty to shift to HDU/ICU of the hospital or admit/
+discharge/refer to higher facility.
+y As hypothermia is a common symptom/sign, a radiant warmer is essential for temperature
+monitoring and management. So, the radiant warmer should be kept in both red and
+yellow zone to receive sick infants (older than 1 month), as they may not be eligible for
+treatment for the patient’s condition.
+9 Response time of consultant (Sr. Doctor) and time taken for investigation.
+9 Time to initial assessment- This indicator only applies to patients who arrive by
+ambulance. It measures the length of time from arrival into emergency to when an
+initial clinical assessment is completed. The aim is to achieve less than 15 minutes.
+9 Average Turnaround time: Average time a patient stays at the emergency observation
+bed
+y Restriction of unnecessary entry into the complex with adherence to shoe change, PPE
+and hand hygiene protocols of all staff and attendants
+y Ensuring that Triaging, Initial assessment, treatment and prompt referral are being strictly
+adhered.
+y Number of linen items, bags, trays should be clearly mentioned in the records duly signed
+3. Registering the patient
+4. Identification of patient
+5. Initial assessment of patient
+6. Reassessment of patient
+7. Shifting/transfer of patient within hospital
+8. Referral of patients
+attention to critical and seriously ill patients is not missed.
+Protocol:
+reducing morbidity and mortality. (Annexure XV)
+y A dedicated staff nurse trained in triage and resuscitation should be available 24*7 in the
+triage area. She/He should be working under the supervision of a Medical Officer.
+y They should possess quick assessment and resuscitation skills and seek help when
+patients requiring urgent resuscitation arrive in the emergency.
+3. Registration of Patient
+registration
+y The registration form is filled by the triage nurse mentioning the following details: Name,
+age, sex, address, contact number, time of admission, presenting complaint, triage
+category, MLC- applicable or NA.
+y The registration clerk at the desk then registers the patient as per the details listed in the
+registration forms and generates an Emergency registration number of the patient.
+y For medico legal cases, MLC is mentioned on the Emergency card.
+y During OPD hours, after the initial assessment, if a non-critical patient walks into an
+emergency, they should be directed to go to the concerned OPD after registration at the
+general OPD registration counter of the hospital. Whereas during odd hours or holidays all
+regarding this is sent to the police. Once the patient is identified, information is
+updated in the records.
+9 After doctors’ assessment, a provisional diagnosis is entered in the Emergency card
+by the concerned doctor both for MLC and non-MLC cases.
+procedure and administration of medication. Patient name and parent/spouse name is
+also asked to confirm the patient’s identification.
+5. Initial Assessment of Patient
+Responsibility: Doctor on duty, nurse on duty.
+y Doctor on duty assesses all the patients coming to the Emergency.
+y In case of verbal or telephonic orders, they are duly verified and noted prior to
+implementation.
+y Initial assessment includes
+9 Detailed history taking
+9 General examination
+9 Systemic examination as indicated from history
+y The initial assessment should lead to formulation of working/provisional diagnosis.
+y A documented plan of care is made after this.
+y In case the patient needs referral to a higher center, findings of initial assessment are
+captured in the Emergency admission record and patient is stabilized before referral.
+y All the patient records are dated, timed, named and signed by the concerned person.
+6. Reassessment of Patient
+Responsibility: Doctor on duty, staff nurse, concerned specialist
+y All the critical (red) patients are kept under observation in the observation area/room.
+These patients are reassessed by the doctor on duty every 30 minutes or as and
+when required. The purpose of reassessment is to monitor vitals, any new complaints/
+deterioration of condition etc. that needs to be addressed appropriately and immediately,
+so that proper interventions are done in time.
+Responsibility: Doctor on Duty, Nurse on Duty
+Procedure:
+y Initial Assessment of the patient should be done as per the initial assessment protocols
+already described.
+y The doctor on duty should reassess the patient every 30 minutes or more frequently as
+11. Medico- Legal Cases
+A medico legal case is a case of injury/illness where the attending doctor after eliciting a
+comprehensive history and examining the patient, considers that investigation by the law
+enforcement agencies is essential to establish the case of the incident in accordance with
+law. The police control room needs to be informed when a patient is brought to the hospital/
+admitted and there is a history of:
+9 Accident, homicide, suicide, infanticide, poisoning, machinery related injury (industrial
+and vehicular accidents), assault, strangulation, sexual offences, criminal abortion, burns,
+and critical care training curriculum for medical officers. The prime objective of the emergency is
+live saving and stabilizing the patient. After initial stabilization, the patient should be transferred
+to definitive care depending upon the symptoms or differential diagnosis, where the treatment
+can be initiated.
+Many of such emergencies will need further specialized care for which specialists if available
+identifying the patients with the most life threatening injuries to be treated first. This calls for
+mobilizing of adequate medical, nursing and support staff, the creation of surge capacity and
+incorporation of sufficient material resources to provide initial triage, evaluation and solutions.
+Ideally the hospitals should be in readiness to manage mass casualty incidents on their own
+and with their inhouse resources by adequate planning for managing surge.
+inpatient surge capacity for the triage, treatment, and tracking of patients at the facility or in
+alternative sites of care during outbreaks, hazardous chemicals exposures, and mass casualty
+incidents. Surge capacity is a measurable representation of ability to manage a sudden influx
+of patients. The important elements of the ED plan include:-
+1. Procedure for plan activation
+To prevent such incidents from occurring and to tackle these in case the situation arises, should
+be an important objective while planning the operationalization of emergency care services.
+The risk management approach of risk identification, assessment, categorization, analysis,
+and monitoring can be adopted while planning. Identification of the cause as to why these
+incidents occur commonly is the mainstay to prevent and manage such situations effectively.
+medical colleges of Uttar Pradesh. Indian J Public Health 2019;63:143-6.
+4 Kumar M, Verma M, Das T, Pardeshi G, Kishore J, Padmanandan A. A study of workplace violence experienced by doctors and
+associated risk factors in a tertiary care hospital of south Delhi, India. J Clin Diagnostic Res 2016;10:LC06-10.
+5 Kumari A, Kaur T, Ranjan P, Chopra S, Sarkar S, Baitha U. Workplace violence against doctors: Characteristics, risk factors, and
+mitigation strategies. J Postgrad Med. 2020 Jul-Sep;66(3):149-154. doi: 10.4103/jpgm.JPGM_96_20. PMID: 32675451; PMCID:
+A. Security, safety and quality assessment: It is imperative that the hospital administration
+performs security and safety assessment of the premises, on an annual basis in terms of the
+functioning of emergency department, closely observing the flow of services in emergency
+area, availability of equipment, drugs and other supplies, clinical and prescription audits
+to check quality of emergency care being provided in order to identify the potential areas
+requiring additional security measures. Identifiable hazards during the assessment should
+be promptly removed or substituted, so that risks can be reduced.
+B. Security Personnel: Provision of security in form of security personnel at the entrance of
+Annexure I
+Initial Assessment and Management of patient in
+emergency care unit
+ABCDE table
+y IV/ Intra Osseous 0.5-1 g/kg (2-4 ml/kg of
+25% D or 5-10 ml/kg of 10% D) in children
+Exposure Expose patient for After examination and initial treatment, cover the patient
+examination to prevent hypothermia
+--- Page 65 ---
+YES NO
+RED YELLOW
+z ABCDE Assessment & Management
+z Focused history & Abdominal Examination
+z ECG to rule out Acute Coronary Syndrome
+z Send relevant investigation immediately- CBC,
+GCS > 8 z Other components of
+ABCD as required
+z Focused History: Consider SAMPLE
+DIMTOPS {Drugs/withdrawal, Infection, Metabolic, Trauma,
+Others (endocrine, environmental), Psych, Structural/Seizure}
+Onset & Neuro Deficit Initiate ventilatory +
+circulatory management
+z Ge neral & Neurological Examination
+z Send relevant investigations: CBC, Urea/Creatinine/
+Electrolyte/RBS/ABG/VBG
+SAMPLE:
+E - Epilepsy
+A - Alcoholic Intoxication S - Symptoms
+Consult appropriate specialist
+D - Diabetic Emergencies,
+S - S epsis Admit in ICU/HDU as required or M - Medications
+U - Uraemia refer to higher center after initial
+P - Past Medical History
+P - Poisoning/Post-Ictal, stabilization
+Psychiatric Emergencies L - Last Meal
+YELLOW YES
+Shift to Red
+z Check RBS (Correct hypoglycemia if present)
+z Focused history looking for precipitating factors
+z History of previous Diabetes & medications
+z Relevant Examination and assessing volume status
+z Send relevant investigations-RBS, ABG/VBG, Urinary Ketone bodies, KFT, ECG
+z Consider-Chest X ray, Blood Culture, Urine Culture (if infection is suspected)
+z Pers istent Hypotension requiring vasopressors to maintain MAP >=65mmHg
+z Elevated Lactate levels >2mmol/l despite adequate volume resuscitation
+ABCDE Assessment and Management
+Do RBS immediately, correct if needed
+Secure IV-line wide bore for lab investigation- CBC, Serum electrolytes, Blood urea, Serum creatinine,
+cold clammy extremities
+3. Lab: With ongoing resuscitation, identify Cause of Shock:
+Focused history + relevant examination & investigation
+Metabolic acidosis, high base
+deficit, elevated lactate level Identify & treat immediate life-threatening conditions like
+stops OR
+IV Levetiracetam 10-20mg/kg
+Focused history & relevant
+examination
+If seizure
+Seizure continues
+Calcium/ABG/VBG
+Repeat half dose of above
+If history of alcohol – give IV
+Thiamine (100-200mg, 100 mg If
+2- severe loss ( 2 sensory modalities lost)
+Score Stroke Severity
+0 No stroke symptoms Scoring range is 0-42 points.
+1-4 Minor stroke
+The higher the number, the greater
+C- Circulation, watch for hypotension or hypertension
+Consider CBC, RBS,
+Focused history & relevant examination
+ABG/VBG, Urea,
+ECG, Chest X-ray, Point of Care USG (POCUS) Creatinine, Electrolytes,
+with scanty expectoration, associated allergic
+shortness of breath + h/o smoking, indoor/
+symptoms + precipitated by dusts, fomites,
+outdoor air pollution + fixed airway
+allergic foods, exercise, seasonal viral infections,
+Peak Expiratory Flow Rate (PEFR)
+Serial measurements of Peak Expiratory Flow Rate (PEFR) is a key component in asthma disease
+assessment and response to therapy in emergency department.
+Initial Assessment
+PEFR>=40% (of percentage predicted)  mild to moderate asthma
+PEFR<40% ( of percentage predicted)  severe asthma
+13. Algorithm for the management of Pulmonary Oedema
+Pulmonary Oedema
+ABCDE Assessment
+Previous cardiac history, history of chest pain, palpitations,
+If patient presents with extreme
+paroxysmal nocturnal dyspnea, orthopnea, tachypnea,
+wheezing
+SCAPE
+Examination: Elevated jugular venous pressure, pedal
+edema, bi-basal crepitations
+Investigations: abnormal ECG, Pulmonary edema on chest
+Danger Signs: Rapid
+possible
+progression of symptoms,
+respiratory distress (eg. stridor,
+wheezing, dyspnoea, increased
+Chest Pain
+Shift to Red Area
+ABCDE Assessment & Management, Focused History, Relevant examination, ECG
+CAUSE
+Trauma Non-Trauma
+III
+HEART score for chest pain patients
+History Highly suspicious 2
+(Anamnesis)
+Moderately suspicious 1
+45-65 years 1
+≤ 45 years 0
+Risk factors ≥ 3 risk factors or history of atherosclerotic disease 2
+1 or 2 risk factors 1
+No risk factors known 0
+ Diabetes Mellitus
+ Cigarette smoking
+ Positive family history
+ Obesity (BMI>30)
+16. Algorithm for the management of Trauma
+History of Trauma
+Follow TRIAGE Protocol
+Green Area Red Area Yellow Area
+ABCDE assessment and management
+Consider injuries and mechanical ventilation
+Red Area Yellow Area
+Specialist
+Discharge/Admit/
+e-FAST- Extended Focused Assessment with
+Treatment as Needed
+Sonography for Trauma
+YES
+Examine for:
+z Local signs & Systemic Toxicity
+Maintain:
+y Reclined Posture- 3 to 4 hrs
+y Periodic reassessment of vitals
+y Repeat Tab. Prazosin 30 µg/kg every 3 hours
+y Continue till extremities are warm, dry & peripheral veins are visible easily
+Red
+YELLOW
+z Local Pain, Swelling & Tissue damage
+z Ptosis, Extra ocular muscle weakness, altered sensorium
+z Bleeding tendency & WBCT 20 – do a serial WBCT 20 if found prolonged
+Focused History & Relevant Examination:
+1. CNS Examination – Cranial Nerve involvement & weakness, Single Breath Count (SBC)
+2. Coagulation profile – Coagulopathy – Overt bleeding tendency & serial 20 WBT (do Every 60
+Mins for First 6 Hours, Then 6 Hourly for Next 24 Hours. If positive only to be repeated every 6
+Once the patient has recovered, the ASV can be restarted slowly for 10-15 minutes, keeping the
+patient under close observation. Then the normal drip rate should be resumed.
+In case of asthmatic symptoms, give salbutamol bronchodilator.
+z After adrenaline, give intravenous antihistamine anti-H1 blocker (e.g. chlorphenamine maleate, adults
+10 mg, children 0.2 mg/kg intravenously) and hydrocortisone (adults 100 mg, children 2 mg/kg body
+Late Serum sickness reactions occur after 5 to 7 days can be easily treated with an oral steroid such as
+prednisolone, adults 5 mg 6 hourly, paediatric dose 0.7 mg/kg/day. Oral Antihistaminic provide additional
+symptomatic relief.
+--- Page 93 ---
+Red Yellow
+z Enquire about alcohol
+related history
+z Examine for:
+1. Vitals
+z Enquire about Opioid
+and BZD related history
+investigations (correct hypoglycemia/hypocalcemia, if present)
+z Give Ringer’s lactate or Normal saline, First bolus 20ml/Kg over 30-60min*
+History & Examination to
+determine type of shock Reassess child
+No improvement/no deterioration Improvement#
+IMPROVING
+DISCHARGE (all criteria fulfilled)
+Symptoms improved DISCHARGE INSTRUCTIONS
+Pulse rate < 100/min Levosalbutamol continue as needed
+RR < 30 Inhaled steroids/controllers: start
+FOLLOW UP VISITS
+First visit in a week then q3 monthly
+Assess control of symptoms, correct risk factors if possible
+Check and correct inhaler technique and adherence
+D/d for the child presenting with
+Start oxygen therapy stridor with or without breathing
+History & croup/LTN/Diphtheria/foreign
+Nebulization with
+Examination body as per FIMNCI guidelines
+levosalbutamol/
+salbutamol
+breathing*** abnormal other systemic
+z No fast breathing
++ &/or chest examination & no other
+indrawing + respiratory sign & z No chest indrawing
+PNEUMONIA symptom
+Follow Pneumonia Investigate & treat
+Upper Respiratory
+management protocol as as per history &
+Infection (URI)
+per FIMNCI guidelines examination findings
+*Emergency sign/Danger sign: not breathing at all or gasping, obstructed breathing/central cyanosis/
+oxygen saturation < 90%, severe respiratory distress, shock, coma, convulsions, inability to breastfeed
+or drink
+**Fever with cough or loss of smell/taste or difficulty in breathing of less than 10 days or history of
+contact with COVID in last two weeks
+***Fast breathing: ≥60 breaths/min in a child aged <2months; ≥50 breaths/min in a child aged from
+blood group, CBC, CRP encephalopathy
+z Focused history & examination  Cold stress temperature
+36.0 to 36.4o Celsius
+z Refer to SNCU for further management
+z Give oxygen
+0.01 mg/kg (0.1 ml/kg of 1:10000
+concentration); max of 1 mg z Continue further assessment
+--- Page 106 ---
+goal of ‘safer and functional hospitals’, mitigation measures (as presented in NBC) need to be
+undertaken in a programmatic manner by the Ministry of Health on an urgent basis.
+Post-Earthquake Assessment of Hospital Structures
+Hospital buildings shall be inspected by competent licensed engineers after every damaging
+earthquake to document damages (if any) to Structural Element (SEs) and Non-Structural
+In order to prevent the spread of Infection during any outbreak and minimize the cross infection
+in the emergency department, the existing triage system may be modified to a “condition triage
+system” in which the suspected cases with symptoms needs to be screened based on the
+symptoms, prior to the entry in the emergency department. However, such provisions need to
+be introduced only in special circumstances and emergencies.
+What is important for any critical area including emergency is the adherence to Infection
+Medical Officer - Emergency Department
+Roles & Responsibilities:
+1. Quick triaging & initial assessment and resuscitation of the patients coming to the
+Emergency department.
+2. Promptly perform all clinical work required for saving patients life till he/she is transferred
+Staff Nurse - Emergency Department
+Roles & Responsibilities
+1. Quick initial assessment as well as triaging of the patients coming to emergency &
+informing doctors for help and support as and when required.
+2. Guiding and supervising the work of cleaning staff, Guards & other staff, to undertake
+Annexure X
+Cleaning Schedule
+Functional Area Frequency of Level of cleaning/ Method of clean- Evaluation/audit-
+cleaning disinfection ing/disinfection ing frequency
+High Risk Area: Once in two hours Cleaning and Cleaning with Daily by
+1 Patient admission register
+2 Treatment register (all the
+diagnostic & investigation
+results)
+3 Handing over & taking over
+Referred on / / (d/m/yr) at (time) to
+(Name of the facility) for management.
+Provisional Diagnosis ( )/under evaluation ( )
+Admitted in the referring facility on ___/___/____( d/m/yr.) at _________ (time) with chief
+complaints of :
+Summary of Management (Procedures, Critical Interventions, Drugs given for Management):
+Investigations:
+Triage Form for District Hospital, Emergency Department
+Name: Age: Sex:  M  F
+OPD No.: Date & Time of Examination:
+Triage Nurse/officer Name
+Signature
+vital criteria is present on the Talking incomplete sentence; Altered sensorium,
+B RR<10 or >22/min; D Responding only to pain on AVPU-Scale of GCS < 12
+assessment) >> SPO2 <90% C-Spine Injury with Single Breath count < 15
+Non- Trauma Trauma
+Symptoms/ History/ Exam finding based Injuries identified Mechanism of injury
+1. Breathlessness / Pallor with Edema 1. Gun-shot wound 1. Fall from
+2. Active Bleeding (Hematemesis, Hemoptysis, Epistaxis, 2. Major Vascular injury • >3 times height of patient
+W 11. Unable to pass stool W
+12.Unable to pass urine
+1. Minor symptoms of existing illness G 1. Abrasions
+G 2. Fitness urticaria / Skin rash 2. Lacerations
+3. Fever 3. Isolated fracture of small bones of hand and foot
+R 4. For medico-legal examination R 4. Contusions and Bruises
+5. Minor conditions and low risk conditions (cough, cold,
+E etc.) E
+Patient Name:
+Age: Gender: Wt:
+Chief Complaint:
+Vital Signs:
+Temperature: 0F
+If severe acute malnutrition:
+(cid:31) Do not give IV fluids; give O RS
+(cid:31) Proceed immediately to full assessment
+and treatment
+Note: If a child has trauma or other surgical problems, get surgical help, or follow surgical guid elines
+Non-Urgent : Proceed with assessment and further treatment according to the child’s pr iorityW
+Relative contraindications
+Severe uncontrolled blood pressure (>180/100 mm Hg)
+History of chronic, severe, poorly controlled hypertension
+History of prior ischemic stroke >3 mo. or known intracranial pathology not covered in
+contraindications
+Current use of anticoagulants with known INR >2–3
+Exclusion Criterion
+Significant head trauma or prior stroke in previous 3 mo.
+Symptoms suggested sub Arachnoid haemorrhage
+Arterial puncture at non-compressible site ≤7d ago
+History of pervious intracranial haemorrhage
+Intracranial neoplasm, arteriovenous malformation, or aneurysm*
+Seizure with positive residual neurologic impairment thought to be due to seizure
+Pre-treatment SBP > 185 mmHg or DBP > 110 mmHg despite therapy
+Active internal bleeding
+Platelet count < 100,000 mm3 If patient has no history of
+thrombocytopenia, rtPA should be stopped if
+the platelet count is < 100,000 mm3
+hemisphere)
+Relative Exclusion Criterion
+Only minor or rapidly improving stroke symptoms Some patients may have a lower NIHSS
+stroke symptoms (clearing spontaneously) score but have a potentially disabling
+conditions (e.g. aphasia, hernianopia). Some
+studies have shown poor outcomes for

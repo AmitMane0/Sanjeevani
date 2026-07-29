@@ -1,0 +1,272 @@
+======================================================================
+  Topic: Difficulty breathing
+======================================================================
+  Source Document: Operational and Technical Guidelines on Emergency Care Services at District Hospital
+  Source: NHM
+  Document URL: https://nhsrcindia.org/sites/default/files/OT_emergency%20services%20at%20DH_inside_dt%2003%20march%202023_revised.pdf
+  Keywords: breathing, dyspnea, shortness of breath, respiratory distress, tachypnea, wheezing, stridor, asthma, respiratory failure
+  Extracted: 2026-07-21 07:23:56
+======================================================================
+
+8. Algorithm for the management of Seizure in adults ..............................................................56
+9. Algorithm for the management of Suspected Stroke ...........................................................57
+10. Algorithm for the management of Shortness of Breath ........................................................60
+11. Algorithm for the management of Acute Severe Asthma in Adults ...................................61
+12. A lgorithm for the management of Acute Exacerbation of
+Chronic Obstructive Pulmonary Disease ..................................................................................63
+21. Algorithm for the management of Shock in child without Severe Acute Malnutrition .80
+22. A lgorithm for the management of Shock in child with Severe Acute Malnutrition ........81
+23. A lgorithm for the management of asthma exacerbations for children < 12 years .........82
+24. A lgorithm for Management of Children with Cough/Difficult Breathing ..........................83
+25. A lgorithm for Management of acute asthma in older children (5-12 years) ....................84
+26. Algorithm for the Management of Sick Neonates ..................................................................85
+27. Algorithm for management of Diarrhea in children ...............................................................86
+Abbreviations
+ABCDE Airway, Breathing, Circulation, Disability, and Exposure
+ABG Arterial Blood Gas
+ALS Advance Life Support
+AMC Annual Maintenance Contract
+AMI Acute Myocardial Infarction
+ARDS Acute Respiratory Distress Syndrome
+ASA American Stroke Association
+ASV Anti Snake Venom
+dysfunction of bodily organs.”
+Patients present at the Emergency Department of a hospital, with a wide range of illnesses
+that include Medical emergencies (e.g. Cardiac arrest, Respiratory failure, Stroke, Bites, Burns,
+Poisoning, etc.),Surgical emergencies (such as Acute abdominal pain, Appendicitis, Perforation
+Peritonitis, Gangrene, etc.), Trauma-related emergencies (including Road Traffic crash and other
+pneumonia and most of, if not all, need emergency services.6 Emergency departments in
+hospitals also receive and treat sick newborns suffering from common illness like neonatal
+sepsis, meningitis, respiratory distress and children with severe pneumonia, febrile illness like
+meningitis, malaria, surgical emergencies and injuries.
+In India, Road Injuries, Self-harm, fall and other unintentional injuries are one of the main
+10-12% of all OPD patients on a given day. The top three spectra of cases for the adult patients
+were fever, pain abdomen and trauma, and RTIs. Regarding pediatric cases, fever, diarrhea, and
+respiratory distress were the common conditions to be reported in an emergency.9, 10
+There is a felt need to develop and strengthen Emergency to streamline and provide assured
+emergency services including resuscitation and saving of lives in severe cases. Strengthening
+9 Number of patients Referred in per month.
+9 Disease wise classification of patients attending emergency as per scope of services
+(e.g.: chest pain, shortness of breath, seizures, poisoning, animal bites, road traffic
+injuries, acute abdomen, burns etc.).
+3. Performance indicators
+9 Proportion of yellow triaged patient were re-triaged to red in the emergency
+9 Proportion of chest pain patients for whom ECG was performed.
+9 Proportion of shortness of breath cases for whom oxygen support was given.
+9 Proportion of fracture/dislocation cases for whom closed reduction was performed.
+y Acute Chest Pain Distress Syndrome y Acute Appendicitis Paralysis- Paraplegia/
+y Arrhythmias (ARDS) y Acute Cholecystitis Hemiplegia
+y Congestive y Acute asthmatic y Severe Jaundice y TIA/Syncope
+Heart Failure attack/Acute y Hematemesis y Severe Headache
+y Acute Pulmonary exacerbation y Ascites/Anasarca y Altered sensorium
+y Haemoptysis Abnormalities-
+y Bleeding disorders
+y Stridor and Croup Suicidal/Homicidal
+y (Pediatric)
+Dental Emergencies ENT Emergencies Urological Miscellaneous
+22. Shock in child with SAM
+8. Seizure
+23. Asthma in children less than 12 yrs
+9. Suspected acute stroke
+24. Children with cough or difficult breathing 10. Shortness of breath
+25. Acute asthma in older children (5-12 yrs) 11. Acute severe asthma in adults
+26. Sick neonates
+12. COPD
+blood/foreign body if visible, apply suction, airway
+adjuncts (oropharyngeal/ nasopharyngeal airway)
+Breathing Oxygenation – SpO Assess Respiratory rate, effort, chest expansion & air
+movement, lung & airway sounds & SpO
+Ventilation 2
+Assist ventilation if required
+Commence CPR if patient is unconscious and absence
+of normal breathing
+Apply O to maintain SpO > 94%
+2 2
+Shift to Red Area
+Absent,
+agonal breathing
+Carotid Pulse CPR
+Present
+m mHg
+therapy
+Respiratory distress +
+B/L Crepts + raised JVP
+de crease in previously C- secure, mainta in adequate + abnormal ECG + Chest
+dna
+lanoitarepO
+10. Algorithm for the management of Shortness of Breath
+Shortness of Breath
+Assess & manage ABC
+A- Airway, check for obstruction, stridor
+B- Breathing, see if wheezing/crepts, SpO , oxygen therapy
+aimed at 94-98% oxygen saturation
+C- Circulation, watch for hypotension or hypertension
+Others
+(manage accordingly)
+Follow pulmonary Asthma# COPD##
+edema protocol
+Follow asthma Follow COPD
+protocol protocol
+Criteria for Asthma#
+Criteria for COPD##
+Usually young age & children + wheeze,
+Usually in elderly age group + chronic cough,
+shortness of breath, chest tightness, cough
+sputum production, gradual onset progressive
+with scanty expectoration, associated allergic
+shortness of breath + h/o smoking, indoor/
+symptoms + precipitated by dusts, fomites,
+outdoor air pollution + fixed airway
+Annexure
+III
+11. Algorithm for the management of Acute Severe Asthma
+in Adults
+Asthma
+Mild to moderate
+exacerbation
+If improving, PEFR* > 75% & no
+If not improving, then admit/
+features of severe asthma on arrival,
+refer and manage as per specific
+then discharge with an advice to
+attend specialist in OPD
+Peak Expiratory Flow Rate (PEFR)
+Serial measurements of Peak Expiratory Flow Rate (PEFR) is a key component in asthma disease
+assessment and response to therapy in emergency department.
+Initial Assessment
+PEFR>=40% (of percentage predicted)  mild to moderate asthma
+PEFR<40% ( of percentage predicted)  severe asthma
+--- Page 80 ---
+Previous cardiac history, history of chest pain, palpitations,
+If patient presents with extreme
+paroxysmal nocturnal dyspnea, orthopnea, tachypnea,
+respiratory distress, Sympathetic
+tachycardia, and hypertension, diffuse pulmonary crackles,
+crisis, SBP> 160mmHg, Consider
+wheezing
+SCAPE
+Examination: Elevated jugular venous pressure, pedal
+Sympathetic Crashing Acute Pulmonary Edema
+(SCAPE):
+Abrupt onset dyspnea progressing over minutes to hours
+into life threatening pulmonary edema. Hypertensive
+crisis+ Diastolic dysfunction.
+possible
+progression of symptoms,
+respiratory distress (eg. stridor,
+wheezing, dyspnoea, increased
+z Airway, if stridor
+work of breathing, persistent
+z Breathing, if wheezing
+cough, cyanosis), vomiting,
+z Circulation, SBP <90 mm Hg or, 95th percentile for age abdominal pain, hypotension,
+coagulopathy is present then administer ASV. If no coagulopathy is evident, treat kidney
+injury, if any.
+In patients with neuroparalytic envenomation (ptosis, respiratory failure etc.)
+z Continue respiratory support until recovery.
+z Give 10 vials of ASV on arrival and if no improvement within one hour repeats 10 vias of ASV (No
+Once the patient has recovered, the ASV can be restarted slowly for 10-15 minutes, keeping the
+patient under close observation. Then the normal drip rate should be resumed.
+In case of asthmatic symptoms, give salbutamol bronchodilator.
+z After adrenaline, give intravenous antihistamine anti-H1 blocker (e.g. chlorphenamine maleate, adults
+10 mg, children 0.2 mg/kg intravenously) and hydrocortisone (adults 100 mg, children 2 mg/kg body
+23. Algorithm for the management of asthma exacerbations
+for children < 12 years
+Assess the severity of exacerbation
+RR < 30 Inhaled steroids/controllers: start
+Oxygen saturation > 94% in room air or set up
+Reduced wheezing Oral prednisolone: continue for 7 days
+Medicines at home: adequate
+FOLLOW UP VISITS
+24. Algorithm for Management of Children with Cough/
+Difficult Breathing
+A child with cough/difficult breathing: Screen in COVID Screening area with full PPE of
+HCW & face mask of caregiver (preferably only one caregiver)
+z Look for presence of
+z Keep in COVID isolation area till negative report if
+ES/GD signs present or SpO < 92% or any other
+Check for wheeze, stridor indication for hospitalization
+z Home isolation if no indication for hospitalization
+Wheeze present No wheeze, no stridor Stridor present
+D/d for the child presenting with
+Start oxygen therapy stridor with or without breathing
+History & croup/LTN/Diphtheria/foreign
+Nebulization with
+salbutamol
+Seek specialist
+consultation Fast Fast breathing with
+breathing*** abnormal other systemic
+z No fast breathing
++ &/or chest examination & no other
+indrawing + respiratory sign & z No chest indrawing
+Infection (URI)
+per FIMNCI guidelines examination findings
+*Emergency sign/Danger sign: not breathing at all or gasping, obstructed breathing/central cyanosis/
+oxygen saturation < 90%, severe respiratory distress, shock, coma, convulsions, inability to breastfeed
+or drink
+**Fever with cough or loss of smell/taste or difficulty in breathing of less than 10 days or history of
+contact with COVID in last two weeks
+***Fast breathing: ≥60 breaths/min in a child aged <2months; ≥50 breaths/min in a child aged from
+2months up to 12months; ≥40breath/min in a child aged from 1 year up to 5 years
+25. Algorithm for Management of acute asthma in older
+children (5-12 years)
+Temperature: Maintain euthermia; KMC/warm clothing/radiant warmer  Apnea or gasping
+Airway: Look for airway patency, maintain airway; place a shoulder roll respiration
+Breathing: Look for respiratory distress/failure; Start oxygen by nasal  Severe respiratory
+prongs if distress; Intubate if respiratory failure distress, RR >70/min with
+Circulation: Look for CFT, peripheral pulses; Give IV fluid bolus NS severe retractions, grunt
+10ml/kg, if CFT ≥ 3sec  Central cyanosis
+36.0 to 36.4o Celsius
+z Refer to SNCU for further management
+ Respiratory distress,
+Before transport RR>60/min, no retractions
+ Irritable/restless/lethargy
+Watery stool consistency and/or more than 3 stools/24 hours less than 7 days
+Assess
+Airway, Breathing, Circulation, Dehydration
+Lab investigations for: Serum Electrolytes, Kidney function
+test, Venous blood gas, stool for hanging drop, if clinically
+unresponsive child
+Unresponsive child
+Assess breathing within 5 seconds
+Start ventilation: Give 1 breath
+Not breathing, only gasping
+every 3 seconds
+Activate Shout for help*
+* If only one rescuer is available, give
+30 compressions and 2 breaths per
+cycle Breathing spontaneously
+**1st dose 2 J/kg; subsequent dose 4
+z Stop compression and ventilation
+Equipment
+(3-6 kg) (4-9 kg) (10-15 kg) (16-20 kg)
+AIRWAY AND BREATHING
+Laryngoscope Straight blade Straight blade Child Macintosh Child Macintosh
+Uncuffed tracheal 2.5-3.5 3.5-4.0 4.0-5.0 5.0-6.0
+Red Area Supplies
+Airway Breathing Circulation Miscellaneous
+y OPA y Oxygen Mask y IV Cannula (16G y Blanket
+y ET Tube y O 2 Mask with mainly for Adults, y Bed Sheet
+13. Ultrasonic Nebulizer 2 set
+Yellow Area Requirements
+OPA Oxygen Mask IV Cannula & Tegaderm Blanket
+Cervical Collar O Mask with Nebuliser IV Set Bed Sheet
+NO DELAY!!
+RED Physiology Radial Pulse - Present / Absent;
+Noisy Breathing/Stridor; Pulse<50 or >120/min;
+Criteria >> A Angioedema C SBP <90 mm Hg or >220mm Hg;
+Active seizures Capillary refill >2 sec
+Apnea/Gasping respiration Age < 2 months No emergency or priority signs
+Airway obstruction High fever
+Severe respiratory distress Severe trauma or urgent
+surgical conditions
+Central cyanosis
+Triage for all sick children:
+Assess Treat
+(cid:31) Not breathing or gaspin g
+Or (cid:31) Manage airway
+(cid:31) Obstructed breathin g (cid:31) Start life support
+Airway & Or Obstruct breathing/ central cyanosis or
+Breathing (cid:31) Central cyanosi s Any Sign severe respiratory distres s
+Or Positive (cid:31) Manage airway
+(cid:31) Severe respiratory distres s (cid:31) Give oxygen

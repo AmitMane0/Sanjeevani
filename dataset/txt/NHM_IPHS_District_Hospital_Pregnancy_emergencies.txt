@@ -1,0 +1,359 @@
+======================================================================
+  Topic: Pregnancy emergencies
+======================================================================
+  Source Document: IPHS Guidelines for District Hospitals (101-500 beds)
+  Source: NHM
+  Document URL: https://nhm.gov.in/images/pdf/guidelines/iphs/iphs-revised-guidlines-2012/district-hospital.pdf
+  Keywords: pregnancy emergency, eclampsia, preeclampsia, haemorrhage, abortion, ectopic, ante partum, post partum, obstetric emergency, labor
+  Extracted: 2026-07-21 07:24:17
+======================================================================
+
+ManpowerRequirements 36
+equipmentnorms 38
+Laboratory Services at District Hospital 58
+Recommended Allocation of Bed Strength 61
+Requirements of Operation Theatre 61
+AnnexureIII Guidelines for Air Borne Infection Control 82
+AnnexureIV Steps for Safety in Surgical Patients 84
+AnnexureV Referral Laboratory Networks 86
+AnnexureVI Special Newborn Care Unit (SNCU) at DistrictHospital 89
+AnnexureVII Management Information System (MIS) Format 95
+health care services to the people in the district at infection control and Health Care workers Safety have
+an acceptable level of quality and being responsive been added. It is desirable that every District Hospital
+and sensitive to the needs of people and referring should have a Post Partum Unit with dedicated staff
+centres. Every district is expected to have a district to provide Post natal services, all Family Planning
+hospital. As the population of a district is variable, Services, Safe Abortion services and immunization in
+the bed strength also varies from 75 to 500 beds an integrated manner.
+depending on the size, terrain and population of the
+Hospital also needs to be ready for epidemic and new facilities, barrier free access and environmental
+disaster management all the times. In addition, it friendly features have been included. Provisions for
+should provide facilities for skill based trainings quality assurance in clinics, laboratories, blood bank,
+for different levels of health care workers. In this ward unit, pharmacies, and accident & emergency
+IPHS document, Services that a District Hospital is services have been made. Manpower has been
+have one operation theatre and 48% of them have an the services. The need for evaluating the care being
+OT specifically for gynaecological purpose. About 73% rendered through district hospitals has gained strength
+of the surveyed district hospitals have laboratories. A of late. There is a need to provide guidance to those
+separate aseptic labour room is found in only 45% of concerned with quality assurance in district hospitals
+the surveyed district hospitals. Only half of the total services to ensure efficiency and effectiveness of the
+officers, staff nurses, female health workers and
+very resource intensive and lack the processes to ensure
+laboratory technicians are available in almost all district
+community involvement, accountability, the hospital
+hospitals. Only 68% of the district hospitals have linkage
+Condoms, ECPs, Follow up services
+Dentalcare
+District Public Health Unit  Safe Abortion Services
+Dotcentre  Immunization
+AYUSH
+Gastro-enterology
+DiagnosticandotherParaclinicalservicesregarding Surgical Gastro-enterology
+Laboratory services including Pathology and Microbiology Plastic Surgery
+Designated Microscopy centre Electrophysiology
+x-Ray, Sonography Nephrology
+8 Audiometry 35 Tuboplasty
+8.1 - Audiogram (Pure tone and Impedence) 36 Emergency & Exploratory Laparotomy (Uterine
+perforation, septic abortion, Twisted Ovarian,
+Obstetric&GynecologySpecialistServices
+Pelvic abscess, ectopic pregnancy)
+1 Forceps delivery
+37 FnAC
+19 euA
+17 Intra oral x-ray
+20 Midtrimestor Abortion
+18 Fracturewiring
+21 Ectopic Pregnancy Ruptured Rupteured &
+unruptured 19 Apiscectomy
+20 Gingivectomy
+3 Bleeding during third trimester (APH/Placenta Previa) Treat & refer if Necessary
+3a Placenta Accreta/increta/percreta Investigate and refer if necessary
+4 Normal Delivery (Induction of labor) Yes
+5 Abnormal labour (Mal presentation, prolonged labour, treat
+Pre-Term Labour, IUGR, Mal Position,CordProlapse
+6 PPH treat
+7 Puerperalsepsis treat
+8 Ectopic Pregnancy treat
+9 Hypertentive disorders (Severe preeclampsia & Investigate, treat and refer if necessary
+Eclampsia)
+Indian Public Health Standards (IPHS): Guidelines forDIstRICtHosPItAls 1
+Sl.No. NameoftheIllness RecommendedServiceMix
+(suggested actions)
+10 Septic abortion & Incomplete Abortion treat
+11 Medical disorders complicating pregnancy (heart Investigate, treat and refer if necessary
+disease, diabetes, hepatitis, Renaldisorders,
+ophthalmic, ENT, dental, obsetetric and gynaecology,
+time to time from information booth. List of
+Post Partum Unit, paediatrics, dermatology and
+patients may be displayed with their bed/ward
+venereology, psychiatry, neonatology, orthopaedic and
+nursing facilities in common which include dressing
+Reporting Room for doctors shall be there.
+room, side laboratory, injection room, social service and
+Ultrasound room shall contain a patient couch, a chair
+treatment rooms etc.
+calibration of equipment. prominently in the blood bank.
+5. Blood bank shall adhere to NACO guidelines
+III) Clinical Laboratory and drug and cosmetic act strictly.
+The department shall be situated such that it has easy 6. Blood bank shall practice first in first out policy
+access to IPD as well as OPD patients. The Laboratory for reduction of waste. Adequate measures
+shall be taken to prevent expiry of blood or
+shall have adequate space from the point of view
+table top shall be acid and alkali proof.
+3. FemaleMedicalward
+Quality Assurance in Laboratory Services 4. Femalesurgicalward
+5. Maternity ward
+External validation of lab reports shall be done on regular
+6. Paediatricward
+basis. Facility of emergency laboratory services shall
+7. Nursery
+be available. Service provided by the department with
+surgical and medical cases, head injuries, severe
+ There shall be at least 2.5 metre between
+haemorrhage, acute coronary occlusion, kidney and
+centres of two beds to prevent cross infection
+and allow bedside nursing care. respiratory catastrophe, poisoning etc. It should be
+Supreme Court. care unit, radiology, pathology, blood bank and CSSD.
+7. Emergency should have mobile x-ray/ This unit also needs constant specialized services, such
+laboratory, side labs/plaster room/and minor as piped suction and medical gases, electric supply,
+3 Indian Public Health Standards (IPHS): Guidelines forDIstRICtHosPItAls
+Group C & D Room
+to the other departments. At the same time location
+eclampsiaRoom
+should involve the shortest possible time in delivering
+food to the wards. Apart from normal diet diabetic,
+xIII) Post Partum Unit
+semi solid diets and liquid diet shall be available Food
+It is desirable that every District Hospital should shall be distributed in covered container. Quality and
+have a Post Partum Unit with dedicated staff and quantity of diet shall be checked by competent person
+infrastructure to provide Post natal services, all on regular basis.
+Family Planning Services, Safe Abortion services and
+immunization in an integrated manner. The focus will III) Central Sterile Supply Department (CSSD)
+be to promote Post Partum Sterilization and will be As the operation theatre department is the major
+provided if the case load of the deliveries is more than consumer of this service, it is recommended to locate
+75 per month. the department at a position of easy access to operation
+3a General 300
+3b tables Special Lighting
+4 laboratories 300
+5 Radiology 100
+6 Casualty and Outpatient Departments 150
+epidemic investigations, establishing community and
+equipmentnorms
+Laboratory diagnosis, implementing public health
+measures required in epidemic and disaster situations equipment norms are worked out keeping in mind
+and emergency response the assured service recommended for various grades
+3 1 1 1 1 1
+Nursing Attendant
+x. Laboratory Equipment
+Blood Bank
+4 1 1 1 2 2 xI. surgicalequipmentsets
+5 sweeper 1 1 1 1 1
+equipment
+Post Partum Unit (Desirable)*
+xIII. Endoscopy Equipment
+S.No. Cadre Number xIV. Anaesthesia Equipment
+2 Phototherapy Unit 2 3 4
+3 Emergency Resuscitation Kit-Baby 2 4 4
+4 Standard weighing scale 1 each for the labor 1 each for the labor 1 each for the labor
+room & OT room & OT room & OT
+5 newbornCareequipment 1 set each for labor 1 set each for labor 1 set each for labor
+6 Double–outlet Oxygen 1 each for the labor 1 each for the labor 1 each for the labor
+Concentrator room & OT room & OT room & OT
+7 RadiantWarmer 2 3 (1 for labour room & 2 5
+27 WallClock 1 1 2
+28 BP Apparatus & Stethoscope 2+2 3+3 4+4
+Equipment for Eclampsia Room (for 300-500 Bedded Hospital)
+Sl.No. Equipment No.
+1 ICU Beds 2
+CFL Phototherapy 1 for every 3 beds (essential)
+Horizontal Laminar Flow 1 (essential)
+Window AC (1.5)/Split AC Laboratory & Teaching & Training room (essential)
+Doctor’s room (desirable)
+D. Disposables 9. Feeding Tube size # 5, 6, 7 Fr
+29 ultrasoniccleaner - - 4 (Desirable)
+* To be provided as per need.
+Sl.No. Name of the Equipment 0-00Beddedand 0-500Bedded
+0-00Bedded
+37 Haematology Analyser with 22 parameters 1 1
+38 Blood Collection Monitor 1 1
+39 Laboratory Autoclaves 3 3
+40 Blood Bank Refrigerator 4 4
+41 Ordinary Refrigerator 3 4
+Measuring cylinder
+Gas Burner
+Laboratory balance
+Stop watch, Cyclomixer
+Micro pipette 10-100 ml
+75 Emergency Resuscitation Kit-Adult* 2 2 2
+76 enemaset* 6 8 10
+77 ICU Bed (For Eclampsia) - - 2
+78 CelingFan*
+ O2 therapy devices  Defibrillator-one
+ ICubed  Arterial Blood Gas (ABG) Analysis machine- one.
+Laboratory Services at District Hospital
+The District Hospital Laboratory shall also serve the purpose of public health laboratory and should be able to
+perform all tests required to diagnose epidemics or important diseases from public health point of view. Following
+facilities will be ensured at all district hospital laboratories. For advanced diagnostic tests, a list of National
+Reference Laboratories has been provided as Annexure V.
+Sl.No. Speciality Diagnostic Services/Tests
+I ClinicalPathology 
+Stool culture for Vibrio Cholera and other bacterial
+enteropathogene
+Supply of different media* for peripheral Laboratories
+Grams Stain for Throat swab, sputum etc.
+IV Serology RPR Card test for syphillis
+12 Accidentandtraumaward Beds 10 10 15
+13 labourroom Boards 3 8 8
+14 Labour room (Eclampsia) Beds 3 3
+15 Septic Labour room Boards 2 2
+16 Ante-natal ward Beds 15 15 30
+their requirement. These performance indictors shall monitoring.
+regularly be monitored and analyzed. The findings
+of MIS shall be discussed in meetings of Rogi Kalyan Monitoring of laboratory
+Samiti and hospital monitoring committee. Corrective
+and preventive actions shall be taken to improve the Internal Quality Assessment Program
+Multi Speciality OPD Indoor Treatment/Wards 4hrsEmergency MaternityServices
+(including High Risk Pregnancy)
+Radiology Laboratory 4HrsPharmacy ICU
+(x-Ray, Ultrasound, CT-Scan) (pathology, biochemistry, (Intensive Care Unit)
+microbiology)
+superintendent or Rogi Kalayan Samiti.
+9. OPD Services
+I. Laboratory Services
+OPD services are available on all working days excluding
+timings-
+Waste
+Bio-Medical waste means any waste, which is generated
+This includes waste from laboratory cultures, stocks
+during the diagnosis, treatment or immunisation
+or specimens of microorganism live or attenuated
+and infectious agents from research and industrial
+of biological, including categories mentioned in the
+laboratories, wastes from production of biological,
+Schedule of the Bio-Medical Waste (Management &
+toxins, dishes and devices used for transfer of cultures.
+Category No. 8- Liquid Waste
+Municipal Authority.
+This includes waste generated form laboratory and
+The trolleys which are used to collect hospital waste
+washing, cleaning, housekeeping and disinfecting
+Handling) Rules 1998. Specific requirement
+regarding the incinerator and norms of i. Chemical waste & liquid waste from
+combustion efficiency and emission levels Laboratory: Suitable treatment, dilution
+etc. have been defined in the Bio-Medical or 1% hypochlorite solution as required
+shall be given before disposal.
+--- Page 98 ---
+Annexure V
+REFERRAL LABORATORY NETWORKS
+Referral Laboratory Network for Advanced diagnostic facilities
+IDSPLevel-4Labs IDSP Level – 5
+Labs
+ICGEB, Delhi
+Parasitic Diagnosis
+Malaria All State Public Health Laboratories MRC, Delhi
+Filaria All State Public Health Laboratories NVBDCP,
+Delhi VCRC
+Pondicherry
+College CRIkasauli College Mumbai
+AFMCPune
+Unknown pathogens Other laboratories to perform support functions NIV, NICD,
+HsADl
+Outbreak investigation Medical Colleges and state public health laboratories as L3/L4 NICD, NIV,
+support NICED, VCRC
+Laboratory data Medical Colleges, state public health laboratories and all the L4 & L5 NIV, NICD
+management laboratories (in their area of expertise)
+Capacity building All the L4 & L5 laboratories (in their area of expertise) NIV, NICD
+Quality assurance All the L4 & L5 laboratories (in their area of expertise) CMC, TRC, NTI,
+AFMC, NARI,
+RMRC,Port Blair
+NIV, NICD
+Quality control of All the L4 & L5 laboratories (in their area of expertise) CMC, TRC, NARI,
+reagents & kits RMRC, Port
+evaluation Blair NIV, NICD,
+RMRC, Port
+Blair
+Biosafety & Other laboratories to perform support function HSADL,
+Bio-containment NIV/MCC,
+DRDE,
+5. Newborn corner with facilities for neonatal
+7. Referral services.
+warmer and resuscitation at the labor room
+8. Immunization services.
+and Obstetrics Operation Theatre Ancillary
+area.
+GenericPlanForDistrictlevelspecial
+6. SideLaboratoryRoomwith facilities for at least
+Newborn Care Units (Level II) doing neonatal septic screen and measuring
+bilirubinlevel.
+ 50 sq.ft per bed would be for individual patient  Store Room for the Unit
+care area.
+ Side Laboratory
+ 50 sq.ft per bed would be for ancillary area.
+ Breast feeding room/area cum learning mother
+support such as for phototherapy , uncomplicated low
+birth weight for observation  Special Care Baby Unit-500 sq.ft. (for 6 bed unit)
+Follow up area: This should be an additional area  Side laboratory-100 sq.ft.
+outside but not far away from the SNCU. This should  Store Room-100 sq.ft.
+be designated for follow up of the neonates discharged
+type):
+Cleaning
+ Laboratory
+Infection control is crucial in the SNCU, so a flooring  toilets
+material for patient care areas should be such that  sluiceRoom
+ They should also cover the neonates beyond
+ The medical officers must have a special SNCU e.g. resuscitation call for difficult
+qualifications &/or training &/or experience in deliveries in labor room and Obstetrics OT,
+sick newborn care in a level II SNCU. taking rounds of neonates in the postnatal
+wards, taking care of sick neonates in the
+ For Step Down Unit- Nurse-baby ratio:1:6-8 in
+each shift. Other staff
+ To cover day off, leave, sickness 30% extra.  Laboratory Technician for side laboratory.
+ Maintenance Staff (for routine electrical,
+Nurse-in charge/Nursing Supervisors equipment and other maintenance).
+(D)BloodBank
+22 No. of Blood Units Issued
+(E)LaboratoryServices
+23 No. of Lab tests done
+(F)Radiology
+17 PercentageofDemand numbers No. of Units issued x 100 ÷ No. of Units
+met by Blood Bank Demanded by the hospital
+(F)LaboratoryServices
+18 Validation by external numbers Number of validation per month
+laboratories
+19 Sputum Positive Rate No. of slide found positive in AFB x 100 ÷ Total
+Rate slidePreparedfortest
+DeAtHReVIeWFoRM
+NOTE
+This form must be completed for all deaths, including abortions and ectopic gestation related deaths, in pregnant
+women or within 42 days after termination of pregnancy irrespective of duration or site of pregnancy.
+Attach a copy of the case records to this form.
+II. Gravida: 
+Residential Address of Deceased Woman:
+Live Births (Para): ........... Abortions: ..............
+........................................................................................ No. of Living children: .......................................
+Address where Died: III. Timing of death:
+during delivery
+Name and Address of facility: within 42 days of delivery
+........................................................................................ IV. Days since delivery/abortion:
+Block: .............................................................................. V. Date and time of admission:
+District: ..................... State:.......................... VI. Date/Time of death:
+--- Page 118 ---
+II.Stage of pregnancy/delivery at admission:
+Abortion Ectopic pregnancy notinlabour Inlabour Postpartum
+III. Stage of pregnancy/delivery when died:
+IV. Duration of time from onset of complication to admission:
+V.Condition on Admission:
+of risk factors?
+5. Delivery, Puerperium and Neonatal Information
+i. Detailsoflabor
+had labor pains or not stage of labor when died duration of labor
+ii. Detailsofdelivery
+undelivered normal assisted (forceps or vacuum) surgical intervention (C-section)
+EVRC : Enterovirus Research Centre PMR : Physical Medicine and Rehabilitation
+FRU : First Referral Unit PNC : Post Natal Care
+HSADL : High Security Animal Diseases Laboratory POL : Petrol Oil and Lubricant
+ICTC : Integrated Counselling and Testing Centre PPH : Post Partum Haemorrhage
+ICGEB : International Centre for Genetic Engineering PPTCT : Prevention of Parent to Child Transmission
+and Bio-technology PRI : Panchayati Raj Institution
+KEM : King Edmund Memorial Hospital STM : School of Tropical Medicines
+LAMA : Left Against Medical Advice TENS : Transcutaneous Electrical Nerve Stimulation
+LTs : Laboratory Technicians VCRC : Vector Control Research Centre
+MIS : Management Information System WC : Water Closet (i.e. a flush toilet)

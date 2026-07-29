@@ -1,0 +1,64 @@
+======================================================================
+  Topic: Common infectious diseases
+======================================================================
+  Source Document: Consensus Guidelines: Febrile Child in Emergency Department
+  Source: ICMR
+  Document URL: https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952338_paediatrics_fever_in_children.pdf
+  Keywords: infectious, infection, bacterial, viral, antimicrobial, antibiotic, epidemic, outbreak, sepsis, dengue, malaria, typhoid, cholera
+  Extracted: 2026-07-21 07:22:29
+======================================================================
+
+Localizing symptoms of: RTI, UTI, GI
+Laryngotracheobronchitis/ croup
+tract infection, CNS infection
+General Examination:
+• Ear, nose, throat Fever + rash
+• Red maculopapular rash: Measles,
+• Rash (petechieae, macules, papules,
+WHAT Rash, joint symptoms, skin/ soft Rubella, Dengue.
+vesicles, nodules, polymorphic)
+• Fine generalized maculopapular rash
+DESIRABLE:All investigations
+If fever >72 hours, DESIRABLE: As given in consider: serology for DESIRABLE: Consider Mantoux
+mentioned in the prior consider: TLC, DLC, P.S for the first box + consider: specific viral infection, test, ultrasonography
+boxes. Additionally consider:
+leukocyte (Clean-catch) urine rapid antigen test for
+serology for Brucella, CMV,
+morphology, malarial microscopy & culture, malaria, NS1 antigen and
+Herpes, Japanese
+parasite & platelet count chest Xray, CSF analysis dengue IgM antibody, OPTIONAL: As given before.
+encephalitis. CT scan in
+blood culture, serology Additionally consider:
+DESIRABLE: Rapid for scrub typhus Ultrasonography of abdomen,
+abscess, Bone marrow
+antigen test for malaria, OPTIONAL: As given in the chest, pericardium, joint(s),
+examination, ANA profile,
+NS1 antigen and dengue first box + consider: abscess, lymph node clusters,
+IgM antibody, blood ultrasonography, throat/ OPTIONAL: As given before parotid gland etc, for HIV serology, PET scan.
+culture pharyngeal swab, pus microscopy, Xpert MTB RIF
+assay, Mycobacterial culture.
+aspiration. OPTIONAL: All
+OPTIONAL: C reactive Consider: bone marrow,
+life-threatening issue. • >14 days illness without complications of the based on • Physician is satisfied that
+• Consider first dose diagnosis. primary illness subsequently available further care can be
+antibiotic in suspected • Any reason deemed by investigation reports & continued on
+meningitis, severe the treating physician. local antimicrobial ambulatory basis
+pneumonia, or severe sensitivity. • Duration of i.v antibiotic
+malnutrition. • Anti tuberculosis therapy is completed
+• Consider anti-malarial in treatment (ATT)
+suspected malaria should not be started
+on empiric basis
+except in suspected
+TBM
+ABBREVIATIONS
+ANA: Anti-nuclear antibody CSF: Cerebro-spinal fluid HR: Heart rate RTI: Respiratory tract infection
+BP: Blood pressure CT: Computed tomography JIA: Juveline idiopathic arthritis TLC: Total leukocyte count
+CFT: Capillary filling time DLC: Differential leukocyte count PET: Positron emisison tomography URTI: Upper respiratory tract infection
+CMV: Cytomegalovirus CVS: Cardiovascular system PS: Peripheral smear UTI: Urinary tract infection
+CNS: Central nervous system GI: Gastro-intestinal RR: Respiratory rate
+KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES
+http://apps.who.int/iris/bitstream/handle/10665/104772/9789241506823_Module-5_eng.pdf;jsessionid=942F89F89671BA396EC7F46C9B5C1158?sequence=7
+2. Mahajan P, et al. Consensus Guidelines on Evaluation and Management of the Febrile Child Presenting to the Emergency Department in India. Indian Pediatr 2017; 54: 652-60.
+3. World Health Organization 2015. Government of India National Guidelines for Clinical Management of Dengue Fever.
+4. Kliegman RM (ed). Nelson Textbook of Pediatrics 20th edition, 2016.
+October/

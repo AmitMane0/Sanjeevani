@@ -1,0 +1,86 @@
+======================================================================
+  Topic: Headache
+======================================================================
+  Source Document: Neurology STWs - Headache
+  Source: ICMR
+  Document URL: https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952344_neurology_headache.pdf
+  Keywords: headache, migraine, tension headache, intracranial, meningitis, encephalitis
+  Extracted: 2026-07-21 07:22:31
+======================================================================
+
+Ministry of Health and Family Welfare, Government of India
+Standard Treatment Workflow (STW) for the Management of
+HEADACHE
+ICD-10-G43-44
+CONTINUOUS HEADACHES • CT with CT
+• Progressive headache of acute or subacute Referred Angiogram/ MRI
+onset persisting more than 1 week to with MR angiogram
+• Possibilities: Cerebral Venous Thrombosis, higher • Lumbar puncture
+Intra Cranial Space Occupying Lesion, centre • Refer to tertiary care
+Meningitis, Brain abscess centre
+CHRONIC TENSION HEADACHE Start Amitriptyline Brain imaging
+Continuous bilateral headache for many years with (10mg HS) and if atypical
+significant insomnia and psychosomatic complaints. advice on lifestyle features exist
+MIGRAINE Frequency > 2 /month -
+Side Start prophylaxis trial for 2 months
+TREATMENT FLOWCHART
+Type of
+nausea, • Antiemetics ( Prochlorperazine 10mg). atypical
+Headache
+relieved by Life style changes symptoms
+sleep or • Good sleep at least 6 hrs, food habit
+analgesics modification, avoiding triggers of migraine.
+Management
+at PHC
+ATYPICAL MIGRAINE Analgesics for pain • CT/ MRI with MR angiogram or CT
+Management at Hemiplegia, visual Refer to higher angiogram if required
+district hospital impairment, centre with • Migraine prophylaxis after ruling out
+vertigo imaging facility stroke and other diseases
+TRIGEMINAL AUTONOMIC CEPHALGIAS Indomethacin Refer to
+Rapid onset peri orbital and temporal (25mg TID) for tertiary care
+pain with autonomic features 7 days centre
+CLUSTER HEADACHE, PAROXYSMAL HEMICRANIAS, SHORT Refer to Refer to
+LASTING UNILATERAL NEURALGIFORM PAIN WITH tertiary tertiary
+CONJUNCTIVAL INJECTION AND TEARING SYNDOME (SUNCT) care centre care centre
+• First or worst • Headache with fever, change in • Rapid onset with strenuous exercise REASONS FOR REFERRAL
+headache of the personality, mental status, level of • Sudden onset (maximal intensity
+patient’s life consciousness occurs within seconds to minutes, • Non responding
+• Focal neurologic signs • Fever, neck stiffness or meningism thunderclap headache) headaches
+(not typical aura) • New onset of severe headache in • New headache type in a patient • Headaches with danger
+• Severe headache pregnancy or postpartum or while with malignancy or signs should be
+awakening from sleep on hormone treatment immunosuppression immediately referred and
+investigated for
+potentially dangerous
+RED FLAG SIGNS conditions
+TREATMENT OF MAJOR CATASTROPHIC HEADACHES AT TERTIARY CENTRE
+Headache with fever, Progressive
+Sudden Severe headache, Progressive personality change, headache with
+First or Worst headache of life headache altered sensorium, seizure or focal
+neck stifffness deficit
+CT with CT Angiogram/ MR venogram CT scan followed CT/MRI with
+CEREBRAL VENOUS
+SUBARACHNOID INTRACEREBRAL
+THROMBOSIS MENINGIOENCEPHALITIS BRAIN TUMORS
+HEMORRHAGE HEMORRHAGE
+Angiogram, Stroke unit Intravenous UFH /
+hemorrhage
+with herniation
+INDICATIONS FOR ADMISSION CRITERIA FOR DISCHARGE FOLLOW UP OF HEADACHE PATIENTS
+• Patient with unrelenting • Primary headache disorders- CAUSES OF HEADACHE TREATMENT OF HEADACHE
+headache symptomatically improved severe
+Intra cerebral hemorrhage Good control of blood pressure
+• Immunosuppressed patients episode of headache due to primary
+with continuous headache, headache disorder can be discharged
+Seizures Antiepileptic medications
+• First ever headache with
+worsening intensity, • Secondary headache disorders- Cerebral venous sinus thrombosis Follow up of anticoagulation
+• Progressive headache with secondary headache disorders with
+other systemic disease essential work up, diagnosis and Give prophylaxis for
+• Severe symptomatic primary treatment as per individual case can Migraine adequate duration of time
+headache disorders be discharged and taper after remission
+KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES
+REFERENCES
+1. Hainer BL, Matheson EM. Approach to acute headache in adults. American family physician. 2013 May 15;87(10).
+2. https://www.uptodate.com/contents/evaluation-of-headache-in-adults
+ABBREVIATIONS
+CSF: Cerobrospinal Fluid, UFH: Unfractionated Heparin, LMWH: Low Molecular Weight Heparin

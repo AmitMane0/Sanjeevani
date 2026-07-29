@@ -1,0 +1,335 @@
+======================================================================
+  Topic: Cough
+======================================================================
+  Source Document: Standard Treatment Protocol of Emergency Health Service Package
+  Source: WHO
+  Document URL: https://cdn.who.int/media/docs/default-source/nepal-documents/hss_nepal/standard-treatment-protocol-of-emergency-health-service-package.pdf
+  Keywords: cough, respiratory tract, bronchitis, pneumonia, respiratory infection, cough management
+  Extracted: 2026-07-21 07:25:10
+======================================================================
+
+CABG: Coronary Artery Bypass Graft
+CAD: Coronary Artery Disease
+CAP: Community Acquired Pneumonia
+CBC: Complete Blood Count
+CBD: Common Bile Duct
+Regulations 2020 Schedule 2 is presented, and are grouped as the following:
+1. Respiratory emergencies: Shortness of breath, Acute exacerbation of chronic
+obstructive pulmonary disease (COPD), Bronchial Asthma, Pneumonia, Aspiration
+Pneumonia, Pneumothorax, Hemoptysis, Acute Pulmonary Embolism, Acute
+Mountain Sickness, High Altitude Pulmonary Edema (HAPE), High Altitude Cerebral
+Edema (HACE), Acute Respiratory Failure, Acute Respiratory Distress Syndrome
+Honey Poisoning, Dhatura Poisoning, Paracetamol Poisoning, Antidotes
+14. Snake Bite, Animal Bite-Rabies, Insect Bite.
+15. Paediatric Emergencies: Diarrhoea, Acute Respiratory Tract Infection-Acute
+epiglottitis, laryngitis and laryngotracheobronchitis, Pneumonia, Febrile
+Convulsions
+16. Miscellaneous: Anaphylaxis, Needle stick injuries, Pain management in the
+Acute severe asthma
+Pneumothorax
+Pneumonia
+Pulmonary embolism
+Trauma
+chronic (within days to months) n Use of accessory muscles of respiration and
+Associated symptoms: retractions
+n Cough n Fragmented speech
+n Sputum (colour, amount, blood mixed or n Audible stridor/ wheezes
+not) n Profound diaphoresis
+a. Diuretics
+b. Antihypertensives
+5. Pneumonia
+a. Antibiotics
+6. Pneumothorax / Pleural effusion
+(COPD)
+It is a chronic slowly progressive irreversible airflow obstruction characterized by
+progressive dyspnea, chronic intermittent cough with sputum, recurrent lower respiratory
+tract infection with history of risk factors (smoking, indoor or outdoor pollution,etc)
+AE of COPD: Sudden increase in shortness of breath with increase in sputum volume and/
+Clinical Features
+Symptoms Signs
+Cough Tachypnea, tachycardia
+n n
+Sputum (productive/ purulent) Prominent accessory muscles of respiration, intercostal
+Bronchial Asthma
+Chronic inflammatory disorder with airway hyper responsiveness characterized by
+variability of symptoms (wheeze, cough, shortness of breath and chest tightness) and
+proven reversibility with bronchodilators.
+Acute severe asthma Life threatening asthma
+--- Page 62 ---
+STANDARD TREATMENT PROTOCOL OF EMERGENCY HEALTH SERVICE PACKAGE
+Pneumonia is the acute inflammation of the lung parenchyma distal to terminal bronchioles.
+Community acquired pneumonia (CAP)
+Etiology
+Causative organisms:
+Streptococcus pneumoniae
+Hemophilus influenzae
+Klebsiella pneumoniae
+Chlamydia pneumoniae
+Mycoplasma pneumoniae
+Legionella species
+Respiratory syncytial virus
+Fever, high grade, continuous Tachycardia
+Cough, SOB Tachypnea
+Sputum (rusty, blood stained) Hypotension
+Pleuritic chest pain Cyanosis
+--- Page 63 ---
+Initial assessment +
+Maintain ABC
+--- Page 64 ---
+Note: Levofloxacin is used with caution in the treatment of lower respiratory tract
+infections since it is included in the Tuberculosis guideline for Isoniazide resistant and
+Fluroquinolone sensitive tuberculosis, so rational and targeted use of this medicine is
+recommended.
+For Mild pneumonia
+Age less than 65, nonsmoker and no Age more than 65 or smoker or history
+history of antibiotics intake in the past antibiotics intake in the past three months
+Tab. Doxycycline 100mg PO BD X 7 days Tab. Azithromycin 500mg PO OD X 5 days, or
+Tab. Doxycycline 100mg PO BD X 7 days
+For Moderate to Severe Pneumonia
+No risk or Pseudomonas or MRSA Tab. Amoxycillin-clavulanic acid 625 mg PO
+TDS X 7 days +
+Risk of MRSA: Inj. Ceftriaxone 1gm IV BD +
+IV antibiotics in last 3 months, following Inj. Azithromycin 500mg IV OD +
+influenza, pneumonia with empyema or Inj. Vancomycin 1gm IV BD, or
+cavitary lesion, history of drug abuse, end Inj. Linezolid 600mg IV BD
+stage renal disease
+--- Page 65 ---
+Aspiration Pneumonia
+Pneumonic consolidation in which there is destruction of lung parenchyma by
+inflammatory process due to inhalation of any septic material or vomitus. It refers to
+Clinical features
+- Productive cough, SOB - Tachycardia
+- Blood stained/ fetid sputum - Tachypnea
+- Chest pain on deep inspiration - Signs of consolidation
+--- Page 66 ---
+Initial Assessment +
+Sudden onset shortness of breath Tachypnea, tachycardia
+Pleuritic chest pain Decreased movement of affected side
+Fever, cough Decreased vocal resonance
+H/O underlying disease Decreased/ absent breath sounds over affected side.
+H/O trauma to chest Chest/E- (Tension Pneumothorax):
+Hemoptysis
+Hemoptysis is the coughing up of blood from the respiratory tract.
+Massive hemoptysis is defined as coughing up of:
+≥ 500ml of blood over 24 hrs. or,
+≥ 100ml per hour
+Pulmonary tuberculosis (most common in our country)
+Bronchiectasis
+Acute bronchitis
+Lung abscess
+Carcinoma lung
+Pulmonary infarction
+Bleeding disorders
+Clinical Features:
+Coughing up of blood, bright red frank blood or blood mixed with sputum
+Chest pain, SOB, fever
+Clubbing, lymphadenopathy
+stops
+7days (if patient can take orally)
+Cough suppressants: Discharge on
+Tab. Codeine phosphate 15mg PO TDS oral medication
+and follow up
+Shortness of breath Sinus tachycardia
+Central chest pain Hypotension
+Cough Increased JVP
+Hemoptysis Peripheral oedema
+Syncope Cyanosis
+>3000 meters in objects without prior acclimatization.
+Cough, shortness of breath (out of proportion to exertion)
+Fatigue, chest tightness
+Tachypnea, cyanosis, tachycardia, bilateral crepitations
+Acute hypoxemic respiratory failure high)
+Ventilatory failure
+Causes Severe pneumonia AE of COPD
+Acute severe asthma Drugs: sedatives, narcotic overdose
+Acute pneumothorax Brainstem lesions
+• Mitral valve prolapse syndrome
+Pleuritic pain • Pulmonary embolism
+• Pneumonia
+• Spontaneous pneumothorax
+• Pericarditis
+Syndrome sided chest or crushing right side. Sweating, shortness of
+epigastric region tightness breath
+Pneumonia Focal chest Pleuritic sharp None, Fever, dyspnea
+Pulmonary Focal chest Pleuritic None, Tachycardia, dyspnea
+embolism
+n Radiation to left arm, shoulder n Worsening with movement or deep
+Aggravated by exertion /emotions inspiration
+Associated with diaphoresis, nausea Association with dyspnea, cough
+Investigations:
+Hypertension
+Cardiomyopathies
+Acute infections (pneumonia)
+Drugs (sympathomimetic)
+Sudden onset shortness of breath
+Cough
+Pink frothy/ blood stained sputum
+Restlessness
+Shortness of breath Tachycardia
+Cough Tachypnea
+Dizziness Raised JVP
+Bacterial Adult: Inj. Ceftriaxone 2 gm IV stat and
+Neisseria meningitidis BD PLUS
+n Streptococcus pneumoniae n Inj. Vancomycin 15-20 mg/kg/
+dose IV BD PLUS
+Elderly/ immunocompromised n Add Inj. Ampicillin 2 gm IV stat
+and 4 hourly. (In patients more
+than 50 years)
+Listeria monocytogenes
+Progressive, symmetric muscle weakness and areflexia of lower limbs.
+Ascending weakness involving upper limbs and intercostals.
+History of respiratory infection or gastrointestinal upset 1-4 weeks prior to onset of
+weakness.
+Respiratory muscle paralysis- life threatening.
+Appendicitis (retrocaecal) Myocardial ischemia
+Cholecystitis/Cholangitis/Hepatitis Left sided pneumonia
+Myocardial ischemia Splenic rupture
+Perforated peptic ulcer Pancreatitis
+Right sided pneumonia Acute gastritis
+Gastric ulcer
+Clinical classification
+Types Clinical Features
+Reducible Hernia gets reduced on its own / cough impulse present.
+Irreducible Hernia cannot get reduced
+Can predispose to strangulation
+Blood supply to bowel obstructed
+Tense, tender swelling, nausea, vomiting
+No cough impulse, rebound tenderness
+Features of intestinal obstruction present Peritonitis
+Investigations
+UTI
+Mastitis
+Respiratory tract infection
+Wound infection
+• Pain smelling discharge • Painful swallowing
+• Hearing loss • Blocked nostril ± • Immediately refer if
+• Tinnitus Epistaxis - H/O choking coughing
+- Chest /E: wheezes
+Non-living FB • Block unaffected nostril Remove with
+- Occurs within 3 hours after initiation of antivenom
+- Itching, swollen lips, tongue
+- Cough ,wheezing, stridor, “lump in throat”
+- Nausea, vomiting, pain abdomen
+Management of EAR:
+--- Page 255 ---
+Acute respiratory tract infection
+Commonly used term to describe
+Acute epiglottitis
+Acute laryngitis
+Acute laryngotracheobronchitis
+Spasmodic laryngitis
+Acute Epiglottitis
+It is a pediatric emergency.
+Common causative agent is Haemophilus influenzae
+Streptococcus pneumoniae, including strains that may be penicillin-resistant
+Group A Streptococcus
+Staphylococcus aureus, including community-acquired methicillin-resistant S. aureus
+(MRSA) strains
+Clinical features:
+Brief history of fever, cough, and cold which rapidly progress within few hours.
+High fever, shortness of breath
+Noisy breathing
+--- Page 257 ---
+Laryngitis and laryngotracheobronchitis
+Common causative agents are parainfluenza virus type 1, adenovirus and rhinovirus.
+Severity of laryngotracheobronchitis
+Mild Moderate Severe
+General appearance Happy, feeds well Irritable but can be Restless or
+comforted Agitated or
+Altered sensorium
+Stridor Stridor on coughing, Stridor at rest, worse Stridor at rest and
+no stridor at rest when agitated worse on agitation
+Respiratory distress No distress Tachypnea Chest Marked tachypnea
+Oxygen saturation >92% (room air) >92% (room air) <92% (room air)
+Cyanosis
+Resuscitation
+--- Page 258 ---
+Pneumonia can be classified as:
+Lobar pneumonia
+Bronchopneumonia
+Interstitial pneumonia
+Viral Bacterial Atypical
+RSV, influenza Klebsiella pneumoniae Chlamydia
+Parainfluenza Escherichia coli Mycoplasma
+Adenovirus Staphylococcus aureus
+Cough, difficulty in breathing
+Fever, dyspnea, tachypnea
+Diminished air entry, crepitations
+Chest indrawing, grunting, cyanosis
+Cut-off of fast breathing for the diagnosis of pneumonia:
+Age group Respiratory rate/min
+<2 months 60 or more
+--- Page 259 ---
+Previous Revised classification
+classification and treatment
+And treatment Availability for childhood
+of childhood of new pneumonia at health
+pneumonia evidence facility
+Cough and Home care
+cold: no advice Cough and Home care
+pneumonia cold: no advice
+Home care pneumonia
+advice
+Child
+breathing: amoxicillin
+months breathing amoxicillin
+pneumonia and home
+with Child and/ and home
+care advice
+cough age 2–59 or chest care advice
+and/or months indrawing:
+difficult with Cough pneumonia
+breathing
+and/or
+drawing: antibiotic breathing
+Severe and General First dose
+Pneumonia referral to danger antibiotic
+facility for signs: † and referral
+injectable Severe to facility
+General
+antibiotic/ pneumonia For
+danger
+supportive or very injectable
+Severe
+disease supportive
+pneumonia
+therapy
+or very
+†General danger signs: not able to drink, persistent vomiting, convulsions, lethargic or
+unconscious, stridor in calm child or severe malnutrition.
+Table: Doses of amoxicillin for children 2–59 months of age with pneumonia
+Category of Age/Weight of Child Dosage of Amoxicillin Dispersible
+Pneumonia Tablets (250 mg)
+Fast 2 months up to 12 months (4–<10 kg) 1 tab twice a day x 5 days (10 tabs)
+pneumonia 12 months up to 5 years (10–19 kg) 2 tabs twice a day x 5 days (20 tabs)
+and chest 12 months up to 3 years (10–<14 kg) 2 tabs twice a day x 5 days (20 tabs)
+in drawing
+pneumonia 3 years up to 5 years (14–19 kg) 3 tabs twice a day x 5 days (30 tabs)
+Febrile Convulsions
+Characteristics
+- There are meningeal signs or symptoms or clinical features that suggest
+meningitis or intracranial infection.
+- 6-12 month old if immunization status of Hib or Streptococcus pneumoniae is
+absent or not known
+- In those who are on antibiotics
+Cutaneous Respiratory Cardiovascular Neurological (45%) Gastro-intestinal
+(90%) (70%) (45%) (45%)
+• Erythema • Cough • Hypotension • Confusion • Odynophagia
+• Tingling • Shortness of • Tachycardia • Aura • Abdominal
+• Warmth breath • Arrhythmias • Anxiety cramps
+S. Emergency Health Problems
+N. Health Services
+1 Respiratory Acute exacerbation of Chronic Foreign body in respiratory tract
+problems Obstructive Pulmonary Disease High-altitude Pulmonary
+(COPD) Oedema (HAPE)
+Acute Respiratory Distress Status Asthmaticus
+Syndrome (ARDS)
+Severe pneumonia
+Aspiration pneumonia
+Tension
+Asthma
+23. GINA (Global initiative for Asthma) guidelines 2019
+24. Signs and symptoms in clinical practice. First Edition. Devendra Richhariya
+25. Revised WHO classification and treatment of childhood pneumonias in health
+facilities 2014.
+26. Reproductive Health. Clinical protocol for medical officers. 2019. Government of

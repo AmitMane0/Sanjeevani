@@ -1,0 +1,144 @@
+======================================================================
+  Topic: Fever
+======================================================================
+  Source Document: Operational and Technical Guidelines on Emergency Care Services at District Hospital
+  Source: NHM
+  Document URL: https://nhsrcindia.org/sites/default/files/OT_emergency%20services%20at%20DH_inside_dt%2003%20march%202023_revised.pdf
+  Keywords: fever, pyrexia, hyperthermia, temperature, febrile, febrile child, fever management
+  Extracted: 2026-07-21 07:23:56
+======================================================================
+
+pneumonia and most of, if not all, need emergency services.6 Emergency departments in
+hospitals also receive and treat sick newborns suffering from common illness like neonatal
+sepsis, meningitis, respiratory distress and children with severe pneumonia, febrile illness like
+meningitis, malaria, surgical emergencies and injuries.
+In India, Road Injuries, Self-harm, fall and other unintentional injuries are one of the main
+hospitals. At District Hospitals, live observations revealed that emergency cases account for
+10-12% of all OPD patients on a given day. The top three spectra of cases for the adult patients
+were fever, pain abdomen and trauma, and RTIs. Regarding pediatric cases, fever, diarrhea, and
+respiratory distress were the common conditions to be reported in an emergency.9, 10
+There is a felt need to develop and strengthen Emergency to streamline and provide assured
+retrofitting as found necessary.
+y Physiological Monitors: Beds in yellow zone should have access to a physiological
+monitor, which should include ECG, Non-Invasive Blood Pressure (NIBP), Temperature
+and SpO .
+y Lighting: Each examination light should have a power output of 30,000 lux to illuminate
+of vasoactive drugs (Nor adrenaline, Adrenaline, Atropine etc.), Blood products and
+Gastric lavage can be undertaken in the red zone.
+y Vitals like Blood pressure, Heart rate, Respiratory rate, SpO and Temperature should be
+monitored.
+y Blood tests, X-ray chests and other investigations can be done after initial resuscitation
+y Activities like IV cannulation, fluid resuscitation, and administration of blood products can
+be undertaken in the yellow zone. Vitals like blood pressure, heart rate, respiratory rate,
+SpO and temperature should be monitored.
+y Once the patient is stabilized (out of danger) in red zone, he/she should then be shifted to
+yellow zone (YZ) i.e. step down I area for continuous observation and treatment.
+discussion with concerned specialists on duty to shift to HDU/ICU of the hospital or admit/
+discharge/refer to higher facility.
+y As hypothermia is a common symptom/sign, a radiant warmer is essential for temperature
+monitoring and management. So, the radiant warmer should be kept in both red and
+yellow zone to receive sick infants (older than 1 month), as they may not be eligible for
+Embolism of COPD y Acute Gastroenteritis y Panic Attacks
+y Accelerated y Severe Respiratory with or without y Status Epilepticus/
+Hypertension/ distress- dehydration Febrile Seizures
+Hypertensive Crisis Pneumothorax etc. y Hepatic y Acute Psychoses or
+Haematological y Acute Anaphylactic Encephalopathy Extreme Agitation
+2 2
+Circulation Perfusion to tissues Assess
+CRT, Pulse, BP y Skin temperature, colour
+y Heart Rate, rhythm
+Peripheral & central pulses
+III
+6. Algorithm for the Management of Sepsis
+Suspected infection*/mental decline/temperature/toxic look
+Look for q SOFA score. If ≥ 2 points-
+suspect sepsis *Look actively for
+infection head to toe
+Shift to Yellow area, 1. RR ≥ 22/min (age dependent cut offs
+(fever with headache,
+keep looking for NO for children)
+sore throat, cough,
+best
+aminophylline
+If features of infection (fever, productive cough or Life threatening
+Impending respiratory
+increased WBC count) present,
+Anaphylaxis can be of rapid onset and life-threatening, monitor closely after giving ASV
+Look for:
+z Urticaria, itching, fever, chills,
+z Nausea, vomiting, diarrhoea, abdominal cramps,
+z Tachycardia, hypotension, bronchospasm and angio-oedema
+No improvements
+*Give fast over 15-30minutes in hypovolemic shock, slow over 60min if the child had moderate
+malnutrition or severe pallor or fever. ** Give 20ml/Kg IV fluid in case of hypovolemic shock
+#signs of improvement: good volume and slowing pulse rate and faster capillary refill. If
+deterioration (increase in RR> 5 and HR> 15) stop fluid, consider cardiogenic or septic shock
+Kg over 3hrs if child
+dobutamine (start with 5mcg/Kg/min, increase by
+has febrile illness or
+5mcg/Kg/min till 20 mcg/Kg/min). If no response- give
+anaemia
+z Give IV fluid 15ml/kg over 1 hour of either half-normal saline with 5% glucose or
+Ringer’s lactate in 5% glucose*
+Measure the pulse, respiratory rate, temperature and CRT at the start and every 10min
+Sign of improvement
+(PR and RR falls) If the child deteriorates, during the IV
+oxygen saturation < 90%, severe respiratory distress, shock, coma, convulsions, inability to breastfeed
+or drink
+**Fever with cough or loss of smell/taste or difficulty in breathing of less than 10 days or history of
+contact with COVID in last two weeks
+***Fast breathing: ≥60 breaths/min in a child aged <2months; ≥50 breaths/min in a child aged from
+Sick Neonates RED
+Identification of sick neonate
+ Hypothermia temperature
+Assess TABCDE <36 degree Celsius
+Temperature: Maintain euthermia; KMC/warm clothing/radiant warmer  Apnea or gasping
+Airway: Look for airway patency, maintain airway; place a shoulder roll respiration
+Breathing: Look for respiratory distress/failure; Start oxygen by nasal  Severe respiratory
+blood group, CBC, CRP encephalopathy
+YELLOW
+z Focused history & examination  Cold stress temperature
+36.0 to 36.4o Celsius
+z Refer to SNCU for further management
+Before transport RR>60/min, no retractions
+ Irritable/restless/lethargy
+z Maintain temperature
+ Abdominal distension
+z Ensure euglycemia: Give feed/dextrose/IV Fluid
+Start antibiotics if Add:
+z One or more of the following conditions: Gross blood in z Oral Zinc
+stool, High fever chronic conditions, Immunocompromised < 6 months of age 10 mg OD
+>6 months of age 20 mg OD
+z Oral Cefixime (10 mg/kg/day) or IV Ceftriaxone
+Hb Respiratory Consciousness (AVPU)
+Rate
+Urine R/E Pulse Temperature
+Blood Glucose BP SpO
+Reason for referral:
+3. Active seizures (Head/Neck/Chest/Abdomen/Groin) 2. Roll over vehicle
+4. H/o Fainting / Syncope 4. Multiple injuries 3. Co-passenger death
+5. Fever with Delirium 5. Open fractures excluding fractures of 4. Ejection from vehicle
+R R
+6. Poisoning with unstable vital sign hand and feet 5. Railway track injuries
+4. H/o Bleeding
+• Alcohol
+L 5. Pallor/ Known Anaemia for Transfusion L • Anticoagulant 6. Fever with Headache/ chest Pain / Jaundice
+• LOC and vomiting
+7. Fever in patient on chemotherapy / HIV Patients /
+L Diabetic patients L • Nasal & ENT bleed • Limb Weakness
+8. Drug overdose, Poisoning with stable vital signs
+1. Minor symptoms of existing illness G 1. Abrasions
+G 2. Fitness urticaria / Skin rash 2. Lacerations
+3. Fever 3. Isolated fracture of small bones of hand and foot
+R 4. For medico-legal examination R 4. Contusions and Bruises
+5. Minor conditions and low risk conditions (cough, cold,
+Chief Complaint:
+Vital Signs:
+Temperature: 0F
+Pulse rate: /min, CFT-
+Respiratory rate: /min, SpO %
+minutes)
+Apnea/Gasping respiration Age < 2 months No emergency or priority signs
+Airway obstruction High fever
+Severe respiratory distress Severe trauma or urgent
+surgical conditions

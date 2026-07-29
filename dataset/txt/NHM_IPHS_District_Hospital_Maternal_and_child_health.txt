@@ -1,0 +1,621 @@
+======================================================================
+  Topic: Maternal and child health
+======================================================================
+  Source Document: IPHS Guidelines for District Hospitals (101-500 beds)
+  Source: NHM
+  Document URL: https://nhm.gov.in/images/pdf/guidelines/iphs/iphs-revised-guidlines-2012/district-hospital.pdf
+  Keywords: maternal, pregnancy, antenatal, postnatal, child, paediatric, neonatal, newborn, infant, IMCI, obstetric, gynecological, prenatal, perinatal
+  Extracted: 2026-07-21 07:24:17
+======================================================================
+
+AnnexureIV Steps for Safety in Surgical Patients 84
+AnnexureV Referral Laboratory Networks 86
+AnnexureVI Special Newborn Care Unit (SNCU) at DistrictHospital 89
+AnnexureVII Management Information System (MIS) Format 95
+AnnexureVIII List of Statutory Compliances 102
+AnnexureIX Seismic Safety Guidelines 103
+AnnexureX Facility based Maternal Death Review Form 105
+AnnexureXI List of Abbreviations 108
+References 109
+In this revised IPHS document, services that a District Hospital is expected to provide have been grouped as
+Essential (Minimum Assured Services) and Desirable (which we should aspire to achieve). Besides the basic
+specialty services, due importance has been given to Newborn Care, Psychiatric services, Physical Medicine and
+Rehabilitation services, Accident and Trauma Services, Dialysis services, Anti-retroviral therapy and Patient Safety
+and Infection control norms. District Hospital should be in a position not only to provide all basic specialty services
+District Hospital is a hospital at the secondary diagnostic facilities be made available, in more than
+referrallevelresponsibleforadistrictofadefined 300 bedded hospitals. Every district hospital should
+geographical area containing a defined population. provide facilities of Special Newborn Care Units (SNCU)
+Its objective is to provide comprehensive secondary with specially trained staff. Provisions for Patient Safety,
+health care services to the people in the district at infection control and Health Care workers Safety have
+OPD, indoor and Emergency Service. Besides the basic young hearing impaired. National Guidelines on
+specialty Services, due importance has been given to hospital waste management, Guidelines to reduce
+Newborn Care, Psychiatric services, Physical Medicine environmental pollution due to mercury waste,
+and Rehabilitation services, Accident and Trauma Surgical Safety Checklist for safety of Surgical Patients
+Services, Dialysis services and Anti-retroviral therapy. in ward and Operation Theatre, Management
+and provision of speciality services at district and As per Census 2001, the population of a district varies
+sub-district hospitals. Various specialists like surgeon, from as low as 32,000 (Yanam in Pondicherry, Lahaul
+physician, obstetrician and gynaecologist, paediatrician, & Spiti in Himachal Pradesh) to as high as 30 lakhs
+orthopaedic surgeon, ophthalmologist, anaesthetist, (Ludhiana, Amritsar districts). The bed strength also
+ENT specialist and dentist have been placed in the varies from 75 to 500 beds depending on the size,
+STI. As regards manpower 10% of the district hospitals
+The Bureau of Indian standards (BIS) has developed
+do not have O&G specialists and paediatricians. 80% of
+standards for hospitals services for 30 bedded and 100
+the District Hospitals have at least one pathologist and
+GeneralMedicine Dermatology and Venerology (Skin & VD)
+General Surgery Radiotherapy
+Obstetric & Gynaecology Services Allergy
+Family Planing services like Counseling, Tubectomy (Both De-addiction centre
+Laparoscopic and Minilap), NSV, IUCD, OCPs, Condoms, Physical Medicine and Rehabilitation services
+ECPs, Follow up services Tobacco Cessation Services
+Paediatrics including Neonatology and Immunization Dialysis Services
+Emergency (Accident & other emergency)
+Critical care/Intensive Care (ICU)
+3 Intra Lesional Injection 6 Colposcopy
+4 Biopsy 7 Hysteroscopy
+PaediatricProcedures PsychiatryServices
+1 Immunization (As per National Immunization 1 Modified ECT
+Schedule)
+2 Narcoanalysis
+2 ServicesrelatedtoNewborncare
+PMRServices
+2.1 - only cradle
+2.12 - Ventilator 1.10 - Vibrator Belt Massage
+2.13 - Live Biopsy u/s guided 2 With Mechanical Gadgets/Exercises
+2.14 - Care of LBW newborns <1800 gm 2.1 - Mechanical Tractions (Lumber & Cervical)
+2.15 - Neonatal Resuscitation 2.2 - Exercycle
+2.16 - Care of Sick New Born
+2.3 - Shoulder Wheel
+2.17 - Vit K for Premature Babies
+2.4 - Shoulder Pulley
+2.18 - Antenatal Corticosteroid to mother in case of
+2.5 - Supinator Pronator Bar
+pretermbabies
+8.1 - Audiogram (Pure tone and Impedence) 36 Emergency & Exploratory Laparotomy (Uterine
+perforation, septic abortion, Twisted Ovarian,
+Obstetric&GynecologySpecialistServices
+Pelvic abscess, ectopic pregnancy)
+1 Forceps delivery
+37 FnAC
+20 Midtrimestor Abortion
+18 Fracturewiring
+21 Ectopic Pregnancy Ruptured Rupteured &
+unruptured 19 Apiscectomy
+20 Gingivectomy
+16 Surgery concerning disability with Leprosy humerus forearm
+17 Surgery concerning with TB 4 Ext. fixation of hand & foot bones
+PaediatricSurgery 5 Tarsals, Metatarsals, Phalanges carpals,
+1 Minor Surgery, I & D, Prepuceal Dilatation, Metacarples, excision head fibula, lower end of
+Meatotomy ulna
+8 Pyloric Stenosis Ramstad operation 4 Closed Fixation of hand/foot bone
+9 Exploratory Laprotomy Open Reduction and Others
+10 Neonatal Intestinal Obstruction/Resection/Atresia 1 Shoulder dislocation, knee dislocation
+11 Gastrostomy, colostomy 2 Acromiocalvicular or stemoclavicular Jt., Clavicle
+12 umbilicalHernia/epigastricHernia 3 Ankle Bimalleolar Open reduction, Ankle
+Recommended Service Mix (suggested actions) for different illnesses concerning different
+specialities
+Obstetric and Gyneacology
+Sl.No. NameoftheIllness RecommendedServiceMix
+(suggested actions)
+6 PPH treat
+7 Puerperalsepsis treat
+8 Ectopic Pregnancy treat
+9 Hypertentive disorders (Severe preeclampsia & Investigate, treat and refer if necessary
+Eclampsia)
+10 Septic abortion & Incomplete Abortion treat
+11 Medical disorders complicating pregnancy (heart Investigate, treat and refer if necessary
+disease, diabetes, hepatitis, Renaldisorders,
+Respitatory Disorders, Tuberculosis, Anemia, RH
+negative Pregnancy)
+12 Bronchialasthma Treat
+13 Gestational Trophoblastic diseases Investigate, treat and refer if necessary
+14 Intra-UterineDeath Investigate, treat and refer if necessary
+15 Surgical Disorders with pregnancy (Prev. LSCS/Fibroid Investigate, treat and refer if necessary
+uterurs/Ovarian mass)
+16 BleedingDisordersinPregnacy Referattheearliest
+with helpline numbers may be established to guide the
+management
+Paediatrics
+Sl. NameoftheIllness RecommendedServiceMix
+No. (suggested actions)
+5 Bleeding Disorders Investigate & Treat
+6 Diseases of Bones and Joints Investigate & Treat
+7 Childhood Malignancies Investigate then refer & then supportive treatment in
+liaison with the specialized centre & manage
+8 liverDisorders Investigate & Manage
+9 Paediatricsurgicalemergencies Investigate & Manage
+10 Poisoning, Sting, Bites treat
+Neonatology
+5 Meconium aspiration syndrome treat
+6 Convulsions (seizures) Investigate & Treat
+7 neonatalsepsis Investigate & Treat
+8 LBW Investigate & Treat
+9 Neonatal Jaundice treat
+10 Preterm Warm chain, feeding, kangaroo care, Treat
+11 Congenital malformations Manage
+13 Seriously ill baby Identify and manage &referappropriately
+14 FeedingProblems Identify and manage
+15 Neonatal diarrhoea Diagnosisandmanage
+16 Birth injury Manage
+17 Neonatal Meningitis Manage
+Renal problems/Congenital heart disease/Surgical Refer
+emergencies
+21 MetabolicDisorders Manage
+22 Hyaline Membrane diseases Diagnose & treat with CPAP
+23 neonatalMalaria Manage
+24 Blood disorders Manage
+25 Developmental Delays CBR
+4 Anxiety Disorders treatmentandFollowup
+If Possible (IP) Management
+5 Childhood Disordersincluding Mental Retardation treatmentandFollowup
+6 somatoformandconversiondisorders treatmentandFollowup
+1 Diabetes Screening, Diagnose and Treat
+2 Gestational Diabetes/DM with Pregnancy Diagnoseandtreat
+3 DM with HT Screening, Diagnose and Treat
+4 Nephropathy/Retinopathy Diagnoseandtreat
+1 uncomplicatedutI treat
+2 Nephrotic Syndrome - Children/Acute Nephritis treat
+3 Nephrotic Syndrome - Adults Refer to Tertiary, follow up care
+4 HT, DM treat
+Leucoma)/Oculoplasty
+9 Malignancy/Retina Disease treat
+10 Paediatric Opthalmology treat
+Ear, Nose, Throat
+Children
+1 Hydronephrosis Diagnoseandrefer
+2 Urinary Tract Injuries Diagnoseandrefer
+(iv) Floorspacefor = 10 to 12 sq m per bed
+a. Urban and Rural demographics and likely
+PaediatricICubeds
+burdenofdiseases
+b. Geographic terrain (v) Floor space for High = 20 to 24 sq m per bed
+ophthalmic, ENT, dental, obsetetric and gynaecology,
+time to time from information booth. List of
+Post Partum Unit, paediatrics, dermatology and
+patients may be displayed with their bed/ward
+venereology, psychiatry, neonatology, orthopaedic and
+5. Maternity ward
+External validation of lab reports shall be done on regular
+6. Paediatricward
+basis. Facility of emergency laboratory services shall
+7. Nursery
+Medicine 2 2 3 4 5
+Surgery 2 2 3 3 4
+Obstetric & Gynae 2  4 5 6
+Paediatrics 2 3 4 4 5
+Anaesthesia 2 2 3 3 4
+Opthalmology 1 1 2 2 2
+II. x-Ray Room Accessories
+Man Power – Blood Bank III. Cardiopulmonary Equipment
+IV. Labour ward, Neo Natal and Special Newborn
+Sl. Cadre 00 00 00 400 500
+Care Unit (SNCU) Equipment
+xIII. Endoscopy Equipment
+S.No. Cadre Number xIV. Anaesthesia Equipment
+1 Doctor: MBBS with PG in Obstetrics 1 xV. Furniture & Hospital Accessories
+and Gynecology:
+xVI. PostMortemequipment
+*In case the delivery case load is more than 75 per month
+xIx. Administration
+Note: General HR and Bed norms for Obstetric Cases
+xx. Refrigeration & AC
+No.of Requirement Requirement HR require-
+6 Dental x-ray machine 1 1 1
+7 Color Doppler Ultrasound machine with 4 probes: 1 + 1 2 + 1 3 + 1
+Abdomen, Paediatric, Soft Parts and Intra-cavitory
+Ultra Sonogram (Obs & Gyne. department should be
+having a separate ultra-sound machine of its own)
+6 Cardiac Monitor with defibrillator 2 2 2
+7 Ventilators (Adult) 2 4 5
+8 Ventilators (Paediatrics) 1 1 2
+9 Pulseoximeter 3 8 8
+10 Pulse Oximeter with NIB.P* 1 1 1
+--- Page 52 ---
+IV. Labour ward, Neo Natal and Special Newborn Care Unit (SNCU) Equipment
+Sl.No. Name of the Equipment 0-00Bedded 0-00Bedded 0-500Bedded
+1 Baby Incubators 1 3 (1 for labour room & 2 2
+for neonatal room)
+2 Phototherapy Unit 2 3 4
+3 Emergency Resuscitation Kit-Baby 2 4 4
+4 Standard weighing scale 1 each for the labor 1 each for the labor 1 each for the labor
+room & OT room & OT room & OT
+5 newbornCareequipment 1 set each for labor 1 set each for labor 1 set each for labor
+6 Double–outlet Oxygen 1 each for the labor 1 each for the labor 1 each for the labor
+Concentrator room & OT room & OT room & OT
+7 RadiantWarmer 2 3 (1 for labour room & 2 5
+8 RoomWarmer 2 2 2
+9 FoetalDoppler 2 2 2
+19 Nebulizer baby 2 4 (for ICU & wards) 2
+20 Weighing machine adult 3 6 4
+21 Weighing machine infant 3 4 4
+22 CPAP Machine - - 1
+23 Head box for oxygen 4 6 8
+13 Emergency Call Bell 2
+14 Stethoscope 2
+Equipment List for Special Newborn Care Unit (SNCU)
+A. General Equipment for SNCU
+Electronic weighing scale 5 (essential)
+Infantometer 5 (essential)
+Emergency drugs trolley 5 (essential)
+Procedure trolley 5 (essential)
+Nebulizer 1 for the unit
+Multi-channel monitor with non-invasive BP monitor (3 size: 0, 1,  4 (desirable)
+2-disposable in plenty-reusable neonatal probe, at least 4)
+Room Thermometer 4 (essential)
+B. Equipment for disinfection of Special Newborn Care Unit
+Item Requirement for the unit
+Electric heater/boiler 2 (essential)
+electronicfumigator 2 (essential)
+VacuumCleaner 1 (essential)
+Gowns for doctors, nurses, neonatal aides, Group D staff & mothers Adequate number of each size (essential)
+Washable slippers Adequate number of each size (essential)
+Vertical Autoclave 1 (essential)
+--- Page 54 ---
+C. Equipment for individual patient care in the Special Newborn Care Unit
+Servo-controlled Radiant Warmer 1 for each bed (essential) + 2
+Low-Reading Digital Thermometer (centigrade scale) 1 for each bed (essential)
+Neonatal Stethoscope 1 for each bed (essential) + 2
+Neonatal Resuscitation Kit 1 set for each bed (essential) + 2
+(Laerdal type, Silicone, Autoclavable 240 ml, 450 ml
+resuscitation bag with valves- including pressure release
+valve), oxygen reservoir & silicone round cushion masks –
+sizes 0 & 00),
+Neonatal laryngoscope with straight blade and spare
+bulbs)
+Suction Machine 1 for each beds (essential)
+(80% should be electrically operated & 20% foot operated)
+Oxygen Hood (unbreakable-neonatal/infant size) 1 for each bed (essential)
+20% extra (in case of repair/disinfection)
+Non stretchable measuring tape (mm scale) 1 for each bed (essential)
+5 KVA Generator with POL for immunization purpose 1 (If hospital has other Generator for general purpose this
+is not needed.)
+* The district hospitals have high delivery loads. After delivery newborns are to be given zero dose immunization. Hence a separate ILR and Deep freezer may
+be provided near Labour room. Other ILR and Deep freezer may be provided for regular immunization.
+For Monitoring and Effective programme management for immunization following are to be used
+15 Oesophagoscope Adult 1 2 1
+(Desirable)
+16 Oesophagoscope Child 1 1 1
+17 Head Light (cold light) 1 1 2
+18 Tracheostomy Set 1 1 2
+19 tuningfork 1 2 4
+20 Bronchoscope Adult & Child 1 (Desirable) 1 (Desirable) 1 (Desirable)
+21 Examination instruments set (speculums, tongue 1 2 4
+dipressors, mirrors, Bull’s lamp)
+14 Rotating Visual acuity drum 1 1 2
+15 Torch 1 1 2
+16 Trial Frame Adult/Children 1 1 2
+ Indian Public Health Standards (IPHS): Guidelines forDIstRICtHosPItAls
+1 Auto Clave HP Horizontal 1InCssD 1 1
+2 Auto Clave HP Vertical (2 bin) 2 In CSSD 4 4
+3 Operation Table Ordinary Paediatric*
+4 Operation Table Hydraulic Major 2 4 4
+5 Operation table Hydraulic Minor 2 4 4
+16 Counting chamber 3 4
+17 PHmeter 2 3
+18 Paediatric Glucometer/Bilirubinometer  1
+19 Glucometer 1+1 2
+20 Haemoglobinometer 2 3
+33 Spinal Column Back Operation Set  1 1
+34 Thomas Splint 7 9 10
+35 Paediatric Surgery Set 1 2 2
+36 Mini Surgery Set* 2 2 2
+Indian Public Health Standards (IPHS): Guidelines forDIstRICtHosPItAls 
+16 Filing Cabinets (for records)* 8 10 12
+17 M.R.D. Requirements (record room use)* 1 1 1
+18 Paediatric cots with railings 5 5 10
+19 Cradle* 3 5 7
+20 Fowler’s cot 1 2 3
+21 Ortho Facture Table* 1 1 1
+22 Hospital Cots (ISI Model) 200 300 480
+23 Hospital Cots Paediatric (ISI Model) 10 15 40
+24 Wooden Blocks (Set)* 3 5 7
+25 Back rest* 6 8 10
+59 Stores Almirah 3 5 5
+60 Arm Board Adult* 10 15 20
+61 Arm Board Child* 15 15 20
+62 SS Bucket with Lid 8 10 15
+63 Bucket Plastic* 10 10 20
+13 Pillowscovers 600 900 1500
+14 Mattress (foam) Adult 200 300 500
+15 Paediatric Mattress 20 40 55
+16 Abdominal sheets for OT 150 200 250
+17 Pereneal sheets for OT 150 200 250
+Grams Stain for Throat swab, sputum etc.
+IV Serology RPR Card test for syphillis
+Pregnancy test (Urine gravindex) ELISA for Beta HCG
+Leptospirosis, Brucellosis
+WIDAltest
+0-00Bedded 0-00Bedded 500Bedded
+1 GeneralMedicine Beds (M + F) 15 + 15 25 + 25 40 + 40
+2 newbornward Beds 5 5 10
+3 Mothers room with dining and toilets Beds 5 5 10
+4 Paediatricsward Beds 10 20 40
+5 Critical care ward – IMCU Beds 5 10 10
+6 Isolation Ward Beds 4 5 5
+2 Emergency OT/FW OT 1 1 1
+3 Ophthalmology/ENT OT 1 1 1
+(Separate emergency OT for Obstetrics, Minor OT by side of Gynae. OT).
+Indian Public Health Standards (IPHS): Guidelines forDIstRICtHosPItAls 1
+5 Inj. Sodabicarb
+10 Cough syrup 5 litre Jar
+O) DrugsusedinObstetricsandGynecology
+11 Cough syrup with Noscapine 100 ml
+1 Tab. Labetolol 100 ml
+For operated Cataract Cases (after refraction)
+17 Sutupak 1, 1/0, 2, 2/0
+For Poor school age children with refractive
+18 Prolene errors
+19 x Ray film 50 film packet (in Pkt) size 50 Rubber Mackintosch Sheet in mtr
+69 Inj. PAM * HepBwhereverimplementedunderUIPandJEinselectdistricts
+70 Inj. Rabipur
+Essential Medicines and Supplies for Special Newborn Care Unit
+Item Item
+Emergency Life Saving Drugs*
+16. Lysol
+Other Essential Medicines and Supplies for 17. savlon
+specialnewbornCareunit 18. Liquid hand washing soap
+19. Detergent for Washing Machine
+1. 4.5% Dextrose Normal Saline
+23. Antibiotic Eye Drop
+5. Injection Vitamin K
+* This is not an exhaustive list for an emergency situation in any Sick Newborn Care Units. A stock of 1 set per bed per month should always be maintained
+in the unit
+3. Hospital Emergency and Disaster Management
+Standard treatment protocols for locally common
+diseases and diseases covered under all national 4. Maternity and Child Health Management
+programmes should be made available at all district
+hospitals. Hospital should develop and implement 5. Operation Theatre and CSSD Management
+Review of the all mortality that occurs in the hospital
+Each district hospital should have a Rogi Kalyan
+shall be done on fortnightly basis. All maternal deaths
+Samiti/Hospital Management Committee with
+at hospital shall come under this preview. A facility
+involvement of PRIs and other stakeholders as per
+based maternal death review format is given in
+the guidelines issued by the Government of India.
+AnnexureX.
+6. Services Available
+Multi Speciality OPD Indoor Treatment/Wards 4hrsEmergency MaternityServices
+(including High Risk Pregnancy)
+Radiology Laboratory 4HrsPharmacy ICU
+(x-Ray, Ultrasound, CT-Scan) (pathology, biochemistry, (Intensive Care Unit)
+II. Radio Diagnostic Services
+General Surgery
+Obstetrics & Gynaecology
+Departments Timings
+Paediatrics x-Rays
+Eye ultrasound
+ent CAtscan
+Maternity Ward
+Tele (O) ……………..… (R) ………………...................
+Children Ward
+(M)………………...................................................
+........................................................................................
+Risk of >500 ml Blood loss (7 ml/kg in  notApplicable
+patient
+children)
+Is Essential Imaging Displayed?
+ no
+--- Page 101 ---
+Annexure VI
+SPECIAL NEWBORN CARE UNIT (SNCU) AT 
+DIstRICtHosPItAl
+The SNCU at the district hospital is expected to provide 3. Special Newborn Care Ward: This is an
+the following services: additional 10 beds, where both the mother and
+the newborn can stay together for neonates
+1. Care at birth
+who require minimal support such as for
+2. Resuscitation of asphyxiated newborns.
+phototherapy, uncomplicated low birth weight
+3. Managing sick newborns (except those for observation esp. weighing more than
+requiring mechanical ventilation and major 1800 gm and superficial infections etc.
+surgical interventions).
+5. Post natal care. This should be designated for follow up of the
+neonates discharged from the SNCU.
+6. Follow-up of high risk newborns.
+5. Newborn corner with facilities for neonatal
+7. Referral services.
+warmer and resuscitation at the labor room
+8. Immunization services.
+and Obstetrics Operation Theatre Ancillary
+area.
+GenericPlanForDistrictlevelspecial
+6. SideLaboratoryRoomwith facilities for at least
+Newborn Care Units (Level II) doing neonatal septic screen and measuring
+bilirubinlevel.
+Special Newborn Care Units (SNCU) are a special
+newborn unit meant primarily to reduce the case fatality 7. Teaching and Training Room.
+among sick children born within the hospital or outside, 8. DayandNightShelter for mothers of out born
+including home deliveries within first 28 days of life. neonates with I.E.C. facilities e.g., T.V. with
+Audio- Video facilities.
+These units will have
+9. Place for In-house facilityforwashing,drying
+1. Main Special Newborn Care Unit: This should andautoclaving.
+have at least12 beds, which would cater to the 10. DutyRoom for doctors and Nurses.
+sickest child in the Hospital. It will have space
+11. Place for Promotion of Breast feeding and
+for nursing work station, Hand Washing and
+Gowning at the point of entry.
+12. Place for Soiled Utility/Holding Room and
+2. Step Down Unit For Children: This is an
+Clean Utility/Holding Area (s).
+additional 6 bed Step down Unit where
+recovering neonates can stay i.e. neonates who Main Special Newborn Care Unit: specialnewborn
+don’t need intensive monitoring. Care Units (SNCU) should be ideally established in a
+ Should be located near the Labour Room, Labour
+Ancillary Area
+Ward and Obstetrics Operation Theatre.
+The ancillary area should include separate areas for:
+ Should not be located on the top floor.
+utility/holding room shall be engineered to have
+for a Step -Down Unit and a Special Care Baby Unit negative air pressure with air 100% exhausted
+(SCBU) i.e. the Mother& Child Care Unit. to the outside. The soiled utility/holding room
+shall be situated to allow removal of soiled
+Step Down Unit: This is an additional 6-10 bed Step Down
+materials without passing through the infant
+Unit where recovering neonates can stay i.e., neonates
+care area.
+of supplies frequently used in the care of
+pressure to some extent. The space requirement would
+newborns.
+be 50 sq.ft. per bed.
+Special Newborn Care Ward: This is an additional Minimum space requirement for each room
+10 beds , where both the mother and the newborn
+ Main SNCU – 1200 sq.ft. (for 12 bed unit)
+can stay together for neonates who require minimal
+when required).
+The ideal number of Hand washing facilities should be
+ Should be at least 2 feet away from the cots. such that it should be within 20 ft (6 m) of any infant
+bed, apart from the entrance to SNCU.
+Walls
+--- Page 104 ---
+Hand washing sink specification: They shall be large Goals were to avoid direct infant lighting exposure:
+enough to control splashing and designed to avoid
+ Ambient lighting levels in infant spaces shall be
+standing or retained water. Minimum dimensions for adjustable through a range of at least 50 to no
+a hand washing sink are 24 inches wide × 16 inches more than 600 lux (approximately 5 to 60 foot
+warming devices.
+Illumination at the level of Neonates
+Avoid exposure of the infant to direct ambient lighting.
+Acoustic Characteristics
+Direct ambient light has a negative effect on the
+development of the infant’s visual neural architecture  Background sound should not be more than 
+and early exposure to direct light may adversely affect 45 db.
+the development of other neurosensory systems.  Peak intensity should not be more than 80 db.
+12-bed
+Sick
+Newborn
+Care
+Unit
+District
+Hospital
+Plan for Outborn Sick Newborn Care Unit, District Hospital, Purulia
+(Not to Scale)
+Available Pa�ent Care Area: 300 sq � Approx Ancilliary Area: sq � Approx
+2 Open care system: radiant warmer, fixed height,  e 6 X X X X
+with trolley
+3 Infant meter, plexi, 3½ ft/105 cm D 1 X X
+Manpower Requirement for a 12 Bed  They are primarily responsible for the complete
+care of sick neonates admitted in the SNCU,
+specialnewbornCareunit
+Step Down Unit and Special Care Baby Unit.
+Doctors
+ They should also cover the neonates beyond
+ The medical officers must have a special SNCU e.g. resuscitation call for difficult
+qualifications &/or training &/or experience in deliveries in labor room and Obstetrics OT,
+sick newborn care in a level II SNCU. taking rounds of neonates in the postnatal
+wards, taking care of sick neonates in the
+ They should devout long hours for the unit or
+ There should 1 for every shift with 1 extra to
+ They should also be involved in the training cover day off, leave, sickness etc.
+programmes related to newborn health for
+nurses, medical officers and health workers Designatednurse
+conducted for the entire district.  For conducting in- service trainings.
+who have worked in a district level SNCU for at
+least 2 years should be considered favorably for  This should be mandatory for providing care to
+promotion. the neonates at birth, neonates in the postnatal
+wards and Pediatric ward where the neonates
+Staff Nurse are not looked after properly.
+ 21 for 12 SNCU beds and 6 Step Down Unit Neonatal Aides/Yashodas/Mamta
+beds.
+ Eight (2 per shift, 2 for covering day off, leave,
+12 No. of Minor Surgeries
+13 No. Major surgeries Done
+(C)Maternal&ChildHealth
+14 No. of Normal Deliveries in Hospital
+15 No. of Normal Deliveries - (BPL Category)
+16 No. of C-Section Deliveries
+17 No. of C-Section Deliveries - (BPL) Category
+18 No. of Maternal Deaths
+--- Page 108 ---
+Sl.No. Title Value
+19 No. of Neonatal Deaths
+20 No. of Still Births
+21 No. of MTPs conducted
+a Medicine
+b Surgery
+c Paediatrics
+d Orthopaedics
+e Obstetrics and Gynaecology
+f Dental
+g Ophthalmology
+c MalesurgicalWard
+d FemalesurgicalWard
+e Paediatricward
+f Gynaecology ward
+g obstetricward
+h Eye ward
+i Emergency ward
+(BTR) month ÷ Functional Bed on Ground
+3 Average Length of Rate Total Patient Bed Days in the month ( excluding
+Stay (ALOS) Newborn) ÷ Discharges in the month (including
+Death, LAMA, absconding)
+4 lAMARate Rate/1000Adm Total No. of LAMA cases × 1000 ÷ Total No. of
+11 Surgical site Infection Rate Rate No. of Post surgical infected cases x 100/Total
+No. of surgeries
+(D)Maternal&ChildHealth
+12 lsCsRate Rate No. of CS delivery x 100 ÷ No. of Total delivery
+13 Neonatal Mortality (less number No. of newborn dying under 28 days of age
+than 28 days)
+14 Infant Mortality (less than numbers No. of infant dying under one year of age
+one year)
+15 Percentage of mothers percent no. of mothers leaving hospital in less than 48
+--- Page 117 ---
+Annexure x
+FACILITY BASED MATERNAL 
+DeAtHReVIeWFoRM
+NOTE
+This form must be completed for all deaths, including abortions and ectopic gestation related deaths, in pregnant
+women or within 42 days after termination of pregnancy irrespective of duration or site of pregnancy.
+Attach a copy of the case records to this form.
+Complete the form in duplicate within 24 hours of a maternal death. The original remains at the institution where
+the death occurred and the copy is sent to the person responsible for maternal health in the State.
+For Office Use Only:
+FB-MDR no: .................... Year:.....................
+Residential Address of Deceased Woman:
+Live Births (Para): ........... Abortions: ..............
+........................................................................................ No. of Living children: .......................................
+Address where Died: III. Timing of death:
+During pregnancy 
+during delivery
+--- Page 118 ---
+II.Stage of pregnancy/delivery at admission:
+Abortion Ectopic pregnancy notinlabour Inlabour Postpartum
+III. Stage of pregnancy/delivery when died:
+IV. Duration of time from onset of complication to admission:
+V.Condition on Admission:
+VI. Referral history:
+Referred from another centre ? How many centres? Type of centre?
+4.AntenatalCare
+ReceivedAntenatal Reasonsfornot Type of ante-natal High risk what risk factors?
+careornot receivingcare careprovided pregnancy: aware
+of risk factors?
+5. Delivery, Puerperium and Neonatal Information
+i. Detailsoflabor
+had labor pains or not stage of labor when died duration of labor
+Uneventful Eventful (PPH/Sepsis etc.)
+Comments on labour, delivery and puerperium: (in box below)
+iv. NeonatalOutcome
+stillborn neonatal death immediately after birth alive at birth alive at 7 days
+Comments on baby outcomes (in box below)
+6. Interventions
+--- Page 119 ---
+a. Probable direct obstetric (underlying) cause of 10. AUTOPSY: Performed/Not Performed
+death: Specify
+If performed please report the gross findings and send
+b. Indirect Obstetric cause of death: Specify the detailed report later.
+c. Other Contributory (or antecedent) cause/s:
+11. CASE SUMMARY: (please supply a short summary
+HSADL : High Security Animal Diseases Laboratory POL : Petrol Oil and Lubricant
+ICTC : Integrated Counselling and Testing Centre PPH : Post Partum Haemorrhage
+ICGEB : International Centre for Genetic Engineering PPTCT : Prevention of Parent to Child Transmission
+and Bio-technology PRI : Panchayati Raj Institution
+IEC : Information, Education and Communication
+RCH : Reproductive & Child Health
+IGIB : Institute of Genomics and Integrative Biology
+RKS/HMC : Rogi Kalyan Samiti/Hospital Management
+Infections
+I/V : Intravenous
+SNCU : Special Newborn Care Unit
+IUCD : Intra-urine Contraceptive Devise
+JE : Japanese Encephalitis SOPs : Standard Operating Procedures

@@ -1,0 +1,188 @@
+======================================================================
+  Topic: Cough
+======================================================================
+  Source Document: Integrated Management of Childhood Illness (ECU Edition)
+  Source: WHO
+  Document URL: https://knowledgehub.health.gov.za/system/files/elibdownloads/2023-05/2022%20IMCI%20chart%20booklet_final.pdf
+  Keywords: cough, respiratory tract, bronchitis, pneumonia, respiratory infection, cough management
+  Extracted: 2026-07-21 07:25:41
+======================================================================
+
+TB Treatment 39 Possible Streptococcal Infection 49
+General Danger Signs 24
+Assess, Classify and Identify Treatment Cough or Difficult Breathing 25 Antimalarials 40 Measles 49
+Possible Bacterial Infection 3 Wheezing 25 Salbutamol for Wheeze 40 HIV Infection not on ART 50
+Jaundice 3 Diarrhoea 26 Paracetamol 40 Ongoing HIV Exposure 50
+Prevent Low Blood Sugar… 11 Routine Treatments (Vitamin A and Mouth Ulcers 44
+Treat Low Blood Sugar 11 Deworming) 34 Thrush 44
+Give Oxygen 11 Treatments in Clinic Only Soothe the Throat, Relieve the Cough 44
+Keep the Infant or Child Warm 11 Eye Infection 44
+Prevent Low Blood Sugar 35
+Oxygen 36 Give Follow-up Care
+Diarrhoea 12
+Local Infections 12 Nebulised Adrenaline 36 Pneumonia 47
+Salbutamol for Wheeze & Severe 36
+Wheeze 47
+• Express a few drops of milk on the baby’s lip to help the baby start breastfeeding
+• For low birth weight baby give short rests during a breastfeed
+• If the baby coughs, gags, or spits up when starting to breastfeed, the milk may be letting down too fast for the baby.
+Teach the mother to take the baby off the breast if this happens
+• Hold the baby against her chest until the baby can breathe well again then put it back to the breast after the letdown of milk has passed
+BENEFITS OF BREASTFEEDING
+• Breastfeeding is the perfect food for the baby. It contains many antibodies and substances that fight infection, mature the gut and body, and promote optimal growth, development and health for the baby
+• The risk of not breastfeeding is a much higher chance of the baby becoming ill with, or even dying from, diarrhoea, pneumonia or malnutrition
+• If the mother is HIV positive, with ART prophylaxis the risk of HIV transmission is much less than in the past
+REQUIREMENTS FOR
+THEN ASK ABOUT MAIN SYMPTOMS
+IF YES, LOOK, LISTEN, CLASSIFY
+COUGH OR • Any general danger sign
+ASK: FEEL:
+DIFFICULT OR
+• Has the child had a wheeze before this illness?
+AND IF
+• Does the child frequently cough at night?
+WHEEZE
+• Has the child had a wheeze for more than 7 CLASSIFY
+• Give oxygen (p. 36)
+• If wheezing, give salbutamol by inhaler or nebuliser (p. 36).
+Reassess after 15 minutes, and reclassify for COUGH OR DIFFICULT
+BREATHING.
+• If stridor: give nebulised adrenaline and prednisone (p. 36)
+AINOMUENP
+• If wheezing, give salbutamol by inhaler or nebuliser (p. 36). Reassess
+after 15 minutes, and reclassify for COUGH OR DIFFICULT BREATHING
+• Give amoxicillin for 5 days (p. 37)
+• If coughing for more than 14 days, assess for TB (p. 33)
+• Soothe the throat and relieve the cough (p. 44)
+• Advise caregiver when to return immediately (p. 45)
+• Follow-up in 2 days (p. 47)
+• No signs of pneumonia or very severe disease
+HGUOC DLOC
+• Soothe the throat and relieve cough (p. 44)
+• Follow up in 5 days if not improving (p. 47)
+TSRIF(
+DOES THE CHILD
+HAVE A COUGH OR
+DIFFICULT BREATHING?
+Child must
+• Runny nose, OR
+• Red eyes, OR
+• Cough
+Use the Measles chart (p. 28)
+ASSESS AND CLASSIFY THE SICK CHILD AGE 2 MONTHS UP TO 5 YEARS 27
+• Notify confirmed malaria cases
+• Follow-up in 2 days if fever persists (p. 49)
+• Malaria test not done and PNEUMONIA
+• Malaria test not done and no other
+adequate cause of fever found
+--- Page 30 ---
+MEASLES Use this chart if the child has Fever and Generalised rash
+WITH Runny nose or Cough or Red eyes
+ASK: LOOK: CLASSIFY • Any general danger sign
+FOR OR
+• PNEUMONIA MEASLES
+• Has the child been in • Look for mouth ulcers OR
+contact with anyone -Are they deep and extensive? • Symptomatic HIV infection
+• No runny nose
+• Does the child have • Enlarged tonsils
+• No cough
+a rash?* • White or yellow
+CLASSIFY • Scarlatiniform rash
+THROAT
+• Does the child have
+a cough?
+ELBISSOP
+LACCOCOTPERTS
+FEATURES OF HIV INFECTION
+ASK: LOOK and FEEL:
+• Does the child have PNEUMONIA now? • Any enlarged lymph glands in
+• Is there PERSISTENT DIARRHOEA, now two or more of the following
+or in the past 3 months? sites - neck, axilla or groin?
+months?
+CLASSIFY
+• Cough for more than 2 weeks?
+FOR TB
+• Fever for more than 7 days?
+GIVE OXYGEN GIVE NEBULIZED ADRENALINE FOR STRIDOR
+• Give oxygen to all young infants with: • Add 1 ml of 1:1000 adrenaline (one vial) to 1 ml of saline and administer using a nebulizer
+- severe pneumonia, with or without wheeze • Always use oxygen at flow-rate of 6 - 8 litres
+- lethargy or if the child is unconscious • Repeat every 15 minutes, until the child is transferred (or the stridor disappears)
+- convulsions • Give one dose of prednisone as part of pre-referral treatment for stridor
+• Give twice a day for 3 days
+CIPROFLOXACIN SUSPENSION CIPROFLOXACIN TABLET
+GIVE AMOXICILLIN* FOR PNEUMONIA, ACUTE EAR WEIGHT Age
+(250 mg per 5ml) (250mg)
+INFECTION OR SEVERE ACUTE MALNUTRITION WITHOUT
+• She should return to the clinic if the infection worsens
+FOR THRUSH SOOTHE THE THROAT,
+RELIEVE THE COUGH WITH A SAFE
+• If there are thick plaques the caregiver should:
+REMEDY
+If the child has: Return for follow-up in:
+2. WHEN TO RETURN
+PNEUMONIA
+DYSENTERY
+SOME DEHYDRATION - if diarrhoea not improving
+• Vomiting everything SUSPECTED MEASLES
+• Develops a fever
+COUGH OR COLD - if no improvement
+• Develops oedema
+WHEEZE - FIRST EPISODE - if still wheezing
+If child has COUGH OR COLD, • Fast breathing
+NO VISIBLE DEHYDRATION - if diarrhoea not improving
+also return if • Difficult breathing
+• Care for the child who returns for follow-up using ALL the boxes that match the child’s previous classifications
+• If the child has a new problem, assess, classify and treat the new problem as on the ASSESS AND CLASSIFY Chart
+PNEUMONIA AND COUGH OR COLD PERSISTENT DIARRHOEA
+After 2 days After 5 days:
+• Check the child for general danger signs • Ask:
+• Assess the child for cough or difficult breathing - Has the diarrhoea stopped?
+• Ask: - Is the child’s breathing slower? See ASSESS & CLASSIFY (p. 25) - How many loose stools is the child having per day
+- Is there less fever? Assess feeding
+daily for a week - Review after 14 days to assess weight gain
+WHEEZE - FIRST EPISODE DYSENTERY
+After 2 days (PNEUMONIA with wheeze), or after 5 days (COUGH OR COLD with wheeze): After 2 days:
+• If wheezing has not improved, refer • Assess the child for diarrhoea. See ASSESS & CLASSIFY (p. 26)
+• If no longer wheezing after 5 days, stop salbutamol. Advise caregiver to re-start salbutamol via spacer if wheezing starts Ask:
+Treatment:
+• If child has any danger sign or severe classification, provide prereferral treatment, and REFER URGENTLY
+• If child is still feverish, has mouth or eye complications, DIARRHOEA WITH SOME DEHYDRATION, PNEUMONIA or has lost
+weight, refer
+• If child has improved, advise caregiver to provide home care, including providing an extra meal for one week. Make sure
+• Extensive molluscum contagiosum periodontitis • Severe multiple or recurrent bacterial infections,
+• Fungal nail infections • The following conditions if unexplained and if not two or more episodes in a year (not including
+• Recurrent oral ulcerations responding to standard treatment: pneumonia)
+• Linear gingival erythema - Diarrhoea for 14 days or more • Pneumocystis pneumonia (PCP/ PJP)
+• Angular cheilitis - Fever for one month or more • Kaposi sarcoma
+- Anaemia (Hb <8 g/dL) for one month or more
+- Neutropaenia (< 500/mm3) for one month
+• Herpes zoster - Thrombocytopaenia (platelets <50,000/mm3)
+• Recurrent or chronic respiratory tract for one month or more
+infections (sinusitis, ear infection, otorrhoea, • Recurrent severe bacterial pneumonia
+sinusitis, tonsillitis) • Pulmonary TB
+• TB lymphadenopathy
+- Common side-effect symptoms include fever and rash (usually raised and itchy), gastrointestinal
+symptoms (nausea, vomiting, abdominal pain) and respiratory symptoms (dyspnoea, sore throat,
+cough)
+LAMIVUDINE / 3TC (choose one option)
+- If the child has at least 2 of the above, do NOT stop the medicine but call for advice or
+Yellow eyes (jaundice) or abdominal pain • Stop medicines and REFER URGENTLY
+Rash • If on abacavir, assess carefully. Are there any signs & symptoms of Abacavir hypersensitivity: Is there any fever, nausea, vomiting, diarrhoea or
+abdominal pain? Is there generalized fatigue or achiness? Is there any shortness of breath, cough or pharyngitis? If the child has at least 2 of the
+above, do NOT stop medicine but call for advice or refer URGENTLY
+• If on efavirenz or nevirapine:
+• Vesicles appear progressively over • Cut fingernails short and discourage scratching. • Complications like secondary bacterial
+days and forms scabs after they • Treat itching: infection, myocarditis, hepatitis,
+rupture. - Apply calamine lotion encephalitis, meningitis and pneumonia
+• Contagious from the fever starts until - In severe cases, give an oral antihistamine: are more frequent.
+all lesions have crusted. Chlorphenamine 0.1 mg/kg/dose 6–8 hourly NB: only • Chronic infection with continued
+• Usually lasts for about 1 week. children >2 years). appearance of new lesions for >1 month;
+• Refer urgently if severe rash or complications (e.g. • Typical vesicles evolve into non-healing
+pneumonia, jaundice, meningitis, myocarditis, hepatitis). ulcers that become necrotic and crusted.
+• Vesicles in one area on one side of HERPES • Keep lesions clean and dry. • Duration of disease longer.
+body with intense pain or scars plus ZOSTER • Acyclovir 20 mg/kg 4 times daily for 7 days. • Haemorrhagic vesicles, necrotic ulceration.
+• They are uncommon in children except • Follow up in 7 days. multidermatomal.
+when they are immune-compromised. • Refer if disseminated disease, involvement of the eye, • A clinical stage 2 defining disease (p. 53).
+pneumonia or features meningtis.
+• Monitor for secondary bacterial infection.
+• Pustules and papules with honey- IMPETIGO • Good personal and household hygiene to avoid spread of

@@ -1,0 +1,655 @@
+======================================================================
+  Topic: Maternal and child health
+======================================================================
+  Source Document: Antibiotic Guidelines (Copenhagen)
+  Source: WHO
+  Document URL: https://platform.who.int/docs/default-source/mca-documents/policy-documents/guideline/COK-AD-17-05-GUIDELINE-2018-eng-Antibiotic-Guidelines.pdf
+  Keywords: maternal, pregnancy, antenatal, postnatal, child, paediatric, neonatal, newborn, infant, IMCI, obstetric, gynecological, prenatal, perinatal
+  Extracted: 2026-07-21 07:24:37
+======================================================================
+
+43 » Burn prophylaxis
+44 » Endocarditis prophylaxis for dental treatment
+45 » Group B streptococcal (GBS) antenatal prophylaxis
+47 » Pre-operative antibiotic prophylaxis
+50 » Pre-term, pre-labour rupture of membrane prophylaxis
+51 » Traumatic wound infection prophylaxis
+52 Dosing of antibiotics
+53 » Newborns (children < 28 days old)
+54 » Children > 28 days old
+61 » Adults
+63 – Critically ill adult patients
+71 » High-dose oral antibiotics for adults
+72 Antibiotic allergy and cross-reactivity
+73 Antimicrobial agents in pregnancy and breastfeeding
+75 Antibiotic substitutions when out-of-stock
+76 Topical antiseptic agents
+Acknowledgements
+These guidelines have primarily been developed by Dr Richard Everts, Infectious Diseases Specialist and
+Microbiologist (see Contacts). Thanks to my New Zealand Infectious Diseases, Respiratory and Paediatric Specialist
+colleagues and to Cook Islands Ministry of Health staff for their input. A special thanks to all the Rarotonga Hospital
+and community microbiology laboratory, pharmacy and medical staff who have contributed.
+gram-negative bacilli 3, other non-fermentative gram-negative bacilli 3, Neisseria meningitidis 2, Salmonella typhi 1,
+others 3.
+Bloodstream infections – children
+Isolates from blood, 8 July 1996 to 31 December 2014. Note: All coagulase-negative staphylococci were judged to be
+contaminants and not included in these results.
+when notified of allergy: vancomycin alone
+positive blood Gram-positive cocci, like streptococci (in chains) – benzylpenicillin (penicillin G) 1.8 to
+culture Gram-stain 2.4 g (3 to 4 MU) IV 4-hourly (child: 150-200 mg/kg/day in 6-hourly doses). Alternatives
+(modify when include vancomycin (if likely urine or abdominal source, severe penicillin allergy, or any
+identification cephalosporin allergy) or ceftriaxone 2 g IV 12-hourly (child: 50 mg/kg up to 2 g 12-hourly).
+and susceptibility If treating with penicillin or ceftriaxone and suspected meningitis, add vancomycin
+results available)
+Gram-negative cocci – ceftriaxone 2 g IV 12-hourly (child: 50 mg/kg up to 2 g 12-hourly).
+Severe penicillin allergy or any cephalosporin allergy: chloramphenicol or ciprofloxacin
+Gram-negative bacilli – ceftriaxone 2 g IV 12-hourly (child: 50 mg/kg up to 2 g 12-hourly)
+plus gentamicin. Cover ceftriaxone-resistant gram-negative bacilli (e.g. with meropenem
+RESTRICTED) if major infection with ceftriaxone-resistant GNB in past or recent travel to Asia,
+mL/min, ceftriaxone plus ciprofloxacin.
+Gram-positive bacilli – usually a contaminant. Continue empiric antibiotics based on
+likely clinical source. Add ampicillin IV if suspect listeria (e.g. pregnancy, or immune-
+compromised with meningitis)
+Yeast – fluconazole 400 mg orally daily (child: 12 mg/kg up to 400 mg daily)
+Biliary tract See Abdomen
+infection
+Severe: ceftriaxone plus human bites see Prophylaxis –
+metronidazole IV Bites
+Blastocystis Nil Metronidazole 2 g (child: 30 Usually a non-pathogenic
+hominis mg/kg up to 2 g) orally daily commensal. Give trial of
+for 3 days or metronidazole antibiotic therapy only if
+Gastroenteritis
+500 mg (child 10 mg/kg up persistent diarrhoea and no o
+to 500 mg) orally 3 times ther cause found
+daily for 5 to 7 days
+Trimethoprim+
+sulfamethoxazole 160 +
+800 mg (child 1 month or
+older: 4 + 20 mg/kg up to
+160 + 800 mg) orally 2 times
+standard-dose oral antibiotics for
+total duration of 6 to 12 weeks.
+In children, treat for 2 to 3 weeks
+a b c dE F g hIj k l m n o p q r s t u v w x y z
+x-ray coryzal phase is over
+“wheezy bronchitis”
+in children See Pneumonia Inhaled hypertonic 3% saline may help
+Bronchitis Nil Most cases viral. Purulent sputum
+alone is not an indication for
+> 30) or if severe COPD
+Bursitis See Joint
+Campylobacter Nil – usually Azithromycin 500 mg (child: Treat only if severe or prolonged,
+self-limited. 10 mg/kg up to 500 mg) immune-compromised, frail elderly,
+See comments orally daily for 3 days infants, food handler, child-care
+for indications worker or late pregnancy (nearing
+If intolerant of azithromycin,
+for antibiotic term, prevents exposure of neonate
+give ciprofloxacin 500 mg
+treatment during delivery)
+(child: 10 mg/kg up to 500
+mg) orally 2 times daily for
+3 days
+chickenpox
+Chlamydia Azithromycin Non-pregnant: Treat partners, even if
+And other non- 1 g (child: 10 mg/kg up to Doxycycline 100 mg orally asymptomatic
+gonococcal urethritis or 1 g) orally single dose 2 times daily for 7 days
+Notifiable
+disease (PID)
+Clostridium difficile Metronidazole 400 mg Vancomycin 125 mg To administer vancomycin
+Toxin-positive, (child: 10 mg/kg up to 400 (child: 5 mg/kg up to 125 orally, dissolve 500 mg
+antibiotic-associated mg) orally 3 times daily mg) orally 4 times daily for vancomycin powder from
+diarrhoea for 10 days 10 days vial in 10 mL water and
+individual organism
+Dientamoeba If symptomatic, (see Metronidazole 400 to Almost all patients are
+fragilis comments) doxycycline 600 mg (child: 10 to 15 asymptomatic and do not
+Gastroenteritis 100 mg (child > 8 years: mg/kg up to 600 mg) require treatment
+2 mg/kg up to 100 mg) orally 3 times daily for
+orally 2 times daily for 10 days
+InFectIon FIrst choIce alternatIves comments
+Endocarditis Benzylpenicillin 1.8 g Mild or non-IgE- If MRSA positive in recent
+Unknown cause or (3 MU) (child: 50 mg/kg up mediated penicillin past, hospital-acquired
+awaiting culture to 1.8 g) IV 4-hourly plus allergy: cefazolin 2 g endocarditis, suspect
+results flucloxacillin 2 g (child: 50 (child: 50 mg/kg up intravenous drug abuse
+mg/kg up to 2 g) IV 4-hourly to 2 g) IV 8-hourly or fulminant endocarditis,
+plus gentamicin IV once plus gentamicin plus replace benzylpenicillin with
+older)
+Ceftriaxone corticosteroids (e.g.
+dexamethasone 10 mg (child
+Amoxicillin+clavulanate for
+0.15 mg/kg up to 10 mg) IV
+for 3 days or ciprofloxacin
+of giardiasis or typhoid, Features of severe diarrhoea
+500 mg (child: 12.5 mg/kg
+following antibiotics or include high fever,
+up to 500 mg) orally
+If recent antibiotics or the stool. Do not give
+guideline
+hospitalization add antibiotics to children
+metronidazole 400 mg with bloody diarrhoea
+orally 3 times daily for 10 without fever because can
+Empiric and targeted guidelines
+Giardiasis Metronidazole 400 mg Metronidazole 2 g (child Treat if symptomatic. Do not treat if
+(child: 10 mg/kg up to 30 mg/kg up to 2 g) orally carrier, unless pregnant, immune-
+400 mg) orally 3 times daily for 3 days compromised, or food worker
+metronidazole 400 mg
+3 times daily for 14 days
+Herpes simplex Aciclovir 400 mg (child: For minor recurrence Start as soon as possible, ideally
+Severe first or 10 mg/kg up to 400 mg) use acyclovir 5% cream within 3 days of onset; can start
+recurrent episode orally 5 times a day topically, 5 times daily for later if new lesions are developing
+a day (genital) for 5 to recurrence (adults and
+Lignocaine 2% gel, chlorhexidine
+7 days children)
+ointment and paracetamol may
+help
+dose oral antibiotics for total
+duration of 4 to 6 weeks. In
+children, treat for 2 to 3 weeks
+Liaise with ID Physician and
+Orthopaedics for management
+dose Pneumonia
+Leptospirosis Doxycycline 100 mg orally Benzylpenicillin, Start within 1 week of onset
+(child 8 years or older: 2 ampicillin, amoxicillin
+mg/kg up to 100 mg) orally, or ceftriaxone. Total
+or chloramphenicol alone
+Meningitis Dexamethasone (see comments) Severe penicillin allergy In all adults and
+Cause unknown, plus ceftriaxone 2 g IV or any cephalosporin children over 2
+adult and child 12-hourly (child: 50 mg/kg up allergy: vancomycin plus months old initially
+> 1 month to 2 g 12-hourly) ciprofloxacin 400 mg give dexamethasone
+(child; 10 mg/kg up to 0.15 mg/kg (up to 10
+For child Add vancomycin if risk
+400 mg) IV 8-hourly; or mg) IV starting before
+< 1 month, see factors for penicillin-resistant
+chloramphenicol 1 g (child: or with the first dose
+Neonatal sepsis Streptococcus pneumoniae (see
+25 mg/kg up to 1 g) IV of antibiotic then
+comments) or if S. pneumoniae
+Add benzylpenicillin 2.4 g
+allergy, give high-dose Risk factors for
+(child: 60 mg/kg up to 2.4 g)
+oral trimethoprim+ penicillin-resistant
+IV, 4-hourly or ampicillin or
+chloramphenicol (doses above)
+Meningitis Benzylpenicillin 1.8 g If mild penicillin allergy’: When Neisseria
+Neisseria meningitidis (child: 60 mg/kg up to Ceftriaxone 2 g IV 12-hourly meningitidis infection
+1.8 g) IV, 4-hourly for 5 (child: 50 mg/kg up to 2 g is confirmed, stop
+days (child: 5 to 7 days) 12-hourly) dexamethasone. Treat
+for 5 days (5 to 7 days for
+If severe, eosinophilic or
+child)
+IgE-mediated penicillin
+allergy or any cephalosporin Prophylaxis is essential
+infused over 3 to 4 hours If mild penicillin allergy’,
+blisters, skin black or
+(child: 25 mg/kg up to 1 g) meropenem is OK but
+dusky colour, gas in
+IV 8-hourly plus vancomycin replace benzylpenicillin
+tissues, stinky discharge);
+plus clindamycin 900 mg with cefazolin 2 g (child:
+systemic toxicity (shock,
+(child: 15 mg/kg up to 600 50 mg/kg up to 2 g) IV
+acute kidney injury,
+mg) IV 8-hourly 8-hourly
+after 48 to 72 hours
+benzylpenicillin (1.8 to 2.4 g penicillin allergy or
+(3 to 4 MU) (child: 50 mg/kg any cephalosporin If IV clindamycin
+up to 2.4 g) IV 4-hourly) plus allergy: vancomycin not available, try to
+clindamycin plus clindamycin plus administer orally
+gentamicin
+Neonatal sepsis Ampicillin 50 mg/kg 6- to If failing, consider Consider adding aciclovir
+Includes bacteraemia, 12-hourly plus either meropenemRESTRICTED plus until herpes simplex
+meningitis and gentamicin (4 to 7 mg/ vancomycin. If penicillin encephalitis has been
+pneumonia in child kg IV 24- to 36-hourly) or or cephalosporin allergy, excluded
+< 1 month cefotaxime 50 mg/kg IV 8- consider vancomycin plus Add a macrolide if
+to 12-hourly. If cefotaxime ciprofloxacin
+isolated
+then 6-hourly for 4 days
+See Dosing for newborns, until pneumococcal or
+page 53 haemophilus infection
+ruled out
+infections
+azithromycin 1 g orally Non-sexually transmitted
+as a single dose 1 week PID occurs after pregnancy
+later termination, pelvic surgery
+or IUCD insertion. Test
+Pharyngitis / Amoxicillin 50 mg/kg (up to Azithromycin 500 mg Group A streptococcal
+Tonsillitis 1000 mg) once daily orally for (child 12 mg/kg up to pharyngitis cannot reliably
+10 days (not if suspect EBV 500 mg) orally, daily for be clinically distinguished
+infection) 5 days from viral pharyngitis but is
+more likely if there is rigors
+Penicillin V 500 mg (child: 15 Roxithromycin (child 2.5
+or fever, tender cervical
+mg/kg up to 500 mg) orally 2 mg/kg up to 150 mg 2
+once daily) for 10 days
+Benzathine penicillin G IM years.
+single dose: child 6 to 10 kg
+Give antibiotics if:
+337.5 mg, 10 to 15 kg 450 mg
+Pneumonia See Neonatal sepsis
+Child < 1 month
+Pneumonia Mild: doxycycline (8 years or Mild: chloramphenicol. In all age groups, 25%
+Child > 1 month older), or amoxicillin+ If failing, cephalexin plus to 60% of pneumonia is
+clavulanate. If failing, either doxycycline (8 years caused by bacteria. Consider
+amoxicillin+clavulanate or older) or ciprofloxacin. antibiotics if the child looks
+plus either doxycycline or Or ciprofloxacin plus very sick, is short of breath,
+ciprofloxacin either doxycycline or or has chest auscultation or
+chloramphenicol IV alone
+sulfamethoxazole
+Salmonella Nil. Antibiotics are of If antibiotic therapy indicated, Treat if neonate or child
+gastroenteritis no benefit in mild or use azithromycin 1 g (child: 20 < 3 months, child 3 to 12
+moderate illness. Treat mg/kg up to 1 g) orally on the months who is febrile
+high-risk groups only first day then 500 mg (child: or toxic, adult > 65
+(see comments) 10 mg/kg up to 500 mg) orally years, or person of any
+daily for a further 6 days age with severe illness,
+bacteraemia, prosthetic
+Ciprofloxacin 500 mg (child
+vascular graft or immune-
+12.5 mg/kg up to 500 mg)
+If oral therapy not feasible
+and for bacteraemia or child
+< 3 months: ceftriaxone IV or
+ciprofloxacin IV
+Sepsis Cover any recent Ciprofloxacin plus vancomycin. If unable to tolerate
+Unknown source Staphylococcus aureus Or chloramphenicol plus gentamicin (e.g. acute kidney
+in child isolates either cefazolin, ceftriaxone or injury), replace gentamicin
+gentamicin with ciprofloxacin
+If < 1 month see Flucloxacillin plus
+Neonatal sepsis ceftriaxone If transporting to hospital
+and delay is likely to be
+If failing, add
+vancomycin to alternatives
+after 2 to 3 days
+Shigella Trimethoprim+ Ciprofloxacin 500 mg (child: Treatment is indicated for
+gastroenteritis sulfamethoxazole 12.5 mg/kg up to 500 mg) most cases for both clinical
+160+800 mg (child 1 orally 2 times daily for 5 days and public health reasons
+month or older: 4+20
+Azithromycin 500 mg (child: Notifiable
+mg/kg up to 160+800
+10 mg/kg up to 500 mg) orally
+mg) orally 2 times daily
+on day one then 250 mg (child
+for 5 days
+5 mg/kg up to 250 mg) orally
+If oral therapy not daily for a further 4 days
+feasible, ceftriaxone IV
+Shingles and Aciclovir 800 mg (child: If immune-compromised In general, start aciclovir
+chickenpox 20 mg/kg up to 800 mg) (chickenpox or trigeminal or only if less than 72 hours
+Varicella-zoster orally 5 times a day for multi-dermatome shingles), after onset of rash, except
+virus infection 7 days third trimester pregnancy or if ophthalmic zoster or
+VZV pneumonia give aciclovir immune-compromised
+Treat shingles with
+IV initially (10 to 12.5 mg/kg
+aciclovir in all cases If bacterial super-infection of
+(child: approx 20 mg/kg < 5
+chickenpox or shingles, treat
+Treat chickenpox years; 15 mg/kg ≥ 5 years) IV
+as for Cellulitis
+with aciclovir if child 8-hourly)
+has pre-existing If acute shingles very painful
+skin disease (e.g. or > 50 years old, consider
+5 days
+Typhoid Ciprofloxacin 500 mg Ceftriaxone, IV Use higher dose of ciprofloxacin
+(Proven, highly likely to 1 g (child 20 mg/kg ampicillin, oral if severe infection (until
+or on the advice of up to 750 mg) orally 2 amoxicillin for 14 days, improved) or weight > 100 kg
+the Public Health times daily for 5 to 7 oral trimethoprim+ (for first 2 days). Use lower
+400 mg IV 2 to 3 times mg orally 2 times daily if peripheral nerve pain or
+daily for 10 to 14 days tendon pain.
+Azithromycin 1 g (child: If severe, dexamethasone 3 mg/
+20 mg/kg up to 1 g) kg IV just before first dose of
+orally daily for 5 days antibiotic then 1 mg/kg 4 times
+daily for 2 days
+Perform CSF analysis in all
+neonates and children < 3
+months to exclude neurological
+disease; in this age group, treat
+ducreyi
+Ulcers Azithromycin 1 g Ceftriaxone 500 mg A single dose of IM penicillin (dose
+Haemophilus ducreyi (child: 20 mg/kg up (child > 1 month: 50 as for streptococcal pharyngitis)
+to 1 g) orally as a mg/kg up to 1 g) IV (or may also be effective
+single dose IM in 1% lignocaine)
+Chronic painful skin ulcers in
+as a single dose, or
+children may be caused by
+ciprofloxacin 500 mg
+Haemophilus ducreyi. This is difficult
+(child: 12.5 mg/kg up to
+to identify in the laboratory
+500 mg) orally 2 times
+viral infection
+Urinary tract Fluconazole 200 mg If pyelonephritis, use Frequently a contaminant or
+infection (child: 3 mg/kg up fluconazole 400 mg meaningless colonizer, especially
+Candida sp. to 200 mg) orally (child 6 mg/kg up to with indwelling catheter. Treat
+daily for 14 days 400 mg) orally daily for if symptomatic, neutropenic,
+and ideally change 14 days and consider imminent urological manipulation
+or remove urinary candidaemia (which or infant of low birth weight
+catheter or stent requires additional
+Some Candida species and strains
+first trimester of
+suspected resistance to previous resistant bacteria in
+pregnancy)
+first-line antibiotics urine, other complicating illnesses
+Cephalexin 500 mg 2 or recent travel to Asia, Africa,
+urological procedure
+If high risk of
+resistance (old age, In pregnancy, test urine
+diabetes, urinary then treat for 7 days with
+tract abnormalities, cephalexin, nitrofurantoin or
+Urinary tract Trimethoprim+ If susceptible bacteria Always try to culture urine before
+infection sulfamethoxazole isolated, you may use starting treatment. Do not treat
+Cystitis, child 4+20 mg/kg up to amoxicillin+clavulanate asymptomatic bacteriuria in
+160+800 mg 2 times 15 mg/kg up to 500+125 infants or children
+daily mg 3 times daily
+Treat as pyelonephritis if fever
+Cephalexin 12.5 mg/ If bacteria resistant to or loin pain or tenderness. If age
+kg up to 500 mg all the above antibiotics <1 month, treat with IV antibiotic
+orally 4 times daily or Pseudomonas (see UTI – pyelonephritis, child).
+aeruginosa, use Consider admission to hospital if
+If recent resistant
+indicates non-urine source (e.g. bone, joint,
+skin and soft tissues)
+Urinary If oral therapy Ampicillin plus Critically ill children may need higher doses
+tract appropriate, gentamicin 5 to 7.5 mg/
+Cover ceftriaxone-resistant gram-negative
+bacilli if urine infection with those bacteria
+Pyelonephritis, mg/kg up to 500 mg in past or recent travel to Asia, Middle East
+child orally, 2 times daily or Southern Europe: meropenemRESTRICTED
+Use IV therapy initially 12.5 to 25 mg/kg up to 500 to 1000 mg IV
+if < 1 month,or any 8-hourly
+child who is septic,
+Switch to oral treatment when responded.
+unable to maintain
+factors for serious
+illness: ceftriaxone Consider antibiotic prophylaxis for 6
+(child > 1 month) months in infants or children with severe
+50 mg/ kg up to 1 g IV or recurrent UTI. Consider urinary tract
+daily. Add gentamicin imaging in infants and children with
+if not responding urinary tract infection, especially if severe,
+recurrent or atypicalI
+osteomyelitis
+Whooping cough Azithromycin 500 mg orally Trimethoprim+sulfamethoxazole Admit if cyanotic spells;
+(Bordetella pertussis) day 1 then 250 mg orally 160+800 mg (child > 1 month: refer if < 6 months.
+daily for 4 days (child 10 mg/ 4+20 mg/kg up to 160+800) 2 Treatment after early
+kg/day up to 500 mg orally times daily for 14 days paroxysmal cough phase
+day 1 then 5 mg/kg/day up (approx 21 days) has
+splenectomy).
+FIrst choIce alternatIves
+Amoxicillin+clavulanate Adult and child > 8 years: metronidazole 7.5 mg/kg up to 800 mg 2 times
+500+125 mg (child: 25 to 50 mg daily plus doxycycline 100 mg 2 times daily for 7 days. Child < 8 years:
+of amoxicillin, with clavulanate) trimethoprim+sulfamethoxazole 4+20 mg/kg (up to 160+800 mg) orally 2
+orally 3 times daily times daily in place of doxycycline
+Antibiotic choice
+Antibiotic regimens for dental procedures and for tonsillectomy/adenoidectomy:
+• Ampicillin 2 g (child: 50 mg/kg up to 2 g), administered:
+▷ Orally (as amoxicillin), 1 hour before the procedure, or
+▷ IV, just before the procedure, or
+▷ IM, 30 minutes before the procedure.
+▷ Administer parenterally if unable to take medication orally; administer IV if IV access is readily available.
+• Mild penicillin allergy: cephalexin 2 g (child: 50 mg/kg up to 2 ) orally, 1 hour before the procedure; or cefazolin 2 g
+(child: 30 mg/kg up to 2 g) IV or IM (timing as above)
+• Severe penicillin allergy or if penicillin-group or cephalosporin-group antibiotic has been taken more than
+once in the previous month (including those on long-term penicillin prophylaxis for rheumatic fever) then give
+roxithromycin 300 mg (child 5 mg/kg up to 300 mg) orally, azithromycin 500 mg (child 12 mg/kg up to 500 mg)
+orally, or chloramphenicol 1 g (child 25 mg/kg up to 1 g) orally (or IV), 1 hour before the procedure. Note: these
+options are less studied than ampicillin and amoxicillin but likely to be effective.
+• If the antibiotic agent is inadvertently not administered before the procedure, it may be administered up to
+--- Page 45 ---
+Prophylaxis
+grouP b strePtococcal (gbs) antenatal ProPhylaXIs
+Based on the New Zealand guidelines 2013 and Australian guidelines 2016.
+Streptococcus agalactiae (GBS) is a normal commensal of the gut and genital tract in up to 30% of healthy young
+women. Giving antibiotics to pregnant women who carry GBS before delivery reduces transmission to the baby and
+reduces neonatal GBS infection.
+Risk-based strategy
+A risk-based GBS strategy is used in New Zealand and Australia, as it is more clinically and cost effective than routine
+laboratory screening.
+Chorioamnionitis or GBS prophylaxis?
+Criteria for chorioamnionitis treatment include maternal fever (≥ 38 0C) clinical manifestations such as uterine
+tenderness or purulent amniotic fluid.
+If the mother has chorioamnionitis, take blood cultures and treat with broad-spectrum antibiotics (as per Empiric
+Those who do not have active chorioamnionitis (as above) but who have any one or more of the following criteria:
+• A previous GBS-infected baby
+• GBS bacteriuria of any count during any trimester of the current pregnancy (even if successfully treated at the time)
+• GBS identified by screening cultures from either vaginal or rectal swabs in late gestation during the current
+pregnancy
+• Pre-term (< 37 weeks) labour and imminent birth
+• Intra-partum fever (≥ 38°C)
+• Membrane rupture for ≥ 18 hours.
+Incidental finding of vaginal or rectal GBS colonisation during pregnancy more than 6 weeks before labour does not
+require intra-partum antibiotic prophylaxis. Instead, repeat low vaginal and rectal swabs at ≥ 37 weeks gestation to
+re-assess colonisation. Write “GBS screening” on the request form.
+• Severe penicillin allergy or any cephalosporin allergy: vancomycin 1 g 12-hourly until delivery
+• Oral azithromycin 500 mg daily is also likely to be active.
+group b streptococcal (gbs) antenatal prophylaxis / Prophylaxis
+--- Page 46 ---
+prophylaxis for GBS infection.
+Discontinue prophylactic antibiotics if pre-term labour does not establish (and membranes are intact).
+Management of the newborn baby
+Based on Observation of mother and baby in the immediate postnatal period: consensus statements guiding practice.
+(New Zealand Ministry of Health, 2012. www.health.govt.nz/.../observation-mother-baby-immediate-postnatal-period)
+Watch for signs of neonatal GBS infection for at least 48 hours, including respiratory distress, apnoea, unstable
+temperature, tachycardia, lethargy, poor-feeding, shock or ‘unwell’. Any baby with these signs should be evaluated
+(e.g. full blood count, blood cultures, +/- lumbar puncture) and given empiric treatment for at least 48 hours – see
+Neonatal sepsis.
+--- Page 47 ---
+recommended dose For:
+recommended re-dosIng
+antIbIotIc adults PaedIatrIcs Interval (hrs) 1, 2
+Amoxicillin / 2.4 g 50 mg/kg (of amox) 2
+Clavulanate
+expected, see Gastrointestinal
+– colorectal (above)
+Obstetrics / Cefazolin (plus Amoxicillin+ Test and treat for bacterial vaginosis first
+Gynae metronidazole clavulanate,
+if vaginal chloramphenicol
+ciprofloxacin 500
+mg orally
+Termination of pregnancy Doxycycline 100 mg Test and treat for bacterial vaginosis and
+pre-op, 200 mg chlamydia first
+post-op in all
+rheumatIc Fever ProPhylaXIs
+Based on the Australian Therapeutic Guidelines and the New Zealand Guidelines for Rheumatic Fever.
+For patients after probable or definite acute rheumatic fever give benzathine penicillin G (adult and child > 30 kg:
+900 mg (1.2 MU); child < 30 kg: 450 mg (0.6 MU)) IM, every 3 or 4 weeks.
+Oral prophylaxis is less effective than IM penicillin but options include penicillin V 250 mg orally 2 times daily
+(adult or child) or, if penicillin-allergic, roxithromycin 150 mg (child: 4mg/kg up to 150mg) orally daily.
+The duration of secondary prophylaxis should be as follows:
+severIty oF
+sPlenectomy ProPhylaXIs, vaccInatIon and treatment oF acute Fever
+Choice of antibiotic for prophylaxis
+• Amoxicillin 250 mg (child: 20 mg/kg up to 250 mg) orally, daily, or
+• Penicillin V 250 mg (child < 1 year: 62.5 mg; 1 to 5 years: 125 mg) orally, 2 times a day
+• If penicillin or cephalosporin allergy: trimethoprim+ sulfamethoxazole 80+400 mg (child: infant or toddler 10+50 to
+20+100 mg, up to 40 kg 40+200 mg) orally, daily
+• Secondary alternative: roxithromycin 150 mg (child: 4 mg/kg up to 150 mg) orally daily.
+Duration of prophylaxis
+Take prophylactic antibiotics for 1 to 3 years after splenectomy and until at least 5 years of age, whichever is longer;
+• Presentation over 24 hours after injury.
+Antibiotic options
+Cover any recent Staphylococcus aureus isolates. First choice is doxycycline 100 mg (child over 8 years: 4 mg/kg up to
+100 mg) orally daily. Alternative: both trimethoprim+sulfamethoxazole 160+800 mg (child > 1 month: 4+20 mg/kg up to
+160+800) 2 times daily plus metronidazole 400 mg (child: 10 mg/kg up to 400 mg) 2 times daily. Secondary alternative:
+amoxicillin+clavulanate 500+125 mg (child: 15 to 30 mg/kg up to 500+125 mg) 3 times daily. Give prophylaxis for 3 to 5 days.
+For water injuries (e.g. coral cuts) with indications for prophylactic antibiotics, use doxycycline,
+amoxicillin+clavulanate or roxithromycin for prophylaxis.
+--- Page 53 ---
+Dosing of antibiotics
+dosIng For newborns (chIldren < 28 days old)
+Based on the NZ Formulary for Children 2014 and Sanford Guide to Antimicrobial Therapy 2013.
+dose (mg/kg Per dose at Frequency IndIcated)
+body weIght less than 2000 g body weIght more than 2000 g
+Flucloxacillin (IV) 25 to 50 q12h 25 to 50 q8h 25 to 50 q12h 25 to 50 q8h
+Flucloxacillin (oral) 25 BD 25 TDS 25 BD 25 TDS
+Gentamicin See Dosing of gentamicin in infants and children – page 67
+Meropenem1 20 q12h 20 q8h 20 q12h 20 q8h
+Metronidazole (IV, oral) 7.5 q24h 7.5 q12h 7.5 q12h 15 q12h
+BD = 2 times daily; TDS = 3 times daily; QID = 4 times daily.
+1 Double meropenem dose for meningitis.
+dosing for newborns (children < 28 days old)
+--- Page 54 ---
+dosIng For chIldren > 28 days old
+These doses do not apply to newborns < 28 days. See the following individual drug tables for amoxicillin,
+cephalexin, chloramphenicol, trimethoprim+sulfamethoxazole, flucloxacillin and penicillin V.
+total daIly dose Frequency
+antIbIotIc (chIld > 28 days, mg/kg) oF doses
+Amoxicillin or ampicillin 25 to 50 8-hourly, 3 times daily 1
+Amoxicillin+clavulanate 25 to 50 of amoxicillin 8-hourly, 3 times daily
+1 Amoxicillin proven effective in daily dosing for pharyngitis and 2 times daily for pneumonia (see empiric and targeted
+guidelines section).
+2 See guidelines for dosing in infants and children for gentamicin (page 67) or vancomycin (page 68).
+3 Oral amoxicillin is preferred because its pharmacokinetics are substantially better than penicillin V.
+dosing for children > 28 days old
+--- Page 55 ---
+dosIng For chIldren – oral amoXIcIllIn by age and weIght
+It does not matter when you take amoxicillin in relation to food.
+dose as amoXIcIllIn
+weIght 1 amoXIcIllIn dose dose as
+chIld age (estImated) every 8 hours 2 125 mg/5 ml syruP 250 mg/5 ml syruP caPsules
+1 month 3.5 kg
+2 months
+1 If obese prescribe at high end of normal range.
+2 Based on a dose range of 7.5 to 25 mg/kg every 8 hours.
+dosing for children – oral amoxicillin
+--- Page 56 ---
+dosIng For chIldren – oral cePhaleXIn by age and weIght
+It does not matter when you take cephalexin in relation to food.
+weIght 1 cePhaleXIn dose dose as cePhaleXIn
+chIld age (estImated) every 6 hours 2 250 mg/5 ml syruP
+1 month 3.5 kg 44 to 87.5 mg 0.9 to 1.8 mL
+2 Based on a dose range of 50 to 100 mg/kg per day.
+3 Capsules are 500 mg.
+dosing for children – oral cephalexin
+--- Page 57 ---
+dosIng For chIldren – oral chloramPhenIcol by age and weIght
+Take chloramphenicol with food to reduce stomach upset.
+dose as
+weIght 1 chloramPhenIcol chloramPhenIcol dose as caPsules,
+chIld age (estImated) dose every 6–8 hours 2 125 mg/5 ml syruP to consIder
+1 month 3.5 kg 43.75 mg 1.75 mL
+2 Based on dose of 12.5 mg/kg every 6 to 8 hours, to a max of 1 g per day.
+dosing for children – chloramphenicol
+--- Page 58 ---
+dosIng For chIldren – oral FlucloXacIllIn by age and weIght
+Take flucloxacillin with a light meal or snack or on an empty stomach, not with a large meal.
+FlucloXacIllIn dose as FlucloXacIllIn
+weIght 1 dose dose as
+chIld age (estImated) every 6 hours 2 125 mg/5 ml syruP 250 mg/5 ml syruP caPsules
+1 month 3.5 kg 43.75 to 87.5 mg 1.75 to 3.5 mL 0.875 to 1.75 mL
+2 Based on dose range of 12.5 to 25 mg/kg every 6 hours.
+Dosing for children – Oral flucloxacillin
+--- Page 59 ---
+dosIng For chIldren – oral PenIcIllIn v by age and weIght
+It does not matter when you take penicillin V in relation to food.
+weIght 1 PenIcIllIn v dose dose as PenIcIllIn v
+chIld age (estImated) every 6 hours 2 250 mg/5 ml syruP dose as tablets
+1 month 3.5 kg 35 to 43.75 mg 0.7 to 0.9 mL
+2 Based on dose range of 10 mg to 12.5 mg/kg (max 500 mg) every 6 hours.
+dosing for children – oral penicillin v
+--- Page 60 ---
+dosIng For chIldren – oral trImethoPrIm+sulFamethoXaZole
+by age and weIght
+Take trimethoprim+sulfamethoxazole with food to reduce stomach irritation.
+trImethoPrIm+ dose as trImethoPrIm+ dose as
+weIght 1 sulFamethoXaZole sulFamethoXaZole tablets
+chIld age (estImated) dose 2 tImes daIly 2 40/200 mg/5 ml syruP 80/400 mg
+1 month 3.5 kg 14/70 mg
+* If obese consider increase in dose.
+** Based on dose range of 4/20 mg/kg 2 times daily.
+dosing for children – oral trimethoprim+sulfamethoxazole
+--- Page 61 ---
+215 85 102 107
+220 87 107 111
+Modified Schwartz formula (children over 1 year)
+36.5 x height (cm)
+GFR (mL/min/1.73 m2) =
+computerised AUC (area under the curve) modelling (target AUC24h of 30 to 50 mg/L.hr for endocarditis). Measure
+creatinine at least twice weekly.
+Dosing of gentamicin in infants and children
+Base doses on ideal body weight unless actual body weight is lower. Ideal body weight can be estimated by using
+the corresponding weight for the height or length percentile on a growth chart or using the dosing for children
+tables on pages 53 to 60.
+dose oF dosIng maXImum number oF
+Neonates 35 weeks post- 4 mg/kg 24-hourly 3 doses (at 0, 24 and 48 hours)
+menstrual age1 or older
+Infants and children 7.5 mg/kg up to 320 mg3 24-hourly 3 doses (at 0, 24 and 48 hours)
+1 Post-menstrual age is the time elapsed between the first day of the last menstrual period and birth (gestational age)
+plus the time elapsed after birth (post-natal age).
+2 For ease of nursing administration, 5 mg/kg given 48-hourly for 1 or 2 doses is an option.
+3 The dose upper limit does not apply to critically ill children with severe sepsis or septic shock. Use up to 10 – 12 mg/kg
+IV 24-hourly for Pseudomonas aeruginosa infections in cystic fibrosis.
+Gentamicin dosing by nebuliser for Pseudomonas aeruginosa infections in
+Based on the Australian Therapeutic Guidelines – Antibiotics, 2014.
+Loading dose
+For all adults give a loading dose of 25 to 30 mg/kg of actual body weight. The role of a loading dose in children is unclear.
+Initial dose and timing of trough concentration measurement for infants and children
+For children with impaired renal function (GFR < 50 mL/min/1.73 m2) seek expert advice. Use the modified Schwartz
+formula (see page 65) to estimate GFR.
+startIng dose tImIng oF trough (Pre-dose)
+Neonates 45 weeks post- 15 mg/kg 6-hourly Before the fifth dose
+menstrual age or older
+Infants and children 30 mg/kg up to 12-hourly Before the third dose
+1.5 g
+• Adults – intermittent infusion: 15 to 20 mg/L
+• Adults – continuous infusion: 20 to 23 mg/L
+• Children – 6-hourly regimen: 10 to 20 mg/L
+• Children – 12-hourly regimen: 7 to 10 mg/L
+Aim for a slightly higher trough concentration in very sick patients or those with central nervous system or
+meningeal infections (e.g. 25 mg/L) and a slightly lower dose in patients with renal impairment or concomitant
+--- Page 73 ---
+antimicrobial agents in pregnancy and breastfeeding
+antImIcrobIal agents In Pregnancy and breastFeedIng
+From the Australian Therapeutic Guidelines (www.tg.org.au – November 2016 edition).
+antImIcrobIal saFety In Pregnancy saFety when breastFeedIng
+Acyclovir B3 OK
+Amoxicillin A OK, may cause diarrhoea in infant
+Amoxicillin+clavulanate B1 OK, may cause diarrhoea in infant
+Ampicillin A OK, may cause diarrhoea in infant
+Azithromycin B1 OK, may cause diarrhoea in infant
+Cefaclor B1 OK, may cause diarrhoea in infant
+Cefazolin B1 OK, may cause diarrhoea in infant
+Cefotaxime B1 OK, may cause diarrhoea in infant
+Ceftazidime B1 OK, may cause diarrhoea in infant
+Ceftriaxone B1 OK, may cause diarrhoea in infant
+Cefuroxime B1 OK, may cause diarrhoea in infant
+Cephalexin A OK, may cause diarrhoea in infant
+Chloramphenicol C Avoid systemic use
+Ciprofloxacin B3 OK, may cause diarrhoea in infant
+Clindamycin A OK, may cause diarrhoea in infant
+Doxycycline D (safe only in first 18 weeks) OK for short courses (e.g. 10 days);
+may cause diarrhoea in infant
+Erythromycin A OK, may cause diarrhoea in infant
+Flucloxacillin B1 OK, may cause diarrhoea in infant
+Fluconazole D OK
+Gentamicin D OK, may cause diarrhoea in infant
+Itraconazole B3 Avoid systemic use; insufficient data
+Meropenem B2 OK, may cause diarrhoea in infant
+--- Page 74 ---
+Metronidazole B2 OK, may cause diarrhoea in infant (not
+single, high dose)
+Nitrofurantoin A (short term therapy, not OK, may cause diarrhoea in infant (healthy,
+prophylaxis) full term infant only)
+Penicillin A OK, may cause diarrhoea in infant
+Probenecid B2 Caution; insufficient data
+Roxithromycin B1 OK, may cause diarrhoea in infant
+Terbinafine B1 Avoid systemic use; insufficient data
+Trimethoprim B3 OK
+Trimethoprim+ C OK if newborn is healthy; use with caution
+sulfamethoxazole if baby is premature, ill or jaundiced; avoid
+if infant has G6PD deficiency
+Vancomycin B2 OK, may cause diarrhoea in infant
+A. Drugs that have been taken by a large number of pregnant women and women of childbearing age, without fetal
+damage.
+B. Drugs that have been taken by only a limited number of pregnant women and women of childbearing age,
+without fetal damage.
+B1. Studies in animals have not shown evidence of fetal damage.
+D. Drugs that have caused, are suspected to have caused or may be expected to cause, an increased incidence of
+human fetal malformations or irreversible damage. These drugs may also have adverse pharmacological effects.
+--- Page 75 ---
+bleach dIlutIon InstructIons For skIn, wounds and ulcers
+Bleach (sodium hypochlorite) can be purchased from many shops in Pacific Islands and New Zealand. If you add
+bleach to a bottle of water, please LABEL THE BOTTLE and store it out of the reach of children so that no-one
+accidentally drinks it. This bottle of dilute bleach will be effective for up to 3 months if stored out of the direct light.
+volume oF bleach to add 2, 3, 4
+Environmental Science and Research Limited (ESR), Wellington, New Zealand. Surv.esr.cri.nz/antimicrobial/
+antimicrobial_resistance.php
+• New Zealand Formulary for Children – www.nzfchildren.org.nz/
+• Sanford (USA) Guide to Antimicrobial Therapy, 2016
+• Starship Clinical Guidelines – www.starship.org.nz/for-health-professionals/starship-clinical-guidelines/

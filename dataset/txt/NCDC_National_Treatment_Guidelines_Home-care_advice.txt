@@ -1,0 +1,79 @@
+======================================================================
+  Topic: Home-care advice
+======================================================================
+  Source Document: National Treatment Guidelines for Antimicrobial Use in Infectious Diseases
+  Source: NCDC
+  Document URL: https://ncdc.mohfw.gov.in/uploads/resource/1769332642_File622.pdf
+  Keywords: home care, self-care, home management, home remedy, oral rehydration, rest, monitoring, follow-up, home treatment, conservative management
+  Extracted: 2026-07-21 07:23:44
+======================================================================
+
+B. Reducing the risk of Health care associated infections.............................................................................................................................. 49
+Chapter 6 ................................................................................................................................................................................................................ 50
+Monitoring Antimicrobial Use ......................................................................................................................................................................... 50
+A. Background ............................................................................................................................................................................................... 50
+B. Need For Surveillance To Track Antimicrobial Use And Resistance ....................................................................................................... 50
+C. Standardized Methodology And Outcome Measures ................................................................................................................................ 50
+D. Situation In Developing Countries ............................................................................................................................................................ 51
+High-end Antibiotic Monitoring Sheet .......................................................................................................................................................... 52
+Surgical Prophylaxis Monitoring Sheet ......................................................................................................................................................... 52
+Chapter 7 ................................................................................................................................................................................................................ 53
+Dosage Guide For Commonly Used Antimicrobial Agents ........................................................................................................................... 53
+microbial population to an antibiotic molecule following its improper and irrational use. To combat the problem of ineffective
+management of infections and their complications caused by drug resistant microorganisms, it is imperative to report such
+problems and generate national data at all levels of healthcare settings thus leading to a better tracking and monitoring system
+in the country.
+The published reports in the country reveal an increasing trend of drug resistance in common diseases of public health
+Furthermore, need for antibiotics can be reduced by spreading the knowledge of infection control measures and adopting and
+implementing the hospital infection control practices, formation of active hospital infection control teams in each hospital
+working round the clock and monitoring and containing the spread of infections. The importance of hand hygiene cannot be
+more emphasized in helping to control the spread of infections from one patient to another. Access to clean water also helps in
+the containment of waterborne diseases and outbreaks and infections. Lastly, preventing the acquisition of an infection by
+opinion of a wide group of recognised national experts. The topics covered in this document include empiric treatment choices
+for different syndromes, infections of specific body sites, and in certain special settings; antimicrobial choices for multi-drug
+resistant bacterial pathogens; optimizing and monitoring use of antimicrobials; preventive strategies for healthcare associated
+infections, case definitions and diagnosis of common infections.
+It is emphasized that antimicrobials should be prescribed only when they are necessary in treatment following a clear
+iii. Prevent spread by barrier precautions : Gowns and gloves
+iv. Hand Washing
+v. Restricted use of 3rd generation cephalosporins
+--- Page 44 ---
+Pseudomonas aeruginosa, and is therefore not considered appropriate for the treatment of conditions like febrile neutropenia
+and serious nosocomial infections. Ertapenem does not select Carbapenem-resistant Pseudomonas aeruginosa (at least in the
+short-term). Its use should be restricted to severe Gram-negative or polymicrobial community acquired infections confirmed to
+be caused by susceptible bacterial pathogens. Hence, this drug may be recommended as the initial choice for ESBL producing
+strains of E coli and Klebsiella spp..
+Linezolid should only be prescribed after consulting an ID specialist or clinical microbiologist and a mandatory order
+form completed.
+ Restricted indications including infections due to proven glycopeptide-insensitive Staphylococcus aureus or
+vancomycin-resistant enterococcus (currently uncommon).
+ To enable IV/oral switch from IV vancomycin (used for MRSA or MRSE) to oral linezolid (when patient’s discharge
+--- Page 50 ---
+Chapter 6
+Monitoring Antimicrobial Use
+A. Background
+World Health Organization’s 2014 report on global surveillance of antimicrobial resistance reveals that antibiotic
+Increasing levels of antimicrobial resistance correlate with inappropriate antibiotic use as shown at the population and
+individual level. Therefore, our goal should be to use antimicrobials rationally and for that we need to know how
+antimicrobials are being used. Monitoring of antimicrobial use is a crucial component to identify targets for improving
+antimicrobial use and to further correlate with antimicrobial resistance surveillance programmes. World Health Organization
+(WHO) highlights the establishment of effective, epidemiologically sound surveillance of antimicrobial use and AMR among
+antibiotic use is the key feature in efforts to contain AMR. Strategies for interventions to reduce antibiotic use have to be
+prioritized and customized based on local realties. Data from surveillance could help in identifying priorities and processes and
+in documenting a baseline for monitoring effects of interventions.
+C. Standardized Methodology And Outcome Measures
+The use of a standardised methodology allows meaningful comparisons over time and between different facilities or countries.
+for drug utilization studies. This methodology is widely used in drug catalogues, drug safety assessment and drug utilization
+and pharmacoepidemiology. The ATC/DDD system is a tool for exchanging and comparing data on drug use at international,
+national or local levels. When monitoring antimicrobial consumption in pediatric setting, tota antibiotic events
+C1. The ATC Classification
+The ATC system was initiated in the 1970s by the Norwegian Medicinal Depot, and is now coordinated by the World health
+the development of interventions and evaluate their impact is a priority.
+The methods for obtaining data are often problematic, especially with regards to data on antimicrobial use. About 80% of
+antibiotics are used in the community and the rest are used in hospitals. There is a lack of community-based databases on
+AMR and antibiotic use in developing countries. Moreover, antibiotics can be obtained easily from private retail pharmacies
+without prescription and pharmacists also advise and dispense antibiotics to patients. Therefore, developing a methodology,
+--- Page 52 ---
+High-end Antibiotic Monitoring Sheet
+Surgical Prophylaxis Monitoring Sheet
+--- Page 53 ---

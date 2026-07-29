@@ -1,0 +1,579 @@
+======================================================================
+  Topic: Common infectious diseases
+======================================================================
+  Source Document: Integrated Management of Childhood Illness (ECU Edition)
+  Source: WHO
+  Document URL: https://knowledgehub.health.gov.za/system/files/elibdownloads/2023-05/2022%20IMCI%20chart%20booklet_final.pdf
+  Keywords: infectious, infection, bacterial, viral, antimicrobial, antibiotic, epidemic, outbreak, sepsis, dengue, malaria, typhoid, cholera
+  Extracted: 2026-07-21 07:25:41
+======================================================================
+
+YOUNG INFANT CHILD (AGE 2 MONTHS UP TO 5YEARS)
+(BIRTH UP TO 2 MONTHS)
+IMCI process for all Young Infants 2 Assess, Classify and Identify Treatment Cotrimoxazole 38 Ear Infection 49
+TB Treatment 39 Possible Streptococcal Infection 49
+General Danger Signs 24
+Assess, Classify and Identify Treatment Cough or Difficult Breathing 25 Antimalarials 40 Measles 49
+Possible Bacterial Infection 3 Wheezing 25 Salbutamol for Wheeze 40 HIV Infection not on ART 50
+Jaundice 3 Diarrhoea 26 Paracetamol 40 Ongoing HIV Exposure 50
+Diarrhoea 4 Fever 27 Iron 41 HIV-exposed 50
+Congenital Problems 5
+Measles 28 Ready to Use Therapeutic Food (RUTF). 20&41 Suspected Symptomatic HIV infection 50
+Risk Factors 6
+HIV Infection 7 Ear Problem 29 Multivitamins 41 Confirmed or Probable TB 51
+Feeding and Growth (Breastfed) 8 Sore Throat 29 Zinc 41 TB Exposure or Infection 51
+Nutritional Status 30
+Feeding and Growth (Non-breastfed) 9 Plan A: Treat for Diarrhoea at Home 42 Palliative Care for Children 51
+Anaemia 31
+Immunisation Status 10 HIV Infection 32 Plan B: Treat for Some Dehydration with ORS. 42
+Other Problems 10 TB 33 Plan C: Treat Severe Dehydration 43
+Caregiver’s Health 10
+Immunisation Status 34
+Maternal Danger Signs 10 Treat for Local Infections
+Other Problems 34
+Treat the Young Infant Caregiver’s Health 34 Dry the Ear by Wicking 44
+Treat Low Blood Sugar 11 Deworming) 34 Thrush 44
+Give Oxygen 11 Treatments in Clinic Only Soothe the Throat, Relieve the Cough 44
+Keep the Infant or Child Warm 11 Eye Infection 44
+Prevent Low Blood Sugar 35
+Ceftriaxone 11
+Oxygen 36 Give Follow-up Care
+Diarrhoea 12
+Local Infections 12 Nebulised Adrenaline 36 Pneumonia 47
+Salbutamol for Wheeze & Severe 36
+Wheeze 47
+Dysentery 47
+Give Follow-up Care Oral Medicines Not Growing Well 48
+Local Bacterial Infection 15 Amoxicillin 37 Feeding Problem 48
+Jaundice 15 Azithromycin 37 Anaemia 48
+Feeding Problems 15 Ciprofloxacin 37 Acute Malnutrition 48
+Poor Growth 15 Penicillin 37 Fever - Other Cause 49
+Thrush 15 INH 38 Malaria or Suspected Malaria 49
+COUNSEL THE MOTHER OR CAREGIVER ON ANTI-RETROVIRAL SKIN
+INFANT AND YOUNG CHILD FEEDING THERAPY (ART) PROBLEMS
+• Keep baby warm (p. 11)
+JUST BEEN YES
+• ASSESS and CLASSIFY for POSSIBLE SERIOUS BACTERIAL INFECTION and provide any treatments (p. 3)
+• Support mother to initiate breastfeeding (p. 17 - 18)
+DELIVERED?
+BECAUSE S/HE IS SICK (INITIAL VISIT): • Complete the YOUNG INFANT assessment A ROUTINE POST-NATAL OR WELL CHILD VISIT:
+• URGENTLY ASSESS and CLASSIFY for POSSIBLE including ASSESS and CLASSIFY for POSSIBLE • Complete the YOUNG INFANT assessment
+SERIOUS BACTERIAL INFECTION (p. 3) SERIOUS BACTERIAL INFECTION (p. 3) including ASSESS and CLASSIFY for POSSIBLE
+• Then complete the YOUNG INFANT assessment (p. 4 - 10) • Provide FOLLOW-UP CARE (p. 15) SERIOUS BACTERIAL INFECTION (p. 3)
+• Provide treatment (including pre-referral treatment and • Counsel the caregiver on Home Care for the • TREAT (if necessary)
+referral if required) Young Infant and When to Return (p. 14) • Counsel the caregiver on Home Care for the
+--- Page 5 ---
+CHECK FOR POSSIBLE
+BACTERIAL INFECTION AND JAUNDICE
+Any of these:
+LOOK, LISTEN, • Convulsions with this illness
+• If the discharge is purulent, give one dose of Ceftriaxone (p.
+12). Follow-up after one day (p. 15).
+• Teach the caregiver to treat local infections at home (p. 13)
+and counsel on home care for the young infant (p. 14)
+• Follow-up in 2 days (p. 15)
+delivery (p. 38)
+• Give BCG on completion of INH or TB treatment
+• Consider HIV infection in the infant (p. 7)
+• Ask about the caregiver’s health, and treat as necessary (p. 10)
+• Provide follow-up (p. 51)
+--- Page 9 ---
+THEN CONSIDER HIV INFECTION
+HAS THE INFANT BEEN TESTED
+FOR HIV INFECTION?
+IN ALL YOUNG INFANTS
+IF YES, AND THE RESULT
+-At 6 months of age (all HIV-exposed)
+-If the infant is ill or has features of HIV
+infection
+-6 weeks after stopping breastfeeding.
+• Universal HIV rapid test at 18 months for all
+ELBA
+TON
+• Treat as possible serious bacterial infection (p. 3)
+• Give first dose of ceftriaxone IM (p. 12)
+• Test for low blood sugar, and treat or prevent (p.
+• Test for low blood sugar, and treat or prevent (p. 11)
+--- Page 14 ---
+TREAT THE YOUNG INFANT
+Treat for POSSIBLE SERIOUS BACTERIAL Give ARV Prophylaxis
+INFECTION with Intramuscular Ceftriaxone
+Risk category Scenario Infant ART prophylaxis
+• Give first dose of ceftriaxone IM
+• Dilute a 250 mg vial with 1 ml of sterile water
+• Also give one dose of ceftriaxone if the infant has LOCAL HIGH RISK At birth: Nevirapine (NVP) for at least 12 weeks, until
+BACTERIAL INFECTION with a purulent discharge of eyes (at birth) • Mother on ART with a VL of >1000 copies/ ml at delivery or no mother’s VL is <1000 copies/ ml or until 1
+HIV VL available at birth/ within the last 12 weeks before birth week after cessation of all breastfeeding
+CEFTRIAXONE INJECTION
+• If there is SEVERE DEHYDRATION commence intravenous rehydration, give the first dose of ceftriaxone IM (p. 12) and REFER
+URGENTLY
+Teach the Caregiver to treat Local Infections at home
+• Explain how the treatment is given
+• Watch her as she does the first treatment in the clinic
+• She should return to the clinic if the infection worsens
+Treat for Thrush with Nystatin Treat for Skin Pustules or Umbilical Infection
+If there are thick plaques the caregiver should: The caregiver should:
+• Wash her hands with soap and water • Wash hands with soap and water
+If the infant has: Follow-up in: Advise caregiver to return immediately if the young infant has any of these signs:
+JAUNDICE 1 day • Breastfeeding poorly or drinking poorly
+LOCAL BACTERIAL INFECTION: Purulent discharge of eye • Irritable or lethargic
+• Vomits everything
+LOCAL BACTERIAL INFECTION 2 days
+• Convulsions
+THRUSH
+POOR GROWTH AND INFANT LESS THAN 2 WEEKS
+POOR GROWTH and infant more than two weeks 7 days
+HIV INFECTION At least once a
+ONGOING HIV EXPOSURE month
+HIV EXPOSED
+THE SICK YOUNG INFANT
+CLASSIFY charts (p. 3 - 10)
+LOCAL BACTERIAL INFECTION FEEDING PROBLEM
+After 1 or 2 days: After 2 days:
+• Discharge of eyes: has the discharge improved? Are the lids swollen? • Ask about any feeding problems found on the initial visit and reassess feeding (p. 8 or 9)
+Treatment: after 5 days to measure the young infant’s weight gain. Continue follow-up until the weight gain is satisfactory
+• If condition remains the same or is worse, refer • If the young infant has lost weight, refer
+• If condition is improved, tell the caregiver to continue giving the antibiotic and
+continue treating for the local infection at home (p. 13) EXCEPTION:
+If the young infant has lost weight or you do not think that feeding will improve, refer
+JAUNDICE POOR GROWTH
+After 1 day: After 2 days in infant less than 2 weeks or 7 days in infant more than 2 weeks:
+• Look for jaundice (yellow eyes or skin) • Reassess feeding (p. 8 or 9)
+• Look at the young infant’s palms and soles. Are they yellow? • Check for possible serious bacterial infection and treat if present (p. 3)
+• Reassess feeding • Weigh the young infant. Determine weight gain
+• If palms and soles yellow, refer • If the infant is no longer low weight for age, praise the caregiver and encourage her to continue
+Treatment:
+• If thrush is worse check that treatment is being given correctly, and that the mother has been treated for thrush, if she is
+breastfeeding. Also consider HIV INFECTION (p. 7)
+• If the infant has problems with attachment or feeding, refer
+• If thrush is the same or better, and the baby is feeding well, continue with nystatin for a total of 7 days
+GIVING REPLACEMENT FEEDS
+BENEFITS OF BREASTFEEDING
+• Breastfeeding is the perfect food for the baby. It contains many antibodies and substances that fight infection, mature the gut and body, and promote optimal growth, development and health for the baby
+• The risk of not breastfeeding is a much higher chance of the baby becoming ill with, or even dying from, diarrhoea, pneumonia or malnutrition
+• If the mother is HIV positive, with ART prophylaxis the risk of HIV transmission is much less than in the past
+IF YES, DECIDE THE
+CLASSIFY
+CHILD’S MALARIA RISK FEVER
+• Malaria Risk means: Lives in malaria zone
+or visited a malaria zone during the past 4
+weeks. If in doubt, classify for malaria risk
+AND IF MALARIA RISK
+• Do a rapid malaria test
+IF MALARIA TEST NOT
+AVAILABLE
+• Look for a cold with runny nose
+AND IF
+• Look for another adequate cause of fever MALARIA
+RISK
+CONSIDER MEASLES IF
+EREVES
+AIRALAM
+• If Malaria test positive and child older then 12 months,
+treat for Malaria (p. 40)
+• Treat for SUSPECTED MENINGITIS
+• Test for low blood sugar, then treat or prevent (p. 35)
+40)
+• Refer URGENTLY
+• Malaria test positive
+• If age less than 12 months, refer URGENTLY
+• If older than 12 months, treat for malaria (p. 40)
+• Give paracetamol for fever 38°C or above (p. 40)
+• Advise caregiver when to return immediately (p. 45)
+• Notify confirmed malaria cases
+• Follow-up in 2 days if fever persists (p. 49)
+• Malaria test not done and PNEUMONIA
+• Malaria test not done and no other
+adequate cause of fever found
+DETCEPSUS
+• Refer child to facility where Malaria Rapid Test can be done
+• If fever present for more than 7 days, assess for TB (p. 33)
+• Malaria test negative
+• Malaria test not done and a cold with
+runny nose, or other adequate cause of
+fever found
+• PNEUMONIA MEASLES
+• Has the child been in • Look for mouth ulcers OR
+contact with anyone -Are they deep and extensive? • Symptomatic HIV infection
+with measles? • Look for pus draining from the eye OR
+• Look for clouding of the cornea • Clouding of cornea
+TEST FOR MEASLES • Deep or extensive mouth ulcers.
+• Take 5 mls of blood for serology and a throat swab for viral
+isolation
+• Send blood specimen on ice—consult EPI co-ordinator or EPI
+guidelines for details
+• Send the throat swab in a packed labeled viral transport tube
+ensuring that the swab is immersed in the sponge containing
+the viral transport medium
+• Specimens should be collected as soon after onset of rash as
+possible
+SELSAEM
+• Give additional doses Vitamin A (p. 34)
+• If pus draining from the eye, treat eye infection with
+chloramphenicol eye ointment for 7 days (p. 44)
+• If mouth ulcers, treat with chlorhexidine (p. 44)
+• Test for low blood sugar, then prevent (p. 35)
+• Keep the child warm (p. 11)
+• Give antibiotic. If indicated for another classification, give ceftriaxone
+(p. 35). Otherwise give first dose of amoxicillin (p. 37)
+• Give stabilizing feed or F75 (p. 35)
+• Assess the child’s feeding and counsel the caregiver on the feeding recommendations
+(p. 16 - 23)
+• Assess for possible HIV & TB infection (p. 32 & 33)
+• Provide RUTF or other supplements according to local guidelines (p. 41)
+• Assess the child’s feeding and counsel the caregiver on the feeding recommendations (p. 16 -
+23)
+• Treat for worms and give Vitamin A if due (p. 34)
+• Make sure that the child has a birth certificate, and is receiving a child support grant if
+--- Page 34 ---
+THEN CHECK ALL CHILDREN FOR HIV INFECTION
+IF YES, ASK:
+• Positive HIV test in child.
+- At 10 weeks of age— all HIV-exposed infants.
+- At 6 months of age— all HIV-exposed infants.
+- If the child is ill or has features of HIV infection
+- 6 weeks after stopping breastfeeding.
+- Universal HIV rapid test at 18 months for all
+confirm the child’s HIV status. HIV PCR should be used to confirm any positive HIV test up to 2 years.
+2 years and older, use an HIV antibody (rapid) test as the firsts HIV test. If positive, use a confirmatory
+HIV antibody (rapid) test kit. If the confirmatory test is positive, this confirms HIV infection. If the second
+test is negative, refer for ELISA test and assessment.
+32 ASSESS AND CLASSIFY THE SICK CHILD AGE 2 MONTHS UP TO 5 YEARS
+-VIH
+EVITAGEN
+• Consider other causes if child has features of HIV infection (repeat
+HIV test if indicated)
+• 3 or more
+features of HIV
+infection.
+CITAMOTPMYS NOITCEFNI
+• One or two
+VIH
+ELBISSOP
+• Reclassify the child based on the test results
+• No features of
+HIV infection
+NOITCEFNI YLEKILNU
+YFISSALC
+Has the child been
+tested for HIV infection?
+ASK:
+• Ask the mother if she had an HIV test. If yes, what was the result?
+FOR HIV
+• If the test was negative, was the child still breastfeeding at the time that
+the test was done, or had the child been breastfed in the 6 weeks before INFECTION
+the test was done? Is the child still breastfeeding?
+FEATURES OF HIV INFECTION
+ASK: LOOK and FEEL:
+• Does the child have PNEUMONIA now? • Any enlarged lymph glands in
+GIVE IM PENICILLIN FOR POSSIBLE
+• Place the prongs just inside or below the baby’s nostrils.
+• Secure the prongs with tape STREPTOCOCCAL INFECTION
+• Oxygen should flow 1 - 2 litres per minute
+GIVE IM SINGLE DOSE OR ORAL TREATMENT TWICE DAILY (P. 37)
+GIVE AMOXICILLIN* FOR PNEUMONIA, ACUTE EAR WEIGHT Age
+(250 mg per 5ml) (250mg)
+INFECTION OR SEVERE ACUTE MALNUTRITION WITHOUT
+< 11 kg 12 up to 18 months 3ml
+MEDICAL COMPLICATIONS
+• * If the child is allergic to penicillins, or amoxicillin is out of stock, use azithromycin
+AMOXICILLIN
+WEIGHT Age SUSP. (125mg SUSP. (250mg CAPSULE GIVE PENICILLIN FOR POSSIBLE STREPTOCOCCAL INFECTION
+per 5 ml) per 5 ml) 250 mg
+• Give twice a day for 10 days
+3.5 - 5 kg 2 up to 3 months 7 ml 3.5 ml
+• The recommended treatment for POSSIBLE STREPTOCOOCAL INFECTION is IM Benzathine Benzylpenicillin (p. 36)
+5 - < 7 kg 3 up to 6 months 10 ml 5 ml
+• Only give oral penicillin if the caregiver refuses an injection
+INH FOR TB EXPOSURE GIVE COTRIMOXAZOLE
+GIVE ONCE DAILY GIVE ONCE DAILY AS PROPHYLAXIS
+• Follow the general instructions for all oral medicines to be given at • Give to all children with HIV INFECTION (criteria for stopping in children on ART are shown below)
+home
+• Tablets can be crushed and dissolved in water if necessary
+OR months apart
+2 - < 3.5 kg ¼ tab CD4 <25% / CD4 <500 cells/ Recommence if CD4 drops <200 cells/μl,
+μl. if ART fails or if new opportunistic infection
+3.5 - < 5 kg ½ tab
+develops
+• Teach caregiver how to use it
+• While the child breathes, spray 1 puff into the bottle. Allow the
+TREAT FOR MALARIA child to breathe for 4 breaths per puff
+SALBUTAMOL
+• Give the current malaria treatment recommended for your area. See the Malaria Treatment Guidelines
+• Treat only test-confirmed malaria. Refer if unable to test, or if the child is unable to swallow, or is 1-2 puffs using a spacer.
+under one year of age
+MDI - 100 ug per puff: Allow 4 breaths per puff.
+• Record and notify malaria cases
+Repeat 3 to 4 times a day.
+In all provinces combination therapy (Co-Artem) must be used.
+--- Page 46 ---
+TEACH THE CAREGIVER TO TREAT LOCAL INFECTIONS
+FOR THRUSH SOOTHE THE THROAT,
+RELIEVE THE COUGH WITH A SAFE
+the milk (p. 23 - 25) • Vicks drops by mouth
+• Any mixture containing vinegar
+FOR CHRONIC EAR INFECTION,
+FOR EYE INFECTION
+CLEAR THE EAR BY DRY WICKING
+The caregiver should:
+SOME DEHYDRATION - if diarrhoea not improving
+Advise caregiver to return immediately if the child has any of these signs:
+MALARIA - if fever persists
+2 days
+Any sick child • Becomes sicker SUSPECTED MALARIA - if fever persists
+• Not able to drink or breastfeed FEVER - OTHER CAUSE - if fever persists
+• Has convulsions MEASLES
+PERSISTENT DIARRHOEA 5 days
+• Wheezing
+ACUTE EAR INFECTION - if pain / discharge persists
+POSSIBLE STREPTOCOCCAL INFECTION - if symptoms persist
+If child has DIARRHOEA, also • Blood in stool FEEDING PROBLEM
+return if • Drinking poorly
+FEEDING PROBLEM
+HIGH RISK OF TB or RISK OF TB
+ACUTE or CHRONIC EAR INFECTION
+ANAEMIA 14 days
+ROUTINE WELL CHILD VISIT NOT GROWING WELL - but no feeding problem
+Advise caregiver when to return for next Routine Child visit
+HIV-INFECTION
+ONGOING HIV EXPOSURE
+SUSPECTED SYMPTOMATIC HIV
+3. SUPPORT THE FAMILY TO CARE 5. GIVE ADDITIONAL COUNSELLING IF
+FOR THE CHILD THE MOTHER OR CAREGIVER IS HIV-POSITIVE
+• Help the mother, family and caregiver to ensure the child’s needs are met • Encourage disclosure: disclosure may improve adherence and viral suppression which is important
+• Assess any needs of the family and provide or refer for management for all caregivers, including breastfeeding mothers
+• If mother is not on ART: offer same-day ART initiation
+• If mother is on ART: check the mother’s VL and if suppressed repeat VL every 6 months while
+breastfeeding. If not virally suppressed: follow the VL non-suppression algorithm in national ART
+4. COUNSEL THE CAREGIVER ABOUT
+guidelines
+HER OWN HEALTH • Emphasise the importance of adherence if on ART
+• Emphasise early treatment of illnesses, opportunistic infections or drug reaction
+• Counsel caregiver on eating healthy foods that include protein, fat, carbohydrate, vitamins and
+• If the caregiver is sick, provide care for her, or refer her for help
+cotrimoxazole (p. 38) unless the child is known to be HIV-negative. Then REFER URGENTLY refer
+• If breathing rate, fever and eating are the same, or worse, check if caregiver has been giving the treatment correctly. If • If the diarrhoea has stopped:
+yes, refer. If she has been giving the antibiotic incorrectly, teach her to give oral medicines at home. Follow-up in 2 days - Counsel on feeding (p. 17 - 20)
+• If breathing slower, less fever or eating better, complete 5 days of antibiotic. Remind the caregiver to give one extra meal - Suggest caregiver gives one extra meal every day for one week
+daily for a week - Review after 14 days to assess weight gain
+WHEEZE - FIRST EPISODE DYSENTERY
+• If the child is still NOT GROWING WELL If any one of the following are present, refer:
+- Check for TB and manage appropriately • Any danger sign, RED or YELLOW CLASSIFICATION or other problem
+- Check for HIV infection and manage appropriately • Poor response as indicated by:
+- Check for feeding problem. If feeding problem, counsel and follow-up in 5 days - oedema
+- Counsel on feeding recommendations - weight loss of more than 5% of body weight at any visit or for 2 consecutive visits
+• Check if the child is accessing other additional care and support (e.g. Social security grants) - child fails the appetite test
+If there is no indication for referral:
+• Assess for possible HIV and TB infection (p. 32 - 33)
+• Give a weekly supply of RUTF (p. 41)
+• Care for the child who returns for follow-up using all the boxes that match the child’s previous classifications
+• If the child has a new problem, assess, classify and treat the new problem as on the ASSESS AND CLASSIFY chart (p. 24-34)
+FEVER: OTHER CAUSE EAR INFECTION
+If fever persists after 2 days: Reassess for ear problem. See ASSESS & CLASSIFY (p. 29)
+Do a full reassessment of the child
+• If the child has any general danger sign or stiff neck or bulging fontanelle, treat for SUSPECTED MENINGITIS (p. 27) and URGENTLY
+REFER URGENTLY
+• If fever has been present for 7 days, assess for TB (p. 33) ACUTE EAR INFECTION:
+• Treat for other causes of fever After 5 days:
+• If ear pain or discharge persists, treat with amoxicillin for 5 more days
+• Continue dry wicking if discharge persists
+MALARIA OR SUSPECTED MALARIA • Follow-up in 5 more days
+• After two weeks of adequate wicking, if discharge persists, refer
+If fever persists after 2 days: CHRONIC EAR INFECTION:
+• Do a full reassessment of the child After 14 days:
+• Assess for other causes of fever • If some improvement, continue dry wicking, and review in 14 days
+Treatment: • If no improvement, refer
+• If the child has any general danger signs, bulging fontanelle or stiff neck, treat as SUSPECTED SEVERE MALARIA (p. 27)
+and REFER URGENTLY
+POSSIBLE STREPTOCOCCAL INFECTION
+• If malaria rapid test was positive at initial visit and fever persists or recurs, REFER URGENTLY
+• If malaria test was negative at the initial visit, and no other cause for the fever is found after reassessment, repeat the test:
+• - If malaria test is negative or unavailable, refer After 5 days:
+- If malaria rapid test is positive, treat for malaria
+• Assess and monitor dehydration as some children with a sore throat are
+• Treat for any other cause of fever
+--- Page 52 ---
+GIVE FOLLOW-UP CARE
+HIV INFECTION NOT ON ART SUSPECTED SYMPTOMATIC HIV INFECTION
+All children with confirmed HIV should be initiated on ART Children with this classification should be tested immediately with an age-
+appropriate HIV test, and reclassified on the basis of their test result
+STEP 2: DECIDE IF THE CHILD HAS • WHO clinical staging
+• Baseline laboratory investigations:
+CONFIRMED HIV INFECTION
+BASELINE INVESTIGATIONS DONE FOR
+Infant/ child <18 months: CD4 count and FBC/ Hb All children starting ART.
+OR Age < 10yrs
+• If caregiver is willing and able to give ART, move to Step 4 (p. 38) Dolutegravir (DTG)
+• If not, classify as HIV INFECTION not on ART, and provide care as outlined on p 50 • Give other routine treatments (p. 34) Tenofovir (TDF)*
+Age ≥10 years AND
+• Follow-up after one week Lamivudine (3TC)
+Weight ≥ 35kg
+Dolutegravir (DTG)
+52 ANTI-RETROVIRAL THERAPY (ART)
+--- Page 55 ---
+ADAPTED WHO CLINICAL STAGING
+• All children with CONFIRMED HIV INFECTION must be staged at diagnosis and as part of regular follow-up
+• Children are staged in order to monitor their progress on ART
+• If in doubt, discuss the child with a colleague or refer
+• Papular pruritic eruptions • Oral thrush (outside neonatal period) standard therapy
+• Seborrheic dermatitis • Oral hairy leucoplakia • Oesophageal thrush
+• Extensive human papilloma infection • Acute necrotising ulcerative gingivitis/ • Herpes simplex ulceration for one month or more
+• Extensive molluscum contagiosum periodontitis • Severe multiple or recurrent bacterial infections,
+• Fungal nail infections • The following conditions if unexplained and if not two or more episodes in a year (not including
+• Recurrent oral ulcerations responding to standard treatment: pneumonia)
+• Linear gingival erythema - Diarrhoea for 14 days or more • Pneumocystis pneumonia (PCP/ PJP)
+• Herpes zoster - Thrombocytopaenia (platelets <50,000/mm3)
+• Recurrent or chronic respiratory tract for one month or more
+infections (sinusitis, ear infection, otorrhoea, • Recurrent severe bacterial pneumonia
+sinusitis, tonsillitis) • Pulmonary TB
+• TB lymphadenopathy
+bronchiectasis
+• Symptomatic Lymphoid Interstitial Pneumonitis
+ANTI-RETROVIRAL THERAPY (ART) 53
+--- Page 56 ---
+> 25 kg
+once daily
+54 ANTI-RETROVIRAL THERAPY (ART)
+--- Page 57 ---
+1 of each tablet twice daily
+>30 kg 5 ml twice daily 4 tablets twice daily 2 tablets twice daily
+ANTI-RETROVIRAL THERAPY (ART) 55
+--- Page 58 ---
+PROVIDE FOLLOW-UP
+FOR CHILDREN ON ART:
+Follow the seven steps STEP 3: CHECK FOR VIRAL SUPPRESSION
+AND PROVIDE ART
+VIRAL LOAD MONITORING:
+STEP 1: ASSESS AND CLASSIFY
+• If VL is between 50 -1000 copies/mL, begin step-up adherence support and repeat VL after
+the side-effects in the table on p. 59 or < 50 cells/mL • Ask about the health of the mother, father, and siblings. Remember that VL suppression is critical
+in all family members living with HIV
+ASSESS CLINICAL PROGRESS: (P. 53) • Viral load >1000 copies despite adherence
+• Assess the child’s stage of HIV infection counselling
+• Compare with the stage at previous visits • Total non-fasting cholesterol >3.5 mmol/L STEP 7: ARRANGE FOLLOW-UP CARE
+• TGs >5.6 mmol/L
+• Always make sure that the results are correctly recorded in the child’s records and Paediatric and Adolescent Stationery
+• Make sure that you act on the tests: if you are unsure discuss the test results with a colleague or refer the child
+TEST WHEN SHOULD IT BE DONE VIRAL LOAD (VL) RESPONSE
+CD4 count and • At ART initiation Lower than detectable • Praise the patient and caregiver (s)
+percentage • After 12 months on ART limits (LDL) or <50 • Continue VL monitoring according to normal schedule
+meets the criteria to discontinue cotrimoxazole
+prophylaxis 50 - 1 000 copies/mL • Begin step up adherence package
+• If not virally suppressed, monitor CD4 count 6 • Repeat VL in 3 months
+monthly • Thereafter monitor VL according to normal schedule if adherence support is effective
+Viral load (VL) • After 6 months on ART >1 000 copies/mL • Begin step-up adherence package
+• Thereafter, if virally suppressed, every 12 months • Repeat VL in 3 months:
+• If not virally suppressed, address adherence, - If <50: Return to routine monitoring as above
+repeat VL after 3 months and reassess - If 50 - 1 000: Continue step up adherence support and repeat VL after 6 months
+- If VL still >1000: Refer to doctor visiting the clinic or local hospital if no visiting doctor
+• Then every 12 months thereafter, if within
+normal/ acceptable range
+• Very high levels of adherence (>95%) should be attained for adequate virological response and prevention of viral
+Creatinine For children/ adolescents on tenofovir (TDF) resistance
+and creatinine • At initiation • This can be achieved with regular education and support
+clearance (Cr Cl) • At month 3, 6 and 12 • All efforts to encourage this level of adherence should be made
+• Thereafter, repeat every 12 months • Viral load measurements are useful for monitoring adherence
+58 ANTI-RETROVIRAL THERAPY (ART)
+--- Page 61 ---
+BETWEEN FIRST LINE ART REGIMENS
+• If a child is taking an old ARV regimen, change to the corresponding new regimen once the child meets the criteria for switching
+• Make sure all the requirements for switching are met (age, weight, Viral Load (VL), renal function if switching to TDF)
+• If the child is taking a regimen with LPV/r, make sure this is a first line regimen. Do not switch if the child/adolescent is on a second line regimen
+• If the child did not have a VL in the last 6 months, do not do additional VL outside the routine monitoring. Wait for the result of the next routine VL before switching
+* Ensure that the patient is taking a first line regimen with LPV/r and not a second line regimen.
+stay on EFV or switch to DTG
+• Dose according to the paediatric ART dosing chart
+ANTI-RETROVIRAL THERAPY (ART) 59
+--- Page 62 ---
+stavudine, REFER
+• If child develops enlarged breasts (lipomastia) which is severe and/or occurs before puberty, REFER
+60 ANTI-RETROVIRAL THERAPY (ART)
+--- Page 63 ---
+IDENTIFY SKIN PROBLEMS
+IF SKIN IS ITCHING
+LOOK SIGNS CLASSIFY TREAT FEATURES IN HIV INFECTION
+• Itchy papules at different stages of PAPULAR • Trim finger nails and avoid scratching. • Is a clinical stage 2 defining case (p. 53)
+evolution. URTICARIA • Apply 1% hydrocortisone to new, inflamed lesions for five • Consider HIV infection in all cases.
+• Found on the arms and legs. days.
+• Healed lesions are often dark/ hyper • Give oral antihistamine to relieve itch:
+malignancy or systemic disease is suspected.
+• An itchy circular lesion with a raised RINGWORM • Avoid sharing clothes, towels and toiletries (e.g. brushes • Extensive: there is a high incidence of co-
+edge and fine scaly area. (TINEA) and combs) to prevent spreading the infection to others. existing nail infection which has to be treated
+• Scalp lesions may result in loss of • Wash and dry skin well before applying treatment. adequately to prevent recurrence of tinea
+hair. • Apply an imidazole (e.g. clotrimazole 1% cream) three infections of skin.
+times daily until two weeks after lesions have cleared. • Fungal nail infection is a clinical stage 2
+• For scalp infections (tinea capitis) give oral fluconazole defining disease (p. 53).
+6mg/kg once daily for 28 days.
+• Intense itching, more severe at night. SCABIES • All close contacts should be treated simultaneously (even • HIV-positive children, may present with crusted
+• Small burrows between fingers, tows, if not itchy). scabies - extensive areas of crusting mainly on
+elbow areas and buttocks. • Wash all bed linen and underwear in hot water the scalp, face, back and feet.
+• Secondary infection may occur. • Expose all bedding to direct sunlight. • Patients may not complain of itching.
+• Small babies may have vesicles and • Put on clean clothes after treatment.
+pustules on the palms and soles and
+off in the morning (may be repeated after one week).
+• Treatment may need to be repeated after one week.
+• Treat secondary bacterial infection if present.
+SKIN PROBLEMS 61
+IF SKIN HAS BLISTERS/SORES/PUSTULES
+• Mild fever preceding the rash. CHICKEN POX • Limit contact with other children and pregnant women • Atypical presentation in
+• Rash begins on the trunk and face, until all lesions have crusted. immunocompromised children.
+later spreads to the arms and legs. • Ensure adequate hydration. • May last longer.
+• Vesicles appear progressively over • Cut fingernails short and discourage scratching. • Complications like secondary bacterial
+days and forms scabs after they • Treat itching: infection, myocarditis, hepatitis,
+rupture. - Apply calamine lotion encephalitis, meningitis and pneumonia
+• Contagious from the fever starts until - In severe cases, give an oral antihistamine: are more frequent.
+all lesions have crusted. Chlorphenamine 0.1 mg/kg/dose 6–8 hourly NB: only • Chronic infection with continued
+• Usually lasts for about 1 week. children >2 years). appearance of new lesions for >1 month;
+• Refer urgently if severe rash or complications (e.g. • Typical vesicles evolve into non-healing
+when they are immune-compromised. • Refer if disseminated disease, involvement of the eye, • A clinical stage 2 defining disease (p. 53).
+pneumonia or features meningtis.
+• Monitor for secondary bacterial infection.
+• Pustules and papules with honey- IMPETIGO • Good personal and household hygiene to avoid spread of
+coloured crusts. infection.
+• Commonly starts on the face or • Wash and soak sores in soapy water to soften and
+buttocks, then spreads to the neck, remove crusts.
+10% ointment.
+• Drain pus if fluctuant.
+• Give antibiotic if extensive lesions: Cephalexin, oral, 12-
+25mg/kg/dose 6 hourly OR Flucloxacillin, oral, 500mg 6
+hourly.
+• Refer urgently if child has fever and or if infection
+extends to the muscles.
+62 SKIN PROBLEMS
+NON-ITCHY
+• Caused by a poxvirus. MOLLUSCUM • Allow to heal spontaneously if few in number. • Incidence is higher.
+• Dome-shaped papules with a central CONTAGIOSUM • Apply a tincture of iodine BP to the core of individual • More than 100 lesions may be seen.
+• Appears as papules or nodules with a WARTS • May be left alone to wait for improvement • Lesions are numerous and recalcitrant to
+rough surface. • Apply salicylic acid 15-20% to the warts. therapy.
+• Seen most often on the hands and - Protect surrounding skin with petroleum jelly • Extensive viral warts indicates Stage II HIV
+fingers, but can be found anywhere on - Apply daily to the wart and allow to dry disease (p. 53).
+the body. - Occlude for 24 hours
+- Repeat process daily until the warts disappear.
+• Refer if extensive.
+• Greasy scales and redness on central SEBORRHOEIC • Apply hydrocortisone 1% cream to the face and flexures. • May be severe in HIV infection.
+face, body folds. DERMATITIS • For scalp itching, scaling and dandruff: wash hair and • Secondary infection may occur.
+• The scalp, face, ears and skin folds scalp 2-3 times a week with selenium suphide 2.5%
+(e.g. axillae, groins, under the breasts) suspension.
+CLINICAL REACTIONS TO MEDICINES
+LOOK SIGNS CLASSIFY TREAT FEATURES IN HIV
+INFECTION
+• One or more dark round or oval skin FIXED DRUG • Stop the offending medication. • Could be a sign of reactions to ARVs or
+lesions with central vesicles . REACTION • In mild cases, apply 1% hydrocortisone for five days. clotrimazole (See also p. 59).
+and extensors. • Apply Hydrocortisone 1% cream followed by application of
+• Yellow pustules which crust indicate moisturizer (emulsifying ointment).
+secondary bacterial infection. • Treat itching oral chlorphenamine 0.1 mg/kg/dose 6–8
+hourly
+• Treat secondary infection: Cephalexin, oral, 12–25 mg/kg/
+dose 6 hourly for 5 days OR: Flucloxacillin, oral, 12–25mg/
+kg/dose 6 hourly for 5 days.
+- severe acute moist or weeping eczema is present
+- no improvement after two weeks
+- Secondary herpes infection (eczema herpeticum) is
+suspected
+• Severe and acute reaction due to STEVEN • Stop medication • May be caused by a number of drugs
+many drugs, the commonest being JOHNSON • REFER URGENTLY including nevirapine, cotrimoxazole,
+cotrimoxazole or nevirapine. SYNDROME (SJS) • Assess for dehydration (p. 26) and give fluids according to efavirenz, antiepileptics, antibiotics,
+• Lesions involve the skin as well as the plan A, B or C (p. 42-43). antifungals and traditional medications.
+mucous membranes (e.g. eyes, mouth and • Give pain relief (Paracetamol p. 40). • HIV and other infections predispose
+genitalia). patients to SJS.
+• May start as widespread red irregular

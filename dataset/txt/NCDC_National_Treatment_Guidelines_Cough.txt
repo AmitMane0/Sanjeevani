@@ -1,0 +1,305 @@
+======================================================================
+  Topic: Cough
+======================================================================
+  Source Document: National Treatment Guidelines for Antimicrobial Use in Infectious Diseases
+  Source: NCDC
+  Document URL: https://ncdc.mohfw.gov.in/uploads/resource/1769332642_File622.pdf
+  Keywords: cough, respiratory tract, bronchitis, pneumonia, respiratory infection, cough management
+  Extracted: 2026-07-21 07:23:44
+======================================================================
+
+C. Cardiovascular Infections .......................................................................................................................................................................... 14
+D. Skin & Soft Tissue Infections ................................................................................................................................................................... 15
+E. Respiratory Tract Infections ...................................................................................................................................................................... 16
+F. Urinary Tract Infections ............................................................................................................................................................................. 17
+G. Obstetrics And Gynaecological Infections ................................................................................................................................................ 18
+FURUNCULOSIS ......................................................................................................................................................................................... 61
+URINARY TRACT INFECTIONS ............................................................................................................................................................... 61
+PNEUMONIA ............................................................................................................................................................................................... 61
+ABBREVIATIONS ................................................................................................................................................................................................ 63
+genomic technologies and point of care testing.
+Since ‘post antibiotic era’ is reported to be “discovery void”; antimicrobial resistance is considered to be the most serious
+health threats especially for the common infections like sepsis, diarrhea, pneumonia, urinary tract infection, gonorrhea,
+malaria, tuberculosis, HIV, influenza. Presently, carbapenem resistance is reported worldwide in more than 50% of strains of
+Klebsiella pneumoniae causing health care associated infections like pneumonia, blood stream infections, infections in the
+newborn and intensive care units. More than 50% of Escherichia coli strains causing urinary tract infections are reported
+worldwide to be resistant to fluoroquinolones. Similarly, patients suffering from gonorrhea are reported to be resistant to the
+antimicrobials at national level in specific national health programmes (e.g. RNTCP, National AIDS Control Programme,
+National Malaria Control Programme etc.). etc
+For other pathogens of public health importance like enteric fever, diarrhoeal disease, respiratory infections etc., the individual
+hospitals are following their own antimicrobial policies and hospital infection control guidelines.
+Reliable Indian data on antimicrobial resistance (AMR)for important pathogens of public health importance is an essential pre-
+and significantly delay the emergence of antimicrobial resistance in the community. Antimicrobial agents with a narrower
+spectrum should be directed at the most likely pathogens for the duration of therapy for infections such as community-acquired
+pneumonia, urinary tract infections, soft tissue infections etc. in anOPD setting because specific microbiological tests are not
+routinely performed or available or affordable.
+Due considerations housld be given to the bactericidal vs bacteriostatic nature of the antimicrobial agents. Bactericidal
+C. Cardiovascular Infections
+D. Skin & Soft Tissue Infections
+E. Respiratory Tract Infections
+F. Urinary Tract Infections
+G. Obstetrics And Gynaecological Infections
+Condition Likely Causative Empiric antibiotics Alternative Comments
+Organisms (presumptive antibiotics) antibiotics
+Acute bacterial S. pneumoniae, Ceftriaxone Chloramphenicol if Antibiotics should be
+Meningitis H.influenzae, 2 g IV 12hourly/ Cefotaxime patient is allergic to started as soon as the
+Neisseria 2 g IV 4-6hourly penicillin possibility of bacterial
+Acinetobacter
+baumanii
+Meningitis with basilar S.pneumoniae, Ceftriaxone 2gm IV 12 Dexamethasone
+skull fractures H. influenzae hourly 0.15mg/kg IV 6
+For 14 days hourlyfor 2-4days (1st
+--- Page 16 ---
+E. RESPIRATORY TRACT INFECTIONS
+Condition Likely Causative Empiric Alternative Comments
+Organisms antibiotics antibiotics
+(presumptive
+antibiotics)
+Community S. pneumoniae, Mild to moderate Piperacillin- If MRSA is a concern, add
+acquired H.influenzae, cases Tazobactam 4.5gm Linezolid 600mg IV/Oral BD
+Legionella, Amoxycillin- IV 6 hourly
+Pneumonia
+E.coli, Klebsiella sp., 500mg-1 g TDS or If atypical pneumonia
+S.aureus oral. Imipenem 1g IV suspected, Doxycycline
+If IV indicated, 6hourly 100mg bd
+IV OD
+Duration 5-8 days
+Lung abscess, S. pneumoniae, Piperacillin- ADD Clindamycin 3-4 weeks treatment required
+Empyema E.coli, Tazobactam 4.5gm 600-900mg IV
+Klebsiella sp., IV 6hourly 8hourly
+Clavulanate 1.2gm
+Acute bacterial Viral, Amoxicillin- Moxifloxacin
+rhinosinusitis S. pneumoniae, clavulanate 1gm 400mg OD for 5-
+H.influenzae, oral BD for 7 days 7days
+M. catarrhalis
+Acute bronchitis Viral Antibiotics not - -
+required
+Acute bacterial S. pneumoniae Amoxicillin- Azithromycin 500
+exacerbation of H. influenzae clavulanate 1gm mg oral OD × 3
+M. catarrhalis oral BD for 7 days days
+Cystitis sexually or Cotrimoxazole days based on sensitivities.
+activeyoungwomen), 960mg BD for 3-5
+Klebsiella pneumoniae days
+Ciprofloxacin 500
+mg BD for 3-5 days
+sexually active young Gentamicin 7 or antimicrobial treatment to
+women), mg/kg/day OD Cefoperazone- guide treatment.
+Klebsiella pneumoniae, Sulbactam 3g IV
+Proteus mirabilis (Monitor renal 12 hourly
+function closely and or
+duration of 14 days
+Complicated Escherichia coli, Piperacillin- Imipenem 1g IV 8 Get urine cultures before
+Pyelonephritis Klebsiella pneumonia, Tazobactam 4.5gm hourly antibiotics & switch to a
+Proteus mirabilis, IV 6 hourly or narrow spectrum agent based
+Pseudomonas or Meropenem 1gm on sensitivities. Treat for 10-
+following pregnancy E. coli, outside Genital tract
+S. aureus Mastitis
+S. pneumoniae, UTI
+Meticillin-resistant Pneumonia
+S. aureus (MRSA), Skin and soft tissue
+C. septicum & (IV site, surgical
+keratitis.
+Bacterial S.aureus, Ophthalmologic solution: Uncommon causes-
+conjunctivitis S.pneumoniae, Gatifloxacin 0.3%, Chlamydia
+H.influenzae levofloxacin 0.5%, trachomatis
+Moxifloxacin 0.5% 1-2 drops N.gonorrhoeae
+oral TID X 10days
+Acute bacterial S.aureus, Moxifloxacin topical(0.5%):1 Gatifloxacin 0.3% Moxifloxacin.
+keratitis (No S.pneumoniae, drop 1 hourly for first ophthalmic Solution Preferable.
+comorbidities) S.pyogenes, 48hr,then reduce as per 1drop 1 hourly for 1st Treatment may fail
+Haemophilus spp response 48hrs then reduce as against MRSA.
+response
+Orbital infections
+Orbital cellulitis S.pneumoniae, Cloxacillin 2 gm IV q4h+ If If MRSA is
+H.influenzae, Ceftriaxone 2 gm IV q24 Pencillin/Cephalospori suspected substitute
+M.catarrhalis, hourly+ Metronidazole 1gm n allergy: cloxacillin with
+ceftazidime) Vancomycin+ Inj
+Meropenem
+Hematogenous S.pneumoniae, N.meningitidis, I n t r a v i t r e a l a n t i biotics
+S. aureus, Inj Vancomycin + Inj
+Group B streptococcus, c e f t a z i d ime
+K. pneumoniae +
+Systemic antibiotics
+Inj Meropenem 1gm iv
+Ciprofloxacin MRI, If bone involved ,
+treat for 4-6 wks.
+S. pneumoniae Treat children <2 years
+Acute otitis media H. influenzae Amoxicillin+clavulanate Ceftriaxone If >2 years, afebrile and
+Morexella 90/6.4mg /kg/day bid or 50mg/kg I/M no ear pain- consider
+days
+Mastoiditis
+Acute S.pneumoniae
+S.aureus Cefotaxime 1-2 gm iv 4-8 Modify as per culture
+H.infiuenzae hourly Unusual causes-
+H.influenzae , hourly or ceftriaxone 50 24 hourly +
+S.pyogenes, mg/kg IV 24 hourly clindamycin
+S.pneumoniae, 7.5 mg/kg IV 6
+S.aureus. hourly.
+ Rationalise as per susceptibility profiles
+When to add glycopeptides?
+1. Haemodynamic instability, or other evidence of severe sepsis, septic shock or pneumonia
+2. Colonisation with MRSA or penicillin-resistant S. pneumonia
+--- Page 28 ---
+withVancomycin/ is high)
+teicoplanin
+3 Pneumonia Not known BL-BLI Carbapenem Consider de-
+(Piperacillin- escalation as per the
+tazobactam, isolate,
+ With confirmed meningococcal disease, treat with intravenous Ceftriaxone for 7 days
+ H influenzae type b meningitis is treated with intravenous Ceftriaxone for 10 days
+ S pneumoniae meningitis is treated with intravenous Ceftriaxone for 14 days
+ Bacterial meningitis due to Staphyloccocus sp is treated for at least 21 days.
+Chemoprophylaxis for Meningococcal Disease Contacts (including non-vaccinated Hospital Staff): To be effective in
+Ceftriaxone 250mg <15yr – 125mg IM Single Dose
+Azithromycin 500mg 10mg/kg Oral Single Dose
+1) LOWER RESPIRATORY TRACT INFECTION –
+Community acquired Pneumonia is categorized in to 2 types –Severe pneumonia (those with respiratory distress) and
+pneumonia (those with fast breathing only, treated on OPD basis).
+(a) For Severe Pneumonia (Children with respiratory distress requiring indoor care)-
+ Under 2 months of age:
+o Inj Cefotaxime / Ceftriaxone and Gentamicin for 10 days
+It is important to have high index of suspicion for staphylococcal infection as the initial
+choice of antibiotic does not cover this less common but a more severe infection
+adequately. Staphylococcal pneumonia is suspected if any child with pneumonia has:
+ Rapid progression of the disease, or
+ Pneumatocele, or Pneumothorax, or Effusion on chest X-ray, or
+ Large skin boils or abscess or infected scabies or
+ Post-measles pneumonia, which is not responding within 48 hours to the initial
+therapy.
+To cover for staphylococcal infection, Cloxacillin or other antistaphyloccal drug
+should be added to the initial regimen as discussed in the text.
+ In severe pneumonia, use Inj.Cloxacillin or Inj Clindamycin may be added to the initial regime. OR
+ Oral or IV Co- Amoxyclavulanic acid can be used.
+ In very severe necrotizing pneumonia or for a patient in septic shock, MRSA cover should be added with IV
+Vancomycin Vancomycin 25-30 mg IV loading followed by 15-20 mg/kg 8-12 Hourly /)/ Teicoplanin 12 mg/kg x3
+doses followed by 6 mg/kg once a day or Linezolid (10mg/kg/dose 8h).
+ The total duration for treatment for uncomplicated Staphylococcal pneumonia is 3-4 weeks.
+(b) For pneumonia (OPD)
+ Oral Amoxicillin (45mg/kg/day TDS) for a period of 5 days is recommended as the first choice. In case of non
+availability, one may use oral Co-trimoxazole (8mg/kg/day of TMP component BD).
+Routine use of macrolide antibiotics for all cases of pneumonia is not advocated. Recent data suggests that (i) the routine
+addition of macrolides to children with CAP does not improve outcome (ii) selective use of macrolides would reduce their
+indiscriminate use and reduce antibiotic resistance.
+Classically the mycoplasma pneumonia presents in an atypical fashion but literature suggests that it can sometimes be difficult
+to distinguish mycoplasma pneumonia from a pyogenic pneumonia.
+Macrolide antibiotics should be considered in following clinical scenarios where the likelihood of mycoplasma pneumonia is
+high:
+a. Children with a subacute presentation with prolonged low grade fever, persistent cough, chest signs out of
+proportion to the radiographic abnormality (usually showing perihilar streaky infiltrates).
+b. Children with CAP (acute pneumonia like presentation with radiological evidence of patchy or lobar
+consolidation) who also have or develop extrapulmonary manifestations like myocarditis, hemolytic
+anemias, glomeruonephritis, aseptic arthritis, CNS problems (aseptic meningitis, encephalitis, ataxia), etc.
+Vancomycin is recommended. Vancomycin is less effective than the first line drugs for the commoner
+Methicillin sensitive strains of Staphylococcus aureus.
+ Children may continue to be febrile for 5-7 days after starting antibiotic therapy in the case of S. pneumoniae and
+H. influenzae and for 10-14 days in the case of Staphylococcus aureus. The clinical response to therapy should be
+assessed with parameters such decrease in fever, normalization of lab parameters such as CBC count, CRP,
+ultrasound chest. Here the key lies in better drainage rather than in a change of antibiotics. Extraneous causes of
+fever should also be evaluated.
+VENTILATOR ASSOCIATED PNEUMONIA:
+Treat as per the sensitivity pattern of your ICU.
+General Suggestion:
+ Colistin base IV., 2.5 – 5 mg/kg/day I/V every 6 – 12 hrly (1mg= 30000 IU) AND Vancomycin - 40 mg/kg/day
+I/V every 6 - 8 hrly
+UPPER RESPIRATORY TRACT INFECTIONS
+As these are mostly viral in origin, antibiotics are not needed barring following situations.
+(a) Bacterial Pharyngotonsillitis (Group A Streptococcus) –
+Control of the Infection Source
+The source of the infection should be located and treated early and aggressively. Conditions requiring debridement or drainage
+include necrotizing pneumonia, necrotizing fasciitis, gangrenous myonecrosis, empyema, and abscesses. Perforated viscus
+requires repair and peritoneal washout. If intravascular access devices are a possible source of severe sepsis or septic shock,
+they should be removed promptly after other vascular access has been established.
+h doses)
+P. NEONATAL INFECTIONS
+a. SEPTICEMIA OR PNEUMONIA
+1. In asymptomatic babies at high risk of sepsis eg. presence of foul smelling liquor or two or more risk factors listed
+below warrants the initiation of antibiotic therapy.
+Pseudomonas spp.
+VAP/HAP Entero-bacteriaceae, Piperacillin- Imipenem 1g IV Modify based on culture of
+Pseudomonas spp., tazobactam 4.5g IV q8h or lower respiratory tract
+Acinetobacter spp. q6h or Cefoperazone- meropenem1g IV secretions.
+sulbactam 3g IVq8h q8h
+f. Mupirocin local application (intranasally bid x 5 days) for eradicating nasal carriage.
+g. Daptomycin: Daptomycin is an intravenous antibiotic approved to be used for the treatment of complicated skin
+infections and Staphylococcus aureus bacteraemia. Daptomycin should NOT be used for treatment of pneumonia due
+to its inactivation by surfactant.
+2. Vancomycin Resistant Enterococcus (VRE)
+carbapenemase producers. Low blood concentrations; off-label use should be cautious for blood stream infections,
+unsuitable in urinary infections as only 22% excreted in urine. Excess deaths in some trials, especially ventilator
+associated pneumonia (not a licensed indication).
+v. Others: a few isolates are susceptible to other antibiotics including e.g. chloramphenicol, ciprofloxacin and
+cotrimoxazole. Most producers, however, are resistant to these drugs.
+regarding the nature of disease. The treating doctor may not have difficulty in choosing the appropriate antibiotic to treat a
+disease caused by a single microorganisms e.g scarlet fever, typhoid, anthrax, as microbiological diagnosis is implicit in
+clinical diagnosis. However, diseases such as pneumonia, meningitis and urinary tract infection can be caused by spectrum
+of bacterial species and doctor may be wrong if he has to guess which antimicrobial agent to use. In such instances one
+should seek a bacteriological diagnosis.
+indicated in the following situations:
+ When the patient is unable to swallow or the oral route is otherwise compromised.
+ In serious sepsis (e.g. nosocomial pneumonia in ITU) when the recommended dose is 400mg 8 hourly.
+Common indications for ciprofloxacin in the Antibiotic Policy, either alone or in combination, are as follows:
+ second line therapy in exacerbation of chronic bronchitis
+ pyelonephritis
+ acute inflammatory infective diarrhoeas
+Limited use only. Main indication is documented or suspected Pseudomonas aeruginosainfection. Other indications currently
+listed in the Antibiotic Policy are as follows:
+ Second line agent in neutropenic patients with septicaemia or pneumonia
+ Empiric therapy of CAPD associated peritonitis (not children), 1g IV stat then 125mg/litre in each bag
+ Empiric therapy of post operative, post traumatic or shunt associated meningitis
+3. PIPERACILLIN - TAZOBACTAM
+Currently listed in the antibiotic policy for the following:
+ Pneumonia or septicaemia in neutropenic patients (+ Gentamicin)
+ As a single agent (or in combination with Gentamicin) for treatment of sepsis which has not responded to first line
+treatment or if it is not appropriate for gentamicin to be added to first-line therapy.
+Indications for carbapenem use:
+1. Infections [e.g., bacteremia, pyelonephritis, intra-abdominal infections (peritonitis, cholangitis, abscesses), nosocomial
+pneumonia etc.] confirmed (by appropriate culture and susceptibility studies) to be caused by Gram-negative bacteria (E
+coli, Klebsiella spp., Enterobacter spp., Pseudomonas aeruginosa, other non-fermenting Gram-negative bacilli) resistant
+to other classes of antimicrobials and susceptible only to carbapenemsin-vitro
+caused by Gram-negative bacteria.
+ Febrile neutropenia
+ Ventilator associated / nosocomial pneumonia
+ Pyelonephritis / complicated urinary tract infections
+ Complicated intra-abdominal infections
+health that requires action across all government sectors and society.
+There are high proportions of antimicrobial resistance (AMR) amongst bacteria that cause common infections (e.g. urinary
+tract infections, pneumonia, bloodstream infections) throughout the world. Resistant microorganisms (including bacteria,
+fungi, viruses and parasites) are able to survive attack by antimicrobial drugs, such as antibacterial drugs (e.g., antibiotics),
+antifungals, antivirals, and antimalarials, so that standard treatments become ineffective and infections persist, increasing
+90mg/kg/day if
+penicillin resistant S.
+Intravenous pneumoniaesuspected
+in otitis media
+100mg/kg/day
+divided doses in
+Pneumocystis
+jirovecii pneumonia
+Ertapenem Diarrhoea, nausea, vomiting, headache, Intravenous 3-12 years: 13 years and above
+hallucination, seizures, arrhythmia, 15mg/kg/day twice 1gm IV infusion/ IM
+ENTERIC FEVER
+Acute non-complicated disease: Acute typhoid fever is characterized by prolonged fever, altered bowel function (constipation
+in adults, diarrhea in children), headache, malaise and anorexia. Bronchitic cough and exanthem (rose spots on chest ,
+abdomen, and trunk) may be seen in the early disease.
+Complicated disease: Severe disease can have abdominal pain, occult blood in stools, malena, perforation peritonitis,
+Prostatitis: Acute bacterial prostatitis presents as dysuria, frequency and pain in pelvis or perineal area. Fever and chills are
+usually present and symptoms of bladder outlet obstruction are common.
+PNEUMONIA
+Pneumonia is an inflammation in alveolar tissue, most often caused by a microbial agent. The community acquired pneumonia
+is most commonly caused by Streptococcus pneumoniae (typical) and less frequently by Mycoplasma pneumoniae, H.
+influenzae, Chlamydia pneumoniae, Staphylococcus aureus or Legionella pneumoniae (atypical). Haemophilus influenzae
+infection is seen mostly in patients with chronic bronchitis. Nosocomial pneumonia is likely to be caused by Gram-negative
+bacilli or Staphylococcus aureus.
+--- Page 62 ---
+Sudden onset of fever, productive cough, chest pain, shortness of breath and (in some cases) pleuritic chest pain; systemic
+symptoms like headache, bodyache and delirium are more severe with atypical pneumonia.
+For assessment of the severity of pneumonia “CURB- 65” severity score can be used-
+Confusion,
+Urea >7 mmol/l,
+DT-Dispersible Tablet TMP-SMX-DS- Trimethoprim sulphamethoxazole double
+DVT- Deep Venous Thrombosis strength
+E.T.O-Ethylene Oxide Sterizilation URI-Upper Respiratory Infection
+ECG- Echo Cardio Gram UTI-Urinary Tract Infection
+ECHO- Echo Cardio Graphy VAP-Ventilator Associated Pneumonia
+EGA-Estimated Gestational Age HAP-Hospital Acquired Pneumonia
+ENT-Ear Nose Throat VDRL-Venereal Disease Research Laboratory
+ESBL-Extended-Spectrum Beta- Lactamase VRE-Vancomycin Associated Enterococci

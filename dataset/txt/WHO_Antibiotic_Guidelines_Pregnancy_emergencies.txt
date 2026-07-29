@@ -1,0 +1,85 @@
+======================================================================
+  Topic: Pregnancy emergencies
+======================================================================
+  Source Document: Antibiotic Guidelines (Copenhagen)
+  Source: WHO
+  Document URL: https://platform.who.int/docs/default-source/mca-documents/policy-documents/guideline/COK-AD-17-05-GUIDELINE-2018-eng-Antibiotic-Guidelines.pdf
+  Keywords: pregnancy emergency, eclampsia, preeclampsia, haemorrhage, abortion, ectopic, ante partum, post partum, obstetric emergency, labor
+  Extracted: 2026-07-21 07:24:37
+======================================================================
+
+It is with immense gratitude that I acknowledge Dr Richard Everts
+who has been instrumental in the development of this handbook
+and who has worked with our clinical staff (laboratory and hospital)
+to improve the standard of services in the Cook Islands.
+Kia manuia,
+IntroductIon
+These guidelines are based on:
+• Rarotonga Hospital microbiology laboratory results for culture isolates and antimicrobial susceptibility testing,
+from records going back as far as 1996 and up to April 2017 (see Isolates and Antibiogram section)
+• Recent international guidelines, including the Australian Therapeutic Guidelines, US Sanford Guide, and
+Microbiologist (see Contacts). Thanks to my New Zealand Infectious Diseases, Respiratory and Paediatric Specialist
+colleagues and to Cook Islands Ministry of Health staff for their input. A special thanks to all the Rarotonga Hospital
+and community microbiology laboratory, pharmacy and medical staff who have contributed.
+The preparation of this handbook has been supported by the World Health Organization.
+Introduction
+--- Page 7 ---
+Isolates and antibiogram
+The laboratory at Rarotonga Hospital in Avarua is the only microbiology laboratory for the Cook Islands (est.
+population 11,600 in mid-2016). Samples sent to the laboratory in Rarotonga are mainly collected at the Hospital or
+from General Practitioners on Rarotonga, but may be collected from other islands.
+The results of this antibiogram were generated from a range of clinical samples, including pus and wound
+Susceptible results indicate high likely clinical success with that antibiotic, provided compliance, correct dosage
+and surgical intervention if needed.
+Thanks to Geoffrey Wuatai and Peia Ben, Microbiology Laboratory scientists, for their assistance.
+Isolates
+Bloodstream infections – all ages
+Endocarditis If alpha-haemolytic If isolate Streptococcus bovis,
+Cause known (‘viridans’) streptococcus, send to reference lab for full
+ask laboratory to test identification as some species
+penicillin MIC have a very strong association
+with colonic pathology or
+concentration) known.
+MIC 1 to 2 use ceftriaxone plus
+Ask laboratory to test Notifiable
+vancomycin. If ceftriaxone MIC
+MIC for penicillin and
+doxycycline may be of bronchiectasis. For
+effective (despite P. aeruginosa flare of
+resistance by laboratory bronchiectasis consider
+testing) adding gentamicin
+(nebulised (see page 67)
+orthopaedic internal fixation)
+cefazolin and or neutropenia. Other
+if susceptible (ask laboratory
+cephalexin. Next best options: trimethoprim+
+to test)
+Haemophilus ducreyi. This is difficult
+(child: 12.5 mg/kg up to
+to identify in the laboratory
+500 mg) orally 2 times
+daily for 3 days
+Risk-based strategy
+A risk-based GBS strategy is used in New Zealand and Australia, as it is more clinically and cost effective than routine
+laboratory screening.
+Chorioamnionitis or GBS prophylaxis?
+Criteria for chorioamnionitis treatment include maternal fever (≥ 38 0C) clinical manifestations such as uterine
+--- Page 78 ---
+topical antiseptic agents
+natural cook Islands Products wIth laboratory-Proven
+antImIcrobIal actIvIty
+Key reference: Huish RD et al. J Medicinal Plant Res 2014; 8(41): 1215-22
+with coconut oil or water. (This is safer than chewing the leaves and spitting out the leaf mixture because the
+mouth contains some bacteria that could cause harm on skin wounds.) The leaf mixture itself, or liquid squeezed
+from this mixture, is then applied to the skin. Laboratory scientific studies of Pacific Island natural products show
+that several have antimicrobial activity (see table below). No formal clinical trial of these natural products has been
+published.
+In-vitro activity may be stronger in the first day after picking and processing the leaves.
+In-vitro activity may also be stronger when mixed with cold water compared with hot water or saliva.
+natural cook Islands products with laboratory-proven antimicrobial activity
+--- Page 79 ---
+• Heart Foundation of New Zealand. Group A Streptococcal Sore Throat Management Guideline. 2014 Update.
+Auckland, Heart Foundation of New Zealand
+• New Zealand antimicrobial resistance data from hospital and community laboratories 2015. Institute of
+Environmental Science and Research Limited (ESR), Wellington, New Zealand. Surv.esr.cri.nz/antimicrobial/
+antimicrobial_resistance.php

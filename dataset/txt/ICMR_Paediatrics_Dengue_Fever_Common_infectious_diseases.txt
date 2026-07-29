@@ -1,0 +1,38 @@
+======================================================================
+  Topic: Common infectious diseases
+======================================================================
+  Source Document: Paediatrics STWs - Dengue Fever
+  Source: ICMR
+  Document URL: https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952338_paediatrics_dengue_fever.pdf
+  Keywords: infectious, infection, bacterial, viral, antimicrobial, antibiotic, epidemic, outbreak, sepsis, dengue, malaria, typhoid, cholera
+  Extracted: 2026-07-21 07:22:34
+======================================================================
+
+Ministry of Health and Family Welfare, Government of India
+Standard Treatment Workflow (STW) for the Management of
+DENGUE FEVER
+ICD-10-A90
+SYMPTOMS WARNING SIGNS
+2. Vomiting travel to
+WHEN TO ascites.
+3. Rash dengue
+• Mucosal bleed – malena, epistaxis, gum bleed
+SUSPECT? 4. Myalgia endemic
+clammy skin, restlessness.
+8. Hemorrhagic manifestations
+Dengue without Dengue with Severe
+ASSESSMENT
+warning signs warning signs dengue
+TREATMENT OF PROBABLE DENGUE SEVERE REASONS FOR REFERRAL
+DENGUE
+WITHOUT WARNING SIGNS
+• Cold extremities,
+• Chest X-ray • Echocardiography
+• Hb, TLC, DLC, Platelets, PCV
+• LFT, RFT, • PCR - dengue
+• Positive tourniquet test
+• CPK, albumin • CVP monitoring
+• NS1 antigen (ELISA method) • USG abdomen • USG guided measurement of collapsibility of
+• Dengue IgM IVC for monitoring hypovolemia
+SHOCK
+Assess airway, breathing, circulation & start oxygen inhalation

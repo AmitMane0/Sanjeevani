@@ -1,0 +1,20 @@
+======================================================================
+  Topic: Stroke symptoms
+======================================================================
+  Source Document: National Treatment Guidelines for Antimicrobial Use in Infectious Diseases
+  Source: NCDC
+  Document URL: https://ncdc.mohfw.gov.in/uploads/resource/1769332642_File622.pdf
+  Keywords: stroke, CVA, cerebrovascular, FAST, hemiplegia, paralysis, aphasia, ischaemic, haemorrhagic, transient ischaemic
+  Extracted: 2026-07-21 07:23:44
+======================================================================
+
+1) LOWER RESPIRATORY TRACT INFECTION –
+Community acquired Pneumonia is categorized in to 2 types –Severe pneumonia (those with respiratory distress) and
+pneumonia (those with fast breathing only, treated on OPD basis).
+(a) For Severe Pneumonia (Children with respiratory distress requiring indoor care)-
+ Under 2 months of age:
+only mild behavioural changes with low-grade fever and little clinical evidence of meningeal inflammation.
+Patients with ABM should be rapidly hospitalized and assessed for consideration of lumbar puncture (LP) if clinically safe.
+Ideally, patients should have fast-track brain imaging before LP, but initiation of antibiotic therapy should not be delayed
+beyond 3 h after first contact of patient with health service.
+CSF examination reveals elevated pressure (200-500 mm H O) and protein (100- 500 mg/dl, normal 15-45 mg/dl), decreased

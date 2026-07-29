@@ -1,0 +1,92 @@
+======================================================================
+  Topic: Chest pain
+======================================================================
+  Source Document: Clinical Guideline of Acute Stroke Management
+  Source: WHO
+  Document URL: https://extranet.who.int/ncdccs/Data/MNG_D1_1.%20Clinical%20guideline%20of%20Acute%20Stroke%20.pdf
+  Keywords: chest pain, cardiac, angina, myocardial infarction, heart attack, cardiovascular, cardiac pain
+  Extracted: 2026-07-21 07:24:30
+======================================================================
+
+CT computed tomography
+CTA computed tomography angiography
+CV cardiovascular
+DSA digital subtraction angiography
+DWI diffusion-weighted imaging
+LDL low density lipoprotein
+MCA middle cerebral artery
+MI myocardial infarction
+MRA magnetic resonance angiography
+MRI magnetic resonance imaging
+B. Management of Ischemic Stroke (Cerebral Infarction)
+Cerebral ischemia is caused by blockage vascular supply in the local region of the brain, except
+during the general circulatory failure due to cardiac arrest and systemic hypotension. Occlusion
+of the cerebral artery typically results in an area (the “core”) so severely ischemic that will be
+damaged irreversibly within minutes or hours, surrounded by a less ischemic penumbra of
+ill patient in order to control systemic problems that may impair stroke recovery; the
+management of such problems is a central part of stroke treatment. General treatment
+includes respiratory and cardiac care, fluid and metabolic management, blood pressure
+control, the prevention and treatment of conditions such as seizures, venous
+thromboembolism, dysphagia, aspiration pneumonia, other infections, or pressure
+General principles of caring for patients with Ischemic stroke
+1. Provide ongoing monitoring of neurologic status (level of consciousness, focal deficit, GCS);
+2. Establish cardiac monitoring;
+3. Airway and oxygenation; Oxygen should be administered if the oxygen saturation falls
+below 95%;
+5. Routine blood pressure lowering is not recommended following acute stroke; Cautious
+blood pressure lowering is recommended in patients with extremely high blood
+pressures (>220/120 mmHg) on repeated measurements, or with severe cardiac failure,
+aortic dissection, or hypertensive encephalopathy;
+6. It is recommended that low blood pressure secondary to hypovolemia or associated with
+Major surgery or serious trauma within the past 14 days
+Recent gastrointestinal or urinary tract hemorrhage within the past 3 weeks
+Post-myocardial infarction pericarditis
+Recent acute myocardial infarction within the past 3 months
+Abnormal blood sugar level < 50 mg/dl or > 400 mg/dl
+• Recurrent symptoms in spite of aspirin therapy /aspirin failure, contraindication to warfarin
+in setting of high grade arterial stenosis (nonsurgical candidate in anterior circulation
+ischemia) or cardiac source emboli
+• Initial treatment in selected patients with transient ischemic attack (TIA) or minor stroke
+(nonsurgical candidate in anterior circulation ischemia)
+• Symptomatic high grade stenosis in intracranial carotid artery, vertebrobasilar system, or
+extracranial carotid artery, if not a surgical candidate
+• Cardiac source of emboli, level and duration of anticoagulation depending on cause
+4. Heparin anticoagulation
+• Intravenous infusion in appropriate patients with cerebral infarction may be initiated with a
+Urine test
+Other analyses
+ECG Assessment of heart failure and previous myocardial infarction,
+and evaluation of cardiac ejection fraction
+Chest X-ray
+Brain CT or MRI
+1. Place patient on bed rest in quiet room
+2. Provide ongoing monitoring of neurologic status (level of consciousness, focal deficit, GCS)
+3. Consider cardiac monitoring
+4. Elevate head end of bed to 30 degrees
+5. Prevent straining (stool softeners and antitussive agents as needed)
+4. Elevate head end of bed 30 degrees
+bolus administration, and possible predisposition to infection. Systemic hypotension mainly
+results from decreased venous tone, baroreflex tone, and sympathetic activity.
+Cardiovascular side effects may be aggravated by concomitant dehydration promoted by
+osmotherapy and diminished cardiac filling pressures. Maximal reduction in cerebral
+metabolism is accompanied by electrocerebral silence (continuous EEG recording). Since
+some tolerance develops with continued administration of barbiturate, use of multiple small
+• The relationship between hypertension and aneurysmal SAH is uncertain. However,
+treatment of high blood pressure with antihypertensive medication is recommended to
+prevent ischemic stroke, intracerebral hemorrhage, and cardiac, renal, and other end-organ
+injury.
+• Careful control of the anticoagulation level in patient’s warfarin therapy reduces the risk of
+subsequent ICH.
+• Careful selection of patients for thrombolytic treatment for acute myocardial infarction and
+acute ischemic stroke should result in a decline in ICH rates.
+• Blood glucose should be checked regularly. It is recommended that diabetes should be
+tolerance;
+• It is recommended that low-dose aspirin may be considered in men for the primary
+prevention of myocardial infarction; however, it does not reduce the risk of ischemic
+stroke;
+• Antiplatelet agents other than aspirin are not recommended for primary stroke
+• The combination of aspirin and clopidogrel is not recommended in patients with
+recent ischemic stroke, except in patients with specific indications (e.g. unstable
+angina or non-Q-wave MI, or recent stenting); treatment should be given for up to 9
+months after the event;
+• It is recommended that patients who have a stroke on antiplatelet therapy should be

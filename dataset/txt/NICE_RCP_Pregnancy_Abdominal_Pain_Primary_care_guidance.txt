@@ -1,0 +1,64 @@
+======================================================================
+  Topic: Primary care guidance
+======================================================================
+  Source Document: Acute Abdominal Pain in Pregnancy
+  Source: NICE
+  Document URL: https://www.rcp.ac.uk/media/pnsglw10/acute-care-toolkit-15_act_pregnancy_nov19_0.pdf
+  Keywords: primary care, general practice, community health, outpatient, clinic, general practitioner, HWC, health centre, first line, initial management
+  Extracted: 2026-07-21 07:24:25
+======================================================================
+
+and/or diseases that present in pregnancy.
+Summary of key recommendations/standards
+> Named clinical lead from acute medicine to liaise > Local inpatient shared care pathways/services in place
+with obstetrics for pregnant women presenting with acute medical
+problems, including where they should be cared for
+> Named clinical lead from obstetrics to liaise with
+acute medicine > Local clinical guidelines available for staff looking after
+pregnant women presenting with acute medical problems
+> Contact details for emergency obstetrics on-call or
+unit (AMU) complex medical problems (such as inflammatory bowel
+disease, connective tissue diseases, cardiac disease) and
+> All clinical staff receive ongoing education and training
+acute medical problems where a decision may need to be
+in the management of acute medical problems in
+Acute care toolkit 15: Managing acute medical problems in pregnancy
+Background Safe practice
+Pregnant women can present to any acute hospital service > A ll clinicians looking after pregnant women should make
+at any time during their pregnancy or the postpartum an entry in the woman’s handheld notes, which may also
+period, which is up to 12 months post-delivery. Women be digital and found on an app on the mobile phone.
+baby – often leading to
+medical causes of maternal death are cardiac disease,
+venous thromboembolism (VTE), neurological and a state of clinical inertia.’
+psychiatric disorders. Suicide is a significant cause of
+postpartum mortality.1
+Clinical management
+All women of childbearing potential presenting with
+acute medical conditions should have a pregnancy test.
+--- Page 4 ---
+Common clinical
+Case study presentations of medical
+problems in pregnancy
+Idiopathic intracranial hypertension Can occur Can occur Can occur Less common
+Subarachnoid haemorrhage Can occur Can occur More common More common
+Clinical pointers:
+> Posterior reversible encephalopathy syndrome (PRES) can Red flags in the history and examination of a
+present with headache in the third trimester. PRES is pregnant patient presenting with headaches:
+most commonly in the third trimester and postpartum. > Excessive use of opioids
+Management of headache is as for non-pregnant patients.
+> Migraine: NSAIDS are safe to take up to 32 weeks’ gestation Psychiatric disorders
+> Meningitis/encephalitis: Streptococcus pneumoniae and Pregnancy is a happy and fulfilling time for most, but this isn’t the
+Intrahepatic cholestasis of pregnancy Does not occur Occurs rarely Most common Does not occur
+* HELLP = haemolysis, elevated liver enzymes and low platelet count
+Clinical pointers: Acute kidney injury (AKI)
+> Hypertension and proteinuria: consider pre-eclampsia/HELLP
+International classifications of acute kidney injury (AKI) and eGFR
+Faculty of Sexual and Reproductive Healthcare.
+Morbidity 2014–16. MBRRACE-UK, 2018.
+Current clinical guidance: contraception.
+www.npeu.ox.ac.uk/mbrrace-uk/reports
+www.fsrh.org/standards-and-guidance/current-
+[Accessed 17 September 2019].
+clinical-guidance/ [Accessed 27 September 2019].
+2 Medicines and Healthcare products Regulatory Lewis G (ed). Saving mothers’ lives: reviewing
+Agency. Codeine: very rare risk of side-effects in maternal deaths to make motherhood safer 2003–

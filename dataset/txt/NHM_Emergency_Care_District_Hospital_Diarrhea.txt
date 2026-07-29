@@ -1,0 +1,492 @@
+======================================================================
+  Topic: Diarrhea
+======================================================================
+  Source Document: Operational and Technical Guidelines on Emergency Care Services at District Hospital
+  Source: NHM
+  Document URL: https://nhsrcindia.org/sites/default/files/OT_emergency%20services%20at%20DH_inside_dt%2003%20march%202023_revised.pdf
+  Keywords: diarrhea, diarrhoea, dysentery, dehydration, ORS, oral rehydration, gastroenteritis, watery stool
+  Extracted: 2026-07-21 07:23:56
+======================================================================
+
+Human Resource and Capacity Building ................................................................................................24
+Quality Policy ..................................................................................................................................................26
+Indicators .........................................................................................................................................................27
+Records and Registers ................................................................................................................................29
+Monitoring and Supervision .......................................................................................................................30
+25. A lgorithm for Management of acute asthma in older children (5-12 years) ....................84
+26. Algorithm for the Management of Sick Neonates ..................................................................85
+27. Algorithm for management of Diarrhea in children ...............................................................86
+28. A lgorithm for Cardiopulmonary Resuscitation for an unresponsive child .......................87
+29. Algorithm for the management of Seizure ...............................................................................88
+Annexure XIV ................................................................................................................................................110
+Annexure XV ..................................................................................................................................................112
+List of Contributors.......................................................................................................................118
+--- Page 13 ---
+OPD Out Patient Department
+OPT Operation Towel
+ORS Oral rehydration solutions
+OT Operation Theatre
+PA Physician Assistants
+in the list of common causes of death and are responsible for 11.4% of all deaths in SEAR.4
+Many of the patients with these conditions whether related to Communicable diseases
+including infectious outbreak (e.g. COVID-19, SARS etc.), existing malaria, diarrheal diseases
+and viral infections like dengue that require emergency services, Maternal, Perinatal or Non-
+communicable diseases (e.g. Cardiovascular or respiratory, others), or Injuries (e.g. Road
+hospitals. At District Hospitals, live observations revealed that emergency cases account for
+10-12% of all OPD patients on a given day. The top three spectra of cases for the adult patients
+were fever, pain abdomen and trauma, and RTIs. Regarding pediatric cases, fever, diarrhea, and
+respiratory distress were the common conditions to be reported in an emergency.9, 10
+There is a felt need to develop and strengthen Emergency to streamline and provide assured
+y Depending on the type and size of the hospital (with a varying bed capacity of DH or SDH)
+the area of Emergency might vary. Some of the common areas like the waiting areas,
+corridors, dirty utility areas, disaster management area, faculty/staff room etc. may be
+altered as per availability of space.
+y While establishing emergency services in a district hospital, the linkages with
+newly sanctioned critical care blocks also needs to be considered by planners like
+administrators, architects, clinicians etc. This is important because deployment of HR
+will remain a challenge if the emergency and critical care services are dislocated and
+not properly linked.
+it.
+y For segregation and easy identification, wall against pediatric beds could be painted with
+bright colors or cartoon characters. However, while coloring, it should be kept in mind
+that some colors like red/pink, yellow and blue are inappropriate and can interfere with
+the clinician’s assessment of patients’ pallor (anemia), icterus (jaundice) and cyanosis etc.
+y Separate well-equipped resuscitation bay for each bed should be maintained in the red
+--- Page 29 ---
+Infrastructure
+y The flooring of circulation areas such as corridors, lifts, ramps, staircases, and other
+common spaces should be anti-skid and non-slippery. The size of corridors, ramps, and
+stairs should be conducive to the manoeuvrability of wheeled equipment. Corridors
+should be at least 3m wide. Corridors should follow fire safety norms and should be wide
+enough to accommodate two passing trolleys easily along with some additional space
+for equipment. All two-way swing doors or doors in general circulation areas should be
+provided with vision panels giving visibility from a height of 800 mm to 1500 mm. Also,
+there should be clear headroom of at least 2100 mm height above the tactile guiding
+y Every patient coming to emergency needs to be registered. Registration however can be
+done after initial assessment of the patient.
+y Registration desk should also handle visitors & their enquiries.
+y The registration clerk should be proficient in entry of various data elements for the
+Emergency.
+8. Counseling room
+y An area designated for examination, evidence collection, counseling and treatment/
+management of survivors of gender-based violence/Medico-legal cases such as Rape
+should be present. This area should have 2 rooms i.e. one for counseling and another
+for examination and evidence collection with facility for washroom and changing room.
+12. Doctor, Nurse and Technician room
+y This is a rest room with facility of lockers to keep personal belongings. Every Emergency
+should have a designated staff room for doctors, nurses and technicians with provision
+--- Page 31 ---
+staff in smooth delivery of services. Necessary information regarding the services being
+provided in Police Control Room may be provided.
+17. Janitors Room/Housekeeping
+y It should have a basin, water facility for washing and adequate space for keeping mops,
+broom and cleaning materials. The flooring should be non-slippery and stain resistant.
+connectivity to emergency area to facilitate quick staff movement.
+y It should have multi-channel ports with facility for oxygen and suction. It should also have
+electrical points nearby for connecting various life-saving equipment and monitors.
+20. Decontamination Area
+y An area earmarked for decontaminating human beings exposed to hazardous material
+(NSE) s of the buildings, along with recommendations for detailed study and suitable
+retrofitting as found necessary.
+y Physiological Monitors: Beds in yellow zone should have access to a physiological
+monitor, which should include ECG, Non-Invasive Blood Pressure (NIBP), Temperature
+and SpO .
+outlets along with sockets. All medical gases should be internally piped through manifold
+room of the hospital, to all patient care areas.
+y Doors: All doors must be of sufficient size to accommodate and easily pass a full
+hospital bed/trolley. The main door should have the capacity to accommodate two beds
+simultaneously.
+dna
+lanoitarepO
+y Corridors: In general, the total corridor area within the Emergency should be minimized
+to optimize the use of space. Corridors should be of adequate width to allow the cross
+passage of two hospital beds or a hospital bed and linen trolley without difficulty. The
+trolleys or beds should not block corridors. There should be adequate space for free
+movement of trolleys to and fro from consulting rooms.
+y Air Conditioning: The emergency should have an air circulating system which allows
+overloading at any point can result in mishaps like electric fire hazard or can damage
+the equipment. Similarly, fluctuation in voltage also adversely affects the equipment and
+hence automatic voltage regulators which regulate fluctuating input power voltage and
+maintain constant output voltage should be provided. So, putting electrical installation is
+a specialized job and must be given due importance to ensure proper care with reduced
+should be reinforced since hospital beds, ambulance trolleys, and wheelchairs may cause
+damage to walls.
+y Floor Covering: The floor covering in all patient care areas and corridors should have
+non-slippery surface, impermeable to water/body fluids and easy to clean. The floor of the
+emergency room should be made of light-colored anti-skid vitrified tiles or natural stone
+of wide size (e.g. 2’x2’) with seamless joints. Bed stops should be fitted to the floor to
+prevent the bed head from coming into contact with and damaging fittings, monitors, etc.
+y Wall Clocks: A wall clock should be visible in all clinical and waiting areas. Time displayed
+on all clocks should be synchronized
+Patients who need to be transferred to critical service areas like HDU, ICU, PICU etc. within
+the same hospital or to the other hospital, needs a proper transport system in place. In ideal
+settings, oxygen, monitors (ECG, NIBP & SpO ) and transport ventilators (for patient require
+--- Page 39 ---
+such unforeseen incidences. Regular monitoring must be done to ensure availability
+of buffer stock of various consumables and their periodic replenishment, training of
+various stakeholders such as doctors, paramedical staff and security personnel, mock-
+drills including inter-departmental drills, adequate human resource and rapidly available
+ambulance services.
+Comprising of: Comprising of:
+y Emergency physician/Anaesthesiologists/ y Health Care Assistants
+Intensivists/doctors/MO’s y Orderlies & Porters
+y Nurses and EMTs y Guards
+y Support staff y Housekeeping & Cleaning staff
+Building
+CAPACITY BUILDING
+y The doctors, nurses, paramedics posted in Emergency, HDU, ICU needs to be trained in
+Critical & Intensive Care. Such staff that has acquired designated qualification and are
+utilizing their skills by serving in these areas can be considered for additional increment
+9 Children: Emergency triage and treatment training package, Facility Based
+management of sick children (erstwhile FIMNCI package) both participant and
+facilitators draft manual available. These packages are to be conducted for doctors
+and nurses together.
+y Hospital Management should ensure that all those working in Emergency are provided
+the course and curriculum is being achieved by the healthcare professionals in the emergency
+setup., the state and district program officers should organise a short duration training for
+emergency and critical care so that the doctors, nurses and paramedics are oriented before
+they are posted in an emergency or any other critical area like HDU/ICU etc.
+Equipment
+--- Page 45 ---
+Indicators
+To assess the quality of services being provided, following indicators may be used:
+1. Core Indicators
+(a) Proportion of red patient triaged out of the total emergency cases in a month
+(b) Proportion of CPR performed in declared dead patient out of the total declared
+(f) Proportion of red triaged patient referred to higher informed facility out of the total
+red triage emergency cases in a month
+2. Workload indicators
+9 Average number of patients attending emergency in a month.
+9 Total number of patients admitted in the hospital through emergency in a month.
+(e.g.: chest pain, shortness of breath, seizures, poisoning, animal bites, road traffic
+injuries, acute abdomen, burns etc.).
+3. Performance indicators
+9 Total CPR done in a month. (C/I for doing CPR- mutilated, beheaded, walk-in patient)
+9 Proportion of yellow triaged patient were re-triaged to red in the emergency
+• 0-1 months (data from SNCU)
+• Under 5 yrs of age
+4. Patient Service Quality Indicators
+9 Time to shifting - This indicator shows the number of patients shifted to respective
+wards/ICUs/HDUs within 8 hours of admission under concerned department out of
+regularly on a sample of patients to assess service quality. Patient satisfaction can
+also be assessed by feedback through “Mera Asptaal” application.
+9 Equity Indicators - Proportion of BPL patients managed in the Emergency.
+5. Efficiency Indicators
+The facility should measure efficiency indicators monthly ensuring state/national benchmark.
+The following indicator should be measured:
+9 Time to treatment: This indicator applies to all the patients coming to emergency.
+9 Response time of Ambulance- It’s the time between receiving the call for ambulance
+service and the ambulance arrival at the desired location.
+6. Outreach/referral indicators
+9 Percentage of referred patients without referral slips.
+9. Narcotic register
+10. Stock and indent registers for medicines and consumables
+11. Log book of emergency calls made to on call doctors (time of call, staff name and signature,
+reason for which call made, time of attendance of emergency)
+12. Attendance registers for all categories of staff.
+by in-charge/nurses/ward boy.
+y Functionality and regular cleaning of all equipment being used in Emergency for autoclave/
+washing as per indicators along with records of inventory, manufacture details, AMC/CMC
+etc.
+y Downtime of equipment & stock out rate of emergency medicines to be checked
+units and as such it is important that the capacity building of both staff needs to be undertaken
+and prioritized.
+The hospital in-charge and supervisors should also define the pathways for critical care service
+areas. This will ensure smooth functioning of hospital OTs, HDUs, ICUs, Emergency and other
+such critical care areas.
+regarding this is sent to the police. Once the patient is identified, information is
+updated in the records.
+9 After doctors’ assessment, a provisional diagnosis is entered in the Emergency card
+by the concerned doctor both for MLC and non-MLC cases.
+within five minutes of arrival for patients in the yellow zone and then every 30 minutes or
+more frequently in both red and yellow zones as per the clinical need. If there is facility,
+critically sick patients must be continuously monitored through multi-para monitors.
+y Doctor on duty, may seek specialist opinion if required.
+y In case of verbal or telephonic orders, they are duly verified and noted prior to
+y The call log of consultations taken by MO on duty from emergency in-charge or specialists is
+maintained by nursing staff on shift duty.
+y Doctors and nurses should follow ethical code of conduct and adhere to universal
+precautions.
+y Proper handover of patients with complete documentation should be done as the shift
+y Hygiene and sanitation should be maintained e.g. routine cleaning and decontamination
+of equipment after every use.
+The detailed TORs of the Emergency staff recruited at Emergency Department is placed at
+Annexure VI
+11. Medico- Legal Cases
+mass casualty and any other cases in which foul play is suspected.
+9 All the Medical officers and service providers working in the emergency department
+should be well-versed with Guidelines& Protocols for Medico-legal care for survivors/
+victims of sexual violence
+Intimation of Medico-Legal Cases to the Police:
+time. This helps in providing timely and assured services. So, with each change of the shift,
+a handing and taking over register for recording operational status of critical equipment like
+oxygen, suction, multi para monitors, ECG’s, defibrillators etc. should be in place. With change
+in the shift the nurses need to sign in the handing and taking over register. This also helps in
+ownership and accountability.
+Professionals and Clinical Establishment
+Violence against healthcare professionals at their workplace is very common now-a-days.
+Almost every doctor is worried about violence at his/her workplace, and very few doctors are
+trained to avoid or deal with such situations. It is a real concerning scenario, because violence
+in emergency care area not only hampers service delivery to the patients but is also dangerous
+Emergency
+As effective communication skill plays a key role in averting or handling such situations, it is
+imperative to impart soft skills training to the doctors as part of their medical training and hence,
+train them in interpersonal skills, so that the incidences of violence can be prevented to the
+maximum possible.
+15. Clinical protocols for common critical conditions
+Effective and efficient investigation and management of Emergencies in a timely manner
+requires availability of a team of well-trained staff, paramedics and doctors along with necessary
+infrastructure or supplies in an emergency care.
+Placed below is a table indicating some of the common emergencies categorised under various
+Heart Failure attack/Acute y Hematemesis y Severe Headache
+y Acute Pulmonary exacerbation y Ascites/Anasarca y Altered sensorium
+Embolism of COPD y Acute Gastroenteritis y Panic Attacks
+y Accelerated y Severe Respiratory with or without y Status Epilepticus/
+Hypertension/ distress- dehydration Febrile Seizures
+Hypertensive Crisis Pneumothorax etc. y Hepatic y Acute Psychoses or
+Haematological y Acute Anaphylactic Encephalopathy Extreme Agitation
+y Epistaxis y Priapism
+y Acute testicular pain/
+Torsion of testes
+--- Page 58 ---
+26. Sick neonates
+12. COPD
+27. Diarrhoea in children
+13. Pulmonary Edema
+28. CPR in an unresponsive child
+the hospital disaster plan and co-ordinated with district disaster management protocols. the
+ED plan must be a simple, flexible, comprehensive and adaptable to various disaster settings.
+1 Provider Course Manual for Doctors, National Emergency Life Support. Ministry of Health and Family Welfare [internet]2022
+[Cited 2022,June 30] Available from : https://main.mohfw.gov.in/sites/default/files/Provider%20course%20manual%20for%20
+Doctors.pdf
+--- Page 60 ---
+be utilised when needed. The emergency medical teams (EMT) from adjacent facilities if
+available can be summoned.
+y Supplies: Including equipment like monitors, defibrillators, ventilators, wheelchairs and
+trolleys and emergency medications, oxygen supply and consumables. As a principle,
+10% of equipment, medication and other sundry articles should be kept in reserve.
+Many a times, unforeseen circumstances, may cause crowding at the hospital premises causing
+alarming and potentially violent situations. Emergency Departments in particular, are a high risk
+setting for workplace violence occurring against health care workers and doctors working at
+the forefront, especially the junior doctors and residents, who bear the brunt of such events.3
+Sporadic incidents of mobs arriving at hospital premises after verbal violence between doctors
+and patients’ attendants to create nuisance have been reported from across the nation. Patient
+dissatisfaction due to inefficient service systems such as long waiting time, overcrowding, less
+staff or resources, and disagreement with the medical plan may instigate episodes of violence.
+In such situations, doctors are primarily exposed to an outburst from the patients and their
+attendants.4
+It is therefore important to have designated protocols in place so that such circumstances can
+require immediate attention; therefore, soft skills in communicating effectively to prevent
+miscommunication which may otherwise lead to verbal as well as physical violence; play an
+important role. Even in stressful situations, the attending doctors, nurses and paramedics
+should communicate and convey the patient situation and steps being taken to the attendants
+in a bid to build confidence and help prevent any untoward incident.
+to consider while planning the operationalization of emergency care services to reduce the
+risks of workplace violence through crowd management are:
+3 Singh G, Singh A, Chaturvedi S, Khan S. Workplace violence against resident doctors: A multicentric study from government
+medical colleges of Uttar Pradesh. Indian J Public Health 2019;63:143-6.
+4 Kumar M, Verma M, Das T, Pardeshi G, Kishore J, Padmanandan A. A study of workplace violence experienced by doctors and
+associated risk factors in a tertiary care hospital of south Delhi, India. J Clin Diagnostic Res 2016;10:LC06-10.
+5 Kumari A, Kaur T, Ranjan P, Chopra S, Sarkar S, Baitha U. Workplace violence against doctors: Characteristics, risk factors, and
+mitigation strategies. J Postgrad Med. 2020 Jul-Sep;66(3):149-154. doi: 10.4103/jpgm.JPGM_96_20. PMID: 32675451; PMCID:
+PMC7542052.
+mitigation techniques etc.6
+F. Reporting and Response: In case any kind of workplace violence occurs, ensuring an FIR
+is registered against the perpetrators, as well as necessary legal action is taken against
+them should be responsibility of the hospital administration. In addition to that immediate
+first aid and psychological support to the healthcare worker should be assured. Warning
+z ABCDE Assessment & Management
+z Check RBS (Correct hypoglycemia if present)
+z Focused history looking for precipitating factors
+z History of previous Diabetes & medications
+z Relevant Examination and assessing volume status
+Presents with altered mental
+status, vomiting, pain abdomen
+and dehydration
+Confirmation by:
+Assess and manage ABCDE Blood glucose>250 mg/dl
+Elderly with type II DM presenting
+with altered sensorium and
+dehydration.
+Assess and manage ABC Blood sugar usually > 600mg/dL
+wi thout metabolic acidosis and
+hour in a 60 kg patient). Monitor hourly capillary blood glucose. Aim a reduction of 50mg/dl
+every hour. Increase rate by 0.5 ml/hour if inadequate response.
+z Look for and address precipitating factors: Noncompliance, infection, MI, stroke etc.
+Check KFT every 2-4 ho urs till patient improves
+Switch to subcutaneous insulin when sensorium better,
+Look for organ dysfunction
+Identify Septic Shock as:
+z Pers istent Hypotension requiring vasopressors to maintain MAP >=65mmHg
+z Elevated Lactate levels >2mmol/l despite adequate volume resuscitation
+ABCDE Assessment and Management
+z C onsider repeat Lactate after volume resuscitation and fluid therapy to be titrated to patient
+condition.
+z Start early vasopressors (Noradrenaline) infusion if hypotension despite fluid infusion. Early
+vasopressors can be administered through a large peripheral vein with a careful watch for
+extravasation
+z Routine urine, Chest Xray, Point of care ultrasound.
+hemodynamic parameters
++ clinical & lab picture of Assess & manage ABCDE H/o acute fluid loss
+decreased tissue perfusion A- Airway patenc y & protection (diarrhea, vom iting,
+bleeding)
+1. Hemodynamics: B- ensure adequate oxygenation
+Consider shifting to
+yellow area. vision)
+Quality Indicators (from time
+YES
+of arrival)
+45-65 years 1
+≤ 45 years 0
+Risk factors ≥ 3 risk factors or history of atherosclerotic disease 2
+1 or 2 risk factors 1
+No risk factors known 0
+Troponin ≥ 3x normal limit 2
+1-3x normal limit 1
+≤ normal limit 0
+Risk factors for the atherosclerotic disease:
+ Hypercholesterolemia
+ Hypertension
+Look for:
+z Urticaria, itching, fever, chills,
+z Nausea, vomiting, diarrhoea, abdominal cramps,
+z Tachycardia, hypotension, bronchospasm and angio-oedema
+At the first sign of any of these
+Characterized by:
+z Seizures
+z PR>100, Tremors z Delirium tremens
+z Sleep disturbances z Wernicke’s
+encephalopathy
+z Anxiety/irritability
+z Korsakoff’s psychosis
+z Craving
+z Inj. Lorazepam 2mg or Inj.
+Severe body or joint 1. Respiratory
+z Dizziness
+aches, tremors, dilated depression
+pupils, sweating, PR>80, 2. Miosis z Slurred speech
+running nose, GI upset
+Switch to oral or nasogastric
+z Give maintenance of IV fluid (4ml/
+rehydration with ORS,
+kg/h)
+10ml/Kg/h up to 10hours in z Start dopamine (10mcg/Kg/min)
+cover of diuretics**
+As soon as child is stabilized start feeding
+*If profuse diarrhoea (more than 10 loose watery stools in last 24hours), repeat 15ml/Kg of fluid
+over 1 hour. ** The purpose of giving a diuretic during a blood transfusion is to prevent congestive
+heart failure from overloading the circulation with the transfusion
+FOLLOW UP VISITS
+First visit in a week then q3 monthly
+Assess control of symptoms, correct risk factors if possible
+Check and correct inhaler technique and adherence
+No improvement
+Improved
+worsening
+Magnesium sulphate (50 mg/kg/
+dose) slow IV infusion
+z Inhaled levosalbutamol
+every 4-6 hourly and z Plan transfer to CHC/DH
+plan follow up after 7  If worsening
+Good response
+days saturation
+z If worsening in 3-4 hours  Any signs of severe
+ Start oral exacerbations Follow the principle of “last in-
+prednisolone 2 mg/ z Continue levosalbutamol first out”
+27. Algorithm for management of Diarrhea in children
+Watery stool consistency and/or more than 3 stools/24 hours less than 7 days
+Assess
+Airway, Breathing, Circulation, Dehydration
+Lab investigations for: Serum Electrolytes, Kidney function
+test, Venous blood gas, stool for hanging drop, if clinically
+Assess for severity of
+Manage as hypovolemic shock
+dehydration
+Some dehydration
+No dehydration Severe dehydration
+z Oral rehydration Start rehydration by tube (or mouth) with
+z Oral rehydration solution ORS solution: give 20 ml/kg/hour for 6
+solution
+z 75 mL/kg over hours (total of 120 ml/kg)
+cordoned off for managing heavy load of patients. Regular monitoring must be done to ensure
+availability of buffer stock of various consumables; their periodic replenishment, training of
+various stakeholders such as doctors, paramedical staff; security personnel, mock-drills
+including inter-departmental drills, adequate human resource and rapidly available ambulance
+services. The hospital should also designate a nodal officer, preferably the casualty/emergency
+(1) The location of MOEFA push button fire alarm boxes. They should read the operating
+instructions.
+(2) Location of the fire extinguishers, hose reel, etc. provided on their respective floors.
+(3) The nearest exit from their work area,
+(4) Their assembly point.
+a. T wo number of earthing should be there at each electrical installation. Copper plate earthing
+should be preferred.
+b. P rovision of surge protection/suppressor should be there. Surge suppressors are rated
+according to size of voltage spike they can handle, so only units of high enough joules
+rating to protect the equipment should be used.
+Roles & Responsibilities
+1. Quick initial assessment as well as triaging of the patients coming to emergency &
+informing doctors for help and support as and when required.
+2. Guiding and supervising the work of cleaning staff, Guards & other staff, to undertake
+procedures as per protocol.
+dressing trolleys & preparation of the patients for emergency surgeries.
+8. Write the day/night reports legibly & maintain all the registers reflecting all important
+factors.
+--- Page 114 ---
+Cleaning of Once in four hours or as & when Damp Mopping, dry, Disinfect with 70%
+equipment required isopropyl alcohol/ 2% glutaraldehyde
+like monitors,
+ventilators,
+infant warmers/
+baby cribs etc or
+66 Normal saline Injection 0.9%
+67 Ondansetron Injection 2 mg/ml
+68 Oral Rehydration Salts Powder for solution As per IP
+69 Oxygen Medicinal Gas Inhalation
+70 Oxytocin Injection 5 IU in 1 ml ampoule, 10 IU/ml
+Performance Chart
+Sl. No Indicators Previous month Current month
+1 Total Number of Patients attended at
+bite cases
+8 No. of emergency surgeries done
+Sl. No. Pediatric Indicators Previous month Current month
+1 Number of under 5 detected with danger
+signs out of the total reported under 5
+Name of Patient: Age:
+Years:
+Next of kin or Person Responsible in cases involving minors – (name, Address and Telephone
+Number):
+Address:
+Dx: mg%
+AVPU: Alert/Responds to voice/Responds to pain/Unresponsive
+Dehydration: Lethargic/Irritable; Sunken eyes;
+Skin pinch normal/goes back slowly/goes back very slowly
+Clinical Priority:
+Child not responding to voice
+Lethargy/restless/irritable
+Severe Dehydration
+Urgent referrals from other
+facility
+severe acute convulsant
+malnutritio n
+Diarrhea plus any two of
+Severe
+Dehydration these: (cid:31) Make sure child is warm
+(Only in child (cid:31) Lethargy Diarrhea Plus If no severe acute malnutritio n:
+with diarrhea) (cid:31) Sunken Eye s Two Signs (cid:31) Insert IV line and begin IV fluids (RL/NS)
+(cid:31) Very slow skin pinc h Pos itive rapidly
+If severe acute malnutrition:
+if these lab tests come back elevated above
+normal limit.
+Current use of direct thrombin inhibitors or direct
+factor Xa inhibitors with elevated sensitive laboratory
+tests (such as Aptt, INR, platelet count, and ecann
+clotting time (ECT) thrombin time (TT); or appropriate
+List of Contributors
+S NO NAME AND DESIGNATION
+MOHFW
+--- Page 137 ---
+List
+Contributors
+NATIONAL & STATE EXPERTS
+--- Page 139 ---
+57. Dr Gaurav Gupta, Public health specialist, WHO Representative, India

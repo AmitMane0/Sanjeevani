@@ -1,0 +1,132 @@
+======================================================================
+  Sanjeevani Health Dataset - Document Text Extract
+======================================================================
+  Source: ICMR
+  Title: Consensus Guidelines: Febrile Child in Emergency Department
+  URL: https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952338_paediatrics_fever_in_children.pdf
+  Topics: Fever, Emergency warning signs (red flags), Symptom assessment, Referral recommendations, Maternal and child health
+  Extracted: 2026-07-21 07:22:29
+======================================================================
+
+--- Page 1 ---
+Department of Health Research
+Ministry of Health and Family Welfare, Government of India
+Standard Treatment Workflow (STW) for the Management of
+FEVER IN CHILDREN
+ICD-10-R50
+FEVER IS Core (rectal) temperature ≥ 38.0ºC (100.4ºF) or axillary temperature > 37.5ºC (100.4ºF).
+EXAMINATION CLUES TO A SPECIFIC DIAGNOSIS
+Vital signs: Temp, HR, RR, BP, CFT Fever + respiratory symptoms:
+Fever duration • Cough, runny nose: URTI
+• Membrane over tonsils/pharynx:
+Diphtheria
+Appearance: Sick, toxic, lethargic, irritable, • Paroxysmal cough: Pertussis like illness
+inconsolable, dehydrated • Barking cough:
+Localizing symptoms of: RTI, UTI, GI
+Laryngotracheobronchitis/ croup
+tract infection, CNS infection
+General Examination:
+• Ear, nose, throat Fever + rash
+• Red maculopapular rash: Measles,
+• Rash (petechieae, macules, papules,
+WHAT Rash, joint symptoms, skin/ soft Rubella, Dengue.
+vesicles, nodules, polymorphic)
+• Fine generalized maculopapular rash
+TO ASK? tissue swelling or redness
+• Lymphadenopathy with systemic dysfunction/shock:
+• Skin (pustules, pyoderma, impetigo, Meningococcemia.
+• Itchy erythematous macules evolving
+cellulitis)
+to clear vesicles: Varicella
+Vaccination within 24 hours, • Joints
+drug/ toxin exposure • Genitalia (for erythema, tenderness, edema)
+• Bones
+Fever + other symptoms:
+• Parotid gland swelling: Mumps
+Family/ neighbourhood • Arthritis: Consider Chikungunya,
+acute rheumatic fever, JIA
+history of similar illness Systemic Examination
+• Strawberry red tongue, skin peeling,
+• Chest auscultation, abdominal palpation, lymphadenopathy, conjunctival
+CNS, CVS injection: Kawasaki disease
+INVESTIGATION OF THE FEBRILE CHILD
+(Consider if one or more of the following are warranted. Perform investigations only where result impacts management)
+<7 DAYS AND LOCALIZING <7 DAYS AND NON >7 DAYS AND FEVER ALONE >7 DAYS AND LOCALIZING
+<7 DAYS FEVER ALONE
+Fever < 7 days SYMPTOMS PRESENT SPECIFIC SYMPTOMS OR WITHOUT LOCALIZING SYMPTOMS PRESENT
+SYMPTOMS
+ESSENTIAL: ESSENTIAL: As given in the ESSENTIAL: As given before ESSENTIAL: All mentioned in ESSENTIAL: All investigations
+If fever <72 hours and first box Essential & Desirable list in the mentioned in the prior
+child not looking sick: No DESIRABLE: As given prior boxes. Additionally boxes
+investigations before. Additionally consider Widal test.
+DESIRABLE:All investigations
+If fever >72 hours, DESIRABLE: As given in consider: serology for DESIRABLE: Consider Mantoux
+mentioned in the prior consider: TLC, DLC, P.S for the first box + consider: specific viral infection, test, ultrasonography
+boxes. Additionally consider:
+leukocyte (Clean-catch) urine rapid antigen test for
+serology for Brucella, CMV,
+morphology, malarial microscopy & culture, malaria, NS1 antigen and
+Herpes, Japanese
+parasite & platelet count chest Xray, CSF analysis dengue IgM antibody, OPTIONAL: As given before.
+encephalitis. CT scan in
+blood culture, serology Additionally consider:
+deep seated abscess or lung
+DESIRABLE: Rapid for scrub typhus Ultrasonography of abdomen,
+abscess, Bone marrow
+antigen test for malaria, OPTIONAL: As given in the chest, pericardium, joint(s),
+examination, ANA profile,
+NS1 antigen and dengue first box + consider: abscess, lymph node clusters,
+IgM antibody, blood ultrasonography, throat/ OPTIONAL: As given before parotid gland etc, for HIV serology, PET scan.
+culture pharyngeal swab, pus microscopy, Xpert MTB RIF
+assay, Mycobacterial culture.
+aspiration. OPTIONAL: All
+OPTIONAL: C reactive Consider: bone marrow,
+investigations mentioned in
+protein, procalcitonin ANA-profile, HIV serology,
+the prior boxes
+echocardiography, CT PET scan.
+MANAGEMENT
+STEP1 STEP2 STEP3 STEP4 STEP5
+INITIAL ASSESSMENT AND CONSIDER HOSPITALIZATION CONSIDER REFERRAL TO
+STABILIZATION FOR OBSERVATION/ TERTIARY CARE CENTRE EMPIRIC MANAGEMENT CONSIDER DISCHARGE WHEN
+MANAGEMENT IN
+Manage urgent issues • All neonates (after appropriate • Consider based on • Afebrile > 48 hours or
+• Decrease body • Young infants with toxic stabilization and/or likely diagnosis, fever is showing
+temperature with appearance. initial management) : sickness status, and defervescence
+Paracetamol (15mg/kg • Severe malnutrition, toxic • Need for intensive care availability of • Feeding well
+by any route) and/or appearance, inability to • Complex multi-system investigation facilities. • Presenting symptoms (in
+hydrotherapy. feed, lethargy, irritability, disease. • Empiric treatment addition to fever)
+• Manage any dehydration, etc. • Confirmed should be tailored resolved/resolving
+life-threatening issue. • >14 days illness without complications of the based on • Physician is satisfied that
+• Consider first dose diagnosis. primary illness subsequently available further care can be
+antibiotic in suspected • Any reason deemed by investigation reports & continued on
+meningitis, severe the treating physician. local antimicrobial ambulatory basis
+pneumonia, or severe sensitivity. • Duration of i.v antibiotic
+malnutrition. • Anti tuberculosis therapy is completed
+• Consider anti-malarial in treatment (ATT)
+suspected malaria should not be started
+on empiric basis
+except in suspected
+TBM
+ABBREVIATIONS
+ANA: Anti-nuclear antibody CSF: Cerebro-spinal fluid HR: Heart rate RTI: Respiratory tract infection
+BP: Blood pressure CT: Computed tomography JIA: Juveline idiopathic arthritis TLC: Total leukocyte count
+CFT: Capillary filling time DLC: Differential leukocyte count PET: Positron emisison tomography URTI: Upper respiratory tract infection
+CMV: Cytomegalovirus CVS: Cardiovascular system PS: Peripheral smear UTI: Urinary tract infection
+CNS: Central nervous system GI: Gastro-intestinal RR: Respiratory rate
+KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES
+REFERENCES
+1. World Health Organization. Integrated Management of Childhood Illness: distance learning course.
+http://apps.who.int/iris/bitstream/handle/10665/104772/9789241506823_Module-5_eng.pdf;jsessionid=942F89F89671BA396EC7F46C9B5C1158?sequence=7
+2. Mahajan P, et al. Consensus Guidelines on Evaluation and Management of the Febrile Child Presenting to the Emergency Department in India. Indian Pediatr 2017; 54: 652-60.
+3. World Health Organization 2015. Government of India National Guidelines for Clinical Management of Dengue Fever.
+4. Kliegman RM (ed). Nelson Textbook of Pediatrics 20th edition, 2016.
+October/
+This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and
+are based on expert opinions and available scientific evidence. There may be variations in the management of an individual patient based on his/her specific condition, as decided by
+the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information.
+© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India.
+
+======================================================================
+  END OF DOCUMENT
+======================================================================

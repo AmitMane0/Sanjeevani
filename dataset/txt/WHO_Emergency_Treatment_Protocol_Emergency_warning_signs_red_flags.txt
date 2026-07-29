@@ -1,0 +1,1344 @@
+======================================================================
+  Topic: Emergency warning signs (red flags)
+======================================================================
+  Source Document: Standard Treatment Protocol of Emergency Health Service Package
+  Source: WHO
+  Document URL: https://cdn.who.int/media/docs/default-source/nepal-documents/hss_nepal/standard-treatment-protocol-of-emergency-health-service-package.pdf
+  Keywords: emergency, red flag, warning sign, life-threatening, critical, urgent, danger, emergency department, triage, red flags, escalation, immediate, critical care
+  Extracted: 2026-07-21 07:25:10
+======================================================================
+
+--- Page 1 ---
+STANDARD TREATMENT
+PROTOCOL OF EMERGENCY
+HEALTH SERVICE PACKAGE
+GOVERNMENT OF NEPAL
+ACKNOWLEDGEMENT
+I feel honoured to pen down a few words of appreciation for the commendable act of developing
+this Standard Treatment Protocol of Emergency Health Service Package (EHSP), a landmark step
+in managing emergency conditions in Nepal.
+It is pragmatic to make necessary amendments to establish citizens’ access to free basic health
+services and emergency health services by making them regular, effective, qualitative, and
+readily available. As legal provisions are enacted by Federal Parliament, the published Public
+Health Service Act 2018 and Public Health Service Regulation 2020 act as guiding documents for
+health facilities to provide emergency health care services. I am highly thankful to each and every
+individual who worked persistently to develop this document. I would like to acknowledge all
+subject experts and representatives of the Curative Service Division for their invaluable feedback
+--- Page 6 ---
+STANDARD TREATMENT PROTOCOL OF EMERGENCY HEALTH SERVICE PACKAGE
+--- Page 7 ---
+FOREWORD
+I feel privileged to put some words on Standard Treatment Protocol of Emergency Health
+Service Package. The constitution of Nepal has promulgated health as a fundamental human
+right of the people and has stated in Part 3 article 35, that “Every citizen shall have the right to
+free basic health services from the State and no one shall be deprived of emergency health
+services.” The Public health service regulation 2020 has defined emergency health services
+as guided by Public health service act 2018. This Standard Treatment Protocol of Emergency
+Health Service Package is a milestone in strengthening readiness of health institutions to
+deliver quality emergency health care services. There were a series of consultative workshops
+at different levels while drafting and finalizing this protocol.
+In this regard, I would like to acknowledge the support and guidance of the Secretary of
+Sambhajirao Pandav, Dr. Md. Khurshid Alam Hyder, Dr. Khin Pa Pa Naing and Ms. Kimat
+Adhikari is praiseworthy. Similarly, I am grateful to the contribution of different independent
+emergency experts and health development partners for their valuable feedback and
+support.
+Date: 2078, Jestha
+--- Page 8 ---
+CORE WORKING TEAM
+This document is an English version of the Standard Treatment Protocol of Emergency
+Health Service Package. The following core working team contributed regularly in the
+development of the treatment protocol.
+Curative Service Division, Department of Health Services
+1. Dr. Madan Kumar Upadhaya, Director
+2. Dr. Tara Nath Pokhrel, (Immediate Director, CSD)
+3. Dr. Narendra K. Khanal, Senior Consultant Medical Generalist
+4. Dr. Prakash Budhathoki, Senior Consultant Dental Surgeon
+Independent Consultants, Nepal Public Health Research and Development Center
+(PHRD Nepal)
+1. Dr. Olita Shilpakar, Senior Consultant Emergency Physician, Team Leader
+2. Dr. Senendra Raj Upreti, Expert Reviewer
+3. Prof. Dr. Abhinav Vaidya, Public Health Expert
+ABBREVIATIONS X
+BACKGROUND 1
+Definition of Emergency Health Services 1
+Rationale of the STP 2
+Development Process of the STP 3
+Assumptions made for the implementation of the STP 4
+How to use the STP 4
+ABCDE Approach in the Emergency Room 7
+Adult Basic Life Support 28
+Paediatric Basic Life Support 29
+Adult Bradycardia Algorithm 33
+Adult Post- Cardiac Arrest Care Algorithm 34
+LIST OF EMERGENCY CONDITIONS 35
+1. Respiratory Emergencies 37
+2. Cardiac Emergencies 62
+--- Page 10 ---
+ANNEXES 253
+ANNEX I: Schedule 2: Emergency Health Services 254
+ANNEX II: List of Essential Medicines 257
+Annex III: Patient Referral Form 270
+ANNEX V: Participants of Consultative TWG Meeting on STP of EHS 272
+ANNEX VI: Participants of Consultative Meeting with Subjects/
+Emergency Experts on STP of EHS 273
+ANNEX VII: Participants of Consultative Meeting with Professional
+Council and Association Members on STP of EHS 274
+--- Page 11 ---
+LIST OF FIGURES
+Figure 1 Head tilt and chin lift 10
+--- Page 12 ---
+ABBREVIATIONS
+ABC: Airway, Breathing, and Circulation
+--- Page 13 ---
+BT: Bleeding Time
+CABG: Coronary Artery Bypass Graft
+CCEEV: Cell Culture Vaccines and Embryonated Egg-based Vaccines
+CCF: Congestive Cardiac Failure
+CCU: Critical Care Unit
+CHB: Complete Heart Block
+CHF: Congestive Heart Failure
+--- Page 14 ---
+ECC: Emergency Cardiovascular Care
+ECG: Electrocardiogram
+ED: Emergency Department
+EEG: Electroencephalogram
+EHS: Emergency Health Service
+EMTC: Early Management of Trauma Course
+ENLS: Emergency Neurological Life Support
+ENT: Ear, Nose and Throat
+EPAP: Expiratory Positive Airway Pressure
+ER: Emergency Room
+ESR: Erythrocyte Sedimentation Rate
+FB: Foreign Body
+GI: Gastro-Intestinal
+GIB: Gastrointestinal Bleeding
+GPEM: General Practice and Emergency Medicine
+GRBS: General Random Blood Sugar
+GTCS: Generalized Tonic- Clonic Seizure
+--- Page 15 ---
+HIV: Human Immunodeficiency Virus
+HMIS: Health Management Information Systems
+--- Page 16 ---
+MRI: Magnetic Resonance Imaging
+MRSA: Methicillin-resistant Staphylococcus aureus
+--- Page 17 ---
+PPH: Post-partum Haemorrhage
+PPI: Proton Pump Inhibitors
+Background
+The Constitution of Nepal under the Article 35 Clause 1 mentions ‘Every citizen shall have the
+right to free basic health services from the state, and no one shall be deprived of emergency
+health services.’ The Public Health Service Act 2018 formulated to ensure the constitutional
+rights related to health, has defined “Emergency health services” as the initial and immediate
+service to be provided as it is necessary to free the lives of the persons from risk, save the
+lives or organs from being lost, whose lives are in the risky condition upon falling into
+unexpected incident or emergency condition.1 Constitutional essence of Emergency health
+services has been further addressed under Chapter 2 – Rights, Duties of Service Recipients
+and Responsibilities of Health Institutions, Article 33 of which describes establishment of
+emergency health service fund, while Article 48 of Chapter 6 describes Emergency health
+service and management. Furthermore, in the Chapter 4 of Public Health Regulation 2020,
+Rule 8 commits that ‘every health institution shall immediately provide emergency services
+to patients that have come for treatment in such institution and, if it is necessary, the patient
+shall be admitted to the hospital’, while Rule 7 ensures that ‘if the emergency health services
+required to treat the patient are not available in a given health institution, the health
+institution shall immediately provide whatever emergency health services are available, and
+after providing the reason for additional treatment, the patient shall be immediately referred
+to the most convenient health institution that provides the required services.’
+Towards this, the Ministry of Health and Population has already developed the Basic
+health services package and some basic emergency health services have already been
+incorporated in this package.
+Definition of Emergency Health Services
+Emergency Health Service is well-defined to encompass, in addition to emergency medical
+service, the service provided in response to emergency events of public health importance.2
+Emergency Medical Services (EMS), also known as ambulance services or paramedic services,
+are emergency services that provide urgent pre-hospital treatment and stabilization for
+serious illness and injuries and transport to definitive care.3 The purpose of emergency
+medical service is to stabilize patients who have a life-threatening or limb-threatening injury
+or illness.4 These services are established to essentially address the basic principles of first aid,
+i.e. preserve life, prevent further injury and damage, and promote recovery.
+2. Public Health Services Act, 2018
+3. What is EMS?". NHTSA.
+4. Emergency medical care in developing countries: is it worthwhile? Junaid A. Razzak1 & Arthur L. Kellermann2
+--- Page 20 ---
+Features of the Emergency Health Services
+The Public Health Service Regulation 2020 states the following important features
+regarding the Emergency Health Services.
+(1) Emergency health services shall be as mentioned in Schedule 2 (listed in the Annex
+I of this document).
+(2) General hospitals, specialist hospitals, specialised hospitals, teaching hospitals
+under the Institute of Health Sciences and other teaching hospitals shall provide
+emergency health services as mentioned in Schedule 2.
+(3) Ayurveda service centres, specialist Ayurveda hospitals and homeopathy hospitals
+shall provide emergency health services as per their related medical practices.
+(4) At least Primary Hospitals shall provide 24-hour emergency health services in
+accordance with this Regulation.
+(5) While providing emergency health services, priority shall be given on the basis of
+the severity of the patient’s condition.
+(6) If the emergency health services required to treat the patient are not available in a
+given health institution, the health institution shall immediately provide whatever
+emergency health services are available, and the patient shall be immediately
+referred to the most convenient health institution that provides the required
+services, with proper counselling to the patient or his/her visitor/patient party.
+(7) Every health institution shall immediately provide emergency services to patients
+that have come for treatment in such institution and, if necessary, the patient shall
+be admitted to the hospital.
+(8) Notwithstanding anything mentioned elsewhere in this Regulation, if the patient
+seeking emergency health services cannot immediately pay the expenses of the
+treatment, such patient too shall not be deprived of emergency health services.
+(9) The expenses required in delivering emergency health services as per this
+Regulation shall be paid pursuant to Section 4 of the Act.5
+Rationale of the STP
+--- Page 21 ---
+Development Process of the STP
+The STP has been developed through a series of steps. The Ministry of Health and
+Population had begun working on the issue of emergency health care right after it was
+clearly stated in the Constitution of Nepal that no citizen will be deprived of emergency
+health care. These efforts have been refined and finalized through phase-wise discussions
+with various stakeholders at different levels.
+and suggestions (members of the TWG listed in Annex V).
+Step 3: Preparation and consultative meetings/virtual with MoHP, DoHS, WHO, and
+national and sub-national experts including staffs of emergency departments
+(Participants listed in Annex VI).
+Step 4: A Consultative meeting was done to discuss the first draft of STP with DoHS,
+Annex VIII).
+Utilization of the STP
+The guidelines provided in this Standard Treatment Protocol of Emergency Health Service
+Package is expected to be useful for all health workers including nurses and doctors and
+other health-care providers, and health promoters. This can be used to:
+Support the emergency health services by developing a national standard
+treatment protocol in all health institutions.
+Ensure that all the necessary equipments and resources are available.
+--- Page 22 ---
+Assumptions made for the implementation of
+the STP
+equipment will be ensured, improved and functional.
+3. Institution with operational/ implementation plans will be developed to implement
+the STP of emergency health care.
+4. Standard Treatment Protocol of Emergency Health Service package will be oriented
+to health workers.
+5. Each health institution will provide timely emergency health care based on STP. In
+addition, as emergency health problems can occur at any time, health institutions,
+including health posts that are not open for 24 hours, will continue to coordinate
+with authority to develop mechanism to provide 24 hours emergency services.
+6. All the levels of government (federal, provincial, local) shall develop emergency
+plan and enforce it.
+How to use the STP
+The STP has been developed to fulfill the need of having a comprehensive guidance to
+health care providers while treating patients in the Emergency room.
+The ABCDE approach in the emergency room has been described.
+The management of Airway, Breathing and Circulation has been elaborated with tables,
+figures and flowcharts along with the services that are needed to be provided as per the
+levels of health facilities.
+Common emergency diseases/conditions, as outlined in the Public Health Service
+Regulations 2020 Schedule 2 is presented, and are grouped as the following:
+1. Respiratory emergencies: Shortness of breath, Acute exacerbation of chronic
+--- Page 23 ---
+3. Neurological Emergencies: Coma, Seizures, Acute CNS Infections, Cerebrovascular
+Accidents, Guillain-Barre Syndrome (GBS), Raised Intracranial Pressure
+Convulsions
+16. Miscellaneous: Anaphylaxis, Needle stick injuries, Pain management in the
+Emergency
+i. Each system starts with the commonest symptom encountered in the
+emergency room and includes:
+a. Introduction
+b. Causes
+--- Page 24 ---
+ii. Each disease/emergency condition includes:
+d. Investigations
+e. Management and disposition (shown in flowcharts)
+iii. Management of each disease/emergency condition starts with the resuscitation
+and initial management in case the patient presents in an unstable condition
+followed by the recommended pharmacological and definitive management.
+This includes doses, routes and duration of the pharmacological agent and
+the active interventions and emergency procedures. It is based on the latest
+national and international evidence-based guidelines and medical literature,
+which can be adopted by the health care provider, and bring into practice in the
+emergency room.
+iv. Competence of the health care provider, availability of resources including
+human resources, lab facilities, diagnostics, medications, infrastructure and
+unavailability of necessary resources. Patients should be referred to facilities
+where the necessary competence, diagnosis and support facilities exist after
+providing the necessary emergency services and stabilizing the patient. A
+patient referral form has been provided in the annex.
+vi. The emergency drug list, referral form, bibliography and list of participants of
+the various consultative meetings are provided in the annexes.
+--- Page 25 ---
+ABCDE Approach in the Emergency Room
+Primary survey A: Airway
+Identify life threatening Clear airway
+--- Page 26 ---
+Assessment Beware Management
+A Can the patient talk? - airway obstruction - clear mouth
+--- Page 27 ---
+Airway Management
+Airway management in the emergency department is a challenging task where prompt
+action needs to be taken to prevent morbidity and mortality. Airway compromise can
+occur as sudden or insidious and complete or partial. Airway management should be
+--- Page 28 ---
+Airway management: Basic techniques
+1. Head tilt chin lift (in non-trauma cases)
+--- Page 29 ---
+2. Jaw thrust: (in trauma cases)
+Technique:
+--- Page 30 ---
+Adjuncts
+1. Oropharyngeal airway (Guedel airway)
+--- Page 31 ---
+3. BMV (Bag and mask ventilation)
+If the patient requires ventilation assistance and more oxygen supplementation, a face mask
+--- Page 32 ---
+4. LMA (Laryngeal mask airway)
+It is a supraglottic airway device which can be used in situations with a difficult mask fit
+--- Page 33 ---
+For General hospitals and above (25-50 bedded and above)
+Advanced airway techniques:
+--- Page 34 ---
+7 P s of RSI (Rapid Sequence Intubation)
+Preparation
+--- Page 35 ---
+PIM Intubate
+Need for intubation
+--- Page 36 ---
+Breathing Management
+Once the airway has been secured, check for adequacy of breathing and oxygenation.
+--- Page 37 ---
+Steps Actions Descriptions
+4 ABG (if available) ABG if oxygen requirement is more than 5 litres per minute
+--- Page 38 ---
+Circulation Management
+Shock is an abnormality of the circulatory system that results from organ hypo perfusion
+--- Page 39 ---
+Management of hypovolemic shock
+Open two wide bore cannulas (16G)
+--- Page 40 ---
+Primary Trauma Care
+Aimed at preventing death and disability in seriously injured patients using the available
+Primary Trauma Care System
+Prevention
+Triage
+Primary survey
+Secondary survey
+--- Page 41 ---
+Identify life threatening In case of trauma:
+--- Page 42 ---
+Primary Survey
+--- Page 43 ---
+Cervical collar application
+Application of cervical collar in any case of trauma is very important where cervical injury
+--- Page 44 ---
+Secondary Survey
+Head to toe examination
+--- Page 45 ---
+Log roll
+The team leader should give commands clearly to the team so that all the rescuers
+--- Page 46 ---
+Adult Basic Life Support
+Check for danger
+Check responsiveness
+Shout for help
+--- Page 47 ---
+Paediatric Basic Life Support
+Stimulate and check responsiveness
+--- Page 48 ---
+Paediatric Cardiac Arrest Algorithm
+1. Start CPR CPR Quality
+--- Page 49 ---
+Adult Cardiac Arrest Algorithm
+--- Page 50 ---
+Adult Tachycardia with a Pulse Algorithm
+Assess appropriateness for clinical condition. Doses/Details
+--- Page 51 ---
+Adult Bradycardia Algorithm
+Assess appropriateness for clinical condition.
+--- Page 52 ---
+Adult Post- Cardiac Arrest Care Algorithm
+ROSC obtained Initial Stabilization Phase
+with feedback loop.
+• STEMI present
+- Other critical care management:
+• Unstable cardiogenic shock
+• Continuously monitor core temperature
+and Hydrogen ion (acidosis)
+additional Comatose Awake Hypokalemia/hyperkalemia
+emergent • TTM Other critical care Hypothermia
+activities • Obtain brain CT management Tension Pneumothorax
+• EEG monitoring Tamponade, cardiac
+Toxins
+• Other critical care
+Thrombosis, Pulmonary
+management
+--- Page 53 ---
+LIST OF EMERGENCY
+CONDITIONS
+--- Page 54 ---
+--- Page 55 ---
+1 RESPIRATORY EMERGENCIES
+Shortness of Breath
+Common presenting feature in the emergency which can be life threatening.
+It is an unpleasant awareness of sensation of breathing.
+Causes
+--- Page 56 ---
+History Physical examination
+Onset: Vitals : check for tachycardia, tachypnea, fever,
+--- Page 57 ---
+Acute exacerbation of chronic obstructive pulmonary disease
+(COPD)
+--- Page 58 ---
+AE of COPD
+Initial assessment Maintain ABC
+--- Page 59 ---
+Bronchial Asthma
+Chronic inflammatory disorder with airway hyper responsiveness characterized by
+--- Page 60 ---
+--- Page 61 ---
+Adults and adolescents 12+ years asthma management
+Assess→ Adjust→ Review response
+--- Page 62 ---
+Pneumonia
+Pneumonia is the acute inflammation of the lung parenchyma distal to terminal bronchioles.
+--- Page 63 ---
+Community acquired pneumonia (CAP)
+Initial assessment +
+--- Page 64 ---
+Note: Levofloxacin is used with caution in the treatment of lower respiratory tract
+infections since it is included in the Tuberculosis guideline for Isoniazide resistant and
+--- Page 65 ---
+Aspiration Pneumonia
+Pneumonic consolidation in which there is destruction of lung parenchyma by
+--- Page 66 ---
+Initial Assessment +
+--- Page 67 ---
+Pneumothorax
+Pneumothorax is the collection of air in the pleural cavity.
+between lung and pleura pleural space and pleura persists.
+seals as lung collapses. bronchus doesn’t close Acts as a one-way valve.
+(bronchopleural fistula) Important emergency condition.
+Clinical Features
+Symptoms Signs
+--- Page 68 ---
+Initial assessment
+--- Page 69 ---
+Hemoptysis
+Hemoptysis is the coughing up of blood from the respiratory tract.
+≥ 500ml of blood over 24 hrs. or,
+≥ 100ml per hour
+It is a life-threatening emergency and can cause death immediately.
+Causes:
+Pulmonary tuberculosis (most common in our country)
+--- Page 70 ---
+Aim: Hb>10gm %, SBP>90mmhg
+If bleeding persists
+Urgent referral/ surgical
+intervention
+Bronchoscopy
+--- Page 71 ---
+Acute Pulmonary Embolism
+Acute Pulmonary embolism is a form of venous thromboembolism causing obstruction
+--- Page 72 ---
+Modified Well’s scoring for clinical assessment of suspected PE
+Parameter Points
+--- Page 73 ---
+--- Page 74 ---
+Acute Mountain Sickness
+High Altitude Pulmonary Edema (HAPE)
+--- Page 75 ---
+Resuscitation Maintain ABC
+--- Page 76 ---
+High Altitude Cerebral Edema (HACE)
+Cerebral edema that occurs during rapid ascent to high altitude without prior
+--- Page 77 ---
+--- Page 78 ---
+Acute Respiratory Failure
+Inadequate gas exchange in the lungs causing fall of PaO< 60mm Hg resulting in tissue
+--- Page 79 ---
+Acute Respiratory Distress Syndrome (ARDS)
+ARDS Berlin Definition
+--- Page 80 ---
+2 CARDIAC EMERGENCIES
+Chest pain
+--- Page 81 ---
+Symptoms of potentially life threatening causes of chest pain
+Classification
+--- Page 82 ---
+Acute Coronary Syndrome
+The term ACS applies to patients with suspicion of myocardial ischemia. It includes a
+--- Page 83 ---
+Unstable Angina/ NSTEMI
+Often described together as NSTE- ACS
+--- Page 84 ---
+Risk Stratification: (TIMI Score)
+a) Age ≥ 65 years
+--- Page 85 ---
+Acute Myocardial Infarction
+A clinical syndrome characterized by sudden onset of severe chest pain due to complete
+--- Page 86 ---
+Figure 15. Acute anterior wall myocardial infarction
+Figure 16. Acute inferior wall myocardial infarction
+--- Page 87 ---
+2) Cardiac enzymes:
+• CPK- MB
+• Ejection fraction: Normal or reduced
+Management:
+a) Emergency management
+1) Maintain ABC
+2) Administer oxygen to maintain SpO> 90%
+--- Page 88 ---
+b) Reperfusion therapy
+1) PCI (Immediate referral after stabilization)
+2) Thrombolysis
+Indication
+--- Page 89 ---
+Cardiac Arrhythmias
+Tachyarrhythmia
+--- Page 90 ---
+Sinus Tachycardia
+A heart rate of > 100 bpm is known as sinus tachycardia.
+--- Page 91 ---
+Atrial Flutter
+It is a type of supraventricular tachycardia caused by re- entry circuit within the right
+--- Page 92 ---
+Atrial Fibrillation
+AF is the most common sustained arrhythmia.
+--- Page 93 ---
+Figure 17. Atrial fibrillation with fast ventricular rate
+Rate Control
+--- Page 94 ---
+Rhythm Control
+1. DC cardioversion
+Done in emergency situation in hemodynamically unstable patients.
+DC synchronized cardioversion with 100 J biphasic shock.
+If DC shock fails, attempt further with 200 J
+--- Page 95 ---
+Paroxysmal Supraventricular Tachycardia (PSVT)
+It is a narrow complex tachycardia that occurs and ends suddenly originating in the heart
+--- Page 96 ---
+Management
+1. Hemodynamically unstable patient:
+--- Page 97 ---
+Ventricular Tachycardia
+It is a wide complex tachyarrhythmia characterized by QRS > 120 ms.
+--- Page 98 ---
+1. Hemodynamically unstable patients
+--- Page 99 ---
+Ventricular Fibrillation
+It is the most important shockable cardiac arrest rhythm. Rapid irregular uncoordinated
+contraction of the ventricles resulting in immediate loss of cardiac output and can be fatal.
+ECG findings
+Rate >150bpm
+--- Page 100 ---
+Figure 19. Complete heart block
+--- Page 101 ---
+Acute Pulmonary Edema
+Life threatening emergency characterized by rapid onset of breathlessness due to
+accumulation of fluid in alveolar and interstitial spaces of lung
+‘Flash’ pulmonary edema = Dramatic form of acute decompensated heart failure
+--- Page 102 ---
+Immediate management a) Maintain airway
+b) Oxygen via facemask (60-
+Initial assessment + 100%) @ 5-10litres/minute
+--- Page 103 ---
+Cardiac Tamponade
+Rapid accumulation of fluid in the pericardial cavity causing decrease in cardiac output
+--- Page 104 ---
+Cardiogenic Shock
+Persistent severe hypotension with SBP less than 90 mmHg due to diseases of heart or
+--- Page 105 ---
+Hypertensive Emergencies
+Classification Blood Pressure range
+Stage 1 (140-159)/(90-99) mmHg
+Stage 2 ≥160/100 mmHg
+Hypertensive Urgency (Severe Hypertensive Emergency
+asymptomatic hypertension)
+SBP ≥ 180 mmHg SBP ≥ 180 mmHg
+DBP ≥ 120 mmHg DBP ≥ 120 mmHg
+No target organ damage Target organ damage- life threatening
+Clinical Features of hypertensive emergency:
+Headache, vomiting, focal neurological deficit
+Chest pain, palpitation, dizziness
+--- Page 106 ---
+Hypertensive Emergency
+2) IV access
+--- Page 107 ---
+3 NEUROLOGICAL EMERGENCIES
+Coma
+--- Page 108 ---
+Coma/ Unconscious patient
+- ABG
+- Toxicology screening
+If etiology not identifiable immediately:
+CT- Head
+Structural causes identified
+--- Page 109 ---
+Seizures
+Patient with seizures
+Thiamine 200mg IV stat) respiratory depression)
+- Eclampsia (Inj. Magnesium C: IV access/obtain blood
+Immediate
+sulphate) samples
+--- Page 110 ---
+Acute CNS infections
+Meningitis Encephalitis
+--- Page 111 ---
+1. Resuscitation
+--- Page 112 ---
+Meningitis
+Suspicion of meningitis
+--- Page 113 ---
+Cerebrovascular accident (CVA)
+CVA is defined as rapid onset of neurological deficit due to sudden impairment of
+--- Page 114 ---
+i. Maintain ABC
+--- Page 115 ---
+CVA
+- Maintain ABC
+--- Page 116 ---
+Guillain Barre Syndrome (GBS)
+GBS is an acute neuropathy causing weakness of limbs and areflexia.
+Investigations:
+CSF analysis: Increased protein, normal cell count (Albuminocytological dissociation)
+1. Immediate management
+Resuscitation: Maintain ABC
+Watch for signs of respiratory muscle paralysis:
+--- Page 117 ---
+A: Maintain Airway
+--- Page 118 ---
+Raised intracranial pressure (ICP)
+ICP higher than 20 mmHg is considered as raised ICP.
+Early sign of herniation: Unilateral pupillary dilatation
+Late signs of herniation: Bradycardia, hypertension, irregular respiration
+Danger sign: stupor or coma
+Maintain ABC
+--- Page 119 ---
+4 GASTROINTESTINAL EMERGENCIES
+Abdominal pain
+--- Page 120 ---
+Differential diagnosis of acute abdominal pain by location:
+Diffuse pain
+--- Page 121 ---
+History:
+Pain: Onset, provocative/ palliative factors, quality, radiation, associated symptoms,
+--- Page 122 ---
+Acute Gastritis
+Gastritis is the inflammation of gastrointestinal mucosa.
+--- Page 123 ---
+--- Page 124 ---
+Acute Gastroenteritis
+A very common emergency condition caused by the consumption of contaminated food
+or water.
+Common pathogens:
+- Entamoeba
+histolytica
+Danger signs:
+Watch for features of shock
+Tachycardia, hypotension, cold clammy extremities
+--- Page 125 ---
+Initial assessment and Resuscitation (ABC)
+--- Page 126 ---
+Gastrointestinal Bleeding (GIB)
+GI bleeding: Intraluminal blood loss anywhere from oropharynx to anus.
+--- Page 127 ---
+Peptic Ulcer Bleed
+Immediate management
+Initial assessment + resuscitation (ABC)
+--- Page 128 ---
+Oesophageal Variceal Bleeding
+--- Page 129 ---
+Lower GI bleeding
+Bright red bleeding PR
+--- Page 130 ---
+Fulminant Hepatic Failure
+Rapid deterioration in liver function with neuropsychiatric manifestations developing
+--- Page 131 ---
+Initial assessment + Maintain ABC
+--- Page 132 ---
+Acute Appendicitis
+Appendicitis is the painful inflammation of the vermiform appendix.
+--- Page 133 ---
+Initial assessment + Resuscitation
+--- Page 134 ---
+Acute Cholecystitis
+Cholecystitis is the inflammation of the gall bladder.
+Murphy’s sign: right upper quadrant tenderness on inspiration
+Acute cholecystitis: usually related to gallstone
+Acalculous cholecystitis: not associated with gallstone, seen in critically ill
+Diagnosis (Any two of the three):
+1. Increase in total leucocyte counts
+--- Page 135 ---
+--- Page 136 ---
+Acute Pancreatitis
+It is the acute inflammation of pancreas. Identifying patients with severe acute pancreatitis
+--- Page 137 ---
+--- Page 138 ---
+Strangulated / Obstructed Hernia
+Hernia is defined as an abnormal protrusion of a viscous or a part of a viscous through an
+--- Page 139 ---
+Resuscitation
+Inj. Metronidazole 500mg IV stat
+Admission/ refer to surgical team
+Emergency surgical intervention
+--- Page 140 ---
+Intestinal Obstruction
+--- Page 141 ---
+--- Page 142 ---
+Hollow Viscous Perforation
+Perforation of any segment of the gastrointestinal tract.
+--- Page 143 ---
+--- Page 144 ---
+Peritonitis
+Inflammation of the peritoneum due to various causes. It is a surgical emergency so
+prompt action need to be taken to avoid life threatening complications.
+--- Page 145 ---
+--- Page 146 ---
+5 GENITOURINARY EMERGENCIES
+Hematuria
+--- Page 147 ---
+Renal Colic
+Renal colic is the pain caused by obstruction of urinary tract due to renal calculi.
+--- Page 148 ---
+--- Page 149 ---
+Acute Retention of Urine
+Acute retention of urine is the inability to pass urine due to obstruction in the flow of
+--- Page 150 ---
+--- Page 151 ---
+Testicular Torsion
+It is a urological emergency.
+It is a condition wherein the testis rotate in its axis compromising its blood supply.
+It should be intervened as soon as possible within 12-24 hours to prevent gangrene.
+- Keep NPO
+Disposition Admission/ Urosurgery consultation
+Emergency exploration
+--- Page 152 ---
+Para phimosis
+Inability to cover or place back the glans due to retracted prepucial skin.
+If manual reduction fails
+Refer to surgery
+Emergency dorsal slit
+--- Page 153 ---
+GYNAECOLOGY AND OBSTETRICAL
+EMERGENCIES
+--- Page 154 ---
+Ectopic Pregnancy
+Classic triad of ectopic pregnancy A: maintain airway
+--- Page 155 ---
+Antepartum Haemorrhage
+Bleeding per vagina after 22 weeks of pregnancy but before the birth of the baby is
+--- Page 156 ---
+Resuscitation A: Maintain airway
+--- Page 157 ---
+Ruptured Uterus
+Dissolution in the continuity of the uterine wall any time beyond 28 weeks of pregnancy
+--- Page 158 ---
+--- Page 159 ---
+Pregnancy Induced Hypertension (PIH)
+PIH is defined as hypertension that develops as direct result of the gravid state.
+--- Page 160 ---
+Mild pre-eclampsia Severe pre-eclampsia/eclampsia
+--- Page 161 ---
+Obstructed Labour
+Obstructed labour is the labour in which the presenting part of the fetus cannot progress
+--- Page 162 ---
+--- Page 163 ---
+Postpartum Haemorrhage (PPH)
+PPH is an important emergency condition. It is defined as the amount of blood loss in
+excess of 500ml following the birth of baby.
+Types:
+--- Page 164 ---
+Post Partum Haemorrhage (PPH)
+Immediate Call for extra help
+management: Maintain ABC
+Initial assessment+ Open 2 wide bore
+--- Page 165 ---
+Management of 4 “T”s:
+Trauma:
+Traction:
+In case of uterine inversion, try to push the uterus gently back into position
+If replacement attempts fail, emergency surgical intervention needed
+Thrombosis:
+If evidence of coagulation disorders, transfuse blood and blood products if bleeding
+--- Page 166 ---
+Puerperal pyrexia
+It is defined as the rise of temperature reaching 100.4 degrees Fahrenheit (38oC) or more
+--- Page 167 ---
+Puerperal Pyrexia
+Initial assessment + Airway: secure airway
+--- Page 168 ---
+Hyperemesis Gravidarum
+Severe intractable form of vomiting in pregnancy affecting the wellbeing of both
+--- Page 169 ---
+--- Page 170 ---
+7 ORTHOPEDICS AND TRAUMA
+Head Injury
+--- Page 171 ---
+Primary survey + Maintain ABCD
+(Avoid dextrose containing fluids)
+D: Disability If GCS <8 airway
+compromise, immediate intubation
+Reassessment
+If unstable, continue 1 Log roll
+--- Page 172 ---
+Abdominal and Pelvic Injuries
+Abdominal and pelvic injury is a cause of potentially preventable deaths, however, it can
+--- Page 173 ---
+(Avoid if blood in urethral meatus)
+Surgical intervention
+Emergency exploratory
+laparotomy
+Shock despite
+--- Page 174 ---
+Chest Injuries
+Approximately 25% of deaths due to trauma are attributed to chest injury. These injuries
+--- Page 175 ---
+Primary Survey + Maintain ABCD
+--- Page 176 ---
+Musculoskeletal Injuries
+Fractures
+--- Page 177 ---
+--- Page 178 ---
+Compartment Syndrome
+It is a condition where the circulation within a closed compartment is compromised by
+--- Page 179 ---
+Primary survey + Maintain ABCDE
+Pain management If unstable
+Inj. Paracetamol 1gm IV stat or
+Inj. Fentanyl 50mcg IV stat or Urgent fasciotomy
+Inj. Morphine 5mg IV stat
+Remove any constricting padding.
+--- Page 180 ---
+Traumatic Amputation
+Traumatic amputation may cause a significant threat to life and the survival of the
+- Wrap it further in a sterile moist towel.
+- Place in a plastic bag, keep it in crusted ice but avoid freezing.
+- Refer immediately for definitive care.
+NOTE: only clean cut amputation can be salvaged.
+--- Page 181 ---
+Dental Emergencies
+Toothache/ Odontalgia
+Toothache is a common problem encountered around the world which can even present
+as a dental emergency as per the severity of the pain.
+Non-traumatic Traumatic
+--- Page 182 ---
+Initial assessment + Resuscitation Maintain ABC
+--- Page 183 ---
+Dental fractures
+Ellis Classification:
+Class Characteristics On examination Treatment
+Temporomandibular Joint (TMJ) Dislocation
+TMJ consists of the articulation of temporal and mandibular bones. TMJ dislocation is a
+common condition encountered in the emergency room which needs to be addressed
+immediately by the emergency physician. Anterior dislocation of TMJ is the commonest
+condition.
+--- Page 184 ---
+Clinical Features:
+The patient presents with the complaint of inability to close the mouth fully and
+If failure to reduce or
+If severe pain post reduction, suspect fracture
+Discharge with instruction: Urgent referral to dental surgeon
+1. Avoid extreme opening of jaw (3 1. TMJ dislocation with fracture
+weeks) 2. Failure to reduce after multiple
+--- Page 185 ---
+Gum Bleeding
+Bleeding gums are the most common symptoms of gum disease, however frequent
+--- Page 186 ---
+8 METABOLIC EMERGENCIES
+Hypokalemia
+--- Page 187 ---
+Hyperkalemia
+Hyperkalemia : Serum potassium >5.5 mEq/L
+Serum potassium >6.5 mEq/L = Emergency (Due to risk of arrhythmia)
+1. Excessive intake
+--- Page 188 ---
+--- Page 189 ---
+Hyponatremia
+Normal serum sodium: 135-145 mEq/L
+--- Page 190 ---
+--- Page 191 ---
+Treatment of severe symptomatic hyponatremia
+1. Infusion
+--- Page 192 ---
+Hypoglycemia
+Hypoglycemia is also known as low blood sugar. It is a fall in blood sugar level
+--- Page 193 ---
+Resuscitation and initial assessment Maintain ABC
+--- Page 194 ---
+Diabetic Ketoacidosis (DKA)
+DKA is a metabolic emergency and an acute life threatening complication of
+diabetes.
+Commonly occurs in type 1 diabetes mellitus but it is not uncommon in type 2
+--- Page 195 ---
+--- Page 196 ---
+Acute Adrenal Crisis
+Acute adrenal crisis is the sudden decline of adrenal cortical function characterized by
+shock. It is a medical emergency.
+Pain abdomen, nausea, vomiting
+--- Page 197 ---
+9 OCULAR EMERGENCIES
+Foreign Body Eye
+Common ocular emergency
+Foreign body- Husks, sand, twigs
+o Tab. Paracetamol 500mg PO stat and QID,or
+o Tab Ibuprofen 400mg PO stat and TDS
+Refer immediately if FB in cornea or conjunctiva (Start Ciprofloxacin eye drops)
+Sudden loss of vision
+Sudden painless LOV Sudden painful LOV
+--- Page 198 ---
+Chemical Injuries
+Chemical injuries are considered as the most important ocular emergency. Two
+important types of ocular burns have been encountered as follows.
+Alkali burns Acid burns
+penetration into the tissues. tissues.
+1. Immediate and thorough wash / irrigation with saline or clean water.
+2. Mechanical removal of contaminant.
+3. Topical antibiotics: Ciprofloxacin eye drops, Ofloxacin eye drops
+--- Page 199 ---
+Ocular Acid/Alkali burns
+--- Page 200 ---
+10 ENT EMERGENCIES
+Epistaxis
+Epistaxis or nose bleeding is a common ENT emergency.
+Trauma, blood dyscrasias, anticoagulation therapy, hypertension.
+--- Page 201 ---
+First Aid
+Bleeding Stops Treatment of causes Bleeding continues
+• Discharge • Coagulopathy • Nasal preparation to visualize
+• Explain danger signs • Trauma bleeding point
+Yes
+• Chemical cauterization • Anterior nasal packing*
+--- Page 202 ---
+Foreign Body (ENT)
+• Fullness • Unilateral foul • Difficulty in swallowing
+• Pain smelling discharge • Painful swallowing
+• Hearing loss • Blocked nostril ± • Immediately refer if
+• Tinnitus Epistaxis - H/O choking coughing
+- Chest /E: wheezes
+--- Page 203 ---
+11 BURNS
+Thermal Burns
+Thermal burns are encountered by the emergency physician very commonly. The
+severity of the burns, the presence of inhalation injury, the patient’s comorbid condition
+and acute organ failure are the factors that influence the prognosis.
+--- Page 204 ---
+Evaluation of external of burns (burn size):
+Rule of Nine:
+--- Page 205 ---
+Calculation of fluid for Fluid Resuscitation: (Reference: ATLS 10th edition)
+Adult patients with deep-partial and full-thickness burns involving more than 20% of the
+--- Page 206 ---
+Airway
+--- Page 207 ---
+Electrical and Lightening Injury
+Electrical injuries occur due to accidental touching of live wires in the household or
+lightening causing cardiac or respiratory arrest.
+Alternating current (AC):
+- More dangerous than direct current (DC)
+- Household power supply
+- Cause tetanic contraction of muscles
+--- Page 208 ---
+Electrical/ Lightening injuries
+- Turn off the source of electricity
+--- Page 209 ---
+12 MENTAL HEALTH EMERGENCIES
+Alcohol intoxication
+--- Page 210 ---
+A: Secure airway
+--- Page 211 ---
+Alcohol Use Disorders
+Alcohol use disorder is an important public health concern.
+--- Page 212 ---
+Alcohol Withdrawal Syndrome
+- Tab. Diazepam 10 mg PO - Inj. Diazepam 10 mg IV stat (repeat 5-15
+TDS for 5 days, OR min)
+- Tab. Chlordiazepoxide 25-75 *Watch for danger signs: respiratory
+mg PO TDS for 5 days depression, decrease in GCS
++ - Inj. Thiamine 200mg IV stat / TDS
+--- Page 213 ---
+Clinical institute withdrawal assessment scale for alcohol revised (CIWA- Ar)
+Clinical Features Score
+--- Page 214 ---
+Moderate 3
+--- Page 215 ---
+Moderate paresthesias 3
+--- Page 216 ---
+Anxiety Disorder
+A commonly encountered disorder with which patients present to the emergency.
+Symptoms:
+(Symptoms present on most days for several weeks to months)
+--- Page 217 ---
+Conversion Disorder
+It is defined as an alteration or loss of physical function as a result of expression of an
+--- Page 218 ---
+Initial assessment + resuscitation
+--- Page 219 ---
+Depressive Disorder
+Depression is a disorder of mood (emotion).
+--- Page 220 ---
+Initial management and Maintain
+--- Page 221 ---
+Acute Psychosis
+Diagnostic criteria
+--- Page 222 ---
+13 TOXICOLOGICAL EMERGENCIES
+Toxicology/poisoning
+- Seizures
+- Hypo/hyperthermia
+E: Emergency Antidote Administration
+2) Risk Assessment
+• Agent
+--- Page 223 ---
+3) Supportive care and monitoring
+A: Airway - Endotracheal intubation
+--- Page 224 ---
+6) Enhanced Elimination
+Technique Suitable toxin
+--- Page 225 ---
+Toxicology (Risk Assessment based Approach to Poisoning)
+emptying Charcoal Irrigation
+Antidotes
+If stable Emergency Observation
+Medical
+Disposition If not Intensive Care
+--- Page 226 ---
+Organophosphorus Poisoning
+It is the most common insecticide poisoning encountered in the ER due to its easy
+--- Page 227 ---
+Atropinization:
+Administer 3-5 ampules (1 ampule of 1ml atropine=0.6 mg) bolus initially.
+--- Page 228 ---
+5. Benzodiazepines:
+• For anxiety, restlessness, seizures, atropine toxicity
+• Inj. Diazepam 5-10 mg IV stat and sos
+6. Disposition:
+If stable: Emergency observation
+If not: ICU for cardiac monitoring/ ventilation
+Watch for:
+--- Page 229 ---
+Inj. Pralidoxime 2 gm IV in 100 ml NS over 30
+minutes, then 1 gm IV QID
+Disposition
+If not Intensive Care
+--- Page 230 ---
+Zinc Phosphide (Rodenticide) Poisoning
+It is the commonly available as rat poison.
+--- Page 231 ---
+--- Page 232 ---
+Aluminium Phosphide Poisoning
+It is a highly toxic insecticide used commonly for agricultural purposes.
+--- Page 233 ---
+Resuscitation • Early airway management:
+--- Page 234 ---
+Mushroom Poisoning
+Most common and potentially life threatening: Amanita phalloides
+- Inj. Vitamin K 10 mg IV OD * 3 days (If coagulation disorder)
+If improvement, Emergency observation for 4-5 days → Discharge
+If deteriorates, ICU admission/ referral
+--- Page 235 ---
+If improvement following daily assessment If deteriorates
+Emergency observation 5 days - Shock
+- Multi-organ failure
+- Coma
+--- Page 236 ---
+Wild honey Poisoning
+• It is consumed as an alternate source of medicine with the belief of reducing
+--- Page 237 ---
+--- Page 238 ---
+Dhatura Poisoning
+• Dhatura or Dhatura stramonium is also known as thorn apple/ Jimsonweed
+--- Page 239 ---
+--- Page 240 ---
+Paracetamol Poisoning
+One of the commonest presentation to the ER due to its easy availability of the drugs.
+--- Page 241 ---
+Resuscitation A: Airway
+--- Page 242 ---
+Common Poisons and Antidotes
+--- Page 243 ---
+14 SNAKE BITE, ANIMAL BITE, INSECT BITE
+Snake bite
+Snake bite is a common life threatening medical emergency. It is an important
+occupational hazard affecting farmers, herders, fishermen and children.
+It is an important public health problem with an estimated 20,000 snake bites each
+--- Page 244 ---
+Management (5 steps)
+1) First and immediate transport
+2) Rapid assessment and resuscitation
+3) Antivenom treatment
+--- Page 245 ---
+3) Antivenom:
+a) Indication of antivenom administration:
+--- Page 246 ---
+c) If antivenom not available and envenoming features are present :
+Adult Atropine Neostigmine
+Inj. TT 0.5ml IM stat (after correcting coagulopathy)
+Disposition:
+Observe for at least 48-72 hours: Discharge if no further symptoms with warning signs explained.
+Refer if:
+• Respiratory support needed
+--- Page 247 ---
+Assessment
+--- Page 248 ---
+Animal Bite
+Rabies
+• Animal licks on intact skin
+(NO EXPOSURE)
+Category II • Nibbling of uncovered Wound washing immediate
+skin vaccination
+• Minor scratches or
+bleeding
+(EXPOSURE)
+Category III • Single or multiple Wound washing and immediate
+transdermal bites or vaccination and RIG administration
+scratches
+--- Page 249 ---
+PEP Components
+1. Local wound treatment
+--- Page 250 ---
+Insect Bite
+An insect bite or sting is common and often causes a small itchy painful lump on the skin
+however, it can present in the form of a medical emergency occasionally.
+Commonly encountered insect bites are wasp stings, hornet stings, mosquito bites,
+spider bites, ticks and mite bites.
+--- Page 251 ---
+Insect bite
+First Aid • Remove sting, ticks
+--- Page 252 ---
+15 PEDIATRIC EMERGENCIES
+Diarrhoea
+Treat Use Treatment plan A Weigh the Weigh the patient and
+patient if use Treatment plan C
+possible and URGENTLY
+use Treatment
+plan B
+--- Page 253 ---
+Treatment plan A (to treat diarrhoea at home)
+Age Amount of ORS to give Amount of ORS to provide
+--- Page 254 ---
+Treatment plan C
+• Start IV fluids immediately.
+• Give ORS if the patient can drink while the drip is set up.
+• Give 100ml/kg ringer’s lactate solution divided as
+--- Page 255 ---
+Acute respiratory tract infection
+Commonly used term to describe
+Spasmodic laryngitis
+Acute Epiglottitis
+It is a pediatric emergency.
+Common causative agent is Haemophilus influenzae
+Streptococcus pneumoniae, including strains that may be penicillin-resistant
+--- Page 256 ---
+Inj. Chloramphenicol 50mg/kg/day
+If obstruction worsens
+Urgent referral
+Endotracheal intubation
+Tracheostomy
+--- Page 257 ---
+Laryngitis and laryngotracheobronchitis
+Common causative agents are parainfluenza virus type 1, adenovirus and rhinovirus.
+--- Page 258 ---
+Pneumonia can be classified as:
+--- Page 259 ---
+Previous Revised classification
+drawing: antibiotic breathing
+Severe and General First dose
+Pneumonia referral to danger antibiotic
+facility for signs: † and referral
+injectable Severe to facility
+General
+antibiotic/ pneumonia For
+danger
+supportive or very injectable
+signs: †
+--- Page 260 ---
+†General danger signs: not able to drink, persistent vomiting, convulsions, lethargic or
+unconscious, stridor in calm child or severe malnutrition.
+Table: Doses of amoxicillin for children 2–59 months of age with pneumonia
+--- Page 261 ---
+Febrile Convulsions
+--- Page 262 ---
+16 MISCELLANEOUS
+Anaphylaxis
+--- Page 263 ---
+Cutaneous Respiratory Cardiovascular Neurological (45%) Gastro-intestinal
+--- Page 264 ---
+• Mild symptoms: observe for 4-6 hours and discharge if stable
+--- Page 265 ---
+Needle Stick Injuries
+Needle stick injuries are wounds caused by needles that accidentally puncture the skin.
+--- Page 266 ---
+Recommendations for PEP:
+- Start within 2 hours and maximum within 72 hours.
+--- Page 267 ---
+Pain Management in the ED
+Pain is the most common concern among patients coming to the Emergency Department
+(ED). Approximately 70-80% of all patients present to the ED as their primary complaint.
+Pain is the physiologic response to any noxious stimulus. The pain assessment in the ED
+--- Page 268 ---
+Pharmacological therapy
+1. Opioid analgesics
+--- Page 269 ---
+Adjuncts in opioid pain management
+Adjuncts are used to enhance the analgesic effect, reduce the amount of opioid required
+--- Page 270 ---
+Neuropathic pain management:
+Nerve pain is also a common concern in the ED though it is difficult to treat the patient in
+--- Page 271 ---
+ANNEXES
+--- Page 272 ---
+ANNEX I: Schedule 2. Emergency Health Services
+Relating to Sub-rules 1, 2 and 3 of Rule 4
+S. Emergency Health Problems
+N. Health Services
+1 Respiratory Acute exacerbation of Chronic Foreign body in respiratory tract
+--- Page 273 ---
+5 Urology Acute urinary retention Pyonephrosis
+Acute pyelonephritis Testicular torsion
+--- Page 274 ---
+13 Poisoning and Aluminum phosphide poisoning Organophosphorus poisoning
+overdose of Dhatura poisoning Paracetamol poisoning
+imperforated anus, pinhole
+meatus, neonatal sepsis)
+16 Common emergency health services
+Injuries and Dressing on injuries and wounds, necessary referral and counselling
+wounds
+Treatment of abscess or boil, necessary referral and counselling
+Common Shock: Management and necessary referral
+emergency
+Assessment of unconsciousness: Preliminary management, necessary
+conditions
+--- Page 275 ---
+ANNEX II: List of Essential Medicines
+Drug list used for the STP (Standard Treatment Protocol) of the Emergency
+Health Services 2077
+Drugs for resuscitation and lifesaving conditions
+--- Page 276 ---
+Drugs used for respiratory conditions
+1. Salbutamol Injection Injection: 50 Short acting Beta
+--- Page 277 ---
+13. Racemic epinephrine Injection 1mg/ml Bronchodilator
+Alpha and beta
+--- Page 278 ---
+19. Clarithromycin Tablet 500mg Macrolide
+20. Tetracycline Tablet 250mg, 500mg Tetracycline
+--- Page 279 ---
+2. Lidocaine Injection 20 mg (hydrochloride)/ Class IB
+ml in vial Antiarrhythmics
+--- Page 280 ---
+3. Tenecteplase Injection Fibrinolytic
+Lipid lowering agents
+--- Page 281 ---
+1. Furosemide Injection 20mg Loop diuretic
+2. Torsemide Injection 20mg Loop diuretic
+--- Page 282 ---
+2. Metoclopramide Injection 10mg/ml Prokinetic agent
+Tablet 10mg
+--- Page 283 ---
+5. Vitamin K Injection 10mg/ml Phytonadione
+(Vitamin)
+(hydrochloride or
+Oral liquid sulfate)/ 5 ml
+Tablet (immediate
+release): 10 mg (sulfate)
+Tablet (prolonged
+--- Page 284 ---
+2. Ibuprofen Tablet 400mg NSAIDS
+3. Ketorolac Tablet 10mg NSAIDS
+--- Page 285 ---
+2. Ringer’s Lactate Injection Crystalloid
+3. Dextrose normal Injection Crystalloid
+--- Page 286 ---
+Drugs used for mental health disorders
+Sedatives
+--- Page 287 ---
+Drugs used for reptile bites, animal bites and insect stings
+1. Tetanus toxoid Injection 0.5ml Vaccine
+--- Page 288 ---
+ANNEX III: Patient Referral Form
+Patient Information: History and Physical Findings:
+--- Page 289 ---
+ANNEX IV: Participants on Pre-Planning/ Preliminary Consultative Meeting
+with key government officials on STP of EHS
+Office Nepal
+15 Dr. Sudesha Khadka FMO WHO
+16 Dr. Olita Shilpakar Sr. Consultant Emergency Physician PHRD Nepal
+17 Mr. Janak Thapa Executive Director PHRD Nepal
+18 Ms. Saimona Karki Documentation Officer PHRD Nepal
+--- Page 290 ---
+ANNEX V: Participants on Consultative TWG Meeting on STP of EHS
+SN. Name Designation Institution
+16 Ms. Kimat Adhikari National Professional Officer-Health WHO Country
+System Office Nepal
+17 Dr. Olita Shilpakar Sr. Consultant Emergency Physician PHRD Nepal
+18 Mr. Janak Thapa Executive Director PHRD Nepal
+19 Ms. Saimona Karki Documentation Officer PHRD Nepal
+--- Page 291 ---
+ANNEX VI: Participants on Consultative Meeting with Subject/ Emergency
+Experts on STP of EHS
+1 Dr. Narendra K. Khanal Sr. Consultant, MDGP CSD
+2 Dr. Shree Ram Tiwari Emergency Medicine Expert/Reviewer MoHP
+3 Dr. Pomawati Thapa Section Chief CSD
+4 Dr. Ashis Shrestha Emergency Medicine Expert/Reviewer Patan Hospital
+5 Dr. Sanu Krishna Shrestha Emergency Medicine Expert/Reviewer Dhulikhel Hospital
+6 Dr. Ajay Singh Thapa Emergency Medicine Expert/Reviewer Grande Int.
+Hospital
+7 Mr. Bharat Mani Marhatta, Sr. Pharmacy Officer CSD
+9 Dr. Khin Pa Pa Naing Technical Officer-HSS WHO Country
+10 Dr. Olita Shilpakar Sr. Consultant Emergency Physician PHRD Nepal
+11 Mr. Janak Thapa Executive Director PHRD Nepal
+12 Ms. Saimona Karki Documentation Officer PHRD Nepal
+--- Page 292 ---
+ANNEX VII: Participants on Consultative Meeting with Professional Councils
+and Associations on STP of EHS
+1 Dr. Madan Kumar Upadhaya Director CSD
+3 Dr. Narendra K. Khanal Sr. Consultant, MDGP CSD
+4 Dr. Prakash Budhathoki Sr. Dental Surgeon CSD
+18 Dr. Sudesha Khadka FMO WHO
+19 Dr. Olita Shilpakar Sr. Consultant Emergency Physician PHRD Nepal
+20 Mr. Bharat Mani Marhatta Sr. Pharmacy Officer CSD
+21 Mr. Dipak Raj Bhatta PHI CSD
+--- Page 293 ---
+ANNEX VIII: Participants of High-Level Consultative Meeting on STP of EHS
+15 Mr. Sunil Raj Sharma Director NHEICC
+16 Dr. Guna Nidhi Sharma Senior Health Administrator MoHP
+17 Dr. Shree Ram Tiwari Emergency Medicine Expert/Reviewer MoHP
+18 Dr. Roshan Neupane Sr. MS MoHP
+19 Dr. Surendra Chaurasia Sr. Health Administrator MD/DoHS
+28 Dr. Sujan Shrestha MO CSD
+29 Mr. Deepak Raj Bhatta PHO CSD
+30 Dr. Ajay Singh Thapa Emergency Medicine Expert/Reviewer Grande Int. Hospital
+31 Dr. Sanu Krishna Shrestha Emergency Medicine Expert/Reviewer Dhulikhel Hospital
+32 Dr. Ashis Shrestha Emergency Medicine Expert/Reviewer Patan Hospital
+33 Mr. Bharat Mani Marhatta Sr. Pharmacy officer CSD
+--- Page 294 ---
+34 Ms. Nilam Kumari Singh Nursing Officer CSD
+35 Mr. Kamlesh K. Mishra PHI CSD
+37 Ms. Kimat Adhikari National Professional Officer-Health WHO Country
+38 Dr. Olita Shilpakar Sr. Consultant Emergency Physician PHRD Nepal
+39 Prof. Dr. Abhinav Vaidya Consultant PHRD Nepal
+40 Mr. Janak Thapa Executive Director PHRD Nepal
+--- Page 295 ---
+BIBLIOGRAPHY
+1. Tintinalli’s Emergency Medicine. 9th Edition. Judith E. Tintinalli
+2. Textbook of Adult Emergency Medicine. 4th Edition. Peter Cameron
+3. Rosen’s Textbook of Emergency Medicine. 9th Edition
+4. The Massachusetts General Hospital Handbook of Internal Medicine. Pocket book.
+6th Edition
+6. EMTC (Early Management of Trauma Course) manual, 9th Edition. Christian Medical
+College Vellore, India.
+7. Emergency Medicine at Christian Medical College. First Edition, CMC,Vellore.
+8. Davidson’s Principles and Practice of Medicine. 23rd Edition
+9. Harrison’s Internal Medicine. 20th Edition
+12. Pocket Book of Hospital Care for Mothers. Guidelines for Management of Common
+Maternal Conditions. WHO SEARO. 2017.
+13. Emergency Neurological Life support (ENLS) 2019
+14. Highlights of the 2020 American Heart Association. Guidelines for Cardiopulmonary
+Resuscitation (CPR) and Emergency Cardiovascular Care (ECC)
+15. World Health Organization (2016) WHO/SEARO guidelines for the management of
+snake bites.
+Control Division, Department of Health Services. Government of Nepal.
+19. Manual of Medical Emergencies. Third Edition. Gopal Prasad Acharya.
+20. Emergency. 3rd Edition. 2015. PAHS.
+21. Tansen Clinical Guidelines. 2018. United Mission Hospital Tansen
+22. The ICU book. 4th Edition. Paul Marino.
+--- Page 296 ---
+23. GINA (Global initiative for Asthma) guidelines 2019
+24. Signs and symptoms in clinical practice. First Edition. Devendra Richhariya
+--- Page 297 ---
+--- Page 298 ---
+MINISTRY OF HEALTH AND POPULATION

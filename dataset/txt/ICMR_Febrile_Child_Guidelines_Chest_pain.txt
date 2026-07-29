@@ -1,0 +1,15 @@
+======================================================================
+  Topic: Chest pain
+======================================================================
+  Source Document: Consensus Guidelines: Febrile Child in Emergency Department
+  Source: ICMR
+  Document URL: https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952338_paediatrics_fever_in_children.pdf
+  Keywords: chest pain, cardiac, angina, myocardial infarction, heart attack, cardiovascular, cardiac pain
+  Extracted: 2026-07-21 07:22:29
+======================================================================
+
+BP: Blood pressure CT: Computed tomography JIA: Juveline idiopathic arthritis TLC: Total leukocyte count
+CFT: Capillary filling time DLC: Differential leukocyte count PET: Positron emisison tomography URTI: Upper respiratory tract infection
+CMV: Cytomegalovirus CVS: Cardiovascular system PS: Peripheral smear UTI: Urinary tract infection
+CNS: Central nervous system GI: Gastro-intestinal RR: Respiratory rate
+KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES

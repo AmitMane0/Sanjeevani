@@ -1,0 +1,235 @@
+======================================================================
+  Topic: Maternal and child health
+======================================================================
+  Source Document: Intrapartum Care for Women with Medical Conditions (NG121)
+  Source: NICE
+  Document URL: https://www.ncbi.nlm.nih.gov/books/NBK576723/bin/bm1.pdf
+  Keywords: maternal, pregnancy, antenatal, postnatal, child, paediatric, neonatal, newborn, infant, IMCI, obstetric, gynecological, prenatal, perinatal
+  Extracted: 2026-07-21 07:24:23
+======================================================================
+
+Intrapartum care for women
+with existing medical
+conditions or obstetric
+complications and their
+babies
+Developed by the National Guideline
+Alliance hosted by the Royal College of
+Obstetricians and Gynaecologists
+--- Page 3 ---
+healthy women and babies (CG190). It covers intrapartum care when either the
+woman or her baby is at high risk of adverse outcomes because of an existing
+medical condition affecting the woman or an obstetric complication.
+What this guideline covers
+Groups that are covered
+ women in spontaneous or induced labour (or who have a planned caesarean
+section) who are identified as being at high risk of adverse outcomes because of
+existing maternal medical conditions
+ women in spontaneous or induced labour who are identified as being at high risk
+of adverse outcomes because:
+o of obstetric complications, in the current and/or previous pregnancy, labour
+and/or birth
+o the baby is identified during labour to be at risk of adverse outcomes
+o they have had no antenatal care.
+Clinical areas that are covered
+The guideline covers the following clinical areas.
+Women at high risk of adverse outcomes for themselves and/or their baby
+because of existing maternal medical conditions
+ Information provision
+ Antenatal care planning involving a multidisciplinary team
+ Intrapartum care for women with cardiac (heart) disease:
+o stratification of risk
+o management of anticoagulation for valvular disease
+o mode of birth
+Intrapartum care for women with existing medical conditions or obstetric complications
+and their babies: Supplement 1: Methods
+March 2019
+o equipment needs
+because of obstetric complications or other reasons
+ Risk assessment
+o anaesthesia and analgesia
+ Intrapartum care for women with a large-for-gestational age baby:
+ Intrapartum care for women who present in labour having had no antenatal care:
+o risk assessment and management of labour
+ Intrapartum care for women with previous caesarean section:
+o management of the first and second stages of labour
+ Intrapartum care for women in labour after 42 weeks of pregnancy:
+o maternal and fetal monitoring
+For further details see the guideline scope on the NICE website.
+What this guideline does not cover
+Groups that are not covered
+ Women in labour whose baby is identified antenatally to be at high risk of adverse
+outcomes exclusively because the baby has a congenital disorder.
+ Women in labour who are identified before or during labour to be at high risk of
+adverse outcomes solely because of personal or social circumstances.
+ Women in labour without known medical conditions who are having a caesarean
+section that was planned during their antenatal care.
+Clinical areas that are not covered
+ Women with mental health problems requiring medication
+ Women with neurological disorders such as epilepsy
+ Women with neuromuscular disorders such as multiple sclerosis
+ Women with thyroid disease
+ Women with liver disease
+ Women with multiple pregnancy
+ Women with hypertension in pregnancy
+ Women with a third- or fourth-degree tear
+ Women with diabetes in pregnancy
+ Women with obstetric cholestasis
+ Women in suspected preterm labour without medical or obstetric complications
+ Women with cord prolapse
+ Women who collapse in labour
+ Women with suspected amniotic fluid embolism
+ Women colonised by group B streptococcus in pregnancy
+ Women with planned caesarean section for reasons other than existing maternal
+medical conditions
+ Women with placenta accreta
+The rationale for excluding these areas is outlined in the guideline scope on the NICE
+website.
+For this guideline there were 2 committees, each developing recommendations for
+part of the guideline (1 for women at high risk of adverse outcomes for themselves
+and/or their baby because of existing maternal medical conditions, and the other for
+women at high risk of adverse outcomes for themselves and/or their baby because of
+obstetric complications or other reasons; see separate documents listing members of
+each committee and their declarations of interest). The chairs of the 2 committees
+attended the final pre-consultation meeting of each other’s committee to promote
+ prognostic reviews – using population, presence or absence of a prognostic, risk
+or predictive factor and outcome (PPO)
+report
+Women at high risk of adverse outcomes for themselves and/or their baby because
+of existing maternal medical conditions
+[A] Information – What are the main areas of Qualitative and
+provision information about labour and intervention
+pregnant women with existing
+medical conditions?
+[B] Antenatal – Does antenatal care planning Intervention
+care planning for birth involving an expanded
+involving a multidisciplinary team
+multidisciplinary compared with routine
+team antenatal care planning
+improve intrapartum outcomes
+for women with existing
+with cardiac valvular disease for women with valvular
+disease disease in planning for
+childbirth?
+[C] Intrapartum Mode of birth Which women with cardiac Intervention
+care for women disease should be offered
+reasons specific to cardiac
+disease?
+care for women conditions need additional
+with cardiac haemodynamic monitoring or
+disease management during childbirth:
+ input-output chart of fluid
+balance with a urinary
+with asthma other uterotonics women with difficult asthma,
+including prostaglandins for
+care for women management regimen for
+who develop an women who develop an acute
+peripartum period?
+of obstetric complications or other reasons
+[J] Information – What are the information needs Qualitative and
+provision of women at high risk of intervention
+adverse outcomes in labour
+due to obstetric complications
+that arise before or during the
+intrapartum period?
+[K] Risk – What maternal observations Intervention
+assessment should be performed for
+women at high risk of adverse
+outcomes in labour for the
+woman or the baby, and what
+labour presenting in the first or second
+stage of labour?
+who present in of labour and management of labour for
+labour having women who present in labour
+had no having had no antenatal care?
+antenatal care
+[S] Intrapartum Management of the How should the first and Intervention
+care for women first and second second stages of labour be
+caesarean previous caesarean section?
+section
+[T] Intrapartum Maternal and fetal What maternal and fetal Intervention
+care for women monitoring monitoring should be carried
+in labour after out for women in labour after
+42 weeks of 42 weeks of pregnancy?
+pregnancy
+Additional information related to development of the guideline is contained in:
+ Supplement 1 (Development of the guideline and methods; this document)
+Cochrane Database of Systematic Reviews (CDSR), Database of Abstracts of
+Reviews of Effects (DARE), Health Technology Assessments (HTA) and Embase.
+Supplement 1: Methods
+For review questions related to information provision, PsycInfo and Maternity and
+Infant Care Database (MIDIRS) were also searched. Except for the review question
+about management of intrapartum haemorrhage (for which the search had been
+completed during March 2018) all searches were updated at least 6–8 weeks in
+committee meetings before consultation on the draft guideline; these updates were
+completed during April 2018.
+Systematic reviews with meta-analyses were considered to be the highest quality
+evidence that could be selected for inclusion.
+For dichotomous outcomes, such as mortality, the Mantel–Haenszel method with a
+fixed effect model was used to calculate risk ratios (relative risks; RRs).
+calculated by the NGA technical team using data reported in the articles. Where
+possible, 95% CIs for diagnostic test accuracy parameters were reported;
+Determining risk factors for complications during labour and birth could aid early
+identification and subsequent management. Odds ratios (ORs) or RRs with 95% CIs
+the theme names were assigned by the NGA technical team. The names of
+overarching categories of themes were also assigned by the NGA technical team.
+effect, a dose–response gradient, or if all plausible confounding would reduce a
+demonstrated effect or suggest a spurious effect when results showed no effect.
+Bias is a systematic error, or consistent deviation from the truth in results obtained.
+When a risk of bias is present the true effect can be either under- or over-estimated.
+When no plausible explanation for the heterogeneity could be found, the quality of
+the evidence was downgraded in GRADE for inconsistency.
+therefore a considerable lack of confidence in the results. The evidence is therefore
+downgraded by 2 levels in the GRADE analysis (‘very serious imprecision’).
+The evidence for each outcome in the diagnostic reviews and prediction models was
+examined separately for the quality elements listed and defined in Table 5. The
+When estimates of diagnostic accuracy and prediction model parameters vary widely
+across studies (that is, there is heterogeneity or variability in results), this suggests
+serious’ quality issues. The ratings for each component were combined to obtain an
+overall assessment of quality for each outcome as described in Table 4.
+inconsistency’ was nevertheless used to describe this quality assessment in the
+GRADE tables for outcomes from single studies.
+sufficiency) insight or suggest a different interpretation of the particular theme.
+Individual studies that may have contributed to a theme or sub-theme
+Rigour in study design or validity of This domain assesses whether the study
+theoretical approach approach was documented clearly and
+refers to the way findings within themes are described and whether they make sense.
+This concept was used in the quality assessment across studies for individual
+prognostic/risk factor or accuracy of the prediction model)
+ where relevant, whether or not the estimate of effect is clinically important.
+Inclusion and exclusion of economic studies
+A global health economic literature search was undertaken for women at high risk of
+adverse outcomes for themselves and/or their baby because of existing maternal
+medical conditions. This covered all 26 review questions considered in this part of the
+guideline.
+Two further health economic literature searches were undertaken for women at high
+risk of adverse outcomes for themselves and/or their baby because of obstetric
+complications or other reasons:
+ a global search that covered all 17 review questions considered in this part of the
+and health economic evidence profiles are presented in Supplement 2 (Health
+economics).
+Commissioning Group or Trust finances and so need special attention.
+For women at high risk of adverse outcomes for themselves and/or their baby
+because of existing maternal medical conditions, the guideline committee prioritised
+the following review questions where it was thought that economic considerations
+would be particularly important in formulating recommendations.
+ Does antenatal care planning for birth involving an expanded multidisciplinary
+team compared with routine antenatal care planning improve intrapartum
+outcomes for women with existing medical conditions?
+ Does an ultrasound scan of the woman’s back improve needle siting for central
+ What additional equipment is needed to ensure optimal care of women with
+obesity in the peripartum period?
+Clinical effectiveness evidence was identified for the review question about antenatal
+care planning involving a multidisciplinary team for women with existing medical
+conditions and for the question about ultrasound needle siting of central neuraxial
+analyses were undertaken.
+because of obstetric complications or other reasons the guideline committee
+prioritised the following review questions for economic considerations.
+ What is the optimal mode of birth (emergency caesarean section or continuation
+of labour) for women with a large for gestational age baby?
+heading ‘The committee’s discussion of the evidence’ within each evidence report.
+For further details refer to Developing NICE guidelines: the manual (NICE 2014).
+Funding
+The NGA was commissioned by NICE to develop this guideline.
+and understanding GRADE certainty in the evidence judgments. Journal of clinical
+epidemiology 74, 28-39

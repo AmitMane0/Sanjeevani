@@ -1,0 +1,63 @@
+======================================================================
+  Topic: Symptom assessment
+======================================================================
+  Source Document: Consensus Guidelines: Febrile Child in Emergency Department
+  Source: ICMR
+  Document URL: https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952338_paediatrics_fever_in_children.pdf
+  Keywords: symptom, assessment, evaluation, clinical signs, history, examination, presentation, complaint, clinical assessment, diagnostic
+  Extracted: 2026-07-21 07:22:29
+======================================================================
+
+ICD-10-R50
+FEVER IS Core (rectal) temperature ≥ 38.0ºC (100.4ºF) or axillary temperature > 37.5ºC (100.4ºF).
+EXAMINATION CLUES TO A SPECIFIC DIAGNOSIS
+Vital signs: Temp, HR, RR, BP, CFT Fever + respiratory symptoms:
+Fever duration • Cough, runny nose: URTI
+• Membrane over tonsils/pharynx:
+Appearance: Sick, toxic, lethargic, irritable, • Paroxysmal cough: Pertussis like illness
+inconsolable, dehydrated • Barking cough:
+Localizing symptoms of: RTI, UTI, GI
+Laryngotracheobronchitis/ croup
+tract infection, CNS infection
+General Examination:
+• Ear, nose, throat Fever + rash
+• Red maculopapular rash: Measles,
+• Rash (petechieae, macules, papules,
+WHAT Rash, joint symptoms, skin/ soft Rubella, Dengue.
+vesicles, nodules, polymorphic)
+• Fine generalized maculopapular rash
+drug/ toxin exposure • Genitalia (for erythema, tenderness, edema)
+• Bones
+Fever + other symptoms:
+• Parotid gland swelling: Mumps
+Family/ neighbourhood • Arthritis: Consider Chikungunya,
+acute rheumatic fever, JIA
+history of similar illness Systemic Examination
+• Strawberry red tongue, skin peeling,
+• Chest auscultation, abdominal palpation, lymphadenopathy, conjunctival
+<7 DAYS AND LOCALIZING <7 DAYS AND NON >7 DAYS AND FEVER ALONE >7 DAYS AND LOCALIZING
+<7 DAYS FEVER ALONE
+Fever < 7 days SYMPTOMS PRESENT SPECIFIC SYMPTOMS OR WITHOUT LOCALIZING SYMPTOMS PRESENT
+SYMPTOMS
+ESSENTIAL: ESSENTIAL: As given in the ESSENTIAL: As given before ESSENTIAL: All mentioned in ESSENTIAL: All investigations
+If fever <72 hours and first box Essential & Desirable list in the mentioned in the prior
+abscess, Bone marrow
+antigen test for malaria, OPTIONAL: As given in the chest, pericardium, joint(s),
+examination, ANA profile,
+NS1 antigen and dengue first box + consider: abscess, lymph node clusters,
+IgM antibody, blood ultrasonography, throat/ OPTIONAL: As given before parotid gland etc, for HIV serology, PET scan.
+MANAGEMENT
+STEP1 STEP2 STEP3 STEP4 STEP5
+INITIAL ASSESSMENT AND CONSIDER HOSPITALIZATION CONSIDER REFERRAL TO
+STABILIZATION FOR OBSERVATION/ TERTIARY CARE CENTRE EMPIRIC MANAGEMENT CONSIDER DISCHARGE WHEN
+MANAGEMENT IN
+temperature with appearance. initial management) : sickness status, and defervescence
+Paracetamol (15mg/kg • Severe malnutrition, toxic • Need for intensive care availability of • Feeding well
+by any route) and/or appearance, inability to • Complex multi-system investigation facilities. • Presenting symptoms (in
+hydrotherapy. feed, lethargy, irritability, disease. • Empiric treatment addition to fever)
+• Manage any dehydration, etc. • Confirmed should be tailored resolved/resolving
+1. World Health Organization. Integrated Management of Childhood Illness: distance learning course.
+http://apps.who.int/iris/bitstream/handle/10665/104772/9789241506823_Module-5_eng.pdf;jsessionid=942F89F89671BA396EC7F46C9B5C1158?sequence=7
+2. Mahajan P, et al. Consensus Guidelines on Evaluation and Management of the Febrile Child Presenting to the Emergency Department in India. Indian Pediatr 2017; 54: 652-60.
+3. World Health Organization 2015. Government of India National Guidelines for Clinical Management of Dengue Fever.
+4. Kliegman RM (ed). Nelson Textbook of Pediatrics 20th edition, 2016.

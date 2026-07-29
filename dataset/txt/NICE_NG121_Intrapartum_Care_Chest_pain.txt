@@ -1,0 +1,68 @@
+======================================================================
+  Topic: Chest pain
+======================================================================
+  Source Document: Intrapartum Care for Women with Medical Conditions (NG121)
+  Source: NICE
+  Document URL: https://www.ncbi.nlm.nih.gov/books/NBK576723/bin/bm1.pdf
+  Keywords: chest pain, cardiac, angina, myocardial infarction, heart attack, cardiovascular, cardiac pain
+  Extracted: 2026-07-21 07:24:23
+======================================================================
+
+ Information provision
+ Antenatal care planning involving a multidisciplinary team
+ Intrapartum care for women with cardiac (heart) disease:
+o stratification of risk
+o management of anticoagulation for valvular disease
+[C] Intrapartum Stratification of risk What history, clinical Intervention,
+care for women examination and investigation diagnostic and
+with cardiac is most useful to stratify the prognostic
+disease intrapartum risk for women with
+cardiac disease?
+[C] Intrapartum Management of What is the appropriate Intervention
+care for women anticoagulation for management of anticoagulation
+with cardiac valvular disease for women with valvular
+disease disease in planning for
+childbirth?
+[C] Intrapartum Mode of birth Which women with cardiac Intervention
+care for women disease should be offered
+with cardiac elective caesarean section or
+disease assisted second stage for
+reasons specific to cardiac
+disease?
+Intrapartum care for women with existing medical conditions or obstetric complications
+Evidence Subtopic in scope Review question Type of review
+report
+[C] Intrapartum Fluid management Which women with cardiac Intervention
+care for women conditions need additional
+with cardiac haemodynamic monitoring or
+disease management during childbirth:
+ input-output chart of fluid
+arterial line and central
+venous pressure
+ cardiac monitoring
+ fluid restriction?
+[C] Intrapartum Diagnosis and What is the most appropriate Diagnostic and
+care for women management of method of diagnosis for women prognostic
+with cardiac cardiomyopathy with suspected cardiomyopathy
+disease in labour?
+[C] Intrapartum Diagnosis and What is the optimal Intervention
+care for women management of management for women with
+with cardiac cardiomyopathy peripartum cardiomyopathy in
+disease labour?
+[C] Intrapartum Anaesthesia and Is regional or general Intervention
+care for women analgesia anaesthesia safer for women
+with cardiac with cardiac disease for
+disease peripartum surgical procedures
+including caesarean section?
+[C] Intrapartum Anaesthesia and What are the risks and benefits Intervention
+care for women analgesia of central neuraxial analgesia
+with cardiac compared with systemic
+disease analgesia, inhaled analgesia or
+no analgesia for women with
+cardiac disease who are in
+labour?
+[C] Intrapartum Management of the How should the third stage of Intervention
+care for women third stage of labour be managed for women
+with cardiac labour with cardiac disease?
+disease
+[D] Intrapartum Analgesia What are the risks and benefits Intervention

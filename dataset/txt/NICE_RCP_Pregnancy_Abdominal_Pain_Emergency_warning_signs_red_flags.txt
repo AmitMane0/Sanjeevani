@@ -1,0 +1,85 @@
+======================================================================
+  Topic: Emergency warning signs (red flags)
+======================================================================
+  Source Document: Acute Abdominal Pain in Pregnancy
+  Source: NICE
+  Document URL: https://www.rcp.ac.uk/media/pnsglw10/acute-care-toolkit-15_act_pregnancy_nov19_0.pdf
+  Keywords: emergency, red flag, warning sign, life-threatening, critical, urgent, danger, emergency department, triage, red flags, escalation, immediate, critical care
+  Extracted: 2026-07-21 07:24:25
+======================================================================
+
+acute medicine > Local clinical guidelines available for staff looking after
+pregnant women presenting with acute medical problems
+> Contact details for emergency obstetrics on-call or
+midwife readily available to staff on the acute medical > Joint inpatient medical and obstetric care for women with
+unit (AMU) complex medical problems (such as inflammatory bowel
+pregnancy and the postpartum period (including use
+of MEOWS*)
+> Escalation measures in place for the acute deterioration
+of a pregnant woman
+* MEOWS is a scoring system specifically for pregnant women, similar to the NEWS2 score.
+> E arly involvement of experienced decision makers should
+be managed differently because of pregnancy, or may
+take place if red flags are present.
+present with obstetric syndromes. Women aged over 40
+years, those of a black ethnic background and those who > W omen of childbearing age seen by acute medical
+in pregnancy. Physiological monitoring of women who are has not been validated in pregnancy. There is no nationally
+pregnant and require acute assessment should use the standardised MEOWS chart; therefore, all women should
+Modified Early Obstetric Warning Signs (MEOWS) scoring have their observations recorded on the locally agreed
+MEOWS chart.
+Table 1. Physiological changes and normal findings in pregnancy
+> Ultrasound, CT scans of head and chest, and MRI are readmission during pregnancy
+safe throughout pregnancy. Gadolinium contrast
+are red flags and should be
+should be avoided.
+> For women with suspected pulmonary embolism and a discussed with the obstetric
+Case study presentations of medical
+problems in pregnancy
+A woman attended the emergency
+department in her third trimester with Chest pain
+breathlessness. She had a respiratory rate
+Pulmonary embolism More common throughout pregnancy and the
+was not seen by an obstetrician for a further postpartum period
+36 hours. Her metastatic liver disease was Highest risk occurs immediately postpartum
+Incidence: 0.1–0.67 per 1,000 pregnancies
+diagnosed on a preoperative ultrasound scan.
+diagnosis.’
+Adapted from the 2018 European Society of Cardiology (ESC) Guidelines.4
+Red flags in a pregnant patient
+presenting with chest pain:
+> Pain requiring opioids
+--- Page 5 ---
+Acute care toolkit 15: Managing acute medical problems in pregnancy
+Red flags in a pregnant patient Red flags in a pregnant patient
+presenting with palpitations: presenting with breathlessness:
+> Palpitations in a woman with a family history of > Sudden-onset breathlessness
+Headaches are common in pregnancy. The challenge lies in Primary headaches are more common in the first trimester.
+distinguishing between primary headaches and potentially Other causes are more common in the third trimester and
+life-threatening causes. postpartum period.
+Table 4. Differential diagnosis of headache during pregnancy and the postpartum period
+First trimester Second trimester Third trimester Postpartum
+Subarachnoid haemorrhage Can occur Can occur More common More common
+Clinical pointers:
+> Posterior reversible encephalopathy syndrome (PRES) can Red flags in the history and examination of a
+present with headache in the third trimester. PRES is pregnant patient presenting with headaches:
+associated with headaches, seizures and cortical blindness,
+> Idiopathic intracranial hypertension: can worsen as weight
+increases. Acetazolamide is safe in pregnancy
+Red flags in a pregnant or postpartum patient
+> Stroke: no contraindication to thrombolysis, thrombectomy
+or stenting during pregnancy for ischaemic stroke presenting with psychiatric symptoms and signs:
+This is potentially a
+Causes think STOP AKI
+medical emergency
+> Pre-renal sepsis/
+> Full set of physiological
+saturation, temperature Investigations in AKI
+HUS, TTP
+> Assess for signs of > If proteinuria, URGENT spot
+> Post-renal obstruction
+shock/hypoperfusion – PCR and/or urine microscopy
+References
+Further resources
+1 Mothers and babies: Reducing Risk through Care of the critically ill woman in childbirth; enhanced
+Audits and Confidential Enquiries across the maternal care. Royal College of Anaesthetists, 2018.
+UK (MBRRACE-UK). Lessons learned to inform www.rcoa.ac.uk/system/files/EMC-Guidelines2018.pdf

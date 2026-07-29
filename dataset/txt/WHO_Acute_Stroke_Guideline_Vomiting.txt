@@ -1,0 +1,30 @@
+======================================================================
+  Topic: Vomiting
+======================================================================
+  Source Document: Clinical Guideline of Acute Stroke Management
+  Source: WHO
+  Document URL: https://extranet.who.int/ncdccs/Data/MNG_D1_1.%20Clinical%20guideline%20of%20Acute%20Stroke%20.pdf
+  Keywords: vomiting, emesis, nausea, gastritis, food poisoning, enteric
+  Extracted: 2026-07-21 07:24:30
+======================================================================
+
+involvement.
+Treat the patient's other symptoms of stroke (headache,
+Systolic ≤220 or diastolic ≤120 pain, nausea, etc).
+Treat other acute complications of stroke, including
+hypoxia, increased intracranial pressure, seizures, or
+ischemia, although some clues suggest one possibility more than the other. For example, ICH
+shows rapid onset, whereas cerebral ischemia may present with TIA. Signs of increased ICP
+and edema (headache, vomiting, hiccups, seizures, and disturbance of consciousness) may also
+be misleading and should not be considered in the differential diagnosis, although rapid
+progression of symptoms and impaired consciousness occur more often after ICH.
+C.1. Diagnosis of ICH
+• ICH is a medical emergency of the highest degree with frequent early neurological
+deterioration or death. Vomiting, early change in level of consciousness and high
+elevation of blood pressure in a patient with acute stroke suggest ICH.
+• CT of the head is the imaging procedure of choice in the initial evaluation of suspected
+Management algorithm 1
+Sudden severe headache, Urgent CT scan
+nauseas, vomiting, (noncontrast)
+unconscious, meningismus,
+focal neurological deficits

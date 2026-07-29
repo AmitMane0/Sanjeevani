@@ -1,0 +1,31 @@
+======================================================================
+  Topic: Home-care advice
+======================================================================
+  Source Document: Neurology STWs - Stroke
+  Source: ICMR
+  Document URL: https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952342_neurology_stroke.pdf
+  Keywords: home care, self-care, home management, home remedy, oral rehydration, rest, monitoring, follow-up, home treatment, conservative management
+  Extracted: 2026-07-21 07:22:32
+======================================================================
+
+PRELIMINARY MANAGEMENT INVESTIGATIONS
+• Assess and manage ABCs
+• Initiate cardiac monitoring ESSENTIAL DESIRABLE OPTIONAL
+• Maintain O2 saturation >94%
+• Establish IV access • CT Scan head • CTA • MRI/MRA
+• Determine blood glucose and treat accordingly • ECG • Echocardiogram • Holter monitoring
+• Determine time of symptom onset or last known normal, and obtain family • Blood Sugar
+contact information, preferably a cell phone • Lipids
+• Triage and RAPID TRANSFER of patient to nearest district hospital with CT • Renal parameter
+Scan facility or Stroke center with facility for thrombolysis
+• Referal hospital to be notified to handle the referred patient with stroke
+ISCHEMIC: * HAEMORRHAGIC:
+IV tPA (0-4.5 hrs) or • Dysphagia assessment,
+STROKE ONSET TIME: <4.5 HOURS endovascular treatment • Blood pressure/blood sugar monitoring and IV fluids.
+according to eligibility • Prevention of Pneumonia
+and availability • Prophylaxis for deep venous thrombosis etc, monitor and record ECG
+• FLP and carotid doppler (ischemic stroke) scan is negative for blood)
+• Electroencephalogram (if seizures are suspected)
+Rapid Assessment, CODE Stroke, Blood pressure and Blood Sugar monitoring, NIHSS, Intravenous lines
+STROKE ONSET TIME: >4.5 HOURS Endovascular treatment with Mechanical thrombectomy using stent retriever (4.5 hrs to 24hrs) according to
+eligibility

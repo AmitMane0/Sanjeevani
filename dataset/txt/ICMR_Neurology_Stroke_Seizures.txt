@@ -1,0 +1,15 @@
+======================================================================
+  Topic: Seizures
+======================================================================
+  Source Document: Neurology STWs - Stroke
+  Source: ICMR
+  Document URL: https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952342_neurology_stroke.pdf
+  Keywords: seizure, convulsion, epilepsy, status epilepticus, febrile seizure, tonic-clonic
+  Extracted: 2026-07-21 07:22:32
+======================================================================
+
+• ECG • Lumbar puncture (if subarachnoid hemorrhage is suspected and CT
+• FLP and carotid doppler (ischemic stroke) scan is negative for blood)
+• Electroencephalogram (if seizures are suspected)
+Rapid Assessment, CODE Stroke, Blood pressure and Blood Sugar monitoring, NIHSS, Intravenous lines
+STROKE ONSET TIME: >4.5 HOURS Endovascular treatment with Mechanical thrombectomy using stent retriever (4.5 hrs to 24hrs) according to

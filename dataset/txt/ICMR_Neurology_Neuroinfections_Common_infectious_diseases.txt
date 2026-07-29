@@ -1,0 +1,38 @@
+======================================================================
+  Topic: Common infectious diseases
+======================================================================
+  Source Document: Neurology STWs - Neuro-infections
+  Source: ICMR
+  Document URL: https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952343_neurology_neuroinfections.pdf
+  Keywords: infectious, infection, bacterial, viral, antimicrobial, antibiotic, epidemic, outbreak, sepsis, dengue, malaria, typhoid, cholera
+  Extracted: 2026-07-21 07:22:32
+======================================================================
+
+Ministry of Health and Family Welfare, Government of India
+Standard Treatment Workflow (STW) for the Management of
+NEUROINFECTIONS
+ICD-10-G03.9
+DIFFERENTIAL
+stroke
+SYMPTOMS
+Infections
+Alteration in sensorium
+viral/bacterial/fungal/protozoal
+meningoencephalits/brain abscess
+Metabolic encephalopathies
+Rule out circulatory shock, ongoing convulsions and hyperthermia/hyperpyrexia(core temperature > 40.5°C • Inj Mannitol
+or hypothermia(< 36.5°C) • Inj Steroids
+Establish IV access-urgent blood for hemogram/sugar/electrolytes/malaria testing-peripheral smear/rapid CRITERIA FOR
+antigen detection REFERRAL
+Altered
+Dexamethasone 8 mg
+• Fundus examination,CSF study to rule out
+Start treatment for cerebral malaria-first dose of IV Artesunate 2.4 mg/kg OR
+meningoencephalitis-if imaging rules out any
+Quinine 20 mg/kg bolus
+If abscess-emergency neurosurgical consultation for favour of aspiration –open/stereotactic
+• Blood cultures-aerobic/anaerobic
+• CSF analysis-biocehmistry/cytology/gram staining/culture-bacterial , AFB and fungal/viral PCR/TB-PCR/fungal antigen
+Empirical antibiotic (within 30 minutes of arrival) Viral-Herpes Cerebral malaria
+• If suspecting pyogenic meningitis-Inj Ceftriaxone 2 g+ Inj simplex/Zoster Inj Artesunate 2.4 mg/kg IM or IV 3 doses
+Vancomycin 500 mg+ Inj Ampicillin 2 g if older than 50 years or 12 hours apart and then OD /

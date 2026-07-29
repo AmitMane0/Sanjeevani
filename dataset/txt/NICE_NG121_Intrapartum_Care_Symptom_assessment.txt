@@ -1,0 +1,276 @@
+======================================================================
+  Topic: Symptom assessment
+======================================================================
+  Source Document: Intrapartum Care for Women with Medical Conditions (NG121)
+  Source: NICE
+  Document URL: https://www.ncbi.nlm.nih.gov/books/NBK576723/bin/bm1.pdf
+  Keywords: symptom, assessment, evaluation, clinical signs, history, examination, presentation, complaint, clinical assessment, diagnostic
+  Extracted: 2026-07-21 07:24:23
+======================================================================
+
+o thresholds for platelet count and/or function requiring plans for the birth to be
+modified
+ Intrapartum care for women with a history of subarachnoid haemorrhage or
+arterio-venous malformation of the brain:
+o mode of birth
+ Intrapartum care for women with obesity:
+o fetal presentation
+o anaesthesia and analgesia
+o fetal monitoring
+because of obstetric complications or other reasons
+ Information provision
+ Risk assessment
+ Intrapartum care for women with pyrexia:
+o fetal blood sampling
+ Intrapartum care for women who present in labour having had no antenatal care:
+o risk assessment and management of labour
+ Intrapartum care for women with previous caesarean section:
+o management of the first and second stages of labour
+ Women whose baby is stillborn
+ Women whose baby is identified as having shoulder dystocia
+ Women with malpresentation other than breech
+The rationale for excluding these areas is outlined in the guideline scope on the NICE
+website.
+ intervention reviews – using population, intervention, comparison and outcome
+(PICO)
+ diagnostic reviews and reviews of clinical prediction model accuracy – using
+population, diagnostic test (index test), reference standard and target condition
+(PIRT)
+ prognostic reviews – using population, presence or absence of a prognostic, risk
+for women with existing
+medical conditions?
+[C] Intrapartum Stratification of risk What history, clinical Intervention,
+care for women examination and investigation diagnostic and
+with cardiac is most useful to stratify the prognostic
+disease intrapartum risk for women with
+ cardiac monitoring
+ fluid restriction?
+[C] Intrapartum Diagnosis and What is the most appropriate Diagnostic and
+care for women management of method of diagnosis for women prognostic
+with cardiac cardiomyopathy with suspected cardiomyopathy
+haemostatic bleeding because of
+disorders haemostatic disorders?
+[G] Intrapartum Mode of birth Which women with a history of Intervention
+care for women intracranial haemorrhage or a
+with a history of cerebrovascular malformation
+subarachnoid should avoid labour?
+haemorrhage
+[G] Intrapartum Management of the How should the second stage Intervention
+care for women second stage of of labour be managed for
+with a history of labour women with a history of
+subarachnoid intracranial haemorrhage or
+haemorrhage with a cerebrovascular
+chronic kidney caesarean section) for reasons
+disease specific to kidney disease?
+[I] Intrapartum Fetal presentation What is the value of assessing Intervention
+care for women fetal presentation early in
+with obesity labour for women with obesity?
+[I] Intrapartum Anaesthesia and Does an ultrasound scan of the Intervention
+intrapartum period?
+[K] Risk – What maternal observations Intervention
+assessment should be performed for
+women at high risk of adverse
+outcomes in labour for the
+making these observations?
+[L] Intrapartum Fetal blood Does the use of fetal blood Intervention and
+care for women sampling sampling (in conjunction with diagnostic
+with pyrexia electronic fetal monitoring) for
+women with pyrexia in labour
+labour?
+[M] Intrapartum Fetal monitoring How should fetal monitoring be Intervention and
+care for women managed for women with diagnostic
+with sepsis sepsis who present in labour?
+[M] Intrapartum Antimicrobial What is the most clinical and Intervention
+gestational age labour) for women with a large
+baby for gestational age baby?
+[R] Intrapartum Risk assessment What are the most appropriate Intervention
+care for women and management systems for risk assessment
+who present in of labour and management of labour for
+labour having women who present in labour
+Medline, Medline-in-Process, Cochrane Central Register of Controlled Trials (CCTR),
+Cochrane Database of Systematic Reviews (CDSR), Database of Abstracts of
+Reviews of Effects (DARE), Health Technology Assessments (HTA) and Embase.
+Intrapartum care for women with existing medical conditions or obstetric complications
+and their babies: Supplement 1: Methods
+All publications highlighted by stakeholders at the time of the consultation on the draft
+scope were considered for inclusion. During the scoping phase, searches were
+conducted for guidelines, health technology assessments, systematic reviews,
+economic evaluations and reports on biomedical databases and websites of
+organisations relevant to the topic. Formal searching for grey literature and
+unpublished literature was not undertaken routinely.
+economic evidence. A broad search was conducted to identify health economic
+evidence related to intrapartum care in the following databases: NHS Economic
+Evaluation Database (NHS EED) and HTA. A broad search was also conducted to
+identify health economic evidence related to intrapartum care in the following
+databases with an economic search filter applied: Medline, CCTR and Embase. A
+included, results for each outcome were presented separately for each study and
+meta-analysis was not conducted.
+For diagnostic or clinical prediction rule reviews, test-and-treat RCTs were prioritised
+for inclusion. In the absence of such studies, cross-sectional studies and prospective
+or retrospective cohort studies were considered for inclusion. When limited evidence
+interquartile ranges or p values, this information was included in the corresponding
+GRADE tables (see below) without calculating relative or absolute effects.
+Consequently, certain aspects of quality assessment such as imprecision of the
+effect estimate could not be assessed for this type of evidence. The limited reporting
+was interpreted as representing a risk of bias when assessing study limitations.
+When case series were included, descriptive data from the studies were included and
+no further analysis was performed.
+Data synthesis for reviews of diagnostic test accuracy and clinical prediction
+tools
+When diagnostic test accuracy was measured dichotomously, sensitivity, specificity,
+and positive and negative likelihood ratios were used as outcomes. When diagnostic
+test accuracy was measured continuously, the area under the receiver-operating
+characteristic (ROC) curve (AUC) was used. These diagnostic test accuracy
+parameters were obtained directly from results reported in the source articles or
+calculated by the NGA technical team using data reported in the articles. Where
+possible, 95% CIs for diagnostic test accuracy parameters were reported;
+ very poor: 0.50–0.60
+ the index test is worse than chance: lower than 0.50.
+Meta-analysis of diagnostic test accuracy parameters was planned if there was data
+from three or more studies that could be pooled. However, this was not the case in
+any of the reviews, therefore, meta-analysis for diagnostic test accuracy parameters
+was not performed.
+Data synthesis for prognostic reviews
+For intervention reviews, the evidence for outcomes from included RCTs and
+comparative observational studies was evaluated and presented using the Grading of
+Recommendations Assessment, Development and Evaluation (GRADE)
+methodology developed by the international GRADE working group. GRADE was not
+used for evidence from case series; instead quality of case series evidence was
+Table 3. Footnotes to GRADE tables were used to record reasons for grading a
+particular quality element as having a ‘serious’ or ‘very serious’ quality issue. The
+ratings for each component were combined to obtain an overall assessment of
+quality for each outcome as described in Table 4.
+The initial quality rating was based on the study design: RCTs start as ‘high’ quality
+evidence and observational studies as ‘low’ quality evidence. The rating was then
+modified according to the assessment of each quality element (Table 2). Each quality
+element considered to have a ‘serious’ or ‘very serious’ quality issue was
+downgraded by 1 or 2 levels respectively (for example, evidence starting as ‘high’
+requires the guideline committee to estimate an MID or to say whether they would
+make different decisions for the 2 confidence limits.
+Figure 1: Assessment of imprecision and clinical importance in intervention
+reviews using GRADE
+MID, minimally important difference
+continuous outcomes default MIDs are equal to half the median SD of the control
+groups at baseline (or at follow-up if the SD is not available a baseline).
+Diagnostic reviews and clinical prediction models
+Adapted GRADE methodology for diagnostic reviews and prediction models
+For diagnostic reviews and prediction models, an adapted GRADE approach was
+used. GRADE methodology is designed for intervention reviews but the quality
+assessment elements and outcome presentation were adapted for diagnostic test
+accuracy reviews and prediction models. For example, GRADE tables were modified
+to include diagnostic test accuracy measures (sensitivity, specificity and likelihood
+ratios).
+The evidence for each outcome in the diagnostic reviews and prediction models was
+examined separately for the quality elements listed and defined in Table 5. The
+GRADE tables were used to record reasons for grading a particular quality element
+as having a ‘serious’ or ‘very serious’ quality issue. The ratings for each component
+were combined to obtain an overall assessment of quality for each outcome as
+described in Table 4.
+The initial quality rating was based on the study design: cross-sectional or cohort
+studies start as ‘high’ quality and case–control studies start as ‘low’ quality.
+Table 5: Adaptation of GRADE quality elements for diagnostic reviews
+Quality element Description
+Risk of bias (‘Study Limitations in study design and implementation may bias estimates
+limitations’) of diagnostic accuracy. High risk of bias for the majority of the
+evidence reduces confidence in the estimated effect. Diagnostic
+accuracy studies are not usually randomised and therefore would
+not be downgraded for study design from the outset (they start as
+probability of a correct diagnosis is low. Accuracy measures would
+therefore have wide confidence intervals around the estimated effect
+Assessing risk of bias in diagnostic reviews and prediction models
+Risk of bias in diagnostic reviews and prediction models was assessed using the
+Quality Assessment of Diagnostic Accuracy Studies version 2 (QUADAS‐2) checklist
+(see Appendix H in Developing NICE guidelines: the manual; NICE 2014).
+Risk of bias in primary diagnostic accuracy reviews or prediction models in QUADAS‐
+2 consists of 4 domains:
+ participant selection
+ flow and timing.
+More details about the QUADAS-2 tool can be found on the developer’s website.
+Assessing inconsistency in diagnostic reviews and prediction models
+Inconsistency refers to the unexplained heterogeneity of the results in meta-analysis.
+When estimates of diagnostic accuracy and prediction model parameters vary widely
+across studies (that is, there is heterogeneity or variability in results), this suggests
+true differences in underlying effects. Inconsistency is, thus, only truly applicable
+when statistical meta-analysis is conducted (that is, results from different studies are
+pooled). No meta-analysis was performed for diagnostic reviews and prediction
+models in this guideline. However, ‘no serious inconsistency’ is nevertheless used to
+describe this quality assessment in the GRADE tables for outcomes from single
+studies.
+Assessing indirectness in diagnostic reviews and prediction models
+Indirectness in diagnostic reviews and prediction models was assessed using the
+QUADAS-2 checklist by assessing the applicability of the studies in relation to the
+review question in the following domains:
+ reference standard.
+Assessing imprecision and clinical significance in diagnostic reviews and prediction
+models
+The judgement of precision for diagnostic and prediction model evidence was based
+on the CI for test sensitivity as this was considered to be the primary measure of
+interest in this guideline. A difference in 95% confidence limits for sensitivity of 0-20
+For prognostic reviews with evidence from comparative observational studies an
+adapted GRADE approach was used. As noted above, GRADE methodology is
+designed for intervention reviews but the quality assessment elements were adapted
+for prognostic reviews. Adapted GRADE was not used for evidence from case series;
+instead quality of case series evidence was assessed using the Checklist for Case
+record reasons for grading a particular quality element as having ‘serious’ or ‘very
+serious’ quality issues. The ratings for each component were combined to obtain an
+overall assessment of quality for each outcome as described in Table 4.
+Assessing inconsistency in prognostic reviews
+No meta-analysis was performed for prognostic reviews in this guideline. ‘No serious
+inconsistency’ was nevertheless used to describe this quality assessment in the
+GRADE tables for outcomes from single studies.
+element was graded using the levels of concern summarised in Table 8. The ratings
+for each component were combined (as with other types of evidence) to obtain an
+overall assessment of quality for each theme as described in Table 9.
+Table 7: Adaptation of GRADE quality elements for qualitative reviews
+confidence Definition
+level
+High It is highly likely that the review finding is a reasonable representation of
+the phenomenon of interest
+Moderate It is likely that the review finding is a reasonable representation of the
+phenomenon of interest
+Low It is possible that the review finding is a reasonable representation of
+Very low It is unclear whether the review finding is a reasonable representation of
+Assessing risk of bias in qualitative reviews
+Sample selection This domain assesses the background, the
+procedure and reasons for the method of
+selecting participants. The assessment
+should include consideration of any
+relationship between the researcher and the
+with the theoretical approach. For example,
+if a thematic analysis was used, the
+assessment would focus on the description
+of the approach used to generate themes.
+Consideration of data saturation would also
+form part of this assessment (it could be
+reported directly or it might be inferred from
+the citations documented that more themes
+For qualitative research, a similar concept to inconsistency is coherence, which
+refers to the way findings within themes are described and whether they make sense.
+This concept was used in the quality assessment across studies for individual
+listed in Table 11.
+Table 11: Inclusion and exclusion criteria for systematic reviews of economic
+evaluations
+Inclusion criteria
+Intervention or comparators in accordance with the guideline scope
+Study population in accordance with the guideline scope
+Full economic evaluations (cost-utility, cost-effectiveness, cost-benefit or cost-consequence
+analyses) assessing both costs and outcomes associated with interventions of interest
+Exclusion criteria
+Cost-of-illness type studies
+Once the screening of titles and abstracts was completed, full-text copies of
+potentially relevant articles were requested for detailed assessment. Inclusion and
+exclusion criteria were applied to articles obtained as full-text copies.
+Details of economic evidence study selection, lists of excluded studies, economic
+evidence tables, the results of quality assessment of economic evidence (see below)
+and health economic evidence profiles are presented in Supplement 2 (Health
+economics).
+Supplement 1: Methods
+Appraising the quality of economic evidence
+The quality of economic evidence was assessed using the economic evaluations
+checklist specified in Developing NICE guidelines: the manual (NICE 2014). See
+Supplement 2 (Health economics) for further details.
+committees of potential economic issues to ensure that recommendations
+represented a cost effective use of healthcare resources. Health economic
+evaluations aim to integrate data on healthcare benefits (ideally in terms of quality-
+adjusted life-years; QALYs) with the costs of different care options. In addition, the
+health economic input aimed to identify areas of high resource impact; these are

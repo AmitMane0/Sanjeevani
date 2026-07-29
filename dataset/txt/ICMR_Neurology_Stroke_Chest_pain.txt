@@ -1,0 +1,20 @@
+======================================================================
+  Topic: Chest pain
+======================================================================
+  Source Document: Neurology STWs - Stroke
+  Source: ICMR
+  Document URL: https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952342_neurology_stroke.pdf
+  Keywords: chest pain, cardiac, angina, myocardial infarction, heart attack, cardiovascular, cardiac pain
+  Extracted: 2026-07-21 07:22:32
+======================================================================
+
+PRELIMINARY MANAGEMENT INVESTIGATIONS
+• Assess and manage ABCs
+• Initiate cardiac monitoring ESSENTIAL DESIRABLE OPTIONAL
+• Maintain O2 saturation >94%
+• Establish IV access • CT Scan head • CTA • MRI/MRA
+• Serum electrolytes/renal function tests • Toxicology screen
+• Complete blood count, including platelet count • Blood alcohol level
+• Markers of cardiac ischemia • Pregnancy test
+• BT, CT, Prothrombin time/INR • Arterial blood gas test (if hypoxia is suspected)
+• Activated partial thromboplastin time • Chest radiography (if lung disease is suspected)

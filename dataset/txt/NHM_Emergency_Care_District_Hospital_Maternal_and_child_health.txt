@@ -1,0 +1,521 @@
+======================================================================
+  Topic: Maternal and child health
+======================================================================
+  Source Document: Operational and Technical Guidelines on Emergency Care Services at District Hospital
+  Source: NHM
+  Document URL: https://nhsrcindia.org/sites/default/files/OT_emergency%20services%20at%20DH_inside_dt%2003%20march%202023_revised.pdf
+  Keywords: maternal, pregnancy, antenatal, postnatal, child, paediatric, neonatal, newborn, infant, IMCI, obstetric, gynecological, prenatal, perinatal
+  Extracted: 2026-07-21 07:23:56
+======================================================================
+
+19. Algorithm for Basic Cardiopulmonary Life Support (BCLS) .................................................75
+20. A lgorithm for the Management of Psychiatric Emergencies ................................................77
+21. Algorithm for the management of Shock in child without Severe Acute Malnutrition .80
+22. A lgorithm for the management of Shock in child with Severe Acute Malnutrition ........81
+23. A lgorithm for the management of asthma exacerbations for children < 12 years .........82
+24. A lgorithm for Management of Children with Cough/Difficult Breathing ..........................83
+25. A lgorithm for Management of acute asthma in older children (5-12 years) ....................84
+26. Algorithm for the Management of Sick Neonates ..................................................................85
+27. Algorithm for management of Diarrhea in children ...............................................................86
+28. A lgorithm for Cardiopulmonary Resuscitation for an unresponsive child .......................87
+29. Algorithm for the management of Seizure ...............................................................................88
+Annexure IV ....................................................................................................................................................89
+Abbreviations
+FAST Facial drooping, Arm weakness
+FBNC Facility-based newborn care
+FIMNCI Facility- Integrated Management of Neonatal and Childhood Illness
+FND Focal Neurological Deficit
+GBD Global Burden of Disease
+IM Intra- Muscular
+IMEP Infection Management and Environment Plan
+IMNCI Integrated Management of Neonatal and Childhood Illness
+IV Intra- Venous
+INR International Normalized Ratio
+MI Myocardial Infarction
+MLC Medicolegal Case
+MNCAH Maternal, Newborn, Child and Adolescent Health and Nutrition
+MO Medical Officer
+MONA Morphine, Oxygen, Nitroglycerin, and Aspirin,
+Na Sodium
+NABH National Accreditation Board for Hospital and Healthcare Providers
+NALS Neonatal Advanced Life Support
+NBC National Building Code
+NBSU Newborn Stabilization Unit
+NCCT Non-Contrast Computerised Tomography
+NCD Non Communicable Diseases
+NHSRC National Health System Resource Center
+NIBP Non-Invasive Blood Pressure
+NICU Neonatal Intensive Care Unit
+NIHSS National Institute of Health Stroke Scale
+NITI National Institution for Transforming India
+NPO Nil Per Oral
+NQAS National Quality Assurance Standards
+NRP Neonatal Resuscitation Program
+NS Normal Saline
+NSAID Non Steriodal Anti Inflammatory Drugs
+lanoitarepO
+SMS Short Message Service
+SNCU Sick Newborn Care Unit
+SOFA Sequential Organ Failure Assessment
+SOP Standard Operating Procedures
+TIA Transient Ischemic Attack
+TT Thrombin Time
+UPT Urine Pregnancy Test
+WBCT Whole Blood Clotting Time
+WHA World Health Assembly
+sufficient severity (including severe pain) such that the absence of immediate medical attention
+could reasonably be expected to result in placing the individual’s health or life [or the health
+of an unborn child] in serious jeopardy, serious impairment to bodily functions, or serious
+dysfunction of bodily organs.”
+Patients present at the Emergency Department of a hospital, with a wide range of illnesses
+injuries such as Burns, Gunshot wounds, Drowning, Electrocution, Major falls, etc.), Maternity
+and birth related emergencies (e.g. Eclampsia, Obstructed labour, PPH, etc.), emergencies
+related to infant and children or ‘undifferentiated’ patients- for which the cause may not be
+known immediately.
+Emergency presentations constitute the 15 leading causes of death and disability-adjusted life
+about 8 visits per 1000 population as compared to high-income countries with 264 visits per
+1000 population.1 Emergency care system is the key to achieving Sustainable Development
+Goal (SDG) targets on universal health coverage, road safety, maternal and child health, non-
+communicable diseases, infectious diseases, disasters, and violence. The lack of access to
+timely emergency care has been recognized by the World Health Organization (WHO) as a
+Despite tremendous improvement in health care delivery in the South East Asia Region (SEAR)
+over the past decades, emergency-related deaths due to Non-Communicable Diseases
+(NCDs) and injuries have increased tremendously while infections, maternal and infant-related
+emergencies remain an important cause of mortality in this region. Among all WHO regions,
+emergency care systems are underdeveloped in many SEAR countries and contribute to 90%
+WHO has projected the rise in the burden of various diseases causing death in South East
+Asia Region (SEAR) between 2015 and 2030. The projection shows a significant decrease in
+mortality from communicable, maternal, perinatal and nutritional causes from 25.2% to 16.1%.
+However, there is a projected rise in deaths due to non-communicable diseases (NCD) from
+63.5% in 2015 to 72% in 2030, which is a cause for concern. Injuries as a cause of death are 6th
+Many of the patients with these conditions whether related to Communicable diseases
+including infectious outbreak (e.g. COVID-19, SARS etc.), existing malaria, diarrheal diseases
+and viral infections like dengue that require emergency services, Maternal, Perinatal or Non-
+communicable diseases (e.g. Cardiovascular or respiratory, others), or Injuries (e.g. Road
+Crashes, falls, self-harm, burns etc.) are likely to look for and avail Emergency Services as the
+first point of contact or in turn would require to be referred to centers that have such emergency
+services available.
+Maternal, Newborn, Child, Adolescent health (MNCAH) related events also form a significant
+percentage of attendees at the emergency. Common causes of maternal mortality and “near
+misses” that require visits to emergency services are hemorrhage, hypertensive disease and
+infection, most of which are preventable by known interventions. It is estimated that 10-15%
+complications of prematurity (pre term birth, intrapartum related complications) followed by
+pneumonia and most of, if not all, need emergency services.6 Emergency departments in
+hospitals also receive and treat sick newborns suffering from common illness like neonatal
+sepsis, meningitis, respiratory distress and children with severe pneumonia, febrile illness like
+meningitis, malaria, surgical emergencies and injuries.
+In India, Road Injuries, Self-harm, fall and other unintentional injuries are one of the main
+Yellow Zone 2 5 10 12 15 20 5
+Isolation Beds 1 1 2 2 4 4 1
+Paediatric Beds 2 2 4 6 8 10 2
+Total Number of 7 11 21 26 37 44 11
+Emergency Beds
+monitoring and treatment of Polytrauma cases. In all other hospitals, the Emergency and
+general HDUs should be capable to manage such cases.
+y Cases which require Obstetric or Gynaecological care should go directly to the labour
+room for their emergency management. If reporting to general emergency, they should
+be sent to the respective area without any delay. Wide awareness in this regard needs to
+line of treatment and stabilization at Emergency, they should be referred to the respective
+area (if required).
+y All children attending an emergency care setting should be assessed immediately
+upon arrival and receive an initial triage and required management by a competent
+appropriately trained nurse or doctor. This will help in promptly identifying immediately
+the life threatening conditions presented in emergency.
+y All sick newborns (0-28 days) should be directed to SNCU for emergency care, if such
+units are functional. Each functional SNCU should organise a space for receiving neonates
+with emergencies. This area should have a radiant warmer and an emergency trolley with
+(3) Green - Non- Urgent
+(4) Black–Dead
+Patients are triaged into Red, Yellow & Green zones as per triage protocol for adult and paediatric
+cases attached in Annexure XV.
+Red area (Resuscitation area):
+y As hypothermia is a common symptom/sign, a radiant warmer is essential for temperature
+monitoring and management. So, the radiant warmer should be kept in both red and
+yellow zone to receive sick infants (older than 1 month), as they may not be eligible for
+admission to the SNCU or NICU and needs to be stabilized before being transferred/
+referred.
+y IPHS sets standards for the number of beds at public health facilities (e.g. 26 beds for
+the emergency in a 300 bedded district hospital), where there are space and/or capacity
+constraints, there should be a minimum of 6 in red zone, 12 in yellow zone, 6 paediatric
+bed, 2 isolation bed and a demarcated green area with facilities for minor procedures,
+dressings etc in emergency units.
+adjacent beds
+ICU bed 25-30 m2 0.9 m 1.2 m 3.5 m
+Paediatric ICU bed 12 m2
+HDU bed 20-24 m2
+Core team will be supported by other specialists
+like Anaesthesiologists, Intensivists, Physicians,
+Surgeons, Paediatricians, Orthopaedic surgeon,
+Eye and ENT specialist, Radiologist, Super
+specialists e.g. Neurosurgeons.
+utilizing their skills by serving in these areas can be considered for additional increment
+or incentives by the State/District.
+y Training packages for new born,& Paediatric age group:
+9 Newborn: NRP module, Revised NSSK Package, Facility-based management of sick
+newborn for SNCU staff and NBSU staff
+9 Children: Emergency triage and treatment training package, Facility Based
+management of sick children (erstwhile FIMNCI package) both participant and
+facilitators draft manual available. These packages are to be conducted for doctors
+and nurses together.
+9 Proportion of chest pain patient received thrombolysis
+9 Total number of teleconsultations done in one month
+9 Number of under 5 children detected with danger signs out of the total reported
+under 5 children
+9 Proportion of children under 5 referred to higher facility out of the total children under
+5 reported to emergency care
+9 % Survival, within 24 hours of admission in emergency, in the following groups in the
+law. The police control room needs to be informed when a patient is brought to the hospital/
+admitted and there is a history of:
+9 Accident, homicide, suicide, infanticide, poisoning, machinery related injury (industrial
+and vehicular accidents), assault, strangulation, sexual offences, criminal abortion, burns,
+mass casualty and any other cases in which foul play is suspected.
+List of emergency conditions
+Ophthalmological Nephrological Obstetrics & Burns, Trauma &
+Emergencies Emergencies Gynaecological Accidents
+y Acute Painful y Acute Renal Failure/ Emergencies y Road Traffic
+y Orbital Cellulitis y Degloved Injuries
+y Chemical Injury Medical Emergencies y Bleeding in y Fractures
+pregnancy
+y t B o la e c y k e Eye y y D H i i a g b h e G ti r c a C de o m Fe a v /D e K r A y R Pr u e p g tu n r a e n d c y Ectopic y y B D u ro rn w s ning and
+Near Drowning
+for the management of the following emergency clinical conditions as detailed in Annexure III.
+The algorithms provided in the guidelines aims to quickly identify, stabilise, and transfer both
+adult and paediatric cases from the emergency area to the appropriate department in order to
+provide assured definitive care in accordance with the respective programme such as F-IMNCI.
+ADULT ALGORITHM PAEDATRIC ALGORITHM
+benzodiazepine related emergencies
+6. Sepsis
+21. Shock in child without SAM
+7. Shock in adults
+22. Shock in child with SAM
+8. Seizure
+23. Asthma in children less than 12 yrs
+9. Suspected acute stroke
+24. Children with cough or difficult breathing 10. Shortness of breath
+25. Acute asthma in older children (5-12 yrs) 11. Acute severe asthma in adults
+26. Sick neonates
+12. COPD
+27. Diarrhoea in children
+13. Pulmonary Edema
+28. CPR in an unresponsive child
+14. Anaphylaxis
+29. Seizure in pediatric age group
+Action
+y IV cannulation
+y If SBP <95th percentile for age in children or
+< 90 mm of Hg in adults- IV/Intra Osseous
+RL or NS 20 ml/kg bolus in children or
+500 ml or 30 ml/kg bolus in adults.
+Disability AVPU/GCS, Pupils, Assess & monitor AVPU/GCS + pupils
+NA- 25% D 100 ml IV) in adults and
+y IV/ Intra Osseous 0.5-1 g/kg (2-4 ml/kg of
+25% D or 5-10 ml/kg of 10% D) in children
+Exposure Expose patient for After examination and initial treatment, cover the patient
+examination to prevent hypothermia
+z Ruptured Ectopic
+z Trauma Consult Specialist
+Pregnancy
+z Gastritis
+z Ruptured Abdominal
+Shift to Yellow area, 1. RR ≥ 22/min (age dependent cut offs
+(fever with headache,
+keep looking for NO for children)
+sore throat, cough,
+sepsis, manage
+2. SBP ≤ 100 mmHg (< 5th cent for age
+crepitat ions on
+accordingly for children
+auscultation or outside
+3. Altered mentation chest x-ray with
+Criteria for Asthma#
+Criteria for COPD##
+Usually young age & children + wheeze,
+Usually in elderly age group + chronic cough,
+shortness of breath, chest tightness, cough
+cough, cyanosis), vomiting,
+z Circulation, SBP <90 mm Hg or, 95th percentile for age abdominal pain, hypotension,
+in children
+dysrhythmia, chest pain, collapse
+ABC compromised & danger signs present
+z Inj. Lignocaine (1%) without Adrenaline ATD
+y Adults- (Dose maximum is 5 mg/ kg or 25 ml/kg of 1% Xylocaine) 2-5 ml as local infiltration
+y Children- 0.1 to 0.2 mg/kg
+z Topical Anesthetic agent if available
+z Tab. Paracetamol 20 mg/kg stat
+Pediatric cases: ASV diluted in 5-10 ml per Kg wt of normal saline (limit dilution volume up to
+2000 ml to avoid fluid overload).
+Pregnancy: No change in policy.
+Note: WBCT has poor sensitivity of 40% but good specificity of 100% in detecting
+coagulopathy.
+z A second dose of 0.5 mg (0.01mg/kg) of adrenalin 1: 1000 IV is given. This can be repeated for a
+third and final occasion but in the vast majority of reactions, 2 doses of adrenaline will be sufficient in
+children.
+z If there is hypotension or hemodynamic instability, IV fluids should be given.
+Once the patient has recovered, the ASV can be restarted slowly for 10-15 minutes, keeping the
+In case of asthmatic symptoms, give salbutamol bronchodilator.
+z After adrenaline, give intravenous antihistamine anti-H1 blocker (e.g. chlorphenamine maleate, adults
+10 mg, children 0.2 mg/kg intravenously) and hydrocortisone (adults 100 mg, children 2 mg/kg body
+weight).
+z Anaphylactic shock unresponsive to adrenaline to adrenaline is treated by laying patient supine, legs
+parental bronchodilator and oxygen.
+Late Serum sickness reactions occur after 5 to 7 days can be easily treated with an oral steroid such as
+prednisolone, adults 5 mg 6 hourly, paediatric dose 0.7 mg/kg/day. Oral Antihistaminic provide additional
+symptomatic relief.
+dna
+A child with cold extremities with CRT > 3 seconds and weak and fast pulse
+z Give oxygen to keep SpO > 94%
+z Weigh the child (estimate weight if child cannot be weighed)
+z Insert an intravenous line and draw blood for emergency laboratory
+investigations (correct hypoglycemia/hypocalcemia, if present)
+z Give Ringer’s lactate or Normal saline, First bolus 20ml/Kg over 30-60min*
+History & Examination to
+determine type of shock Reassess child
+No improvement/no deterioration Improvement#
+Improvement
+30min (upto 2 bolus)**
+No improvements
+*Give fast over 15-30minutes in hypovolemic shock, slow over 60min if the child had moderate
+malnutrition or severe pallor or fever. ** Give 20ml/Kg IV fluid in case of hypovolemic shock
+#signs of improvement: good volume and slowing pulse rate and faster capillary refill. If
+diufl
+pots
+21. A lgorithm for the management of Shock in child without
+Severe Acute Malnutrition
+If improvement with fluids bolus at any stage:
+Fluid responsive shock
+z Give 70ml/Kg over 2.5 hours in a child
+with hypovolemic shock. Give additional
+fluids if losses continue
+response.
+z Give blood 20ml/ Catecholamine resistant shock: Start dopamine/
+Kg over 3hrs if child
+dobutamine (start with 5mcg/Kg/min, increase by
+has febrile illness or
+Annexure
+III
+22. Algorithm for the management of Shock in child with
+A child with SAM with cold extremities with CRT > 3 seconds
+Give oxygen to keep SpO > 94%
+z Insert an IV line (draw blood for emergency laboratory investigations)
+z Weigh the child (or estimate the weight) to calculate the volume of fluid
+z Give 5ml/kg 10% Glucose IV
+z Give IV fluid 15ml/kg over 1 hour of either half-normal saline with 5% glucose or
+Measure the pulse, respiratory rate, temperature and CRT at the start and every 10min
+Sign of improvement
+(PR and RR falls) If the child deteriorates, during the IV
+If the child fails to rehydration (RR increases by 5/min or
+improve after the first PR by 15beats/min), Stop the infusion
+15ml/kg IV over 60min and reassess.
+Assume the child has septic shock
+Start antibiotic treatment
+Switch to oral or nasogastric
+diet (F-75) 3 hours (packed cell in CHF) under
+cover of diuretics**
+As soon as child is stabilized start feeding
+*If profuse diarrhoea (more than 10 loose watery stools in last 24hours), repeat 15ml/Kg of fluid
+over 1 hour. ** The purpose of giving a diuretic during a blood transfusion is to prevent congestive
+23. Algorithm for the management of asthma exacerbations
+for children < 12 years
+Assess the severity of exacerbation
+NON-SEVERE (all of these) SEVERE
+24. Algorithm for Management of Children with Cough/
+Difficult Breathing
+A child with cough/difficult breathing: Screen in COVID Screening area with full PPE of
+HCW & face mask of caregiver (preferably only one caregiver)
+z Look for presence of
+z Home isolation if no indication for hospitalization
+Wheeze present No wheeze, no stridor Stridor present
+D/d for the child presenting with
+Start oxygen therapy stridor with or without breathing
+History & croup/LTN/Diphtheria/foreign
+**Fever with cough or loss of smell/taste or difficulty in breathing of less than 10 days or history of
+contact with COVID in last two weeks
+***Fast breathing: ≥60 breaths/min in a child aged <2months; ≥50 breaths/min in a child aged from
+2months up to 12months; ≥40breath/min in a child aged from 1 year up to 5 years
+--- Page 102 ---
+25. Algorithm for Management of acute asthma in older
+children (5-12 years)
+Severe Life Threatening
+z Inform investigation reports to the referral facility  Birth weight <1800 grams
+or >4000gms
+Management of apneic/gasping neonate (at birth or anytime during neonatal period)
+z Place the baby under radiant warmer
+z Position with neck slightly extended, suction, maintain airway; stimulate
+Still apneic, HR < 60/min--- give injection epinephrine 1:10,000 dilution, 0.1-0.3 ml/kg IV
+Transfer to appropriate facility for ventilatory care
+*Reapply mask, reposition head, suction mouth & nose, open infant’s mouth, increase pressure
+every few breaths until bilateral breath sounds & chest rise evident. Use alternative airway-
+endotracheal tube or laryngeal mask airway.
+27. Algorithm for management of Diarrhea in children
+Watery stool consistency and/or more than 3 stools/24 hours less than 7 days
+Assess
+z 75 mL/kg over hours (total of 120 ml/kg)
+z Replace stool 4 hours. If not
+output: 5-10 mL/kg Reassess the child every 1-2 hours: if
+accepting orally,
+per stool output. there is repeat vomiting or increased
+abdominal distention, give the fluid
+more slowly; if hydration status is not
+improving after 3 hours, send the child
+for IV therapy (as per FIMNCI guidelines).
+Start antibiotics if Add:
+28. Algorithm for Cardiopulmonary Resuscitation for an
+unresponsive child
+Unresponsive child
+Assess breathing within 5 seconds
+Start ventilation: Give 1 breath
+Repeat 10mg/kg if no response to initial dose
+Inj. Levetiracetam 40-60mg/kg @ 5mg/kg/min
+Consider Pyridoxine 100mg stat IV in children < 2 years without
+clear etiology
+If seizure continues
+List of these equipment for both new born and paediatric
+0-5 months 6-12 months 1-3 years 4-7 years
+Equipment
+(3-6 kg) (4-9 kg) (10-15 kg) (16-20 kg)
+AIRWAY AND BREATHING
+Laryngoscope Straight blade Straight blade Child Macintosh Child Macintosh
+Uncuffed tracheal 2.5-3.5 3.5-4.0 4.0-5.0 5.0-6.0
+tube
+Requirements for One Red Area (6 adult and 6 pediatric beds)
+Sl. No. Item Number
+1. Crash cart (with supplies: Emergency Drugs, 2 (1 each adult and paediatric per 6 bed)
+ET Tube, OPA, Laryngoscope with blade,
+syringes, IV Canula, IV Set)
+2. Laryngoscope set with Battery 4 (2 sets each for adult and paediatric per 6
+bed)
+3. AMBU Bag (250ml, 500ml, 750ml, 1000ml, 5
+1500ml)
+4. Multipara Monitor (to monitor Heart Rate, BP, 12 (1 each for adult and paediatric bed) and 2
+SpO ECG, Temp.) portable units
+5. Portable/Transport Ventilator with Non 16 (12 for adult and paediatric + 2 for
+Invasive ventilation capability transport for adult and paediatric each + 2 as
+reserve in case of brakeage/repair/rundown)
+6. NIV machine with mask ( portable ) 4 for red area
+8. Oxygen, Suction point and humidifier 12 (1 set for each bed)
+(central pipeline supply)
+9. Oxygen Cylinder Type B (to be used during 8 (3 for adult and paediatric bed each and 2
+Transporting the patients for investigation or as reserve for filling and rotation purposes)
+shifting)
+10. Suction Machine manual (foot operated) 2 (1 each for adult and paediatric)
+11. Medicine Trolley 2 (1 each for adult and paediatric)
+12. IV Stand hanging from top/roof 12 (1 for each bed)
+13. Pressure bag 12 (1 for each bed)
+Destroyer)
+20. Ultrasonic Nebulizer 4 for Emergency Department
+21. Broselows paediatric emergency tape 3 (1 for red, yellow and triage each)
+22. ECG machine 2 (1 for red and yellow each)
+23. Transport Monitor 8 (4 in red area (2 for adult and 2 for
+paediatric) and 4 in yellow area(2 for adult
+and 2 for paediatric))
+24. Resuscitation bed 12 beds
+25. Hanging Curtain 1 set for each bed
+1. Crash cart (with supplies: Emergency Drugs, ET Tube, 1 set with supplies (Adult)
+OPA, Laryngoscope with blade, syringes, IV Canula,
+1 set with supplies (paediatric)
+IV Set)
+Please note, separate Crash cart is needed for
+paediatric patient
+2. Laryngoscope set with Battery (2 Adult 2 Paediatric set) 4 sets
+3. AMBU Bag (250 ml, 500 ml, 750 ml, 1000 ml, 1500 ml) 1 each
+4. Multipara Monitor (to monitor Heart Rate, BP, SpO ECG, 12 (1 per bed)
+like monitors,
+ventilators,
+infant warmers/
+baby cribs etc or
+other equipment/
+1 Number of under 5 detected with danger
+signs out of the total reported under 5
+2 Number & percentage of young infant (upto
+2 months) detected with danger signs out of
+the total Number of under 5 detected with
+The BLS Ambulance must have a trained paramedic round the clock with ability to manage
+splints, blood transfusion if needed, and administering intravenous drugs and electrolytes under
+tele-guidance. BLS services provide: Obstetrics, trauma care, burns, poisoning, cardiovascular,
+other medical emergencies, surgical emergencies and ophthalmic emergencies. There should
+be direct linkage between higher facilities (DH/Medical College) to lower Facilities (PHC/CHC/
+12. Traumatic Amputation
+Y 1. Post-seizure stage Y 1. Minor Head Injury 1. Suspected abuse
+2. Open or closed fractures of hand & feet (Child/Women/Elderly)
+2. Pain abdomen / Loose motions (>3episodes)
+3. Isolated long bone fracture 2. Significant assault
+--- Page 131 ---
+TRIAGE FORM for paediatric cases
+Date & Time of Arrival: OPD No:
+Patient Name:
+Weak and fast pulse
+Severe pain
+Child not responding to voice
+Lethargy/restless/irritable
+Severe Dehydration
+Triage for all sick children:
+Assess Treat
+(cid:31) Not breathing or gaspin g
+Or Positive (cid:31) Manage airway
+(cid:31) Severe respiratory distres s (cid:31) Give oxygen
+(cid:31) Make sure child is warm
+(cid:31) If the child has any bleeding, apply
+If pressure to stop the bleeding. Do not
+Cold hands with : Positive use a torni quet
+(cid:31) Capillary refill longer than 3 (cid:31) Give oxygen
+seconds and (cid:31) Make sure child is warm
+Circulation
+(cid:31) Weak, and fast puls e Check for (cid:31) If no sever acute malnutritio n
+slowly
+(cid:31) Manage airway
+COMA/ (cid:31) Coma or If COMA or (cid:31) Position the unconscious child (If head
+Convulsing (cid:31) Convulsing (now ) convulsin g or neck trauma is suspected, stabilize
+the neck first)
+(cid:31) Give oxygen
+(cid:31) Check and correct hyperglycem ia
+(cid:31) Give IV calcium if infant < 3 month s
+Check for (cid:31) If convulsions continue, give an- ti
+severe acute convulsant
+Diarrhea plus any two of
+Severe
+Dehydration these: (cid:31) Make sure child is warm
+(Only in child (cid:31) Lethargy Diarrhea Plus If no severe acute malnutritio n:
+with diarrhea) (cid:31) Sunken Eye s Two Signs (cid:31) Insert IV line and begin IV fluids (RL/NS)
+(cid:31) Very slow skin pinc h Pos itive rapidly
+(cid:31) Proceed immediately to full assessment
+and treatment
+Note: If a child has trauma or other surgical problems, get surgical help, or follow surgical guid elines
+Non-Urgent : Proceed with assessment and further treatment according to the child’s pr iorityW
+Triage Nurse/officer Name
+Signature
+Patients treated previously with streptokinase should not receive streptokinase a second
+time
+Active peptic ulcer disease
+Other medical conditions likely to increase risk of bleeding (e.g., diabetic retinopathy)
+studies have shown poor outcomes for
+untreated minor strokes.
+Pregnancy No randomised control trials have been
+published regarding safety or efficacy of
+rtPA for ischemic stroke in pregnancy. Case
+series have reported mixed results.
+Seizure at onset with postictal residual neurological rtPA can be given if the residual impairment
+understand the risks and benefits of, and alternatives
+to, the proposed treatment after a full discussion
+Paediatric vitals chart
+Age group Weight range Heart Rate Blood Respiratory Urinary
+(kg) (beats/min.) Pressure Rate Output
+(mmHg) (breath/min.) (ml/kg/hr)
+Infant 0-10 < 160 >60 < 60 2.0
+(0-12 mo.)
+Toddler 10-14 < 150 >70 < 40 1.5
+11. Dr. Prof. Praveen Agarwal Professor and Head, Department of Emergency Medicine AIIMS,
+New Delhi
+12. Dr. Siddharth Ramji, Director Professor of Paediatrics and Neonatology and former Dean,
+MAMC, New Delhi
+13. Dr. Prerna Batra, Director Professor, Department of Paediatrics, UCMS & GTB Hospital,
+14. Dr. Prof. Sanjeev Bhoi, Professor & In-charge, Department of Emergency Medicine JPNATC,
+Narayan Apex Trauma Centre, New Delhi
+16. S K Gupta
+17. Dr. Harish Chellani, Professor and Principal Consultant, Department of Paediatrics,
+VMMC & Safdarjung Hospital, New Delhi
+18. Dr. Abdoul Hamide, Professor and Head, Department of Surgery, JIPMER, Puducherry
+34. Dr Narayanan, Professor, HOD, Burns and Plastic Unit, Safdarjung Hospital
+35. Dr. Shardendu Sharma, Professor, Burns and Plastic , Safdarjung Hospital
+36. Dr. Rakesh Lodha, Professor, Department of Paediatrics, AIIMS New Delhi
+37. Dr Raman Kataria, JSS, Bilaspur, Chhattisgarh
+38. Dr V K Tiwari, Surgeon, Safdurjung Hospital

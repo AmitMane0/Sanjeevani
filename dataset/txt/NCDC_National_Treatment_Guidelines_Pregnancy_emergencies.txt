@@ -1,0 +1,110 @@
+======================================================================
+  Topic: Pregnancy emergencies
+======================================================================
+  Source Document: National Treatment Guidelines for Antimicrobial Use in Infectious Diseases
+  Source: NCDC
+  Document URL: https://ncdc.mohfw.gov.in/uploads/resource/1769332642_File622.pdf
+  Keywords: pregnancy emergency, eclampsia, preeclampsia, haemorrhage, abortion, ectopic, ante partum, post partum, obstetric emergency, labor
+  Extracted: 2026-07-21 07:23:44
+======================================================================
+
+requisite for developing/modifying appropriate guidelines for use of antimicrobials. Currently, there is no accepted national
+database of antimicrobial resistance in different pathogens except for those where there is a specific national health
+programme. Despite many microbiology laboratories (in both public as well as private sector) performing routine antibiotic
+susceptibility testing (AST) of at least bacterial pathogens, the data is neither analysed regularly nor disseminated for use by
+clinicians / public health experts / programme managers. Quality control and data sharing by these laboratories are other
+important issues that need attention.
+Recently, Ministry of health has launched ‘National programme for AMR Containment’ in 2012-2017, and one of the key
+activities initiated under the programme is AMR surveillance with a network of ten laboratories across the country. Currently,
+the National programme for Containment of AMR is generating AMR data for common bacterial pathogens from various
+surveillance network sites across the country. The data generated from these surveillance sites shall be useful to understand the
+and from the educated experience of the probable pathogens causing the infection. To optimize an accurate microbiological
+diagnosis, clinicians should ensure that diagnostic specimens are properly obtained and promptly submitted to the
+microbiology laboratory, preferably before the institution of antimicrobial therapy. All attempts should be made to establish
+diagnosis of the patients based on the facilities available to the treating doctor and affordability of the patients.
+Definitive therapy depends on the microbiologic diagnosis by isolation or other direct evidence of pathogen.
+e.g. patients in septic shock or bacterial meningitis therapy should be initiated immediately after or concurrently with
+collection of diagnostic specimens. In other conditions wehere patient is stable, antimicrobial therapy should be deliberately
+withheld until appropriate specimens have been collected and submitted to the microbiology laboratory e.g when treating a
+patient of osteomyelitis or sub-acute endocarditis. Premature usage of antimicrobial in such cases can preclude opportunity to
+establish a microbiological diagnosis, which is critical in the management of these patients.
+Merits and limitations of empiric vs definitive antimicrobial therapy should be very clear to the treating doctor prescribing
+antimicrobials.As the laboratory results pertaining to microbiological tests do not become available for 24 to 72 hours, initial
+therapy for infection is often empiric and guided by the clinical presentation. Therefore, a common approach is to use broad-
+spectrum antimicrobial agents as initial empiric therapy with the intent to cover multiple possible pathogens commonly
+associated with the specific clinical syndrome. However, once laboratory results of microbiology tests are available with
+identification of pathogen alongwith antimicrobial susceptibility data, every attempt should be made to narrow the antibiotic
+spectrum. This is a critically helpful and integral component of antimicrobial therapy because it can reduce cost and toxicity
+prematurity,premature
+labour, hypertension,
+preeclampsia, maternal
+anemia, and amnionitis.
+Need to document
+Ampicillin
+Bacteroides, Prevotella bivius, Ampicillin 500 Ceftriaxone 2g IV
+Septic abortion Group B, Group A mg QID + OD
+Streptococcus, Metronidazole
+Enterobactereaceae, C. 500mg IV TDS if
+VIRAL INFECTIONS (NO ANTIBIOTICS TO BE GIVEN)
+Influenza In 1. Tendency for severe Direct fetal infection
+pregnancy Oseltamivir 75 mg Oral Nebulization with including premature labor rare
+(seasonal And BD for 5 days Zanamvir respules (2) &delivery.
+H1N1) 5 mg each, BD
+below warrants the initiation of antibiotic therapy.
+Risk factors for Early onset sepsis are :
+(a) Maternal fever (Temperature > 380C) before delivery or during labor
+(b) Membranes ruptured for more than 24 hours before delivery.
+(c) More than three vaginal examinations during labor.
+(d) Low birth weight (<2500 gms) or preterm babies.
+(e) Prolonged and difficult delivery with instrumentation.
+and fluoroquinolones, resulting in organism resistant to most broad spectrum antibiotics.
+b. A major problem with ESBLs is their capacity to cause therapeutic failure with cephalosporins and azetreonam when
+host organism appears to be susceptible to these agents in laboratory tests. Hence, CLSI recommends that
+laboratories should report ESBL producing isolates as resistant to all penicillins, cephalosporins (including
+cefepime and cefpirome), and azetreonam irrespective of in-vitro test results.
+c. The emergence of ESBL producing enterobacteriaceae is related to indiscriminate use of third generation
+cotrimoxazole. Most producers, however, are resistant to these drugs.
+Recommended measures to control spread of Multi-drug resistant organisms (MDRO) :
+i. Improved laboratory detection and reporting of MDRO
+ii. Enhanced infection surveillance and control in ICUs
+iii. Prevent spread by barrier precautions : Gowns and gloves
+cannot obviate the necessity for draining an abscess or removing sequestra or calculi. Failure of treatment can also be due
+to a super-added infection, e.g. phlebitis, development of resistance during therapy or poor tissue penetration.
+13. Laboratory control of the effects of treatment: Whether treatment has been successful or not is best judged by clinical
+criteria, but it is useful to know whether the infecting organism has been eliminated. Reapeated cultures are, therefore
+sometimes indicated.
+C1. The ATC Classification
+The ATC system was initiated in the 1970s by the Norwegian Medicinal Depot, and is now coordinated by the World health
+Organization (WHO) Collaborating Centre for Drug Statistics methodology, established in Oslo in 1982. The centre revises the
+ATC codes as necessary and maintains an online database and published index. Drugs are divided into different groups
+according to the organ or system on which they act and/or their therapeutic and chemical characteristics. Each drug is assigned
+each drug at the 5th level (chemical substance) classification. It is defined by the ATC as the assumed average maintenance
+dose per day for a drug used for its main indication in adults. For antibiotics, the main indication is moderate to severe
+infections. The WHO Collaborating Centre using established principles assigns ATC and DDDs. Different DDDs may be
+assigned for different drug formulation (ie, parenteral versus oral). Table 2 provides some examples of DDDs for antibiotics.
+Table 2: Examples of Defined Daily Doses
+Case definition
+Confirmed case of typhoid fever
+A patient with fever (38°C and above) that has lasted for at least three days, with a laboratory-confirmed positive culture
+(blood, bone marrow, bowel fluid) of S. typhi.
+Probable case of typhoid fever
+toxaemia, clubbing, splenomegaly, anaemia, microscopic haematuria, a new onset or changing murmur, evidence of immune
+phenomena such as roth spots, osler nodes.
+The diagnosis of bacterial endocarditis is based on Modified Duke s criteria which involves clinical, laboratory and
+echocardiographic findings.
+Definite IE
+2. Fever defined as temperature >38°C
+3. Vascular phenomena (including those detected by imaging only): major arterial emboli, septic pulmonary infarcts,
+infectious (mycotic) aneurysm, intracranial haemorrhage, conjunctival haemorrhages, and Janeway’s lesions
+4. Immunological phenomena: glomerulonephritis. Osler’s nodes, Roth’s spots, and rheumatoid factor
+5. Microbiological evidence: positive blood culture but does not meet a major criterion as noted above or serological
+CAPD- Continuous Ambulatory Peritoneal Dialysis OPD-Outdoor Patient Department
+CI- Confidence Interval OT-Operation Theatre
+CLSI- Clinical and Laboratory Standards Institute PANDAS- Pediatric Autoimmune Neuropsychiatric
+CME- Continuing medical education Disorders Associated with Streptococcal Infections
+CMV- Cyto Megalo Virus PCR- Polymerase chain reaction
+ECHO- Echo Cardio Graphy VAP-Ventilator Associated Pneumonia
+EGA-Estimated Gestational Age HAP-Hospital Acquired Pneumonia
+ENT-Ear Nose Throat VDRL-Venereal Disease Research Laboratory
+ESBL-Extended-Spectrum Beta- Lactamase VRE-Vancomycin Associated Enterococci
+ESRD- End Stage Renal Disease VZIG- Varicella Zoster immunoglobulin

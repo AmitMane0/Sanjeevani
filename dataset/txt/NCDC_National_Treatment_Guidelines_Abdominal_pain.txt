@@ -1,0 +1,42 @@
+======================================================================
+  Topic: Abdominal pain
+======================================================================
+  Source Document: National Treatment Guidelines for Antimicrobial Use in Infectious Diseases
+  Source: NCDC
+  Document URL: https://ncdc.mohfw.gov.in/uploads/resource/1769332642_File622.pdf
+  Keywords: abdominal pain, acute abdomen, abdomen, belly pain, epigastric, appendicitis, gastrointestinal
+  Extracted: 2026-07-21 07:23:44
+======================================================================
+
+Chapter 2. ................................................................................................................................................................................................................. 9
+Syndromic Approach For Empirical Therapy Of Common Infections.......................................................................................................... 9
+A. Gastrointestinal & Intra-Abdominal Infections ......................................................................................................................................... 10
+B. Central Nervous System Infections ........................................................................................................................................................... 13
+C. Cardiovascular Infections .......................................................................................................................................................................... 14
+subsections:
+Presumptive therapy for adult patients suspected of infection
+A.Gastrointestinal & Intra-Abdominal Infections
+B. Central Nervous System Infections
+C. Cardiovascular Infections
+R. Post Solid Organ Transplant
+S. Surgical Antimicrobial Prophylaxis
+A. GASTROINTESTINAL & INTRA-ABDOMINAL INFECTIONS
+Condition Likely Causative Empiric Alternative Comments
+Organisms (presumptive) antibiotics/Second Line
+initially at recognition of the event.
+II. Coverage for enteric organisms should be added whenever clinical features suggest genitourinary
+and/or gastrointestinal sources (eg, perforated appendicitis or bacterial overgrowth in a child with short gut
+syndrome).
+III. Treatment for Pseudomonas species should be included for children who are immunosuppressed or at risk for
+--- Page 46 ---
+ Clinical features suggestive of drug intolerance:
+One or more symptoms developed during or following drug administration including gastrointestinal symptoms e.g.
+nausea, vomiting, diarrhoea, abdominal pain and feeling faint.
+If patients are unable to give an allergy history, the doctor caring in the patient should take reasonable steps to contact
+someone who can provide a reliable allergy history. It is the prime responsibility of the prescribing doctor to ensure that:
+Acute non-complicated disease: Acute typhoid fever is characterized by prolonged fever, altered bowel function (constipation
+in adults, diarrhea in children), headache, malaise and anorexia. Bronchitic cough and exanthem (rose spots on chest ,
+abdomen, and trunk) may be seen in the early disease.
+Complicated disease: Severe disease can have abdominal pain, occult blood in stools, malena, perforation peritonitis,
+myocarditis, pneumonitis and enteric encephalopathy.
+Case definition

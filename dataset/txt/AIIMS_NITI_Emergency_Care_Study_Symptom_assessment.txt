@@ -1,0 +1,375 @@
+======================================================================
+  Topic: Symptom assessment
+======================================================================
+  Source Document: Emergency and Injury Care at District Hospitals (NITI/AIIMS Study)
+  Source: AIIMS
+  Document URL: https://www.niti.gov.in/sites/default/files/2023-02/AIIMS_STUDY_2_0.pdf
+  Keywords: symptom, assessment, evaluation, clinical signs, history, examination, presentation, complaint, clinical assessment, diagnostic
+  Extracted: 2026-07-21 07:22:27
+======================================================================
+
+Hospitals in India
+A Report of Current Status on
+Country Level Assessment
+This study was carried out with the financial
+support of NITI Aayog, Government of India,
+Country
+Level
+Assessment
+Emergency
+and
+A REPORT OF CURRENT STATUS ON
+COUNTRY LEVEL ASSESSMENT
+PROJECT REPORT SUBMITTED TO
+NITI Aayog, New Delhi
+assess gaps in optimal delivery of emergency care services was a crucial starting point.
+Accordingly, NITI Aayog commissioned Emergency Medicine Department, AllMS, New
+Delhi to conduct a Nation-wide assessment of prevailing emergency care system in
+India.
+I am happy to note that the study which involved 34 District Hospitals representing
+EMT Emergency Medical Technician
+ER Emergency Room
+ETAT Emergency Triage Assessment and Treatment
+FFP Fresh Frozen Plasma
+GDA General Duty Attendant
+vital criteria is present on the Talking incomplete sentence; Altered sensorium,
+B RR<10 or >22/min; D Responding only to pain on AVPU-Scale of GCS < 12
+assessment) >>
+SPO2 <90% C-Spine Injury with Single Breath count < 15
+Non- Trauma Trauma
+Symptoms/ History/ Exam finding based Injuries identified Mechanism of injury
+1. Breathlessness / Pallor with Edema 1. Gun-shot wound 1. Fall from
+2. Active Bleeding (Hematemesis, Hemoptysis, Epistaxis, 2. Major Vascular injury • >3 times height of patient
+W 11. Unable to pass stool W
+12.Unable to pass urine
+1. Minor symptoms of existing illness G 1. Abrasions
+G 2. Fitness urticaria / Skin rash 2. Lacerations
+3. Fever 3. Isolated fracture of small bones of hand and foot
+R 4. For medico-legal examination R 4. Contusions and Bruises
+5. Minor conditions and low risk conditions (cough, cold,
+E etc.) E
+regions of India was conducted.
+The selected health facilities consisted of 34 healthcare facilities: 15 District Hospitals >300 bed
+strength and 19 District Hospitals <300 bed strength. The assessments were conducted by trained
+assessors, selected from all over country who followed by the investigators and research team.
+Essential Medicines
+ Since it is essential to have the complete list of all recommended emergency medicines
+24*7 in the emergency departments, assessment done for this aspect revealed that none
+of the district hospital, fulfilled this criterion.
+Definitive Emergency Specialized Care
+Computerized data entry systems
+ Though computerized patient registration system were present at most of the hospitals;
+specific computerized systems for electronic health records, patient clinical examination
+notes, lab investigation reports and for data retrieval for research were largely deficient
+in most of the District Hospitals.
+9. Create standalone Central/ State level efficient funding mechanisms to ensure continuous
+upgradation of emergency related issues at all hospitals, with built-in mechanisms for
+periodic assessments to check optimal delivery of services.
+10. Develop mechanisms to ensure free treatment for emergency care services for all citizens
+covering the minimal required period for early stabilization.
+IT Disposi t i
+n is n soi D Tr i a sc n h s a fe r r ge home
+to • Assessment
+F • Resuscitation
+y a t c i il D BA C • • I M n o te n r i v to e r n i t n io g n
+In the survey, a total of 34 district hospitals were assessed with the help of a Consensus-based
+tool (predesigned pretested data collection tool) for the data collection.
+The project aims at country-level assessment of the gaps and linkages in emergency and injury
+care at government medical colleges, private hospitals and district hospitals of India. This study
+proposes:
+to the emergency medical system either in the acute stages (such as diabetic hypoglycaemia,
+septicaemia, premature labour or asthma) or may present with conditions that are acute in their
+natural presentation (such as myocardial infarction, acute haemorrhage or injuries)(1).
+A recent study showed that all 15 leading causes of death and disability-adjusted life years (DALYs)
+globally were the conditions with potential emergent manifestations.(2)
+WHO EMERGENCY CARE SYSTEM FRAMEWORK
+The WHO info graphics below (Figure 4 a & b) are visual representations of the WHO Emergency
+Care System Framework, designed to support policy-makers wishing to assess or strengthen
+national emergency care systems. It is the result of global consultations with policy-makers and
+emergency care providers across all regions, and provides a reference framework to characterize
+system capacity, set planning and funding priorities, and establishes monitoring and evaluation
+strategies.
+Figure 4a illustrates the essential functions of an effective emergency care system, and the key
+Residents posted in these ‘rooms’ often rotate from various specialties such as surgery, orthopedics,
+and medicine and have little commitment towards patient management. These physicians are
+often waiting to retake the All India Entrance Examination in the hope of securing postgraduate
+position in established fields recognized by the MCI.(16) In some hospitals, emergency rooms
+(ERs) are traditionally divided into separately run medical and surgical teams. With this division
+--- Page 43 ---
+REVIEW OF LITERATURE
+Emergency Triage Assessment and Treatment (ETAT) training, part of WHO’s Integrated Management
+of Childhood Illnesses strategy, has been used in many countries to improve pediatric emergency
+care(24). Other examples of training courses are Primary Trauma Care(25), devised by the World
+(26)
+by the American Academy of Family Physicians .The above courses are used to standardize
+protocol-based emergency care but evaluations of their outcomes are still awaited. The National
+Trauma Management Course in India(27) costs US $50.00 per trainee and is taught by local
+trainers. This course has now become a national training standard for immediate trauma care in
+--- Page 51 ---
+METHODOLOGY
+The study was initially proposed and approved for the assessment of 50 tertiary care centres
+(government medical colleges and large private hospitals) and 50 secondary care centres (district
+hospitals) of India.
+Pilot testing was followed by collecting of data from the 34 randomly selected district hospitals(list
+is attached in Annexure-1) by a team of 3 assessors. The assessment was based on the administrative
+interview, facility visit and live observation of the healthcare facility.
+1. Identification of potential healthcare facilities: While selecting the institutions for assessment,
+we had discussed with the experts’ group. After a series of meetings and discussions with
+the experts’ team, it was decided that there should be no overlapping of healthcare facilities.
+the state health dignitaries to nominate a suitable nodal person for obtaining information
+about the healthcare facilities to assess suitability. These healthcare facilities were visited by
+the assessors’ team for assessment.
+2. Finalization of the sites: We have started the formal process of site selection from 20th May
+2019. The process of selection took 2 weeks and by 3rd June 2019, the sites were finalized.
+ Study tools: The study tool was developed and finalized after SAC meeting and beta
+testing. The beta testing was done in two healthcare facilities (AIIMS, New Delhi and SSG
+Hospital, Gujarat) before the assessment being conducted at the proposed healthcare
+facilities. The study tool was divided into three major categories: lead assessor tool, live
+observation tool, and emergency burden tool. These categories were further subdivided
+assessors. Based on the received data from sites, the assessors were trained subsequently
+for the challenges and the problems/issues faced by the other assessors’ team during the
+assessment.
+6. Data Collection: Healthcare facilities data were collected by a team of assessors (one lead
+assessor and two co-assessors) at each site visit.
+a. One Lead assessor (overall in-charge) was responsible for the conduct of survey and
+major observations/assessment mainly through local administrator interview, data
+source (hospital records) and site/facility visit, etc. He/she acted as a nodal person for
+communication with the central project team at JPNATC, AIIMS, New Delhi.
+These assessors were trained for this study and were not blinded regarding the purpose of
+the study. The assessors were trained with the study tool and assessors training manual for
+the assessment of healthcare facilities. Data for the assessment of healthcare facilities were
+obtained from face-to-face interviews with key staff at each facility.
+The presence of supplies including medications and equipment was assessed through direct
+observations. Assessors also checked the inventory of supplies in facilities which allowed
+them to do so.
+7. Definition and process of Live Data Recording: The assessment done by two Co-assessors
+(figure 7) included continuous observation for 24 hours in healthcare facility without any
+direct contact with patients admitted in the same premises. The live data recording done
+8. Data analysis: Data collected from the health-facilities was entered using a Microsoft Excel-
+based database. The analysis was done by using SPSS (Statistical Package for the Social
+Sciences). The level of analysis for the assessment is the facility, and for overall analysis it
+is category of the hospital.
+Frequencies were computed for different sections of the study tool such as emergency
+--- Page 55 ---
+Figure 7b: Overall representation of strategy and procedures of Data Collection
+--- Page 57 ---
+YEAR DATA COLLECTION
+We are presenting the observations based on the findings from both qualitative and quantitative
+components of the assessment research.
+1. BACKGROUND INFORMATION OF THE HOSPITALS
+Out of 34 district hospitals studied, 19 hospitals were district hospitals less than 300 beds and
+Suggestions to improve MLC related services; the following are suggested:
+1. Develop dedicated EMO (Emergency Medical Officer) / Senior Resident (Forensic
+Medicine) to deal with MLC documentation and representation to court
+2. Station an in-house police post for mitigating plausible violence and protection of
+emergency care provider. This would aid in better co-ordination of MLC documentation
+10. BLOOD BANK SERVICES:
+Table 12 summarizes the hospital blood bank services for all district hospitals. As per the
+assessment, all district hospitals had blood bank facility (either in-house or tie-up with
+other facility) except 5 district hospitals (<300 beds). They neither had licensed in-house
+For Neurosurgical patients 2 2 9 0 2 16
+*n: total number of hospitals
+Figure 11: Representation of Emergency Operative Services in District Hospitals
+In district hospitals (<300 beds), it was observed that only 5% hospital had emergency operative
+services for trauma patients, 10% hospitals had emergency operative services for non-trauma
+pediatric ICU (PICU), 20% district hospital had neonatal ICU (NICU), none of the district hospital
+had neuro-ICU and no district hospital had cardiac ICU as shown in table 14 and figure 12.
+Figure 12: Representation of Hospital Critical Care Services at District Hospitals
+iii) Specialized Care Services
+Other than ICU, hospitals have some specialized care services, which were also assessed. For
+Emergency and Injury Care at District
+Figure 13: Representation of Hospital Specialized Care Services in District Hospitals
+Suggestions:
+1. District hospitals >300 beds should have trauma, non-trauma operative services, general
+--- Page 73 ---
+Observations and Results with Suggestions
+Figure 14: Figure14: Representation of available Ambulances Status at District Hospitals
+Figure 15: Figure15: Representation of types of Ambulances at District Hospitals
+It was observed that ~23% of the ambulances were ALS of all the functional ambulances at
+district hospitals, while only 10% patients require ALS (red triaged patients) ambulances.
+Tele Medicine Facility 2 2 11 2 1 15
+*n=number of hospitals
+Figure 16: Representation of Ambulance Services at District Hospitals
+12.3 Use of Ambulances by Hospitals:
+It was observed that mostly hospitals used the ambulances for inter-transfer of patients to other
+ambulances in most hospitals, sometimes patient have to go by their own vehicles and sometimes
+it takes place by 108 or 102 ambulances (figure 18).
+Figure 18: Representation of Patient transfer in case district hospitals does not have ambulance service
+It was observed that 2 hospitals did not have hospital ambulances (District Hospital, Baramulla,
+J&K and North Goa District Hospital, Goa), because they had centralized state government
+Triage Policy in ED 2 1 12 4 0 15
+**n: number of hospitals, ED: Emergency Department
+Figure 19: Representation of ED Protocol / SOP / Guidelines at District Hospitals
+--- Page 77 ---
+Sepsis 1 2 12 0 0 19
+Stroke 2 0 13 0 0 19
+Figure 20: Representation of Emergency Care protocols in District Hospitals
+1. Development of academic residency programme
+Alarm Bell/Code Announcement in ED 4 1 9 1 2 16
+*n=number of hospitals, ED=Emergency Department
+Figure 21: Representation of Safety & Security in District Hospitals
+--- Page 79 ---
+Redistribution of pts to other hospitals 6 4 4 4 4 11
+Figure 22: Representation of preparedness/readyness for Disaster Management at District Hospitals
+--- Page 80 ---
+department.
+5. There should be periodic drills and debriefing for disaster management.
+6. Regular monitoring and evaluation of implementation of disaster management protocols
+should be done by national disaster management authority.
+17. CONTINUOUS QUALITY IMPROVEMENT
+Committee
+Figure 23: Representation of Continuous Quality Improvement in District Hospitals
+Out of 15 district hospitals >300 beds, following were observed
+1. 5 hospitals had dedicated staff for identification and loop closure (Jallianwala Bagh
+EHR 5 4 6 4 6 9
+Patient Registration System 13 0 2 9 2 8
+Patient Clinical Examination Notes 2 1 12 0 1 18
+Patient Investigation Lab Reports 6 2 7 3 3 13
+Patient Radiological Investigation
+Figure 24: Representation of Data Management System in District Hospitals
+Out of 34 district hospitals, 9 hospitals had electronic health record (EHR), 22 hospitals
+had computerized patient registration system, only 2 hospitals (Dr Shyam Prasad Mukharji
+Civil Hospital, Lucknow and Jai Prakash Narayan District Hospital, Bhopal) had computerized
+patient clinical examination notes, 9 hospitals had computerized patient investigation
+lab reports and 9 hospitals had computerized patient radiological investigation reports.
+In addition, it was also observed that 3 hospitals had trauma registry (Civil Hospital,
+State Govt. Funds for ED Services 4 5 5 3 7 7
+*n: number of hospitals
+Figure 25: Representation of Financing in District Hospitals
+B) Status of funds
+It was observed that some hospitals received funds on time others did not received on time and
+Delay in Release of Funds 3 10 2 14
+Figure 26: Representation of Financial Statusin District Hospitals
+--- Page 86 ---
+Peak Expiratory Flowmeter 0 28 3 28
+Microscopy: Thin & Thick Smear 12 17 28 7
+Rapid Diagnostic Test (Malaria) 12 17 29 3
+CSF: Microscopy & Gram staining 3 25 11 20
+of 30 medicines. Even if one drug is deficient at
+medicines included in
+time of assessment, the score is zero.
+this category
+Only 2 None of the
+*n= number of hospitals, Pts=Number of red patients of chest pain, 24 patients were observed from district hospitals >300
+beds; 31 patients were observed from district hospitals <300 beds
+Figure 30: Representation of Chest Pain Management in District Hospitals
+*n= number of hospitals, Pts=Number of red patients of stroke, 8 patients were observed from district hospitals >300 beds;
+14 patients were observed from district hospitals <300 beds
+Figure 33: Representation of Stroke Management in District Hospitals
+--- Page 111 ---
+Figure 35: Representation of Trauma Management in District Hospitals
+**n= number of hospitals, Pts=Number of red patients of trauma, 19 patients were observed from district hospitals >300
+beds; 19 patients were observed from district hospitals <300 beds
+3. NABH Accreditation
+5. INCIDENCE OF VIOLENCE:
+During assessment, incidence of violence was observed in the hospital and assessors noted the
+observation in the given study tool. In the given table 38and figure 37, the ratio of incidence of
+violence is shown for district hospitals.
+More than 300 beds 8 4
+Less than 300 beds 8 9
+Figure 37: Representation of Incidence of Violence Observed in District Hospitals
+5.1 Reason of Violence:
+It was also observed during live observation about the reason of violence incident in hospitals.
+--- Page 113 ---
+Figure 38: Representation of the reason of Violence in District Hospitals
+5.2 Mitigation measures:
+Mitigation measures were also recorded for district hospitals like availability of security guard in
+Police Available Guard for 24*7 5 2 5 3
+Anti-violence mitigation policy available 1 7 2 11
+Figure 39: Representation of Mitigation measures available in District Hospitals
+--- Page 114 ---
+Minimal Communication and inappropriate behaviour 0 2
+*n- number of hospitals
+Figure 40: Representation of Communication Skills in Emergency Department of District Hospitals
+1. Create a cadre of emergency nurse coordinator (ENC) from the existing pool of nursing
+Slightly satisfied 1 (11%) 1 (9%) 2 (20%) 4 (33%) 3 (25%) 2 (15%)
+Figure 41: Representation of Triaged Patient Satisfaction for care provided by District Hospitals
+--- Page 116 ---
+Any proper arrangement 7 6 9 7
+Any assistance during referral 7 6 7 9
+Figure 43: Graphically representation of Referral of Patient from District Hospitals
+--- Page 117 ---
+2-10 1-5
+*n: number of hospitals, N: total number of patients recorded in 24 hours from district hospitals, IQR: Interquartile range
+In district hospital >300 beds, the complaint of fever accounted for the maximum number of
+patients visiting in hospital emergency department followed by those with trauma patients.
+In district hospitals <300 beds, the complaint of fever accounted for the maximum number of
+patients visiting in hospital emergency department followed by those with complaint of pain in
+abdomen.
+2.2 Pediatric Patients
+DISCUSSION
+In district hospitals >300 beds, it was observed that the maximum number of patients visiting in
+hospital emergency accounted for complaint of fever followed by those with diarrheal diseases
+along with seizure patients.
+In district hospitals <300 beds, it was observed that the maximum number of patients visiting in
+hospital emergency accounted for complaint of diarrheal diseases followed by those with trauma
+patients.
+This study is the first cross-sectional stratified multi stage comprehensive assessment of emergency
+and trauma care facilities using consensus based study tool in India. We found significant gaps
+in whole system at various levels.
+Another major gap was observed for point of care lab for ED; most of the hospitals do not have
+separate 24*7 point of care lab for ED and life of several patients ruin because of lack of lab for
+ED. ED Patients have to wait for laboratory investigation results and examination and sometimes
+they die, if hospitals have separate lab for ED or hospital lab for 24 x 7 basis (ED test sample
+priority) then the results will come on priority basis.
+of hospital
+ Develop dedicated EMO (Emergency Medical Officer) / Senior Resident
+(Forensic Medicine) to deal with MLC documentation and representation
+to court
+Burden of Medico-legal
+emergency
+ There should be drill and debriefing for disaster management
+ Regular monitoring and evaluation of implementation of disaster
+management should be done from NDMA
+30. Global Forum for Health Research. 10/90 report on health research 2002.Geneva:
+Global Forum for Health Research; 2002.
+31. Waters H, Hyder AA, Phillips T. Economic evaluation of interventions for road traffic
+injuries – application to low middle income countries. Asia Pacific Journal of Public
+Health 2004;16:23-31
+Do you have Computerized Patient clinical
+3. Admin interview SCORE
+examination notes?
+Do you have Computerized Patients
+4. Admin interview SCORE
+the same floor?
+Do you have separate room for As per One stop Centre
+10. examination of rape / sexual assault Score
+victim?
+Do you have availability of sexual assault Kit has protocols and guidelines for
+19. Microscopy: Thick & Thin smear (For Malaria parasite & Score Score Remarks
+Gram staining)
+20. Rapid diagnostic test for Malaria (Card test) Score Score Remarks
+21. CSF: Microscopy & Gram staining Score Score Remarks
+22. Portable USG (Bed side/Point of Care) Score Score Remarks
+Tertiary Care
+Apex Tertiary Car Date of Inspection:
+INITIAL ASSESSMENT AND REASSESSMENT
+(Score: 1-No/Never, 2- Partial, 3- Yes (24X7 basis)
+S.N. Objective Elements Check Point Score
+1. Does the emergency department priorities initial Time: Red – 10 mins, Yellow- 30
+SCORE
+assessment of the patient? mins, Green- 4 hours of arrival
+2. Does the hospital staff record all treatment,
+Direct Observation & Patient
+assessment and reassessment details in patient SCORE
+records (Only few samples)
+record sheet?
+SUBJECT INFORMATION SHEET & INFORMED CONSENT
+DOCUMENT
+Purpose of the study: This study is being conducted as a country level assessment of emergency
+and injury current status of facility based Emergency and Injury care in prefixed 50 government
+medical colleges (75%), large private hospitals (25%) and 50 district hospitals in India. Department
+of Emergency Medicine JPN Apex Trauma Centre, AIIMS, New Delhi is conducting this national
+level assessment in collaboration with NITI Aayog and Ministry of Health and Family Welfare,
+New Delhi. This project is introduction of current status of emergency and injury care at tertiary
+care (both public and private) and district hospitals through gap analysis in India. This project is
+In recognition of the fact, that I………………….(Name and Designation),and his/her
+affiliation……………herein referred to as the “Undersigned”, has been engaged as a National
+Assessor of the AIIMS, has been asked to assess a national project titled “A country level assessment
+of current status of emergency and injury care at secondary and tertiary level centers in India”
+to be conduct by Department of Emergency Medicine JPN Apex Trauma Centre, AIIMS, New
+given to you for your records.
+In the course of my activities as a National Assessor for this countrywide project for onsite
+assessments, I may be provided with confidential information and documentation (which we
+will refer to as the “Confidential Information”). I agree to take reasonable measures to protect the
+Confidential Information; subject to applicable legislation, including the Access to Information Act,

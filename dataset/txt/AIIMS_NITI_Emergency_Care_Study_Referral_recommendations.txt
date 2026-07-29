@@ -1,0 +1,2229 @@
+======================================================================
+  Topic: Referral recommendations
+======================================================================
+  Source Document: Emergency and Injury Care at District Hospitals (NITI/AIIMS Study)
+  Source: AIIMS
+  Document URL: https://www.niti.gov.in/sites/default/files/2023-02/AIIMS_STUDY_2_0.pdf
+  Keywords: referral, transfer, specialist, hospital, secondary care, tertiary care, higher centre, consultation, escalation, admission
+  Extracted: 2026-07-21 07:22:27
+======================================================================
+
+Emergency and Injury
+Care at District
+Hospitals in India
+A Report of Current Status on
+Country Level Assessment
+Care
+District
+Hospitals
+India
+Emergency and
+Injury Care at District
+A REPORT OF CURRENT STATUS ON
+COUNTRY LEVEL ASSESSMENT
+Delhi to conduct a Nation-wide assessment of prevailing emergency care system in
+India.
+I am happy to note that the study which involved 34 District Hospitals representing
+all the zones of the Nation, has been completed. Besides highlighting the spectrum
+and load of emergency cases, it brings out the prevailing gaps in ambulance services,
+(DALYs) can be prevented by establishing robust integrated emergency care system with
+definitive care.
+In this study, 34 district hospitals were randomly selected from 28 states and 2 union
+territories of our Country and were assessed by team of assessors.
+This study aims to find the available gaps in the emergency and injury care system in the
+healthcare facilities, both in government and private sector. It also studied the linkages
+between pre-hospital care and hospital care in India.
+I strongly believe that the outcomes of this study will provide the policy inputs to improve
+and strengthen the emergency care services at district hospital level in India. I congratulate
+the researchers for conducting this very important study.
+vii
+engagement of all our research staff and team of national assessors, especially given the limited
+time frame.
+We would also thank all the nodal officials and all the staff of various hospital sites, who were
+immensely cooperative in providing the needful inputs for the study, whenever our team reached
+out to them.
+3. Current Status of Emergency Care in the India 19
+4. WHO Emergency Care System Framework 20
+5. Hospital Based Emergency Care in the Government Sector in India 22
+6. Training 22
+7. Academic Emergency Medicine 23
+6. OBSERVATIONS AND RESULTS WITH SUGGESTIONS 39
+I. FIELD VISIT: ADMINISTRATIVE INTERVIEW/ONE YEAR DATA COLLECTION 39
+1. Background Information of the Hospitals 39
+2. Available Beds at Assessed Facilities 39
+--- Page 14 ---
+Emergency and Injury Care at District
+3. Burden of Patients (OPD and Emergency) 40
+4. Huge Mismatch between Emergency Beds & Burden of Emergency and Injury Cases: 42
+5. Burden of Medico-legal Cases: 43
+6. Burden of Admissions through Emergency 44
+7. Burden of Death of Trauma Patients: 45
+8. Burden of Patient’s Death due to Road traffic Injury 45
+11. Definitive Care Services: 48
+12. Ambulance Services: 52
+12.1 Available ambulances in hospitals: 52
+12.2 Hospital Ambulance Services: 53
+12.3 Use of Ambulances by Hospitals: 54
+12.4 Patient transfer in absence of hospital ambulance: 55
+13. ED Protocol / SOP / Guidelines: 55
+14. Emergency care protocols: 57
+15. Measures ensuring Safety & Security in Hospitals: 58
+16. Disaster Management: 59
+17. Continuous Quality Improvement 60
+20. Physical Infrastructure: 66
+21. Manpower in Emergency Department: 70
+21.1 Other Specialist / Super Specialist Available in Hospital: 71
+22. Equipment and Supplies in ED 78
+22.1. Biomedical Equipment: 78
+6. Communication Skills in Emergency Department: 94
+7. Patient Satisfaction: 95
+8. Referral of the Patient: 96
+III. LIVE OBSERVATION (ONE DAY DATA OF EMERGENCY) 99
+1. Burden of Patients (OPD and Emergency): 99
+11. REFERENCES 127
+12. ANNEXURE 131
+Annexure-I: List of Hospitals 133
+Annexure-II: Study Tool 135
+Annexure-III: List of Scientific Advisory Committee Members 174
+--- Page 18 ---
+EMT Emergency Medical Technician
+ER Emergency Room
+GHE Global Health Estimates
+GVK Gunupati Venkata Krishna Reddy
+HA Hospital Attendant
+Hb Hemoglobin
+Hct Hematocrit
+MO Medical Officer
+Na Sodium
+NABH National Accreditation Board for Hospitals & healthcare Providers
+NCD Non-Communicable Disease
+NITI National Institution for Transforming India
+of deaths. Most of these deaths present as emergency conditions. In fact, as per one estimate
+more than 50% of deaths and 40% of total burden of disease in Low Middle Income Countries
+could be averted with pre-hospital and emergency care. The global total addressable deaths and
+DALYs that can be averted amount to 24.3 million and 1023 million lives respectively. In fact,
+in South-East Asia alone, 90% of deaths and 84% of disability-adjusted life years (DALYs) are due
+Emergency care system in our country has seen uneven progress. Some states have done well,
+while others are still in the budding stages. Overall, it suffers from fragmentation of services from
+pre-hospital care to facility-based care in government as well as in the private sector. The system
+also suffers from lack of trained human resource, finances, legislation and regulations governing
+the system.
+ails in the system.
+In the light of the above, the present study was conducted. The study aimed to assess the prevailing
+status of emergency and trauma care at government and private hospital settings of India to
+bring out the existing gaps and provide a framework for further improvement and the needed
+policy directions. Towards achieving this goal, a country-wide study of emergency and trauma
+care services of 34 secondary level district hospitals in 29 States and 2 Union Territories from 5
+regions of India was conducted.
+The selected health facilities consisted of 34 healthcare facilities: 15 District Hospitals >300 bed
+strength and 19 District Hospitals <300 bed strength. The assessments were conducted by trained
+assessors, selected from all over country who followed by the investigators and research team.
+--- Page 24 ---
+SALIENT FINDINGS OF THE STUDY
+Case load
+ Emergency and injury cases annually accounted for 16% of all patients presenting to a
+health facility and 19-36% of admissions in district Hospitals.
+ Live observations revealed that emergency cases accounted for 10-12% of all OPD
+patients on a given day.
+bite (2%) and altered mental status (1%).
+Ambulance Services
+ Even though 88% of hospitals had in-house ambulances, trained paramedics needed to
+assist ambulance services were present only in 3%.
+ Provision of specialized care during ambulance transport were largely poor: only 12%
+hospitals had mobile Stroke/ STEMI (for heart attack) program.
+ Most of the hospitals lacked Pre-hospital arrival notification system.
+Physical Infrastructure
+ Despite high patient load reporting to the EDs, the number of beds available at Emergency
+Departments accounted for only 3-5% of total hospital beds.
+ Amongst the critical infra-related quality parameters assessed in the EDs, the following
+were important deficiencies: absence of point of care lab (94%), demarcated triage area
+spacing for emergency department (68%).
+Human Resource
+ Most of the hospitals lacked presence of general doctors, specialists and nursing staff
+dedicated for Emergency Departments vis-à-vis the average footfall of patients, even
+though, the hospitals as such, had sufficient overall numbers of required human resource.
+ Besides, when present, most of the EDs were manned by junior doctors rather than
+specialists.
+--- Page 25 ---
+Equipment status
+ Compliance with availability of overall recommended biomedical equipment and critical
+equipment were largely deficiencies district hospitals (45-60%).
+ Specifically, equipment deficiencies pertained largely to the category of Pediatric-care
+(96%). Equipments pertaining to Airway, Breathing, Circulation and General categories
+ Since it is essential to have the complete list of all recommended emergency medicines
+24*7 in the emergency departments, assessment done for this aspect revealed that none
+of the district hospital, fulfilled this criterion.
+Definitive Emergency Specialized Care
+ Amongst study of definitive care services, availability of emergency operative care
+between 6-41% depending on the type of services.
+ Similarly, critical care services (involving intensive care services such as ICU, HDU,
+PICU, NICU, CCU, Neuro ICU) varied across hospital facilities, but were typically
+largely deficient at smaller District Hospitals.
+Blood Bank services
+ An in-house 24*7 functional Blood Banks were available in 50% of District Hospitals.
+ Most of the Hospitals did not have a dedicated Blood Bank in the Emergency Department
+nor an existing standard protocol for massive blood transfusion.
+Patient disposition time (Live observation)
+ The patient disposition time for the sickest group (Red zone) was high at District Hospitals
+>300 beds (205 Minutes).
+ On study of efficiency of various time-bound procedures that need to be conducted for
+optimal management of Chest Pain, Stroke and Trauma; most of the District Hospitals
+fared worse.
+ Violence between relatives of the care-seekers and health care providers were noticed
+47% of hospitals. The reasons were largely due to delay in providing care.
+ Most of the District Hospitals lacked facilities such as presence of Police/ private security
+guards, to mitigate such violence episodes.
+Patient Satisfaction (Live observation)
+ Patients availing emergency care at District Hospitals were moderately satisfied with
+the services provided (23-67%).
+--- Page 26 ---
+MLC Burden
+ The burden of Medico-legal cases (MLC) was 3-6.5% of all admissions.
+ED protocols, Quality measures and Disaster planning
+ Most of the District Hospitals lacked SOPs/standard manuals for emergency care, patient
+transfer-in/out and handling of death. Further, policies for triaging (17%) and disaster
+management were found only in 26% of District Hospitals.
+ Specific protocols for definitive care for chest pain, suspected sepsis, stroke, trauma and
+cardiac arrest were found lacking across hospitals. Similar patterns were seen for Disaster
+management planning and systems to enforce continuous quality improvements.
+Computerized data entry systems
+ Though computerized patient registration system were present at most of the hospitals;
+specific computerized systems for electronic health records, patient clinical examination
+notes, lab investigation reports and for data retrieval for research were largely deficient
+in most of the District Hospitals.
+ Most of the hospitals lacked trauma registry and systems for surveillance of trauma and
+Emergency Care.
+Financing
+ None of the Hospitals had funds dedicated for emergency care services. A few of the
+Hospitals received funds as part for delivery of trauma-care.
+KEY RECOMMENDATIONS
+1. Develop a robust integrated emergency care service system which can comprehensively
+2. Standardize protocols, SOPs for emergency care, inclusive of triage to have a common
+optimal nation-wide policy.
+3. Strengthen the prevailing pre-hospital services such that a world-class ambulance services
+are made available 24*7, encompassing on-going definitive care through effective
+paramedics, for all citizens of the country and, these should be optimally integrated
+with hospital care with an efficient pre-hospital arrival system using latest Information
+Technologies.
+4. Create adequate space for emergency care systems at the prevailing health facilities
+infrastructure, equipment, drugs and human resources become a norm.
+5. Systems to ensure efficient handling of medical care during disasters need to be ensured
+at all hospitals.
+6. Expand Blood Bank related services such that even smaller Government Hospitals are
+ensured timely availability of on-demand blood and its related products.
+medical education and development of skills for doctors, nurses and paramedics.
+9. Create standalone Central/ State level efficient funding mechanisms to ensure continuous
+upgradation of emergency related issues at all hospitals, with built-in mechanisms for
+periodic assessments to check optimal delivery of services.
+10. Develop mechanisms to ensure free treatment for emergency care services for all citizens
+INTRODUCTION
+The emergency care system and facility-based care in India are in its infancy. It suffers from the
+fragmentation of services from pre-hospital care to facility-based care both in government as well
+as in private sectors. The system also suffers from the lack of trained human resources, finances,
+legislation, and regulations governing the system.
+The facility-based care in tertiary care lacks trained human resources due to the stunted growth of
+academic emergency medicine since its inception. The other allied disciplines such as emergency
+nursing and emergency medical technician are yet to take shape. Hence it is important to assess
+in a representative stratified multi-stage random sample of 100 healthcare facilities across India.
+The study was a cross-sectional survey across the five regions of the country.
+In the survey, a total of 34 district hospitals were assessed with the help of a Consensus-based
+tool (predesigned pretested data collection tool) for the data collection.
+The project aims at country-level assessment of the gaps and linkages in emergency and injury
+care at government medical colleges, private hospitals and district hospitals of India. This study
+proposes:
+1. To describe the burden of emergencies and injuries in the country
+2. To identify and describe current gaps and suggest interventions to strengthen the
+emergency/injury care (Pre-hospital care, definitive care, referral and rehabilitation
+services)
+3. Suggesting strategies to strengthen the emergency/injury care at the tertiary center level
+at Medical Colleges
+The purpose of the report is to identify the gaps in emergency and injury care systems in healthcare
+facilities as well as to find out the linkages between the pre-hospital care and facility-based care
+system in our country. Based on the findings and outcomes from the study, suitable policies will
+be made to strengthen the emergency and injury care at the national level.
+--- Page 36 ---
+Simple, low-cost interventions to strengthen timely emergency care delivery can have dramatic
+impact on clinical outcomes, and well-integrated emergency care has enormous potential to save
+--- Page 38 ---
+BURDEN IN INDIA
+The top five individual causes of disease burden in India were Communicable, maternal, perinatal
+by emergencies related to infections and communicable diseases and those related to chronic
+diseases and trauma.
+Pre-hospital care is being provided by the state government regulated ambulances in many states
+by Emergency Management and Research Institute with a common toll-free number 108. The
+command centre is however not situated or run by the government or the Emergency Departments.
+108 do not provide any pre-hospital notification to the Emergency Departments.
+Thus it is a rudimentary form of pre-hospital EMS that exists in India and needs modernization
+and integration with the hospitals at state and national level. India also lacks a universal toll
+free number and there are more than one numbers that lead to ambulance services for different
+emergency conditions.
+allocated federal fund for the ambulance services in 2013-2014 was $59 million.(8)
+The provision of emergency services is enshrined in India’s Constitution. As per the Article 21 of
+India’s Constitution “right to life”, if any hospital fails to provide timely medical treatment to a
+person result’s in the violation of person’s “right to life”.(8) India always had a disproportionately
+small health budget because of its ambitious growth aspiration and fastest growing population,
+--- Page 40 ---
+WHO EMERGENCY CARE SYSTEM FRAMEWORK
+The WHO info graphics below (Figure 4 a & b) are visual representations of the WHO Emergency
+Care System Framework, designed to support policy-makers wishing to assess or strengthen
+national emergency care systems. It is the result of global consultations with policy-makers and
+emergency care providers across all regions, and provides a reference framework to characterize
+system capacity, set planning and funding priorities, and establishes monitoring and evaluation
+--- Page 42 ---
+HOSPITAL BASED EMERGENCY CARE IN THE GOVERNMENT
+SECTOR IN INDIA
+Definitive care for victims with emergencies is offered by government hospitals, corporate hospitals
+and a large number of small clinics. Government hospitals generally offer free care, but the quality
+of that care differs between centres. Most university hospitals provide a reasonable level of
+emergency care. District hospitals often lack trained staff, adequate infrastructure, and supply of
+consumables.(14)Triage is rarely practiced. As a result, impressive but non-life-threatening extremity
+trauma may take precedence over bacterial meningitis or myocardial infarction.
+There are no dedicated trauma surgeons and very few designated trauma centres in India.
+Orthopedic surgeons lead the trauma response in 50% of facilities.(15) In the remainder; the
+responsibility is not clearly defined. In the absence of defined roles amongst specialists, clinical
+decisions are often delayed. Multi-system injury patients are at the greatest risk.
+Typically, most of the “emergency care” in the hospitals in India is provided in areas known
+as Casualty or Accident rooms. Formal education and specialty training in emergency care are
+neither available nor mandatory for personnel involved in emergency care. These Causality/
+and medicine and have little commitment towards patient management. These physicians are
+often waiting to retake the All India Entrance Examination in the hope of securing postgraduate
+position in established fields recognized by the MCI.(16) In some hospitals, emergency rooms
+(ERs) are traditionally divided into separately run medical and surgical teams. With this division
+it becomes very difficult to deliver quality, cost-effective care. In many hospitals, physicians
+staffing the emergency rooms lack the resources and knowledge to manage the wide variety of
+emergencies. They therefore function as ‘postal carriers’ who ‘deliver ‘victims to the respective
+TRAINING
+Husum et al. have demonstrated that laypeople trained in first aid can effectively respond to
+emergencies in a community within a high trauma burden(17,18). In hospitals, most in-service
+training for emergency care professionals is designed to address particular problems, such as
+severe injuries, pediatric emergencies or obstetric emergencies. Yet because of the resource
+outcomes in some settings, although it may be too expensive for most low- and middle-income
+countries, and it is clearly inappropriate for settings where most patients are not seen by doctors.
+In a tertiary hospital in Trinidad and Tobago, mortality from injury fell by 50% after doctors
+attended this course(21).Training in life-saving obstetric skills was found to contribute towards
+reducing maternal deaths in Kebbistate, Nigeria, and in other sites where the intervention was
+attack. As a result, Disaster Medicine has been, and continues to be, an important focus for
+Emergency Medicine. The Emergency Department (ED) is the place to train, set standards for
+response, and create a culture of preparedness not only for the Hospital but the community as
+well. As the Emergency Department heads the Hospital’s Committee on Disaster Preparedness
+by establishing protocols, conducting training, and facilitating exercises, they also create the
+opportunity for a good relationship between the hospital administration and the community. This
+proactive involvement validates the EM program and creates added value for those involved:
+physicians, residents, and students, thus improving better patient care.28)
+--- Page 44 ---
+AIMS AND OBJECTIVES
+world’s population(29). A review of the evidence on emergency medical systems as applicable to
+Primary Objective:
+1. To access current status of facility based Emergency and Injury care in district hospitals
+Secondary Objective:
+1. Burden of emergency conditions including injuries
+2. Assess the current status of Emergency and Injury care system linkages
+a. Pre-hospital care (including intra-specific referral to ambulance services)
+b. Hospital Care (Definitive care)
+--- Page 48 ---
+--- Page 51 ---
+METHODOLOGY
+The study was initially proposed and approved for the assessment of 50 tertiary care centres
+(government medical colleges and large private hospitals) and 50 secondary care centres (district
+hospitals) of India.
+In consultation with NITI Aayog, it was decided that the health facilities to be assessed be
+categorized in 5 categories for the study purpose: Medical College more than 500-bed strength
+(20), Government hospitals more than 300-bed strength (20), Government hospitals less than
+300-bed strength (20), Private hospitals more than 300-bed strength (20) and Private hospitals
+less than 300-bed strength (20).
+A total of 34 district hospitals (15 district hospitals >300 beds and 19 district hospitals <300
+beds) selected from all over the country.
+Figure 6: Map showing district hospitals (tagged red) selected for this study from different states and different zones
+--- Page 52 ---
+Selection of Healthcare Facilities
+Finalization of Healthcare Facilities
+Figure 7: (a) Flow chart of Methodology
+The study was carried out in five regions of India (North, South, East, West, and North-East)
+including 29 States and 2 Union Territories, from which 34 district hospitals (figure 6) were
+randomly selected from each zone. This cross-section study was undertaken in two phases:
+1. Scientific Advisory Committee meeting for the finalization of the tool by the experts of
+various health departments
+2. Quantitative and qualitative data collection as a pilot testing from two hospitals
+--- Page 53 ---
+Pilot testing was followed by collecting of data from the 34 randomly selected district hospitals(list
+is attached in Annexure-1) by a team of 3 assessors. The assessment was based on the administrative
+interview, facility visit and live observation of the healthcare facility.
+ Study tools: The study tool was developed and finalized after SAC meeting and beta
+testing. The beta testing was done in two healthcare facilities (AIIMS, New Delhi and SSG
+Hospital, Gujarat) before the assessment being conducted at the proposed healthcare
+facilities. The study tool was divided into three major categories: lead assessor tool, live
+observation tool, and emergency burden tool. These categories were further subdivided
+into sections: background information of hospital, hospital services, ED protocol/SOP
+and guidelines, safety and security, disaster management, quality improvement, data
+management system, financing, physical infrastructure, manpower, equipments and
+supplies, point of care lab in ED and hospital, and essential medicines.
+ Standard operating procedures /manual: The study operational manual for data collection
+was developed and as a guide.
+a. One Lead assessor (overall in-charge) was responsible for the conduct of survey and
+major observations/assessment mainly through local administrator interview, data
+source (hospital records) and site/facility visit, etc. He/she acted as a nodal person for
+communication with the central project team at JPNATC, AIIMS, New Delhi.
+b. Two other Co-Assessors were responsible for emergency department data collection by
+--- Page 54 ---
+These assessors were trained for this study and were not blinded regarding the purpose of
+the study. The assessors were trained with the study tool and assessors training manual for
+Final Disposal (Discharge/
+Disposal Relevant
+referral/ admission to general
+Decision Consultation
+ward/ to ICU/to OT/ to Cathlab)
+8. Data analysis: Data collected from the health-facilities was entered using a Microsoft Excel-
+based database. The analysis was done by using SPSS (Statistical Package for the Social
+Sciences). The level of analysis for the assessment is the facility, and for overall analysis it
+is category of the hospital.
+Frequencies were computed for different sections of the study tool such as emergency
+equipment, essential medicines and written protocols for the management whereas median
+We are presenting the observations based on the findings from both qualitative and quantitative
+components of the assessment research.
+1. BACKGROUND INFORMATION OF THE HOSPITALS
+Out of 34 district hospitals studied, 19 hospitals were district hospitals less than 300 beds and
+15 hospitals were district hospitals more than 300 beds.
+2. AVAILABLE BEDS AT ASSESSED FACILITIES
+The data of hospital bed strength was collected from each hospital such as hospital in-patient
+beds and emergency beds separately. Out of 34 hospitals, only 2-3 district hospitals had triage
+beds and follows triage policy.
+The median [IQR] min-max of in-patient beds and emergency beds (the beds assigned for
+emergency) for district hospitals is shown in table 3.
+--- Page 60 ---
+Table 3: Summary of available Beds in Hospitals: Emergency Department Beds and
+Inpatient Beds
+Emergency beds in Total Inpatient beds
+Hospital in Hospital % of Emergency
+District Hospitals n Beds out of all
+Median [IQR] Median [IQR] Beds at ED
+Min-Max Min-Max
+Less than 300 Beds 19 5%
+1-22 47-380
+*n: number of hospitals which shared data with assessor’s team, IQR: Interquartile range
+The maximum number of emergency beds was observed at Indira Gandhi Government
+General Hospital, Puducherry (183 beds out of 626 in-patient beds).
+The majority of hospitals did not have system for triage in their emergency department.
+Only one hospital (Government Hospital, Tenali) had triage system out of all 34 hospitals;
+two hospitals (District Hospital, Neyyattinkara and District Hospital, Peroorkada) follow triage
+partially, they have red and yellow beds but did not have green beds.
+3. BURDEN OF PATIENTS (OPD AND EMERGENCY)
+The annual census of the year 2018 (from 1st January 2018 to 31st December 2018) was collected
+from all the hospitals which includes number of patients visited in OPD and in emergency,
+number of medico-legal cases attended in emergency, number of admissions through emergency,
+etc.
+In table 4, summary of patients visited in OPD and emergency at hospitals is reported with median
+[IQR] and min-max (figure 8). The annual burden on patients visited in emergency of district
+hospitals was calculated by dividing the total number of patients visiting in emergency with the
+total number of patients visiting in the hospital (OPD + Emergency) and the median value of
+percentage is reported in table.
+Table 4: Summary of Patients visited in Emergency and OPD of Assessed District
+Hospitals (1st Jan 2018 to 31st Dec 2018)
+Emergency and Injury care
+OPD Patients % of ED Patients
+Patients
+out of all
+District Hospitals
+patients visited
+Median [IQR] Median [IQR]
+n n in hospital
+43001 [145229] 408743 [585148]
+Less than 300 Beds 16 19 16%
+1560-227364 44400-743278
+--- Page 61 ---
+Observations and Results with Suggestions
+Figure 8: Comparison of Patients visited in OPD and Emergency at District Hospitals
+(1st Jan 2018 to 31st Dec 2018)
+*D.H.: District Hospitals, OPD: Out-patient Department, Pts.: Patients
+The annual burden of patients who presented as emergency case, out of all patients visited in
+hospital for the year 2018 were 16% in both categories of district hospitals.
+In district hospitals >300 beds, the burden of patients in emergency as well as in OPD was
+maximum at Indira Gandhi Government General Hospital, Puducherry and minimum at District
+Hospital, Dhamtari.
+In district hospitals <300 beds, the burden of patients in emergency was maximum at Puri
+District Headquarter Hospital and minimum at Sadar Hospital, Gaya.
+Data maintained regarding adult/pediatric patients were heterogenous across the studied
+hospitals. Only 15 hospitals maintained OPD data of adult patients and 13 hospitals
+maintained data of pediatric patients. Similarly, 14 hospitals maintained ED data of adult
+patients and 12 hospitals maintained data of pediatric patients respectively.
+In table 5, separate adult and pediatric patient’s data for OPD and emergency is reported
+with median [IQR] and min-max.
+--- Page 62 ---
+Table 5: Summary of Patients visited in OPD and Emergency (Adult and Pediatric)
+at District Hospitals (1st Jan 2018 to 31st Dec 2018)
+Emergency and Injury care Patients OPD Patients
+Adult Pediatric Adult Pediatric
+Median Median Median
+Median [IQR]
+1479-96725
+150007 586632
+In addition, the definition for pediatric age group also varied among the assessed hospitals. Out
+of 34 hospitals, 13 hospitals were following 0-12 years age for pediatric patients, 8 hospitals were
+following 0-14 years age, 3 hospitals were following 0-15 years age, 2 were following 0-18 years
+age, and 8 hospitals did not have the details for the same.
+4. H UGE MISMATCH BETWEEN EMERGENCY BEDS & BURDEN OF
+EMERGENCY AND INJURY CASES:
+Injury Cases
+% of Emergency and % of Emergency and % of Available
+District Hospital
+injury cases (One Year) injury cases (One Day) Emergency Beds
+More than 300 beds 16% 12% 3%
+Less than 300 beds 16% 10% 5%
+Mostly district hospitals have only 3-5% available emergency beds while the yearly burden
+of patients was 16%, which is much more than the available beds. It may be because mostly
+district hospitals are present in rural areas and semi-urban areas which cater to rural population
+(65.9% of population is rural according to the World Bank collection of development indicators
+in 2018). By the above observation, it is clear that the optimum utilization of resources is missing
+in district hospitals.
+For providing optimal care/services in district hospitals, we need to increase the number of
+emergency beds to12% of all beds with addition of 10% as buffer beds based on footfall.
+Secondly, needs to be developed cashless for emergency care and thirdly, to provide quality of
+care as per the existing and expected footfall we need to strengthen district hospitals by-
+1. Upgrading them to medical college
+2. Developing residency programme in DNB: where in PG residents rotate regularly at
+district hospitals
+3. Initiate programme based in centivization of government hospitals
+DNB (Diplomate of National Board) Emergency Medicine Criteria: The hospital should be 200
+bedded with 50 patients per day in emergency (Assumption- By developing residency programme,
+the footfall of patients will increase).
+5. BURDEN OF MEDICO-LEGAL CASES:
+Table 7 summarizes the annual number of medico-legal cases attended in emergency at district
+hospitals >300 beds and <300 beds with median [IQR] and min-max.
+Table 7: Summary of Medico-legal cases attended in Emergency of District
+Medico-legal Cases
+% of MLC = Total MLC /
+Median [IQR] Total Emergency Pts.
+Min-Max
+Less than 300 Beds 14 6.4%
+410-10049
+*n: total number of hospitals which shared data with assessor’s team, IQR: Interquartile range, MLC: Medico-legal cases
+--- Page 64 ---
+The annual burden of medico-legal cases attended at hospitals emergency was calculated by
+dividing the total number of medico-legal cases attended at emergency with the total number of
+patients visiting in the emergency and the median value of percentage is depicted.
+In district hospital >300 beds, maximum medico-legal cases in emergency were at District
+Hospital, Karim Nagar, Telangana and minimum at Deen Dayal Upadhyay Hospital, Himachal
+Pradesh.
+In district hospital <300 beds, maximum medico-legal cases in emergency were at North Goa
+District Hospital and minimum at Morigaon Civil Hospital, Assam.
+Majority of district hospitals <300 beds make more MLC’s than district hospitals >300 beds.
+It may be because they have dedicated CMO (Chief Medical Officer), who makes MLC cases.
+Preparation of MLC reports adds to the existing mandate of providing quality acute care service
+emergency care provider. This would aid in better co-ordination of MLC documentation
+and legal service
+6. BURDEN OF ADMISSIONS THROUGH EMERGENCY
+Table 8 summarizes the annual number of admissions through emergency at district hospitals
+>300 beds and <300 beds.
+The annual burden of admissions through hospital emergency was calculated by dividing the total
+number of admissions through emergency with the total number of patients visiting in emergency.
+Table 8: Summary of Admissions through Emergency at District Hospitals
+Admissions through Emergency
+% of patients admitted of those
+Median [IQR] visiting ED
+Less than 300 Beds 12 35.7%
+147-227364
+*n: total number of hospitals which shared data with assessor’s team, IQR: Interquartile range, ED: Emergency Department
+In district hospital >300 beds, maximum admissions through emergency was at District Hospital,
+Karim Nagar, Telangana and minimum at Deen Dayal Upadhyay Hospital, Himachal Pradesh.
+In district hospital <300 beds, maximum admissions through emergency was at Puri District
+Headquarter Hospital, Orissa and minimum at Morigaon Civil Hospital, Assam.
+--- Page 65 ---
+Suggestions:
+The number of admissions through emergency was high in district hospitals but they have less
+number of emergency beds to cater the footfall.
+1. Upgrade them to medical college
+2. Develop residency programme for emergency medicine
+7. BURDEN OF DEATH OF TRAUMA PATIENTS:
+Table 9 depicts the annual number of death of trauma patients in emergency of district hospitals
+>300 beds and <300 beds. It was compared with the total number of trauma patients (one day)
+visited in emergency of both district hospitals.
+Table 9: Summary of Death of Trauma Cases in Emergency of District Hospitals
+Death of Trauma Patients Number of Trauma Patients in
+(ONE YEAR) Emergency (ONE DAY)
+Median [IQR] Total Pts in Median [IQR]
+n n
+Less than 300 Beds 7 124 17
+1-27 1-40
+*n: total number of hospitals which shared data with assessor’s team, IQR: Interquartile range
+Death of trauma patients was high in district hospitals <300 beds when compared to district
+hospitals >300 beds. It may be assumed that the death of trauma patients was due to delay in
+definitive care (beyond Golden Hour) and due to lack of trained human resources in emergency.
+Suggestion:
+8. BURDEN OF PATIENT’S DEATH DUE TO ROAD TRAFFIC INJURY
+Table 10 depicts the annual number of patient’s death due to road traffic injury in emergency of
+district hospitals >300 beds and <300 beds.
+Table 10: Summary of Patient’s Death due to Road Traffic Injury in Emergency of
+Patient’s Death due to Road Traffic Injury
+District Hospitals Median [IQR]
+17 [98]
+Less than 300 Beds 2
+24-37
+--- Page 66 ---
+It may be assumed that the patients of road traffic injury died due to lack of pre-hospital care,
+lack of injury prevention and may be they are non-salvageable.
+9. BURDEN OF BROUGHT DEAD PATIENTS:
+Table 11 summarizes the annual number of brought dead patients in emergency of district hospitals
+>300 beds and <300 beds with median [IQR] and min-max.
+Table 11: Summary of Brought Dead Patients in Emergency of District Hospitals
+Brought Dead Patients
+133 [202]
+Less than 300 Beds 7
+3-159
+It may be assumed that brought dead patients came to hospitals due to:
+1. Failure to recognize, resuscitate and refer of sick patients either by bystander or paramedic
+2. Probable non-salvageable patients
+the country
+10. BLOOD BANK SERVICES:
+Table 12 summarizes the hospital blood bank services for all district hospitals. As per the
+assessment, all district hospitals had blood bank facility (either in-house or tie-up with
+other facility) except 5 district hospitals (<300 beds). They neither had licensed in-house
+--- Page 67 ---
+blood bank nor have any tie-up with other blood bank–District Hospital, Ganderbal; District
+Hospital, Bishnupur; Civil Hospital, Sec-22, Chandigarh; Sadar Hospital, Gaya and Coronation
+Hospital, Dehradun. In 15 district hospitals, the blood bank is not available for 24*7.
+Table 12: Summary of Hospital Blood Bank Services in District Hospitals
+District Hospitals District Hospitals
+(>300 beds) (n=15) (<300 beds) (n=19)
+Hospital Blood Bank
+Services
+Full Partial Non Full Partial Non
+1 1 12 4 0 13
+Transfusion Protocol
+Figure 10: Hospital Blood Bank Services in District Hospitals
+It was observed that 9 district hospitals had separate component facility for packed cell (RBC),
+FFP, Platelet Cryoprecipitate, 16 district hospitals had availability of O-ve (Negative) blood in
+their hospitals as shown in figure 9.
+--- Page 68 ---
+Only 4 district hospitals had emergency blood transfusion protocol and only 5 had massive blood
+transfusion protocol out of 34 assessed district hospitals.
+Best Practices for Blood Bank Services
+ For 300-500 bedded government hospital- District Hospital Baramulla, Jammu &
+Kashmir had 24x7 blood bank availability and also had separate ED blood storage
+with separate component facility.
+ For 100-300 bedded private hospital- North Goa District Hospital had 24x7 blood
+bank availability and also had separate ED blood storage with separate component
+facility.
+6 district hospitals had separate blood storage for ED:
+ District Hospital, Baramulla, J &K
+ District Hospital, Virajpet, Karnataka
+ Singtam District Hospital, Sikkim
+ District Hospital, King koti, Telangana
+ BDM District Hospital, Kotputli, Rajasthan
+ North Goa District Hospital, Goa
+For running acute care services, we need blood bank
+services for 24*7 in all district hospitals. Emergency
+blood storage is mandatory for those district hospitals
+(>300 beds) which deals with more trauma cases.
+11. DEFINITIVE CARE SERVICES:
+unit services and specialized care services.
+i) Emergency Operative Services:
+In district hospitals (>300 beds), it was observed that 33% hospitals had emergency operative
+services for trauma patients, 53% hospitals had emergency operative services for non-trauma
+patients, 47% hospitals had emergency operative services for obstetrics patients, 40% hospitals
+had emergency operative services for orthopedic patients, and only 13% hospitals had emergency
+operative services for neurosurgical patients (table 13 and figure 11).
+--- Page 69 ---
+Table 13: Summary of Emergency Operative Services in District Hospitals
+Emergency Operative Services (>300 beds) (n=15) (<300 beds) (n=19)
+Yes Partial No Yes Partial No
+For Orthopedics patients 6 4 4 4 6 8
+For Neurosurgical patients 2 2 9 0 2 16
+*n: total number of hospitals
+Figure 11: Representation of Emergency Operative Services in District Hospitals
+In district hospitals (<300 beds), it was observed that only 5% hospital had emergency operative
+services for trauma patients, 10% hospitals had emergency operative services for non-trauma
+patients, 37% hospitals had emergency operative services for obstetrics patients, 20% hospitals
+had emergency operative services for orthopedic patients, and none of the hospitals had emergency
+operative services for neurosurgical patients.
+--- Page 70 ---
+ii) Critical Care Services
+An intensive care unit (ICU), also known as an intensive therapy unit or intensive treatment unit
+(ITU) or critical care unit (CCU), is a special department of a hospital or health care facility that
+provides intensive treatment medicine.
+In district hospitals (>300 beds), it was observed that 47% district hospitals had common ICU,
+27% district hospitals had common HDU (High Dependency Unit), only 7% district hospital
+had pediatric ICU (PICU), 20% district hospital have neonatal ICU (NICU), 20% district hospital
+have neuro-ICU and 20% district hospital have cardiac ICU as shown in table 14 and figure 12.
+Table 14: Summary of Critical Care Services at District Hospitals
+Critical Care Services (>300 beds) (n=15) (<300 beds) (n=19)
+Neuro ICU 3 0 10 0 0 18
+Cardiac ICU 3 1 9 0 0 18
+*n: total number of hospitals, ICU: Intensive Care Unit, HDU: High Dependency Unit
+In district hospitals (<300 beds), it was observed that only 5% district hospital had common ICU,
+none of the district hospital had common HDU (High Dependency Unit), no district hospital had
+pediatric ICU (PICU), 20% district hospital had neonatal ICU (NICU), none of the district hospital
+had neuro-ICU and no district hospital had cardiac ICU as shown in table 14 and figure 12.
+Figure 12: Representation of Hospital Critical Care Services at District Hospitals
+iii) Specialized Care Services
+Other than ICU, hospitals have some specialized care services, which were also assessed. For
+District hospitals (>300 beds), it was observed that 3 hospitals had cardiac cath lab, 2 hospitals
+had facility for emergency CABG services, and other specialized services were not found in district
+hospitals and specialized services are not even expected in district hospitals (table 15 and figure 13).
+--- Page 71 ---
+Table 15: Summary of Specialized Care Services in District Hospitals
+Specialized Care Services (>300 beds) (n=15) (<300 beds) (n=19)
+Facility for Emergency CABG Service 2 1 9 0 0 17
+Facility for Radiofrequency Ablation Service 0 0 11 0 0 17
+*n: total number of hospitals which shared data with assessor’s team, DSA: Digital Subtraction Angiography,
+CABG: Coronary Artery Bypass Graft
+Best Practices for Specialized Care Services at Hospitals
+Cardiac Cath Lab:
+1. Dr Shyam Prasad Mukharji Civil Hospital, Lucknow
+2. Indira Gandhi General Hospital, Puducherry
+3. Southern Railway Hospital, Chennai
+4. District Hospital, Tenali*
+Intervention Radiology*:
+1. District Hospital, Baramulla
+2. Puri District Hospital, Odisha
+3. Indira Gandhi General Hospital, Puducherry
+Intervention Neuroradiology service with DSA:
+4. Indira Gandhi General Hospital, Puducherry*
+Facility for Emergency CABG services:
+1. District Hospital, Tenali
+2. Southern Railway Hospital, Chennai
+3. Indira Gandhi General Hospital, Puducherry*
+*Facilities were present but not available for 24 hours due to lack of staff and equipments
+--- Page 72 ---
+Figure 13: Representation of Hospital Specialized Care Services in District Hospitals
+1. District hospitals >300 beds should have trauma, non-trauma operative services, general
+ICU (Intensive Care Unit), HDU (High Dependency Unit), NICU (Neonatal ICU) and
+PICU (Pediatric ICU).
+2. District hospitals <300 beds should have general operative services, general ICU
+(Intensive Care Unit) / HDU (High Dependency Unit) and NICU (Neonatal ICU).
+3. District hospitals may be upgraded into multi-speciality hospitals to improve the quality
+of care.
+12. AMBULANCE SERVICES:
+12.1 Available ambulances in hospitals:
+A total of 94 ambulances were recorded in 34 district hospitals, out of which 72 were functional,
+11 were non-functional and the data of 11 ambulances were not known.
+Out of these 72 functional ambulances, 30 ambulances were ALS (Advanced Life Support), only
+8 ambulances were BLS (Basic Life Support), and 34 ambulances were neither ALS nor BLS (other
+transport vehicles).
+Table 16: Summary of available Ambulances at District Hospitals
+Hospital Ambulance Services
+Total Ambulances 42 45% 52 55%
+Non-Functional 4 15% 4 9%
+Data Not Known 10 37% 24 53%
+*n: number of assessed hospitals, ALS: Advanced Life Support, BLS: Basic Life Support
+--- Page 73 ---
+Figure 14: Figure14: Representation of available Ambulances Status at District Hospitals
+Figure 15: Figure15: Representation of types of Ambulances at District Hospitals
+It was observed that ~23% of the ambulances were ALS of all the functional ambulances at
+district hospitals, while only 10% patients require ALS (red triaged patients) ambulances.
+1. The in-hospital ambulances should be optimally utilized in the common resource pool
+of EMS (Emergency medical Service) of the region as per requirement.
+2. Regular maintenance of ambulances should be done.
+3. The ALS ambulances can be used for mobile stroke unit as well as for STEMI programme.
+12.2 Hospital Ambulance Services:
+It was observed that out of 34 hospitals, 30 had in-house ambulances. Only 3% hospitals get pre-
+hospital arrival notification af ambulances at the hospital.Only 3% hospital had trained paramedics
+as per the level of ambulance services.
+Only 12%hospitals had tele-Medicine facility out of all 34 hospitals (table 17 and figure16).
+--- Page 74 ---
+Table 17: Table 17: Summary of Ambulance Services at District Hospitals
+Ambulance Services (>300 beds) (n=15) (<300 beds) (n=19)
+Ambulances in Hospital 12 0 1 18 0 1
+Pre Hospital Notification 0 2 12 1 5 13
+Trained Paramedics for Ambulances 0 4 11 1 5 13
+Mobile Stroke Unit 0 1 13 0 0 19
+Tele Medicine Facility 2 2 11 2 1 15
+*n=number of hospitals
+Figure 16: Representation of Ambulance Services at District Hospitals
+12.3 Use of Ambulances by Hospitals:
+It was observed that mostly hospitals used the ambulances for inter-transfer of patients to other
+hospitals while a few number of ambulances used the ambulances to drop the patient (figure 17).
+Figure 17: Use of Ambulances in District Hospitals
+--- Page 75 ---
+12.4 Patient transfer in absence of hospital ambulance:
+It was found that in absence of hospital ambulance patient transfer takes place by private
+ambulances in most hospitals, sometimes patient have to go by their own vehicles and sometimes
+it takes place by 108 or 102 ambulances (figure 18).
+Figure 18: Representation of Patient transfer in case district hospitals does not have ambulance service
+It was observed that 2 hospitals did not have hospital ambulances (District Hospital, Baramulla,
+J&K and North Goa District Hospital, Goa), because they had centralized state government
+ambulance system while 2 hospitals did not share their ambulance data with our assessor’s team.
+Best Practices for Hospital Ambulance Services:
+ North Goa District Hospital have GVK centre which has a Centralized ambulance
+services in Goa.
+1. Create National Pre-hospital care guidelines.
+2. Capacity building of existing paramedics by structured training program.
+3. Creation of EMT (Emergency Medical Technician) course as a residency programme.
+--- Page 76 ---
+Table 18: Summary of ED Protocol / SOP / Guidelines at District Hospitals
+Protocol/SOP/Guidelines for ED (>300 beds) (n=15) (<300 beds) (n=19)
+Policies and procedures for patient
+1 6 8 2 3 14
+transfer in
+1 8 6 1 6 12
+transfer out
+Discharge Summary to patients 6 3 6 5 6 8
+Policy on handling death cases 8 4 3 7 7 4
+Disaster Management Plan 5 3 7 4 3 10
+Triage Policy in ED 2 1 12 4 0 15
+**n: number of hospitals, ED: Emergency Department
+Figure 19: Representation of ED Protocol / SOP / Guidelines at District Hospitals
+--- Page 77 ---
+It was observed that 20% district hospitals had documented emergency manual, 8%
+district hospitals had documented policies and procedures for patient transfer in, 5%
+district hospitals had documented policies and procedures for patient transfer out, 32%
+district hospitals gave discharge summary to patients, 44% district hospitals had policy
+on handling cases of death, 26% district hospitals had documented disaster management
+plan, and only 17% district hospitals (Jamanabai General Hospital, Gujarat; Civil Hospital,
+Aizawl, Mizoram; District Hospital, Pasighat, Arunachal Pradesh; District Hospital, Singtam,
+Sikkim; Southern Railways Hospital, Chennai and HNB Base Hospital, Uttarakhand)had triage
+policy in ED (table 18 and figure 19).
+14. EMERGENCY CARE PROTOCOLS:
+In hospital emergency, some emergency care protocols are present which indicates
+alert system for different diseases. 12% district hospitals (District Hospital, Baramulla, J&K;
+Government District Hospital, Tenali; Dr Shyam Prasad Mukharji Civil Hospital, Lucknow and
+Government Multispeciality Hospital, Sector 16, Chandigarh) had alert system for cardiac
+arrest, 3% district hospital had alert system for trauma, 3% district hospital had alert
+system for chest pain, only 3%district hospital had alert system for sepsis and 5% district
+hospitals had alert system for stroke (table 19 and figure 20).
+Table 19: Summary of Emergency Care protocols in District Hospitals
+Emergency Care Protocols (>300 beds) (n=15) (<300 beds) (n=19)
+Sepsis 1 2 12 0 0 19
+Stroke 2 0 13 0 0 19
+Figure 20: Representation of Emergency Care protocols in District Hospitals
+1. Development of academic residency programme
+--- Page 78 ---
+2. Implementation of triage policy in each hospital
+3. NABH Accreditation
+15. MEASURES ENSURING SAFETY & SECURITY IN HOSPITALS:
+Several safety aspects were assessed for Emergency which is mentioned in the below table and
+figure. It was observed that majority of hospitals did not have periodic training of staff and
+periodic mock drill was also not conducted regularly.
+Table 20: Summary of Safety & Security in District Hospitals
+Safety & Security measures (>300 beds) (n=15) (<300 beds) (n=19)
+Police Post Available in Premises 12 0 3 5 4 10
+Alarm Bell/Code Announcement in ED 4 1 9 1 2 16
+*n=number of hospitals, ED=Emergency Department
+Figure 21: Representation of Safety & Security in District Hospitals
+--- Page 79 ---
+16. DISASTER MANAGEMENT:
+Hospital disaster management provides the opportunity to plan, prepare and when needed enables
+a rational response in case of disasters/ mass casualty incidents. Disasters and mass casualties can
+cause great confusion and inefficiency in the hospitals.
+Table 21: Summary of preparedness/readyness for Disaster Management at District
+Disaster Management (>300 beds) (n=15) (<300 beds) (n=19)
+5 3 7 1 3 15
+Management
+Redistribution of pts to other hospitals 6 4 4 4 4 11
+Figure 22: Representation of preparedness/readyness for Disaster Management at District Hospitals
+--- Page 80 ---
+In district hospitals >300 beds, it was observed that only 18% district hospitals had
+documented disease outbreak management plan, 20% district hospitals had surge capacity,
+only 3% district hospital (Government Multispeciality hospital, Sector-16, Chandigarh)had
+separate decontamination area for ED entrance, 20% district hospitals had separate disease
+stock in ED, 15% district hospitals conducted drill and debriefing for disaster management,
+and 18% district hospitals had system to redistribution of patients to other hospitals during
+disaster as shown in table 21 and figure 22.
+In district hospitals <300 beds, it was observed that only 3% district hospital (Coronation
+Hospital, Dehradun) had documented disease outbreak management plan, 3% district
+hospital (District Hospital, Ganderbal) had surge capacity, none of the district hospital
+had separate decontamination area for ED entrance, 5% district hospitals (Civil Hospital,
+Aizawl, Mizoram and Coronation Hospital, Dehradun)had separate disease stock in ED, 3%
+district hospital (Civil Hospital, Aizawl, Mizoram)conducted drill and debriefing for disaster
+management, and 12% district hospitals had system to redistribution of patients to other
+hospitals during disaster.
+1. There should be standard protocols for implementation of in-hospital disaster management
+plan
+2. Implementation of hospitals preparedness for both external and internal disaster
+management.
+3. There should be separate decontamination area at entrance of emergency department.
+4. Every hospital should have surge capacity with separate disaster stock in emergency
+department.
+5. There should be periodic drills and debriefing for disaster management.
+improve health care by identifying problems, implementing and monitoring corrective action
+and studying its effectiveness.
+Table 22: Summary of Continuous Quality Improvement in District Hospitals
+Continuous Quality Improvement (>300 beds) (n=15) (<300 beds) (n=19)
+--- Page 81 ---
+Regular audits in hospital 6 3 6 5 8 6
+Continuous Education and Training
+5 5 5 0 9 10
+interventional procedures monitored
+Death Review Committee 5 2 8 4 5 10
+Central Empowered Hospital
+3 4 8 4 4 11
+Committee
+Figure 23: Representation of Continuous Quality Improvement in District Hospitals
+Out of 15 district hospitals >300 beds, following were observed
+1. 5 hospitals had dedicated staff for identification and loop closure (Jallianwala Bagh
+Matyr Memorial Hospital, Amritsar; District Hospital, Baramulla, J&K; Dr Shyam Prasad
+Mukharji Civil Hospital, Lucknow; Government Multispeciality Hospital, Sector 16 and
+Deen Dayal Upadhyay Hospital, H.P.)
+2. 6 hospitals undergo regular audits (Jallianwala Bagh Matyr Memorial Hospital, Amritsar;
+District Hospital, Baramulla, J&K; Dr Shyam Prasad Mukharji Civil Hospital, Lucknow;
+Government Multispeciality Hospital, Sector 16; HNB Base Hospital and Deen Dayal
+Upadhyay Hospital, H.P.)
+--- Page 82 ---
+3. 5 hospitals had continuous education and training programs (Civil Hospital, Shillong; Dr
+Shyam Prasad Mukharji Civil Hospital, Lucknow; Southern Railways Hospital, Chennai;
+District Hospital, Baramulla, J&K and Deen Dayal Upadhyay Hospital, H.P.)
+4. 5 hospitals had key indicators for quality monitored (Civil Hospital, Shillong; District
+Hospital, Baramulla, J&K; Dr Shyam Prasad Mukharji Civil Hospital, Lucknow; Southern
+Railways Hospital, Chennai and Deen Dayal Upadhyay Hospital, H.P.)
+5. 2 hospitals had quality indicators for urgent and interventional procedures monitored
+(District Hospital, Baramulla, J&K and Government Multispeciality Hospital, Sector 16)
+6. 5 hospitals had death review committee (Jallianwala Bagh Matyr Memorial Hospital,
+Amritsar; District Hospital, Baramulla, J&K; Dr Shyam Prasad Mukharji Civil Hospital,
+Lucknow; Government Multispeciality Hospital, Sector 16 and Deen Dayal Upadhyay
+Hospital, H.P.)
+7. 3 hospitals had central empowered hospital committee for continuous quality improvement
+for emergency services (Jallianwala Bagh Matyr Memorial Hospital, Amritsar; District
+Hospital, Baramulla, J&K and Government Multispeciality Hospital, Sector 16)
+Out of 19 district hospitals <300 beds, following were observed:
+1. 3 hospitals had dedicated staff for identification and loop closure (Civil Hospital, Aizawl,
+Mizoram; District Hospital, Ganderbal and District Hospital, Singtam)
+2. 5 hospitals undergo regular audits (Civil Hospital, Aizawl, Mizoram; District Hospital,
+Pasighat; District Hospital, Singtam; District Hospital, King Koti and North Goa District
+Hospital)
+3. None of the hospital had continuous education and training programs
+4. 4 hospitals had key indicators for quality monitored (Civil Hospital, Aizawl, Mizoram;
+District Hospital, Singtam; District Hospital, King Koti and North Goa District Hospital)
+5. Only 1 hospital had quality indicators for urgent and interventional procedures monitored
+(North Goa District Hospital)
+6. 4 hospitals had death review committee (Civil Hospital, Aizawl, Mizoram; District
+Hospital, Pasighat; District Hospital, Singtam and North Goa District Hospital)
+7. 4 hospitals had central empowered hospital committee for continuous quality
+improvement for emergency services (Civil Hospital, Aizawl, Mizoram; District Hospital,
+Singtam; District Hospital, King Koti and North Goa District Hospital)
+Best Practices for Continuous Quality Management:
+The best practice for continuous quality management was observed in District Hospital,
+Baramulla.
+4. Regular mortality and morbidity meeting
+5. Regular third party audit of external agencies by using KPI and the funding of the
+hospital should be linked with it
+6. Continuous training of quality council provider as well as manager
+18. COMPUTERIZED DATA MANAGEMENT SYSTEM:
+create holistic views of patients, personalize treatments, improve communication, and enhance
+health outcomes.
+Table 23: Summary of Data Management System in District Hospitals
+Computerized Data Management
+ED Surveillance System 0 3 12 0 1 18
+Data Retrieval System 3 5 7 1 3 15
+*n: number of hospitals, ED: Emergency Department, HER: Electronic Health Record
+--- Page 84 ---
+Figure 24: Representation of Data Management System in District Hospitals
+Out of 34 district hospitals, 9 hospitals had electronic health record (EHR), 22 hospitals
+had computerized patient registration system, only 2 hospitals (Dr Shyam Prasad Mukharji
+Civil Hospital, Lucknow and Jai Prakash Narayan District Hospital, Bhopal) had computerized
+patient clinical examination notes, 9 hospitals had computerized patient investigation
+lab reports and 9 hospitals had computerized patient radiological investigation reports.
+In addition, it was also observed that 3 hospitals had trauma registry (Civil Hospital,
+Shillong; Puri District Headquarter Hospital, Orissa and HNB Base Hospital), only 1 hospital had
+injury surveillance system (Puri District Headquarter Hospital), no hospital had emergency
+department surveillance system, and 4 hospitals had data retrieval system for quality
+improvement & research (Civil Hospital, Aizawl, Mizoram; District Hospital, Baramulla, J&K;
+Dr Shyam Prasad Mukharji Civil Hospital, Lucknow and Deen Dayal Upadhyay Hospital, H.P.).
+Note: Though hospitals have answered yes for trauma registry but many of them do not understood
+it’s meaning
+19. FINANCING:
+A) Financial Status:
+It was observed that none of the hospitals received dedicated funds for emergency department
+because of lack of dedicated emergency department in hospitals. Some hospitals received funds
+from state such as funds for trauma.
+--- Page 85 ---
+Table 24: Summary of Financing at District Hospitals
+State Govt. Funds for ED Services 4 5 5 3 7 7
+*n: number of hospitals
+Figure 25: Representation of Financing in District Hospitals
+B) Status of funds
+It was observed that some hospitals received funds on time others did not received on time and
+in most of the hospital’s funds are not fully utilized as depicted in the below table and figure.
+Table 25: Summary of Financial Status in District Hospitals
+Financial Status (>300 beds) (n=15) (<300 beds) (n=19)
+Yes No Yes No
+Full Utilisation of Funds 5 8 6 10
+Delay in Release of Funds 3 10 2 14
+Figure 26: Representation of Financial Statusin District Hospitals
+--- Page 86 ---
+1. Protected funding for emergency and injury care services and for establishment of
+2. Integration and aggregation of financial schemes for emergency and injury care
+3. Cashless scheme- Increase Ayushman Bharat scheme for all red-triaged patients in all
+hospitals
+20. PHYSICAL INFRASTRUCTURE:
+In hospitals, patients seek medical treatment and staff provides continuous support by creating
+a healing environment with the support of appropriate physical aspects. A healthy hospital
+environmental is found to have an impact on the quick recovery of diseases.
+In this study, consensus based tool was developed which includes a checklist for physical
+the table 26, 27.
+Table 26: Overall Summary of Physical Infrastructure of Emergency Department of
+District Hospitals (n=34)
+Checklist Yes Partial No Checklist Yes Partial No
+Emergency
+to ED
+Adequate Space
+Road of Hospital is Demarcated area for
+17 11 6 2 6 26
+Wide enough triage
+23 1 10
+room
+It was observed that only 8 district hospitals had separate access for ambulance services, 15
+district hospitals had designated area for ambulance, only 2 district hospitals had demarcated
+area for triage, 10 district hospitals had emergency department with adequate space, 17 hospitals
+had dedicated emergency OT, only 2 district hospitals had point of care lab in ED, 18 district
+hospitals had police control room.
+Standard for physical infrastructure emergency mainly defines the access to ER, parking, staff service
+at doorstep, clinical services provided, facilities available, information display and facility upkeep.
+The hospitals conformed to the parameters of easy and direct access to ER, designated parking
+for ambulance, staff and public, but 13 hospitals parked vehicle in front of ER and 12 hospitals
+showed partial compliance to this objective. The hospitals (47%) showed compliance, 38%
+however partial compliance to parameter of smooth entry to emergency like ramp for stretchers,
+canopy and availability of staff at entrance to help patient with wheelchair and stretchers.
+The patient care assistant of mostly hospitals was found to attend only critical and unattended
+patients from ambulances. The information board displaying services being provided was found
+missing from 9 hospitals and 7 hospitals partially fulfilled the requirement by exhibiting only
+partial information. Similarly display of names of doctors and staff on duty, important telephone
+numbers along with relevant information were found missing from most of the hospitals. 13
+hospitals have adequate waiting area. Mostly hospitals have functional male and female toilets
+but only 6 district hospitals have functional toilet with wheel chair out of all 34 hospitals. 12
+hospitals do not have police post available in hospital premises.
+--- Page 88 ---
+There were 10 hospitals with designated emergency rooms, 13 hospitals do not have proper
+designated emergency room and 11 hospitals do not have any emergency room out of all 34
+assessed healthcare facilities. Only 2 hospitals demarcated area for triage. Only 4 hospitals have
+isolation room in emergency. Similarly the point of care lab was found in only 2 hospitals.
+There were no separate room for sexual assault victim in 23 hospitals, no availability of forensic
+evidence kit for them in 19 hospitals and no counselling service for sexual assault / domestic
+violence cases in 23 hospitals.
+Table 27: Compliance of District Hospitals Physical Infrastructure present Inside
+and Outside of Emergency Department
+Compliance
+Total
+S. Maximum Score to each
+Name of Hospital Standard Compliance
+No. Score Obtained Standard
+in %
+Jamanabai General
+1 29.5%
+Hospital
+Inside emergency 38 13 34%
+Outside emergency 44 29 66%
+2 Gomti District Hospital 54%
+Inside emergency 38 16 42%
+Outside emergency 44 34 77%
+3 Civil Hospital, Shillong 72.5%
+Inside emergency 38 26 68%
+Outside emergency 44 20 45%
+District Hospital,
+4 35.5%
+Peren, Nagaland
+Inside emergency 38 10 26%
+Jallianwala Bagh Matyr Outside emergency 44 37 84%
+5 Memorial Hospital, 81.5%
+Amritsar Inside emergency 38 30 79%
+Civil Hospital, Aizawl,
+6 63.5%
+Mizoram
+Inside emergency 38 19 50%
+Outside emergency 44 37 84%
+7 59%
+Pasighat
+District Hospital, Outside emergency 44 26 59%
+8 Baramulla, Jammu & 58.5%
+Kashmir Inside emergency 38 22 58%
+Outside emergency 44 30 68%
+9 72%
+Ganderbal
+Inside emergency 38 29 76%
+Outside emergency 44 35 80%
+10 61%
+Bishnupur, Manipur
+Morigaon Civil
+11 39.5%
+Hospital, Assam
+Outside emergency 44 28 64%
+Government Hospital
+12 59.5%
+Virajpet
+Outside emergency 44 31 70%
+13 70.5%
+Singtam
+Inside emergency 38 27 71%
+Outside emergency 44 25 57%
+District Hospital, Karim
+14 51%
+Nagar
+Inside emergency 38 17 45%
+Outside emergency 44 32 73%
+District Hospital, King
+15 65.5%
+Koti
+Government District
+16 58.5%
+Hospital, Tenali
+Inside emergency 38 20 53%
+Outside emergency 44 23 52%
+Govt. BDM Hospital,
+17 39%
+Kotputli
+Hari Baksh Kanwatia
+18 35.5%
+North Goa District
+19 76.5%
+Dr Shyam Prasad Outside emergency 44 12 27%
+20 Mukharji Civil Hospital, 32%
+Lucknow Inside emergency 38 14 37%
+Government Outside emergency 44 25 57%
+21 Multispeciality 62.5%
+Hospital, Sector 16 Inside emergency 38 26 68%
+Outside emergency 44 33 75%
+Civil Hospital, Sector
+22 74.5%
+Inside emergency 38 28 74%
+Jai Prakash Narayan Outside emergency 44 21 48%
+23 District Hospital, 51.5%
+Bhopal Inside emergency 38 21 55%
+Outside emergency 44 22 50%
+Southern Railways
+24 50%
+Hospital, Chennai
+Puri District Outside emergency 44 21 48%
+25 Headquarter Hospital, 54.5%
+Orissa Inside emergency 38 23 61%
+Indira Gandhi Outside emergency 44 32 73%
+26 Government General 63%
+Hospital, Pondicherry Inside emergency 38 20 53%
+Outside emergency 44 11 25%
+27 Sadar Hospital, Gaya 16.5%
+Inside emergency 38 3 8%
+Outside emergency 44 17 39%
+28 36.5%
+Peroorkada
+General Hospital,
+29 49%
+Neyyatinkara
+Outside emergency 44 26 59%
+30 45.5%
+Dhamtari
+--- Page 90 ---
+31 45%
+Raipur
+Inside emergency 38 9 24%
+HNB Base Hospital,
+32 63.5%
+Srinagar
+Outside emergency 44 15 34%
+Coronation Hospital,
+33 42%
+Dehradun
+Deen Dayal Upadhyay Outside emergency 44 24 55%
+34 Hospital, Himachal 51%
+Pradesh Inside emergency 38 18 47%
+1. Uniformity of name (Emergency/Emergency Medicine Department) in every hospital
+for emergency / casualty / injury care etc.
+2. The capacity and capability of ED should be standardize based on the tier of facility,
+footfall of patients and academic programme
+3. Availability of either point of care lab or hospital lab (24*7) for emergency services
+4. Adequate space for ambulance drop zone
+5. There should be demarcated triage area
+6. There should be small ICU in each hospital
+21. MANPOWER IN EMERGENCY DEPARTMENT:
+In Emergency Department, manpower plays a very crucial role in providing care to the patients.
+It was observed that emergency department did not have adequate manpower that’s why the
+quality of care is compromised in most of the district hospitals.
+Table 28: Detailed Summary of Manpower in Emergency Department of District Hospitals
+% of manpower % of manpower
+Overall manpower in Median [IQR]
+n per footfall of 100 per emergency
+Emergency Min-Max
+emergency patients beds in hospitals
+2 [6]
+Faculty / Consultant 10 2.5 75
+Any Other 2 0.8 100
+2-4
+(*n: number of hospitals, GDA: General Duty Assistant, SA: Sanitary Attendant, HA: Housekeeping Attendant)
+The manpower in emergency was recorded and it was observed that many district hospitals had
+less manpower in emergency. The percentage of manpower was calculated as per the footfall of
+patients in emergency department as well as per emergency beds available in hospitals.
+21.1. Other Specialist / Super Specialist Available in Hospital:
+In this study, the number of specialist and super specialist were also recorded for the district
+hospitals. It was observed that the hospitals were having adequate number of specialist and super
+specialist in the hospital but the number of doctors in the emergency department was not found
+enough.
+--- Page 92 ---
+Table 29: Overall Summary of Other Specialist / Super Specialist available
+in District Hospitals (n=34)
+Depart- Designa- Median [IQR] Depart- Desig- Median [IQR]
+Timings Timings
+--- Page 94 ---
+ygoloidaR
+tnatlusnoC
+--- Page 96 ---
+yrtaihcysP
+--- Page 98 ---
+7. Round the clock physical posting of Consultants/Faculty in emergency department for
+It assesses the availability of the equipment in accordance to the scope of service, inventory
+maintenance and periodic inspection & calibration of equipment. It was observed that the
+equipments are available according to the available services in 19 hospitals and the inventory
+and log books are maintained properly in 16 hospitals. The records of periodically inspection
+and calibration were found in 17 hospitals out of 34(table 30 and figure 27).
+Table 30: Summary of Biomedical Equipment observed in 34 District Hospitals
+Biomedical Equipment
+Yes Partial No
+Medical equipment inventory and log book 16 14 3
+Periodically inspected and calibrated equipment record 17 9 7
+Figure 27: Compliance of Biomedical Equipment observed in 34 District Hospitals
+--- Page 99 ---
+22.2. Compliance of critical available equipments:
+It was observed that most of the hospitals had all resuscitation/airway management equipments
+but basic items like cervical collar, pelvic binder and bed-sheets, broselow tape, fluid warmer
+were missing from most of the hospitals. It was also observed that only 23% hospitals had mobile
+resuscitation beds, 15% hospitals had cervical collar, 9% hospitals had transport ventilators, only
+5% had Laryngeal Mask Airway, 32% hospitals had vaginal speculum and only 3% hospital had
+capnography.
+In addition, 3% hospital had incubator, 3% hospital had emergency cricothyroidotomy kit, 3%
+hospital had emergency thoracotomy set and only 5% hospitals had phototherapy unit (table 31).
+Table 31: Overall Summary of Equipments and Supplies list in ED available in34
+List of Equipments & Supplies List of Equipments & Supplies
+--- Page 100 ---
+Vaginal Speculum 11 22 Emergency Thoracotomy set 1 33
+Emergency Decompressive
+sets
+Laryngoscope 22 12 Phototherapy unit 2 32
+*n-number of hospitals, AMBU- Artificial Manual Breathing Unit, ECG- Electrocardiography, IV- Intravenous, ED-Emergency
+Department
+All hospital emergency departments should ensure 100%
+availability of all these equipments:
+1. Airway equipments: 3. Circulation equipments:
+(6%)  Incubators (3%)
+1. All essential equipments and supplies should be present in every hospital to improve
+the quality of care
+2. There should be dedicated staff for maintenance of equipments in emergency
+be communicated during handovers
+23. POINT OF CARE LAB
+Point of care lab for ED was observed in only 2 hospitals out of all 34 district hospitals. It was
+observed that in ~40-60% hospitals performed hemogram, random blood sugar, electrolytes,
+blood urea & serum creatinine, urinary ketones, pregnancy test for ED, while the rest of the tests
+were performed only in few hospitals ED.
+Point of care lab for hospitals did not perform the entire listed test of annexure-4 of study
+tool. D-dimer, Pro-BNP, plasma ketones, toxicology screening-urinary, serum osomlality, urine
+osmolality, TEG and PEF also do not performed by most of the hospitals as shown in table 32.
+Table 32: Overall Summary of Point of Care Lab for ED & Hospital Lab at District
+Hospitals (n=34)
+Point of care lab in ED Hospital lab
+List of tests/investigations
+--- Page 102 ---
+Portable USG 1 27 6 25
+Echocardiography 4 25 7 23
+Portable X ray 7 21 10 21
+CT Scan 8 18 11 18
+*n-number of hospitals, ED-Emergency Department, Hb- Hemoglobin, Hct- Hematocrit, TLC- Total Leukocyte Count,
+DLC- Differential Leukocyte Count, PT- Prothrombin Time, APTT- Activated partial thromboplastin time, INR- International
+Normalized Ratio, BNP- Brain Natriuretic Peptide, USG- Ultrasonography, CT- Computerized Tomography
+24. ESSENTIAL MEDICINES FOR EMERGENCY
+It was observed that none of the district hospitals had all essential medicines required for emergency
+out of all 34 district hospitals.
+Most of the district hospitals did not have essential drugs used for emergency. The checklist
+contains 101 essential medicines required in emergency department. Out of these 101 medicines,
+30 medicines are categorized as resuscitation medicines (medicines used in resuscitation).
+For resuscitation medicines, the scoring was based on two scales: the score was zero if even
+one drug was missing from list (Score 0) and the score was two if all 30 medicines were present
+(Score-2). Resuscitation drugs should be must in all hospitals.
+Essential Medicines: The medicines that “satisfy the priority health care
+needs of the population”. These are the medications to which people
+Only 2 None of the
+9 private
+medical government 9 private hospitals
+hospitals have
+colleges have hospitals have have complete
+complete
+complete complete package of
+medicines
+medicines medicines
+Figure 28: Chart of Essential medicines for District Hospitals (n=34)
+--- Page 103 ---
+It was observed from table 33 that none of the district hospital had resuscitation drugs package as
+well as other essential drugs were also not fully compliant in district hospitals. The total score of
+all district hospitals was calculated 0 (Zero) because none of the hospital has resuscitation drugs
+package. Resuscitation drugs should be must in all hospitals.
+Table 33: Overall Summary of Essential Medicines for Emergency in District Hospitals
+S. Name of Maximum Score to each Total
+Standard
+No. Hospital Score Obtained Standard Score N(%)
+Jamanabai Resuscitation Drugs 60 38 63%
+1 General 0 (71.5%)
+Other Essential Drugs 142 114 80%
+Gomti District Resuscitation Drugs 60 35 58%
+2 0 (61.5%)
+Hospital Other Essential Drugs 142 93 65%
+Civil Hospital, Resuscitation Drugs 60 8 13%
+3 0 (25.5%)
+Shillong Other Essential Drugs 142 54 38%
+District Resuscitation Drugs 60 1 2%
+Hospital,
+4 0 (16.5%)
+Peren, Other Essential Drugs 142 44 31%
+5 Memorial 0 (53.5%)
+Other Essential Drugs 142 76 54%
+Amritsar
+Civil Hospital, Resuscitation Drugs 60 35 58%
+6 Aizawl, 0 (62%)
+Other Essential Drugs 142 94 66%
+District Resuscitation Drugs 60 32 53%
+7 Hospital,
+Other Essential Drugs 142 83 58% 0 (55.5%)
+District Resuscitation Drugs 60 45 75%
+8 Baramulla, 0 (74%)
+Other Essential Drugs 142 104 73%
+Kashmir
+District Resuscitation Drugs 60 49 82%
+9 Hospital, 0 (82.5%)
+Other Essential Drugs 142 118 83%
+District Resuscitation Drugs 60 26 43%
+10 0 (50%)
+Bishnupur, Other Essential Drugs 142 81 57%
+Manipur
+Morigaon Resuscitation Drugs 60 28 47%
+11 Civil Hospital, 0 (63%)
+Other Essential Drugs 142 112 79%
+Assam
+--- Page 104 ---
+Government Resuscitation Drugs 60 38 63%
+12 Hospital 0 (69.5%)
+Other Essential Drugs 142 108 76%
+District Resuscitation Drugs 60 36 60%
+13 Hospital, 0 (65.5%)
+Other Essential Drugs 142 101 71%
+District Resuscitation Drugs 60 31 52%
+14 Hospital, 0 (56.5%)
+Other Essential Drugs 142 86 61%
+Karim Nagar
+District Resuscitation Drugs 60 30 50%
+15 Hospital, King 0 (57%)
+Other Essential Drugs 142 91 64%
+16 0 (80%)
+Hospital, Other Essential Drugs 142 113 80%
+Tenali
+Govt. BDM Resuscitation Drugs 60 15 25%
+Hospital, 0 (28.5%)
+17 Other Essential Drugs 142 46 32%
+18 Kanwatia 0 (67%)
+Other Essential Drugs 142 109 77%
+North Goa Resuscitation Drugs 60 51 85%
+19 District 0 (83.5%)
+Other Essential Drugs 142 116 82%
+Dr Shyam Resuscitation Drugs 60 40 67%
+Prasad
+20 Mukharji Civil 0 (78%)
+Other Essential Drugs 142 126 89%
+Lucknow
+Government Resuscitation Drugs 60 36 60%
+Multispeciality
+21 0 (60.5%)
+Hospital, Other Essential Drugs 142 87 61%
+Sector 16
+Civil Hospital, Resuscitation Drugs 60 22 37%
+22 0 (49%)
+Sector 22 Other Essential Drugs 142 86 61%
+23 District 0 (87.5%)
+Other Essential Drugs 142 130 92%
+Bhopal
+Southern Resuscitation Drugs 60 34 57%
+Railways
+24 0 (69.5%)
+Hospital, Other Essential Drugs 142 116 82%
+Chennai
+Headquarter
+25 0 (55%)
+Hospital, Other Essential Drugs 142 78 55%
+Orissa
+Indira Gandhi Resuscitation Drugs 60 52 87%
+26 General 0 (88%)
+Pondicherry
+Sadar Hospital, Resuscitation Drugs 60 21 35%
+27 0 (39.5%)
+Gaya Other Essential Drugs 142 63 44%
+District Resuscitation Drugs 60 28 47%
+28 Hospital, 0 (53%)
+Other Essential Drugs 142 84 59%
+General Resuscitation Drugs 60 31 52%
+29 Hospital, 0 (65.5%)
+30 Hospital, 0 (60%)
+Other Essential Drugs 142 85 60%
+31 Hospital, 0 (59%)
+Other Essential Drugs 142 82 58%
+HNB Base Resuscitation Drugs 60 46 77%
+32 Hospital,
+Other Essential Drugs 142 99 70% 0 (74%)
+Coronation Resuscitation Drugs 60 34 57%
+33 Hospital, 0 (68%)
+Deen Dayal Resuscitation Drugs 60 42 70%
+Upadhyay
+34 Hospital, 0 (78.5%)
+Other Essential Drugs 142 124 87%
+Himachal
+Pradesh
+1. Complete package of resuscitation medicines should be present in all hospitals for 24*7
+2. Other essential medicines should also be present in all hospitals for 24*7
+3. During third party audits, if any essential drug is missing from the resuscitation package
+then the license of the hospital may be cancelled
+--- Page 106 ---
+II. LIVE OBSERVATION
+1. DISPOSITION TIME
+The time from entry of patient at emergency department to admission/transfer-out/discharge is
+disposition time.
+Ideally for time sensitive conditions (STEMI, stroke, trauma, cardiac arrest), patients should be
+should be within 12 hours.
+Table 34: Summary of Disposition Time of Patients Visited in Emergency
+Department at District Hospitals (n=34)
+Red triage patients Yellow triage patients Green triage patients
+Median [IQR] Median [IQR] Median [IQR]
+Min-Max Min-Max Min-Max
+Less than 300 Beds
+5-60 8-360 5-900
+*n-number of hospitals
+Figure 29: Chart of Disposal time of patients in District Hospitals
+1. It should be a sovereign department
+2. Implementation of triage policy in all hospitals (Prioritization of patient)
+3. Adequate manpower should be present in hospitals as per footfall of patients and
+emergency beds
+4. Optimum utilization of resources
+2. CHEST PAIN:
+In this study, a total of 55 patients of chest pain were observed by our assessor’s team from 34
+district hospitals.
+Percutaneous coronary intervention (PCI) is a non-surgical procedure used to treat narrowing
+(stenosis) of the coronary arteries of the heart found in coronary artery disease. PCI is also used
+in people after other forms of myocardial infarction or unstable angina where there is a high risk
+of further events.
+The management of chest pain was not observed well in district hospitals. Firstly, 76% district
+hospitals did not have triage. Secondly, ECG was not performed within 10 min in 48% hospitals.
+Some hospitals didn’t even have ECG machines. Thirdly, Door to needle was not performed in
+89% hospitals within 30 minutes. Lastly, Door to PCI was totally absent in all district hospitals.
+Table 35: Overall Summary of Chest Pain Management in District Hospitals N (%)
+District Hospitals >300 beds District Hospitals <300 beds
+(n=15) (Pts=24) (n=19) (Pts=31)
+Key Performance Indicators of Chest Pain
+Door to Needle (<30 min) 3 12 1 20
+Door to PCI (<90 min) 0 12 0 16
+*n= number of hospitals, Pts=Number of red patients of chest pain, 24 patients were observed from district hospitals >300
+beds; 31 patients were observed from district hospitals <300 beds
+Figure 30: Representation of Chest Pain Management in District Hospitals
+Figure 31: Chart of Chest Pain Management of patients in District Hospitals
+--- Page 108 ---
+Factors affecting Chest Pain Management:
+1. Lack of manpower (such as ECG technician)
+1. Upgrade them for thrombolysis
+2. Adequate trained emergency care provider
+3. All district hospitals must have ECG machine and technician
+4. Use Tele-ECG and Tele-Medicine programme
+5. Resuscitate patient in district hospital and refer them to other higher government hospital
+6. Develop a STEMI Programme by Hub and Spoke Model (figure 32)
+7. Develop PCI centres in multi-speciality hospitals
+Figure 32: Hub and Spoke model for Thrombolysis near home – STEMI
+Requirements for STEMI Hub and Spoke Model:
+5. Governance
+6. Budget Allocation
+7. Cashless care in all hospitals for red triaged patients
+--- Page 109 ---
+Best practice in District Hospitals for Thrombolysis:
+1. District Hospital, Baramulla, J&K
+2. North Goa District Hospital, Goa
+3. Jai Prakash Narayan District Hospital, Bhopal
+4. Southern Railway Hospital, Madras
+3. STROKE:
+A stroke is a medical condition in which poor blood flow to the brain results in cell death. There
+are two main types of stroke: ischemic, due to lack of blood flow, and haemorrhagic, due to
+bleeding. Both result in parts of the brain not functioning properly.
+The management of stroke was also not observed well in district hospitals due to lack of
+thrombolysis and CT scan machine.
+Door to Doctor was achieved within 10 minutes in 73% hospitals. But Door to CT completion
+was performed within 25 minutes in 29% (for 6 patients only out of 22 patients of stroke). Door
+to thrombolytic was nearly absent in all hospitals as given in table 36 and figure 33.
+Table 36: Overall Summary of Stroke Management in District Hospitals N (%)
+District Hospitals >300 District Hospitals <300
+beds (n=15) (Pts=8) beds (n=19) (Pts=14)
+Key Performance Indicators of Stroke
+Door to Thrombolytic (<60 min) 1 6 0 9
+Door to First Pass (<90 min) 1 5 1 9
+*n= number of hospitals, Pts=Number of red patients of stroke, 8 patients were observed from district hospitals >300 beds;
+14 patients were observed from district hospitals <300 beds
+Figure 33: Representation of Stroke Management in District Hospitals
+--- Page 110 ---
+Figure 34: Chart of Stroke Management of patients in District Hospitals
+Factors affecting Stroke Management:
+1. Lack of manpower
+1. Thrombolysis near home – Hub and Spoke Model (figure 32)
+2. Develop Tele-stroke programme
+3. Stroke management by PPP (Public-Private Partnership) model in district hospitals
+Best Practice for CT Scan in District Hospitals:
+2. Deen Dayal Upadhyay Hospital, Shimla
+3. Morigaon Civil Hospital, Assam
+4. TRAUMA
+It was observed that trauma management is average in district hospitals. 18 patients resuscitate
+within 15 mins out of 38 trauma patients. Only 4 patients undergone CT scan due to lack of CT
+scan machine in district hospitals.
+Table 37: Overall Summary of Trauma Management in District Hospitals N (%)
+beds (n=15) (Pts=19) beds (n=19) (Pts=19)
+Key Performance Indicators of Trauma
+(<45 min)
+Disposal Time (in minutes) 97 mins 20 mins
+*n= number of hospitals, Pts=Number of red patients of trauma, 19 patients were observed from district hospitals >300
+beds; 19 patients were observed from district hospitals <300 beds
+--- Page 111 ---
+Figure 35: Representation of Trauma Management in District Hospitals
+**n= number of hospitals, Pts=Number of red patients of trauma, 19 patients were observed from district hospitals >300
+Figure 36: Chart of Trauma Management of patients in District Hospitals
+3. HNB Base Hospital, Shimla
+--- Page 112 ---
+Factors affecting Trauma management:
+1. Lack of staff
+5. INCIDENCE OF VIOLENCE:
+During assessment, incidence of violence was observed in the hospital and assessors noted the
+observation in the given study tool. In the given table 38and figure 37, the ratio of incidence of
+violence is shown for district hospitals.
+Table 38: Summary of incidence of Violence in District Hospitals
+Incidence of Violence
+Yes No
+More than 300 beds 8 4
+Less than 300 beds 8 9
+Figure 37: Representation of Incidence of Violence Observed in District Hospitals
+5.1 Reason of Violence:
+It was also observed during live observation about the reason of violence incident in hospitals.
+The reason of violence was either communication failure or care delay.
+--- Page 113 ---
+Figure 38: Representation of the reason of Violence in District Hospitals
+5.2 Mitigation measures:
+Mitigation measures were also recorded for district hospitals like availability of security guard in
+hospital, availability of police in hospital and availability of anti-violence mitigation policy.
+Table 39: Summary of Mitigation measures available in District Hospitals
+beds (n=15) beds (n=19)
+Mitigation Measures
+Police Available Guard for 24*7 5 2 5 3
+Anti-violence mitigation policy available 1 7 2 11
+Figure 39: Representation of Mitigation measures available in District Hospitals
+--- Page 114 ---
+6. COMMUNICATION SKILLS IN EMERGENCY DEPARTMENT:
+During/after treatment of any patient, the health care provider/staff/nurses communicate with the
+patient attendant/relative.
+For knowing the way of communication, assessor’s team observed the communication between
+hospital staff and patient during live observation and the summary of communication is shown
+in table 40 and figure 40.
+Table 40: Summary of Communication Skills in Emergency Department of District
+Communication Skills in ED
+>300 beds (n=13) <300 beds (n=16)
+Full content with no empathy 4 1
+Minimal Communication and inappropriate behaviour 0 2
+*n- number of hospitals
+Figure 40: Representation of Communication Skills in Emergency Department of District Hospitals
+1. Create a cadre of emergency nurse coordinator (ENC) from the existing pool of nursing
+During live observation by assessor’s team for 24 hours, 3-5 random patients from each triage
+category (red, yellow and green) were asked few questions about the care (in terms of satisfaction)
+provided in the hospital.
+Table 41: Summary of Triaged Patient Satisfaction for care provided in District
+District Hospitals >300 beds (n=15) District Hospitals <300 beds (n=19)
+Level of Satisfaction
+Yellow Green Yellow Green
+Moderately satisfied 6 (67%) 7 (64%) 3 (30%) 5 (42%) 4 (33%) 3 (23%)
+Slightly satisfied 1 (11%) 1 (9%) 2 (20%) 4 (33%) 3 (25%) 2 (15%)
+Figure 41: Representation of Triaged Patient Satisfaction for care provided by District Hospitals
+--- Page 116 ---
+Figure 42: Chart of Patient Satisfaction in District Hospitals
+*Note: Patient satisfaction was individually observed and calculated for red, yellow and green triaged patients. The percentage
+in brackets shows extremely satisfied and very satisfied patients/ patient attendant from the level of care provided by healthcare
+facility
+Suggestions
+1. Establish a suggestion box in the hospital, especially within the emergency department
+premises.
+2. Establish patient information display system.
+3. Train emergency care providers on communication skills including grief counselling
+and shared decision making.
+8. REFERRAL OF THE PATIENT:
+During live observation, referral of patient was observed. Organization referral policy was checked.
+It was also observed that the hospital provides proper arrangement to the patient or not and the
+patient was assisted with any assistance or not from the hospital during referral.
+Table 42: Summary of Referral of Patient from District Hospitals
+Referral of Patient
+Any referral policy 7 6 11 5
+Any proper arrangement 7 6 9 7
+Any assistance during referral 7 6 7 9
+Figure 43: Graphically representation of Referral of Patient from District Hospitals
+--- Page 117 ---
+1. Develop National Forward and Backward Referral Policy with safe transport integrated
+with local EMS system
+a. Hub and Spoke Model (figure 75)
+b. Structured referral protocols
+c. There should be informed transfer.
+2. NABH Accreditation
+There should be a Standard Referral back policy (Standard Forward & Backward Policy) and it
+has to be in the form of hub and spoke model. In this policy, there should be a MOU of tertiary
+care centres with mid-level government hospitals with multi-speciality district hospitals as well
+as with private hospitals (cashless scheme).
+In this policy, the referral should be on the basis of lack of facilities in secondary care. The tertiary
+care should mandate to admit all red triaged patients as well as yellow triaged patients.
+In case of fully utilized tertiary care centres, they need to admit patients through emergency then
+they need to stabilize the patients and then they can transfer the stabilized yellow patient to other
+middle level government hospital for further care to cater the load.
+The red triaged patients need to admit through emergency in tertiary care then after stabilization
+of patient transfer it either to ICU (who require ventilator) or HDU (who do not need ventilator).
+It will vacant the red triaged beds in emergency and be available for other patients.
+Figure 44: Hub and Spoke Model for National Forward and Backward Referral Policy
+It is summarized in table 42 and figure 43 that 38% of district hospitals do not have any referral
+policy, 45% hospitals do not provide proper arrangement to patients and assistance was provided
+in only 48% hospitals during referral.
+--- Page 118 ---
+Requirements:
+1. MOU with Government and EMS
+2. There should be trade-off between tertiary and secondary care system for management
+of complex cases which are resource intensive in tertiary care with cases, which can
+be stabilized in secondary care centres.
+3. Optimal utilization of all tiers of healthcare system based on capacity and capabilities.
+1. BURDEN OF PATIENTS (OPD AND EMERGENCY):
+One day data (24 hours data either of previous day or same day) was collected by assessor’s team
+from registration desk of the hospital containing information regarding total visits of patients in
+hospital both OPD and emergency, admissions/transfer-out/discharge, death etc.
+The burden of patients needing emergency came in 24 hours was 12% in district hospitals >300
+beds and 10% in district hospitals <300 beds.
+Table 43: Summary of Patients visited in OPD and Emergency of Assessed District
+Hospitals (ONE DAY)
+Emergency and Injury care % of ED
+OPD Patients
+Patients Patients out
+District Hospitals of all patients
+Median [IQR] Min- Median [IQR] Min- visited in
+Max Max hospital
+97 [88] 1024 [930]
+More than 300 Beds 14 12 12%
+Less than 300 Beds 14 10 10%
+15-960 40-2769
+Figure 45: Comparison of Patients visited in OPD and Emergency in District Hospitals (ONE DAY)
+--- Page 120 ---
+In district hospitals >300 beds, the burden of patients needing emergency for 24 hours as well as
+in OPD was maximum at Indira Gandhi Government General Hospital, Puducherry and minimum
+at District Hospital, Dhamtari.
+In district hospitals <300 beds, the burden of patients in emergency was maximum at Puri District
+Headquarter Hospital and minimum at Jamanabai General Hospital.
+2. SPECTRUM OF DISEASES
+According to World Health Organization a state in which normal procedures are suspended and
+extra-ordinary measures are taken is termed as emergency condition.
+The spectrum of diseases present at ED were assessed for adult (10 diseases) and pediatric patients
+(9 diseases) separately. Most of the hospitals maintained separate data for adult and pediatric,
+while others did not have pediatric patient data.
+2.1 Adult Patients
+In table 44, the summary of adult diseases reported at the emergency department for all district
+hospitals is depicted.
+Table 44: Summary of Spectrum of Diseases for Adults in District Hospitals
+(>300 beds) (n=15) (<300 beds) (n=14)
+Spectrum of Diseases
+Pregnancy related 32 4.6% 12 2.3%
+2-10 1-5
+*n: number of hospitals, N: total number of patients recorded in 24 hours from district hospitals, IQR: Interquartile range
+In district hospital >300 beds, the complaint of fever accounted for the maximum number of
+patients visiting in hospital emergency department followed by those with trauma patients.
+In district hospitals <300 beds, the complaint of fever accounted for the maximum number of
+patients visiting in hospital emergency department followed by those with complaint of pain in
+abdomen.
+2.2 Pediatric Patients
+In table 45, the summary of pediatric diseases reported for all district hospitals is depicted.
+Table 45: Summary of Spectrum of Diseases for Pediatrics in District Hospitals
+Fever 35 2.8% 34 2.1%
+1-7 0-11
+--- Page 122 ---
+DISCUSSION
+In district hospitals >300 beds, it was observed that the maximum number of patients visiting in
+hospital emergency accounted for complaint of fever followed by those with diarrheal diseases
+along with seizure patients.
+In district hospitals <300 beds, it was observed that the maximum number of patients visiting in
+hospital emergency accounted for complaint of diarrheal diseases followed by those with trauma
+patients.
+and trauma care facilities using consensus based study tool in India. We found significant gaps
+in whole system at various levels.
+According to Medical Council of India, each hospital must have 5% emergency beds. It was
+observed that district hospitals have an average of 3%-5% emergency beds. On the other hand,
+the annual burden of patients visited in emergency is 16%, which is much more than the available
+emergency beds present in district hospitals.
+A major concern was that only a few facilities had ED blood storage, protocols for massive blood
+transfusion and ED blood transfusion. A major gap in definitive care services was that nearly all
+district hospitals do not have general ICU and general OT.
+Another major concern was lack of protocols/SOP/guidelines for emergency department. Majority
+of hospitals do not have emergency care protocols (alert system for time sensitive conditions) and
+most of the district hospitals do not have alarm bell/code announcement in ED.
+The major gaps in disaster management in the healthcare facilities assessed were lack of separate
+decontamination area in ED, separate disaster stock in ED, absence of drill and debriefing for
+disaster management and the system for redistribution of patients to other network hospitals
+during disaster was present in few hospitals. The quality indicators for urgent and interventional
+procedures monitored were found missing from most of the hospitals.
+Also, gaps were observed in data management system, most of the district hospitals do not have
+trauma registry system. Nearly all district hospitals do not have injury and ED surveillance system.
+A major concern and gap in financing was observed in nearly all facilities from central government
+and also from state government. There are no protected funds for emergency and injury care
+including trauma from government.
+We found significant gaps in the manpower, availability of essential medicines, equipments and
+supplies in district hospitals. A critical gap was the scarcity in manpower, essential medicines
+and equipments most crucial to emergency care such as cervical collar, transport ventilator,
+resuscitation medicines, etc. Many of the frequently absent equipment were inexpensive items,
+--- Page 126 ---
+CONCLUSIONS
+which could save lives in many emergency conditions. None of the district hospitals have complete
+package of resuscitation drugs.
+Additionally, we found major gaps in physical infrastructure present outside and inside emergency,
+which can be rectified by little financing and renovation of emergency and hospital premises so
+that we will be able to save lives in future due to these small things. This suggested, for example
+shift parking from in front of emergency to any side of the hospital, so that the ambulances and
+the other vehicles carrying patients will enter easily. Develop a proper ambulance drop zone,
+allocate adequate space for emergency, start triage policy in emergency, etc.
+Lack of manpower was identified in most of the emergency department of district hospitals,
+while the hospital has sufficient and enough manpower in terms of doctors and nurses. This is
+suggested, rotate duties of specialist and super specialist residents from hospital to emergency
+department to save lives of patients in emergency department; it will help to increases manpower
+in emergency department.
+Another major gap was observed for point of care lab for ED; most of the hospitals do not have
+separate 24*7 point of care lab for ED and life of several patients ruin because of lack of lab for
+ED. ED Patients have to wait for laboratory investigation results and examination and sometimes
+they die, if hospitals have separate lab for ED or hospital lab for 24 x 7 basis (ED test sample
+priority) then the results will come on priority basis.
+There are several limitations to the study. First, most of the information of the healthcare facilities
+Facility-level physical infrastructure, human resource, equipment & supplies, point of care lab
+and essential medicines gaps existed in the current emergency care system in district hospitals.
+Gaps in financing, protocols, blood bank, etc also existed in the current emergency care system
+Gaps also existed between pre-hospital care and definitive care services, proper linkage should
+be there. A major gap is lack of academic emergency medicine department at different healthcare
+facilities in India. All of these gaps were likely to compromise the provisions of quality emergency
+ To provide quality of care as per the existing and expected footfall we
+Emergency Beds & Burden
+of Emergency and Injury need to strengthen district hospitals by-
+Cases
+1. Upgrade them into medical college
+2. Develop residency programme (DNB)
+3. Initiate incentivization and decentivization according to the performance
+of hospital
+ Develop dedicated EMO (Emergency Medical Officer) / Senior Resident
+(Forensic Medicine) to deal with MLC documentation and representation
+documentation and legal service
+ For running acute care services, we need blood bank services for 24*7 in
+all district hospitals.
+Services  Emergency blood storage is mandatory for those district hospitals (>300
+beds) which deals with more trauma cases
+--- Page 134 ---
+District hospitals >300 beds should have
+ trauma, non-trauma operative services,
+ general ICU (Intensive Care Unit),
+ HDU (High Dependency Unit),
+ NICU (Neonatal ICU) and PICU (Pediatric ICU).
+Hospital Definitive Care
+Services District hospitals <300 beds should have
+ general operative services,
+ general ICU (Intensive Care Unit) / HDU (High Dependency Unit) and
+NICU (Neonatal ICU).
+District hospitals may be upgraded into multi-speciality hospitals to improve
+ The in-hospital ambulances should be optimally utilized in the common
+resource pool of EMS (Emergency medical Service) of the region as per
+requirement.
+ Regular maintenance of ambulance should be done.
+ The ALS ambulances can be used for mobile stroke unit as well as for
+Hospital Ambulance
+Services STEMI programme.
+ Creation of EMT (Emergency Medical Technician) course as a residency
+ Development of academic residency programme
+ED Protocols / SOP /
+ Implementation of triage policy in each hospital
+Guidelines
+ NABH Accreditation
+ There should be standard protocols for implementation of in-hospital
+disaster management plan
+ Implementation of hospitals prepared for disaster management for both
+external and internal
+ Establish academic emergency medicine
+Disaster Management  There should be separate decontamination area at entrance of emergency
+ Every hospital should have surge capacity with separate disaster stock in
+emergency
+ There should be drill and debriefing for disaster management
+Improvement  Regular mortality and morbidity meeting
+ Regular third party audit of external agencies by using KPI and the
+funding of the hospital should be linked with it
+ Continuous training of quality council provider as well as manager
+ Develop National Emergency Department Information System (EDIS)
+injury care
+ Cashless scheme- Increase Ayushman Bharat scheme for all red-triaged
+patients in all hospitals to save out of pocket expenditure
+ Uniformity of name (Emergency/Emergency Medicine Department) in
+every hospital for emergency / casualty / injury care etc.
+ The capacity and capability of ED should be standardize based on the tier
+of facility, footfall of patients and academic programme
+Physical Infrastructure  Availability of either point of care lab or hospital lab (24*7) for
+emergency services
+ Adequate space for ambulance drop zone
+ There should be demarcated triage area
+ There should be small ICU in each hospital
+ Rotator posting of doctors and nursing students from different disciplines
+including interns for a defined period in emergency
+--- Page 136 ---
+ All essential equipments and supplies should be present in every hospital
+to improve the quality of care
+ There should be dedicated staff for maintenance of equipments in
+ All healthcare facilities should have either basic point of care lab or
+Point of Care Lab
+emergency lab in hospital for 24*7
+ Complete package of resuscitation medicines should be present in all
+Essential Medicines for
+hospitals for 24*7
+ Other essential medicines should also be present in all hospitals for 24*7
+ It should be a sovereign department
+ Implementation of triage policy in all hospitals (Prioritization of patient)
+Entry to Admission/
+Transfer-out/Discharge  Adequate manpower should be present in hospitals as per footfall of
+Time of Patients Visited in patients and emergency beds
+Emergency Department
+ Upgrade them for thrombolysis
+ Adequate trained emergency care provider
+ All district hospitals must have ECG machine and technician
+ Use Tele-ECG and Tele-Medicine programme
+Chest Pain Management
+ Resuscitate patient in district hospital and refer them to other higher
+government hospital
+ Develop a STEMI Programme by Hub and Spoke Model
+ Develop PCI centres in multi-speciality hospitals
+ Thrombolysis near home – Hub and Spoke Model
+ Develop Tele-stroke programme
+Stroke Management
+ Stroke management by PPP (Public-Private Partnership) model in district
+ Dedicated emergency nurse coordinator (ENC)
+Communication Skills in
+--- Page 137 ---
+Key Suggestions Emerging from the Study
+ Develop National Forward and Backward Referral Policy with safe
+transport integrated with local EMS system
+– Hub and Spoke Model
+Referral of the Patient
+– Structured referral protocols
+– There should be informed transfer
+Burden of Death of Trauma
+protocols and guidelines for emergency department should be standardized across all
+EDs irrespective of their status of being either single speciality/super speciality specific
+hospital. The most important is an emergency manual and its availability at the point of
+care. It should contain all SOPs and documented protocols for the disease management
+and policies of the organization for every situation. Most of the hospitals do not use
+triage system and hence compromises with the care of patient in emergency system.
+Triage should be strictly followed at each level of healthcare system to improve the
+current status of emergency care.
+3. Adequate Space allocation for Emergency and Injury Care: Adequate space should be
+allotted for emergency in each hospital as per the footfall.
+4. Develop Standardize Emergency Department: There is a need to develop a separate
+department of emergency medicine to deal with the current patient load in hospital
+emergency.
+5. Establish Academic Emergency Medicine, Emergency Nursing and Emergency Medical
+2009 in India, till now only 30 institutes have academic emergency medicine. It is a
+basic need in today’s generation to have academic emergency medicine in those district
+hospitals which deals with high patient load in emergency.
+6. Continuous Training and Skill Development of ED Staff: There should be capacity
+building of doctors, nurses and paramedics. The staff of emergency should be trained
+--- Page 142 ---
+7. Accreditation of all Emergency and the health facility for providing quality of
+care: There should be accreditation of all EDs and health facility for delivering and
+improving the quality care. The accredited hospitals performed better than the non-
+accredited hospitals. There should be regular inspection and audits in EDs to enhance
+the performance of emergency care.
+8. Upgradation and maintenance of existed Emergency and Health facility: The ED is
+like a mini hospital in itself requires separate wide variety of resources. The availability
+of resources should be supported with optimum utilization for maximum output. The
+management of staff for 24 hours in right number should be a policy and same should
+EMS so that the patients should be shift earliest to the appropriate facility on basis of
+its capacity and manage the disease profile.
+9. Pooling of Ambulances (Integration and aggregation of ambulances): The in-hospital
+ambulances should be optimally utilized in the common resource pool of EMS services
+of the region as per requirement.
+department / DNB Emergency Medicine: Separate fund will be required to strengthen
+the current status of emergency.
+12. Cashless care for all red triaged patients in all hospitals
+--- Page 143 ---
+ Uniformity of name–Emergency or Emergency Medicine Department
+ Initiate quality improvement programme
+ Create a empowered hospital committee of different disciplines headed by in-charge/
+MS and the member secretary–EMO
+ Reorganization of the existing emergency department for managing patients for all tiers
+of healthcare facility based on the number of footfall of patients
+ Implementation of triage policy
+ Initiate data recording in each hospital
+ Optimization of existing manpower, infrastructure and supplies
+ Adequate dedicated emergency staff such as doctors, nurses and paramedics
+conditions
+ Develop standardized care delivery template for time sensitive conditions
+ Link pre-hospital care services with emergency care service and develop pre-hospital
+notification system
+ Protected funding for supplies
+--- Page 148 ---
+11. Road accidents in India, 2015. (May 23, 2016.) Government of India Ministry of Road
+Transport & Highways Transport Research Wing. Retrieved Dec. 29, 2016, from http://
+17. Sethi D, Kwan I, Kelly AM, Roberts I, Bunn F. Advanced trauma life support training for
+ambulance crews. Issue 2. Oxford: Update Software; 2003 (Cochrane Review).
+18. Husum H, Gilbert M, Wisborg T. Training pre-hospital trauma care in low-income
+countries: the ‘Village University’ experience. Medical Teacher 2003; 25:142-8.
+19. Husum H, Gilbert M, Wisborg T, Van Heng Y, Murad M. Rural pre-hospital trauma
+systems improve trauma outcome in low-income countries: a prospective study from
+North Iraq and Cambodia. Journal of Trauma 2003; 54:1188-96.
+and Medicine 1995; 40:657-67.
+24. Oyesola R, Shehu D, Ikeh AT, Maru I. Improving emergency obstetric care at a state
+referral hospital, Kebbi state, Nigeria. International Journal of Gynaecology and Obstetrics
+1997;59 Suppl 2:S75-81
+25. World Health Organization. Management of the child with a serious infection or severe
+malnutrition: guidelines for care at the first-referral level in developing countries. Geneva:
+WHO, Department of Child and Adolescent Health and Development; 2000.
+injuries – application to low middle income countries. Asia Pacific Journal of Public
+Health 2004;16:23-31
+32. Macintyre K, Hotchkiss D. Referral revised: community financing schemes and
+emergency transport in rural Africa. Social Science and Medicine1999; 49:1473-87.
+33. Ande B, Chiwuzie J, Akpala W, Oronsaye A, Okojie O, Okolocha C, et al. Improving
+obstetric care at the district hospital, Ekpoma, Nigeria. International Journal of
+Gynaecology and Obstetrics 1997; 59Suppl 2:S47-53.
+34. Essien E, Ifenne D, Sabitu K, Musa A, Alti-Mu’azu M, Adidu V, et al. Community loan
+--- Page 153 ---
+Annexure-I: List of Hospitals
+ANNEXURE-I:
+LIST OF HOSPITALS
+District Hospitals(>300 Bed District Hospitals(<300 Bed
+Zone Sl. No State
+Strength) Strength)
+ENOZ
+HTRON
+District Hospital Hospital,
+1 Jammu & Kashmir District Hospital Ganderbal
+Barahmulla, Jammu & Kashmir
+2 Himachal Pradesh District Hospital,Shimla
+Jallianwala Bagh Martyr’s
+3 Punjab Memorial Civil Hospital,
+Rambagh, Amritsar
+4 Uttarakhand HNB Base Hospital
+5 Utttar Pradesh Civil Hospital- Lucknow
+Government Superspeciality Civil Hospital Sector-22,
+6 Chandigarh
+Hospital, Sector-16 Chandigarh
+Hari Baksh Kanwatia Hospital, Govt. BDM Hospital,
+7 Rajasthan
+Shastri Nagar, Jaipur Kotputli, Rajasthan
+Jamanabai Government
+1 Gujarat
+Hospital, Mandvi
+Jai Prakash District Hospital,
+2 Madhya Pradesh
+Shivaji Nagar, Bhopal
+District Hospital, Dhamtari, District Hospital, Tikarpara,
+3 Chhattisgarh
+Chhattisgarh Raipur, Chhattisgarh
+North Goa District Hospital,
+4 Goa
+Mapusa
+TSAE
+1 Bihar Sadar Hospital, Gaya
+2 Jharkhand
+District Headquarter
+3 Orissa
+Hospital, Puri
+--- Page 154 ---
+1 Sikkim Singtam District Hospital
+Arunachal BakinPertin General Hospital,
+Pradesh Medog, Pasighat
+3 Assam Morigaon Civil Hospital
+Civil Hospital Shillong,
+4 Meghalaya
+Meghalaya
+5 Nagaland District Hospital, Peren
+6 Manipur District Hospital, Bishnupur
+Gomti District Hospital,
+7 Tripura
+Udaipur
+8 Mizoram Civil Hospital, Aizawl
+HTUOS
+District Hospital, Karim Nagar, District Hospital, King Koti,
+1 Telangana
+Hyderabad Hyderguda, Hyderabad
+Government Hospital,
+2 Karnataka
+Government District Hospital,
+3 Andhra Pradesh
+4 Kerala District Hospital, Neyyattinkara
+Madras Railway Hospital,
+5 Tamil Nadu Madras (Southern Railway
+Headquarters Hospital)
+Indira Gandhi Government
+6 Pondicherry
+General Hospital, Pondicherry
+--- Page 155 ---
+ANNEXURE-II:
+STUDY TOOL
+Section A: Background Information of the Hospital:
+Date of Inspection:
+Name of the Name of Inspection Team Member:
+hospital: 1.
+Address of the 2.
+hospital:
+Government/Non Govt. (Trust/society/
+Corporate/…………………... Specify)
+Yellow (ESI: 3-4)
+Beds in the
+hospital
+Green (ESI: 5)
+5. Total number of patients visited in hospital outpatient Adult Pediatric
+department (OPD ) (During 1st Jan 2018 to 31st Dec 2018) (Age - 0 to …..)
+6. Total number of patients visited in emergency (During 1st Adult Pediatric
+--- Page 156 ---
+7. Total number of death of trauma patients in emergency Adult Pediatric
+department (During 1st Jan 2018 to 31st Dec 2018) (Age - 0 to …..)
+2018)
+9. Total number of patients which are brought dead to the Adult Pediatric
+hospital (During 1st Jan 2018 to 31st Dec 2018) (Age - 0 to …..)
+10. Total number of Medicolegal cases attended in Emergency
+(During 1st Jan 2018 to 31st Dec 2018)
+11. Total Number of admissions through Emergency (last 1yr) …………………. /Data Not Available
+Section-B: Hospital Services
+1. B LOOD BANK(SCORE- 1: Full Compliance, 2: Partial Compliance, 3: Non
+Compliance)
+Annexure-II: Study Tool
+Definitive Care Services (Score: 1-No, 2- Partial, 3- Yes)
+*NOTE: Question no 12 to 16 is not applicable for district hospital
+S. REMARKS
+OBJECTIVE ELEMENTS Check point SCORE
+--- Page 158 ---
+Hospital Ambulance Services(Score: 1-No, 2- Partial, 3- Yes)
+REMARKS
+SN. OBJECTIVE ELEMENTS Check point SCORE
+Do you have ambulances in Admin interview /
+1. SCORE
+your hospital? Facility/Ambulance visit
+If Yes, total number of Admin interview /
+2. NUMBERS
+Pick up the patient/
+Drop Patient /
+Intra-transfer of
+For what purpose, hospital Admin interview/
+5. patient in hospital
+uses these ambulances? Ambulance driver
+/ Inter transfer of
+patient to other
+If hospital doesn’t have any
+ambulance, then how you
+6. Admin interview COMMENT
+transfer patient from your
+hospital to other hospital?
+Do you get Pre-Hospital
+Notification (Prior Admin interview /
+7. information about patient’s Paramedic/Ambulance SCORE
+the thrombolysis in at
+using it for patient care?
+district hospital via tele d. sSCORE
+d. Does it have minimum technology platform)
+requirements?
+a. Do you have documented
+policies and procedures
+which guide the transfer Outside patients are
+of patients into the admitted only after proper
+SCORE
+organization? referral by a doctor with
+3. b. If yes, only documented/ prior communication SCORE REMARKS
+implemented? depending on the services
+which guide the transfer-out/
+referral of stable and unstable
+patients after stabilization to Documentation of referrals,
+another facility in appropriate advance communication,
+--- Page 160 ---
+a. Do you have policy on
+handling cases of death
+To make MLC, intimate
+(outside and inside hospital)
+6. mentioned in manual? police, dead body hand SCORE b) REMARKS
+over etc.
+Do you have surge capacity in
+2 of care area, line of authority is SCORE
+your hospital?
+clear, internal communication
+system]
+redistribution of patients to
+6 document [Prior plan for increased SCORE
+other network hospitals during
+load of patients]
+disaster?
+--- Page 162 ---
+Section-F: Continuous Quality Improvement
+(Score: 1-No, 2- Partial, 3- Yes)
+Do you have regular audits in [Death audits and post event
+2. SCORE
+your hospital? analysis etc./
+Clinical audit]
+Do you have continuous
+Do you have key indicators of [Key Indicators are Mortality rate,
+4. SCORE
+quality monitored? Referral rate, Return to ER, LAMA,
+Absconding rate]
+Are quality indicators for Admin interview
+committee?
+Do you have Central
+Empowered Hospital
+7. committee for continuous Admin interview SCORE
+quality improvement of
+--- Page 164 ---
+ANNEXURE-1: PHYSICAL INFRASTRUCTURE
+1. OUTSIDE EMERGENCY (SCORE: 1-NO, 2- PARTIAL, 3- YES)
+S.N. Objective points Check point Score
+Adequate Signage on the major road and
+Does the hospital have easy and
+boundary of the Hospital, E.D Board is
+1. direct access to the Emergency Score
+prominently
+Department?
+displayed with illumination in night facility
+Does the access road of hospital is
+2. Can pass three ambulances at a time Score
+wide enough?
+3. the way /in front of emergency People are using as parking lot Score
+department?
+Does the hospital have separate Sufficient space for Ambulance offloading and
+4. Score
+access for ambulance services? turn-around
+No vehicles parked on the way/in front of
+Does the hospital have designated
+5. parking area for Ambulance, Staff Score
+Entrance have a canopy, ramp for stretchers
+Does the hospital have smooth entry
+and wheelchairs
+6. area with adequate wheel chair, Score
+trolley and stretcher bay?
+wheelchair
+Does the hospital have patient
+attendant at the entrance of hospital Staff Responds with a wheel chair, stretcher,
+7. Score
+to help the patient with the wheel trolley promptly
+numbers including emergency no, ambulance,
+Is important Telephone numbers are
+11. blood bank, police, referral centers etc. Score
+displayed in hospital?
+displayed
+Does all relevant information is
+wherever applicable at the time of
+registration counter / designated staff.
+procedure/ investigation/admission?
+--- Page 165 ---
+--- Page 166 ---
+8. Do you have point of care lab? Designated lab area in emergency Score
+Do you have linkage to other facility on Radiology department, OT, Lab etc.
+ANNEXURE-2: MANPOWER IN EMERGENCY
+Private Govt. Hospitals Medical Colleges
+S.N. Category More More
+Less than Less than Govt. Private
+16. Registration staff
+17. Any other
+*GDA-General Duty Assistant, SA- Sanitary Attendant HA- Hospital Attendant
+Other Specialist/ Super Specialist
+Empanelled
+24x7 Physically
+--- Page 168 ---
+Gynecology&
+4. Consultant
+--- Page 170 ---
+ANNEXURE-3: EQUIPMENTS & SUPPLIES IN ED
+BIO MEDICAL EQUIPMENT (SCORE: 1-NO, 2- PARTIAL, 3- YES)
+--- Page 172 ---
+ANNEXURE-4: POINT OF CARE LAB
+(SCORE: 1-NO, 2- PARTIAL, 3- YES)
+S. No. Point of Care Lab In ED In Hospital Remarks
+1. Hemogram- Hb, Hct, TLC, DLC, Platelet Score Score Remarks
+2. Random Blood Sugar Score Score Remarks
+--- Page 174 ---
+60. Prochlorperazine Score 85. Salbutamol sulphate Score
+61. Ondansetron Score 86. Etophylline + Theophylline Score
+LIVE OBSERVATION
+1. Name of the hospital: Name of Inspection Team Member:
+2. Type of Health Care District Hospital
+Facility
+Tertiary Care
+Apex Tertiary Car Date of Inspection:
+INITIAL ASSESSMENT AND REASSESSMENT
+assessment of the patient? mins, Green- 4 hours of arrival
+2. Does the hospital staff record all treatment,
+Direct Observation & Patient
+assessment and reassessment details in patient SCORE
+record sheet?
+3. Record the disposition time of patients from their Red Yellow Green
+arrival to departure from hospital [in minutes].
+P1: P1: P1: P6:
+Minimum number of patients to be recorded: Disposal Disposal Disposal Disposal
+(Registration time)
+beds
+to Admission/ P3: P3: P3: P8:
+100-300 2 2 5 discharge/ transfer Disposal Disposal Disposal Disposal
+Beds out time Time Time Time Time
+P4: P4: P4: P9:
+--- Page 176 ---
+a. Manpower (Score 1-5) – 1: Minimal manpower, 2: Inadequate manpower in all shifts, 3:
+Inadequate manpower in some shifts, 4: Adequate manpower with coverage5: Adequate
+--- Page 178 ---
+Door to PCI; wire crossing
+YES/ NO
+--- Page 180 ---
+Objective Elements Patient 1
+Door to Doctor (<10min) YES/ NO
+--- Page 182 ---
+Any Other Reason Please Specify
+Door to first pass (<90min) YES/ NO
+--- Page 184 ---
+b. Training (Score 1-5) –1: None, 2: Only few are trained, 3:Only doctors are trained, 4: Mostly
+staff are trained, 5: All are trained
+Disposal time (Arrival time
+to Admission/Transfer out/ YES/ NO
+Death declaration time)
+Policy or
+--- Page 186 ---
+Objective Elements Patient 4
+Door to Resuscitation time
+--- Page 188 ---
+Extremely Very Moderately Slightly Not at all
+Satisfied Satisfied Satisfied Satisfied Satisfied
+If not satisfied, reason ............................................
+What is the referral policy of patient in the organization? Please answer (Yes/No) the following
+questions:
+1. Is there any referral policy in the organization? Yes/No
+2. Is there any proper arrangement of patient referral? Yes/No
+3. Is there any assistance during the patient referral? Yes/No
+3.1. If Yes, type of assistance
+(1) Technician (2) Nurse (3) Doctor (4) Other
+24 Hours
+Health Facility Name: Time: Date:
+Total Patients visited in Hospital for last 24 Adult- Pediatric-
+Hours (please write the cut off
+age)
+Numbers
+Total admissions in emergency department Adult- Pediatric-
+(please write the cut off
+--- Page 190 ---
+Adult Patients Pediatric Patients
+(Please tick one check box for one patient) (Please tick one check box for one patient)
+--- Page 192 ---
+--- Page 194 ---
+ANNEXURE-III:
+LIST OF SCIENTIFIC ADVISORY
+10. Orthopedics, St. Stephen’s mathewvarghese.ms@gmail.com
+Varghese
+Dr Prof. Narendra Executive Director, INCLEN
+11. nkarora@inclentrust.org
+Professor, Department of
+Dr. Prof. Shakti
+15. Hospital Administration, shakti810505@gmail.com
+Gupta
+AIIMS, New Delhi
+--- Page 196 ---
+ANNEXURE-IV:
+PATIENT INFORMATION
+SHEET
+Study Title: “A country-level Gap Analysis of the current status of emergency and injury care
+at secondary and tertiary care centres in India”
+SUBJECT INFORMATION SHEET & INFORMED CONSENT
+DOCUMENT
+Purpose of the study: This study is being conducted as a country level assessment of emergency
+and injury current status of facility based Emergency and Injury care in prefixed 50 government
+medical colleges (75%), large private hospitals (25%) and 50 district hospitals in India. Department
+of Emergency Medicine JPN Apex Trauma Centre, AIIMS, New Delhi is conducting this national
+level assessment in collaboration with NITI Aayog and Ministry of Health and Family Welfare,
+New Delhi. This project is introduction of current status of emergency and injury care at tertiary
+care (both public and private) and district hospitals through gap analysis in India. This project is
+documenting the current status of emergency and injury care in the tertiary care and district health
+care facilities through collection of data sets from the hospitals including live data recording of
+de-identified clinical cases for 24 hours.
+Participation: For the study, we have received the administrative approval from state and district
+participation in this study.
+Contact details: If you have a concern about any aspect of participation, contact the investigator(s)
+from the hospital or related to the project. Their telephone numbers and address are listed below.
+Name and address of responsible persons:
+Dr Sanjeev Kumar Bhoi Dr. Tej Prakash Sinha
+--- Page 198 ---
+ANNEXURE-V:
+CONFIDENTIALITY /
+Phone Number: 011-26731068

@@ -1,0 +1,26 @@
+======================================================================
+  Topic: Difficulty breathing
+======================================================================
+  Source Document: Clinical Guideline of Acute Stroke Management
+  Source: WHO
+  Document URL: https://extranet.who.int/ncdccs/Data/MNG_D1_1.%20Clinical%20guideline%20of%20Acute%20Stroke%20.pdf
+  Keywords: breathing, dyspnea, shortness of breath, respiratory distress, tachypnea, wheezing, stridor, asthma, respiratory failure
+  Extracted: 2026-07-21 07:24:30
+======================================================================
+
+Table 1. EMS personnel assessments and actions
+Assessments Actions
+Support the ABCs (airway, breathing,
+Define and recognize the signs of stroke
+and circulation)
+For both groups (those treated with tPA and those given aspirin), give the following basic stroke care:
+Begin stroke pathway
+Support patient's airway, breathing, and circulation
+Check blood glucose
+Watch for complications of stroke and fibrinolytic therapy
+• Antioxidant vitamin supplements are not recommended;
+• Hormone replacement therapy is not recommended for the secondary prevention;
+• Sleep-disordered breathing such as obstructive sleep apnoea is recommended to be
+treated with continuous positive airway pressure breathing;
+• It is recommended that endovascular closure of PFO be considered in patients with
+cryptogenic stroke and high risk PFO;

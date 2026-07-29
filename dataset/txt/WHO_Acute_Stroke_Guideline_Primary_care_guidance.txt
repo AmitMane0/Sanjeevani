@@ -1,0 +1,151 @@
+======================================================================
+  Topic: Primary care guidance
+======================================================================
+  Source Document: Clinical Guideline of Acute Stroke Management
+  Source: WHO
+  Document URL: https://extranet.who.int/ncdccs/Data/MNG_D1_1.%20Clinical%20guideline%20of%20Acute%20Stroke%20.pdf
+  Keywords: primary care, general practice, community health, outpatient, clinic, general practitioner, HWC, health centre, first line, initial management
+  Extracted: 2026-07-21 07:24:30
+======================================================================
+
+pUK pro-urokinase
+QTc heart rate corrected QT interval
+RCT randomized clinical trial
+rtPA recombinant tissue plasminogen activator
+SAH Subarachnoid hemorrhage
+sudden onset and symptoms lasting longer than 24 hours.
+Transient ischemic attack is a neurological deficit lasting less than 24 hours, with complete
+clinical recovery, caused by focal hypoperfusion within the brain.
+Intracerebral hemorrhage is an acute focal neurological deficit caused by rupture of
+microaneurysms secondary to chronic hypertension.
+I60-I60.9: Subarachnoid Hemorrhage
+A.3. Users of this Guideline
+The guidelines would be used by personnel of Emergency Aid, Stroke Units, Neurological Clinics
+and Neurosurgery and Rehabilitation specialists.
+A.4. Objective
+J.Ariunaa Chairman, Neurological Center, State Third Central Hospital
+J.Sarangerel Director, Reflex Hospital
+R.Amarbayasgalan Head of Neurological clinic, State First Central Hospital
+G.Baigalmaa Neurologist, State Third Central Hospital
+U.Saraa Neurologist, State Third Central Hospital
+brain tissue that is at risk of infarction, but that can recover if it is reperfused in time. If the
+occluded artery reopens early and sufficiently with subsequent improvement or normalization of
+the blood supply, the ischemic lesion will be small or absent and its clinical expression might well
+be a TIA.
+The three leading causes of cerebral infarcts are:
+territory of vertebrobasilar system.
+Defined diagnosis of stroke and the differentiation between ischemic and hemorrhagic stroke
+cannot be made on clinical grounds alone. Specific treatments can be initiated only after the
+diagnosis of an ischemic or hemorrhagic stroke has been established with an adequate
+radiological examination.
+• Transportation to the hospital with stroke unit;
+• Evaluation of general condition and neurological status of patients in stroke unit;
+• Immediate clinical and neuroimaging diagnosis;
+• Immediate starting of general and specific appropriate treatment;
+B.1.1. Orders and steps of emergency medical services
+blood pressure, pulse, oxygen saturation, blood glucose and temperature. Neurological
+status can be monitored using validated neurological scales such as the NIH Stroke Scale
+or the Scandinavian Stroke Scale. There is little direct evidence from randomized clinical
+trials to indicate how intensively monitoring should be carried out, but in stroke unit trials it
+was a common practice to have a minimum of 4-hourly observations for the first 72 hours
+Watch for complications of stroke and fibrinolytic therapy
+Transfer patient to intensive care if indicated
+Patients with acute ischemic stroke who are hypoglycemic tend to have worse clinical outcomes, but
+there is no direct evidence that active glucose control improves outcomes. Consider giving IV or
+subcutaneous insulin to patients whose serum glucose levels are greater than 10 mmol/L (about 200
+manifestations:
+• Platelet count < 100,000/mm3
+Diagnosis of an Clinical presentation suggestive • Heparin received within 48 hours
+ischemic stroke with of a subarachnoid hemorrhage, prior to onset of stroke, with elevated
+neurologic deficit even with normal CT activated partial thromboplastin time
+brain and it most commonly caused by arterial hypertension and subsequent small vessel
+disease and amyloid angiopathy (primary ICH) or by vascular malformation (secondary ICH).
+The clinical signs of ICH range from asymptomatic bleeding to sudden death. Immediate stages
+are:
+• Mild to severe head ache
+• Focal neurologic deficits
+• Global cerebral deficits, ranging from mild disturbance of consciousness to coma
+The pattern of clinical signs and secondary complications reflect the neurotopology and size of
+the ICH (hematoma in the cortex, subcortex, brain stem and cerebellum, or intraventricular
+--- Page 22 ---
+hemorrhages) and indicate prognosis. Clinically, ICH cannot be distinguished from cerebral
+ischemia, although some clues suggest one possibility more than the other. For example, ICH
+shows rapid onset, whereas cerebral ischemia may present with TIA. Signs of increased ICP
+ICH.
+• Angiography should be considered for all patients without a clear cause of hemorrhage
+who are surgical candidates, particularly young, normotensive patients who are clinically
+stable.
+• Angiography is not required for older hypertensive patients who have a hemorrhage in
+suggest a structural lesion. Older patients with deep hemorrhages die or have severe
+morbidity related to the hemorrhage and are not candidates for angiography.
+• Timing of cerebral angiography depends on the patient's clinical state and the
+neurosurgeon's judgment concerning the urgency of surgery, if needed.
+• MRI and MRA are helpful and may obviate the need for contrast cerebral angiography in
+Enalapril 0.625–1.2 mg Q 6 h as needed
+Low blood pressure
+Volume replenishment is the first line of approach. Isotonic saline or colloids can be used and
+monitored with central venous pressure or pulmonary artery wedge pressure. If hypotension
+persists after correction of volume deficit, continuous infusions of pressors should be
+Nitroprusside, the most commonly used agent for severe elevations of blood pressure, is a
+vasodilatory agent that theoretically can increase cerebral blood flow and thereby intracranial
+pressure. This possible disadvantage has yet to be demonstrated in a clinical study.
+C.2.4. Surgical Removal of ICH
+The decision about whether and when to operate remains controversial. Patients with small
+2. Patients with a GCS score ≤4. However, patients with a GCS score ≤4 who have a cerebella
+hemorrhage with brain stem compression may still be candidates for lifesaving surgery i
+certain clinical situations.
+Surgical candidates
+cavernous angioma may be removed if the patient has a chance for a good outcome and thehe
+structural vascular lesion is surgically accessible).
+3. Young patients with a moderate or large lobar hemorrhage who are clinically deteriorating.
+Best therapy is still unclear.
+D. Management of Aneurysmal Subarachnoid Hemorrhage
+Subarachnoid hemorrhage occurs when the site of hemorrhage in the subarachnoid spaces
+surrounding the brain. Aneurysmal SAH is caused by rupture of arterial and AVM, and other
+etiological factors. Therefore SAH is divided into clinical forms: Aneurysmal SAH and non-
+aneurysmal SAH.
+• Arterial aneurysm -80%,
+--- Page 28 ---
+Table 17. Clinical grades of SAH
+Wold Federation of Neurosurgery, Hunt-Hess scale
+SAH grading scale
+ASAH
+Check respiratory system
+and CVS. FBC, If clinically
+Examinations, anamnesis suspecting ASAH
+Angiography
+discontinuation of the antifibrinolytic and prophylaxis against hypovolemia and
+vasospasm may be reasonable, but further research is needed. Furthermore,
+antifibrinolytic therapy to prevent rebleeding may be considered in certain clinical
+situations, in patients with a low risk of vasospasm and/or a beneficial effect of delaying
+surgery.
+• Alternatively, cerebral angioplasty and/or selective intra-arterial vasodilator therapy may
+be reasonable after, together with, or in the place of triple-H therapy, depending on the
+clinical scenario.
+--- Page 32 ---
+with suspected elevated ICP and deteriorating level of consciousness are candidates for
+invasive ICP monitoring. The GCS level that requires ICP monitoring should be based on rate of
+decline and other clinical factors such as CT evidence of mass effect and hydrocephalus. In
+general, ICP monitors should be placed in patients with a GCS score of <9 and all patients
+whose condition is thought to be deteriorating due to elevated ICP. The type of device depends
+In addition to the mass effect of the hematoma, secondary hydrocephalus may contribute to
+elevated ICP. Ventricular drains should be used in patients with or at risk for hydrocephalus.
+Drainage can be initiated and terminated according to clinical performance and ICP values.
+Because of infectious complications, external drainage devices must be checked regularly, and
+duration of placement ideally should not exceed 7 days. Use of anti-infectious prophylaxis is
+• Osmotherapy: The first medical line of defense is osmotherapy. However, it should not be
+used prophylactically. Mannitol 20% (0.25–0.5 g/kg every 4 h) or glycerol (10%, 250ml every
+6 h) are reserved for patients with progressively increasing ICP values, or clinical
+deterioration associated with mass effect. Due to its rebound phenomenon, mannitol is
+recommended for only ≤5 days. To maintain an osmotic gradient, furosemide (10 mg Q 2–8
+measured twice daily in patients receiving osmotherapy and targeted to ≤310 mOsm/L.
+• Corticosteroids in stroke are generally avoided because multiple potential side effects must
+be considered and clinical studies have not shown benefit.
+--- Page 33 ---
+6. Adams and Victors Principles of Neurology. 8-th edition. A.H.Ropper, R.H.Brown New York,
+McGaw-Hill, 2005,p. 660-746
+7. Alan Guberman, An Introduction to Clinical Neurology. Boston, New York, Toronto, London,
+1994,p. 373-418.
+8. David A.Greenberg, Michael J. Aminoff, Roger P. Simon. Clinical Neurology. New York, Chicago,
+London, McGaw-Hill, 2002, p. 381-425
+9. David O.Wiebers, Valery L.Feigin, Robert D.Brown. Handbook of Stroke (Russian translated

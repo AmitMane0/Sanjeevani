@@ -1,0 +1,33 @@
+======================================================================
+  Topic: Cough
+======================================================================
+  Source Document: Consensus Guidelines: Febrile Child in Emergency Department
+  Source: ICMR
+  Document URL: https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952338_paediatrics_fever_in_children.pdf
+  Keywords: cough, respiratory tract, bronchitis, pneumonia, respiratory infection, cough management
+  Extracted: 2026-07-21 07:22:29
+======================================================================
+
+EXAMINATION CLUES TO A SPECIFIC DIAGNOSIS
+Vital signs: Temp, HR, RR, BP, CFT Fever + respiratory symptoms:
+Fever duration • Cough, runny nose: URTI
+• Membrane over tonsils/pharynx:
+Diphtheria
+Appearance: Sick, toxic, lethargic, irritable, • Paroxysmal cough: Pertussis like illness
+inconsolable, dehydrated • Barking cough:
+Localizing symptoms of: RTI, UTI, GI
+Laryngotracheobronchitis/ croup
+tract infection, CNS infection
+General Examination:
+antibiotic in suspected • Any reason deemed by investigation reports & continued on
+meningitis, severe the treating physician. local antimicrobial ambulatory basis
+pneumonia, or severe sensitivity. • Duration of i.v antibiotic
+malnutrition. • Anti tuberculosis therapy is completed
+• Consider anti-malarial in treatment (ATT)
+TBM
+ABBREVIATIONS
+ANA: Anti-nuclear antibody CSF: Cerebro-spinal fluid HR: Heart rate RTI: Respiratory tract infection
+BP: Blood pressure CT: Computed tomography JIA: Juveline idiopathic arthritis TLC: Total leukocyte count
+CFT: Capillary filling time DLC: Differential leukocyte count PET: Positron emisison tomography URTI: Upper respiratory tract infection
+CMV: Cytomegalovirus CVS: Cardiovascular system PS: Peripheral smear UTI: Urinary tract infection
+CNS: Central nervous system GI: Gastro-intestinal RR: Respiratory rate

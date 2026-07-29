@@ -1,0 +1,50 @@
+======================================================================
+  Topic: Referral recommendations
+======================================================================
+  Source Document: Intrapartum Care for Women with Medical Conditions (NG121)
+  Source: NICE
+  Document URL: https://www.ncbi.nlm.nih.gov/books/NBK576723/bin/bm1.pdf
+  Keywords: referral, transfer, specialist, hospital, secondary care, tertiary care, higher centre, consultation, escalation, admission
+  Extracted: 2026-07-21 07:24:23
+======================================================================
+
+and values of their patients or service users. The recommendations in this guideline are not
+mandatory and the guideline does not override the responsibility of healthcare professionals
+to make decisions appropriate to the circumstances of the individual patient, in consultation
+with the patient and/or their carer or guardian.
+Local commissioners and/or providers have a responsibility to enable the guideline to be
+obstetric complications or other reasons; see separate documents listing members of
+each committee and their declarations of interest). The chairs of the 2 committees
+attended the final pre-consultation meeting of each other’s committee to promote
+transparent and consistent decision making across the guideline as a whole. Both
+committees had sight of all the draft recommendations before consultation and were
+able to provide feedback on the other committee’s recommendations via the chair of
+their own committee. Additionally, the chairs of the 2 committees led a joint
+discussion, involving both committees, during the post-consultation guideline
+committee meetings in relation to stakeholder comments on the topic of women-
+centred language. The committees jointly agreed principles for revisions to be made
+about management of intrapartum haemorrhage (for which the search had been
+completed during March 2018) all searches were updated at least 6–8 weeks in
+advance of the final guideline committee meetings before consultation on the draft
+guideline; these updates were completed during April 2018. Any studies added to the
+databases after April 2018 (including those published before April 2018 but not yet
+study-design filters applied and databases searched, are presented in Appendix B of
+each evidence report.
+All publications highlighted by stakeholders at the time of the consultation on the draft
+scope were considered for inclusion. During the scoping phase, searches were
+conducted for guidelines, health technology assessments, systematic reviews,
+Supplement 2 (Health economics). As for the clinical literature searches, economic
+literature searches were updated at least 6–8 weeks in advance of the final
+committee meetings before consultation on the draft guideline; these updates were
+completed during April 2018.
+Intrapartum care for women with existing medical conditions or obstetric complications
+For continuous outcomes, measures of central tendency (mean) and variation
+(standard deviation; SD) are required for meta-analysis. Data for continuous
+outcomes, such as duration of hospital stay, were meta-analysed using an inverse-
+variance method for pooling weighted mean differences (WMDs). Where SDs were
+not reported for each intervention group, the standard error (SE) of the mean
+Developing NICE guidelines: the manual (NICE 2014).
+Validation process
+This guideline was subject to a 6-week public consultation and feedback process. All
+comments received from registered stakeholders were responded to in writing and
+posted on the NICE website at publication. For further details refer to Developing

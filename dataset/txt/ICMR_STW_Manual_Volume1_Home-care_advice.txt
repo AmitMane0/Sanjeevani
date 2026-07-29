@@ -1,0 +1,496 @@
+======================================================================
+  Topic: Home-care advice
+======================================================================
+  Source Document: STW Manual Volume 1 - Standard Treatment Workflows
+  Source: ICMR
+  Document URL: https://www.icmr.gov.in/icmrobject/custom_data/pdf/downloadable-books/STW_Manual_v1.pdf
+  Keywords: home care, self-care, home management, home remedy, oral rehydration, rest, monitoring, follow-up, home treatment, conservative management
+  Extracted: 2026-07-21 07:23:32
+======================================================================
+
+• Take measures to reduce/ modify risk of bleeding
+- Aged > 75 years 2 - Stroke 1
+• Dietary modification & regular monitoring
+- Diabetes mellitus 1 - Bleeding tendency or 1
+- Stroke/ TIA/ TE 2 predisposition 1
+Refer HR uncontrolled or CHF or angina
+Long Term Rhythm Control
+AT TERTIARY CENTRE: • Prolonged ECG monitoring
+• Trans-esophagial echocardiography
+• Re-assess clinical status, adequacy of AC CHF Normal Heart CAD, LVH
+Aim <110/min Clinical
+Anti-coagulants in all Except
+Careful BB/Dig BB or Ca Block Follow-up
+DC version Continue drug Amiodarone or combine
+• Reversible
+- Suspected drug (BB or CCB) overdose: • Atrioventricular block
+i. Withhold the drug • Sinus node dysfunction
+ii. iv insulin (1 U/kg bolus followed by 0.5 U/kg/h) with glucose monitoring(or) iv • Other conduction disorders with 1:1 AV
+glucagon if available conduction
+2. TEMPORARY PACEMAKER INSERTION • Non-diagnostic ECG
+Smoking Salt Physical Weight Moderation Control of DM/
+with aspirin and statins
+Cessation restriction activity Reduction of alcohol HTN/ Lipids
+INVESTIGATIONS:
+DESIRABLE
+BASIC INVESTIGATIONS WHAT TO LOOK FOR IN WHAT TO LOOK FOR IN AN ECG? OPTIONAL INVESTIGATION
+INVESTIGATIONS
+• Hemogram, ESR X RAY • Pathological Q wave • Prolonged ECG monitoring
+• Blood sugar • Conduction abnormalities, • 2D Echocardiography • Coronary angiography
+• Urine examination • Cardiomegaly especially LBBB • BNP/NT pro-BNP • Radionuclide imaging
+SPIRONOLACTONE recipitation of CHF symptoms • Keep watch on BP and electrolytes
+• Dose 25-50 mg once daily PO • Increase diuretics and reduce carvedilol before every increment and on
+• Keep watch on serum potassium and creatinine to manage reappearance of CHF follow-up
+every 2-4 weekly
+KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES
+CONSIDER ANGINA IF
+• Diffuse retrosternal pain, ACUTE CORONARY SYNDROME
+heaviness or constriction, • Angina at rest or lasting more than 20 minutes
+radiating to arms or neck • Recent worsening of stable angina (crescendo) to
+or back CCS class III
+patient of CAD
+Any effort related pain fitting in previous category,
+relieved by rest or NTG in 1-2 min
+ANGINA UNLIKELY IF
+• Variable location or
+or short lasting (less than a
+minute)
+• Restricted to areas above jaw
+or below epigastrium
+• Localized to a point
+centre therapy indicated
+3. Refer to tertiary centre when - High risk on non-invasive testing 5. Stress on continuing dual anti-platelets
+change in symptomatic status - Cardiac arrest survivor or documented VT (aspirin and clopidogrel) after PCI
+This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are
+based on expert opinions and available scientific evidence. There may be variations in the management of an individual patient based on his/her specific condition, as decided by the
+• Diffuse retrosternal pain, heaviness or
+constriction
+1. Angina at rest or lasting more than 20 minutes
+• Radiation to arms or neck or back
+2. Recent worsening of stable angina (crescendo) to CCS
+multiple risk factors If no ST Elavation: UA/NSTEMI
+ANGINA UNLIKELY IF:
+Variable Long lasting (hours to Restricted to areas Localized Pricking or piercing Precipitated by movement
+location or days) or short lasting above jaw or to a point or stabbing type of of neck or arms or
+characteristic (less than a minute) below epigatrium pain respiration
+PATIENT WITH STEMI WITHIN 12 HOURS
+ECG REVEALS ST ELEVATION MI* GENERAL MEASURES
+Refer to primary angioplasty/ 1. Admit in ICU equipped with continuous ECG monitoring & defibrillation
+thrombolysis capable hospital 2. Routine bio-chemistry and serial cardiac enzymes (troponin)
+3. Pain relief by opioid
+ICD-10-I20.0
+CONSIDER ANGINA IF ACUTE CORONARY SYNDROME:
+• Diffuse retrosternal pain, heaviness or 1.Angina at rest or lasting more than 20 minutes
+constriction. Radiation to arms or neck or back 2.Recent worsening of stable angina (crescendo) to
+• Associated with sweating CCS class III
+- If no ST Elavation: UA/NSTEMI
+• Pain lasting for more than 20 minutes • Associated breathlessness, profuse sweating or syncope
+• Recurrent or ongoing pain or rest pain • Hemodynamic instability
+RED FLAG
+Refer as emergency to nearest Primary PCI/Thrombolysis capable centre
+SIGNS
+Rest pain beyond 24hrs or without above features may be referred early for further evaluation
+Dissection of aorta Respiratory Evaluation:
+LOOK FOR OTHER Pericardial Neuralgia or
+CHEST PAIN pulses) embolism/ pneumothorax
+Variable Long lasting (hours to Restricted to areas Localized Pricking or piercing Precipitated by
+location or days) or short lasting above jaw or to a point or stabbing type of movement of neck or
+characteristic (less than a minute) below epigatrium pain arms or respiration
+PHC/ CHC LEVEL DISTRICT HOSPITAL TERTIARY CENTRE
+1, ECG, Troponin. 1.Admit in ICU equipped with 1. Admit, reassess clinically and monitor in ICCU
+2. Start ECG monitoring and 2. Continue aspirin and heparin
+-Aspirin, Clopidogrel defibrillator 3. Load with clopidogrel or prasugrel or ticagralor if not already done
+-Heparin/ LMWH 2.Troponin & bio-chemistry if 4. Optimal medical therapy to continue (BB, high dose atorvastatin, ACE-inhibitors,
+- Systolic murmur revascularization Revascularization strategy:
+- Arrythmia -Low risk patients: 1. Very High risk: Urgent re-vacsularization (within few hours) after loading preferably
+Conservative management with Ticagrelor or prasugrel if PCI is planned
+Life style modification 2. High risk patients: Early revascularization (within 24 hours)
+Risk factor control 3. Intermeditae risk patients: Revascularization (within 72 hours)
+UNSTABLE ANGINA OR NSTEMI DIAGNOSIS
+Other risk factors Points
+Cardiac arrest at admission 39
+Very high risk High risk Intermediate risk Low risk
+ST-Segment Deviation 28
+4. Fasting lipids
+6. ECG Based on clinical features, GRACE score & TIMI score A)Low risk:
+7. Troponin T/ Troponin I A).Very high risk: 1.Conservative management: Aspirin, clopidogrel, BB
+8. Plain X-ray chest -Acute LVF and statin
+-Hypotension 2.TMT if ambulatory patient within a week to risk
+Position
+1. Ensure patent airway/ avoid aspiration by head down/lateral positioning
+2. Restore hemodynamic stability by intravenous fluid replacement/ transfusion
+3. Control bleeding/bleeder by
+• Bidigital compression of nose for 10 minutes in Trotter’s position (cotton pledgets soaked
+2. Ensure vitals/ hydration of the patient
+Management of
+3. Saltwater gargle, warm liquids, and rest may be helpful in relieving symptoms
+complication
+4. Ibuprofen or Paracetamol is recommended for analgesia
+factors TREATMENT OF HYPERKALEMIA
+• Look out for occult causes (e.g. • Calcium gluconate 1000 mg slow IV under ECG
+envenomations, poisoning) monitoring, can be repeated upto 3 times
+• Determine severity of AKI • Salbutamol : 10 to 20 mg in 4 mL of saline by
+nebulization
+• PD if indicated • Look for underlying CKD • Kidney biopsy
+• Timely referral after stabilisation • Dialysis (PD or HD) • Dialysis (PD or HD)
+RED FLAGS FOR URGENT INDICATIONS FOR DIALYSIS FOLLOW-UP OF AKI
+REFERRAL • Fluid overload • UO > 1L, stable or falling creatinine, no symptoms: stop
+• Pericarditis dialysis
+120/80 IF PROTEINURIA)
+• Long-term intake of painkillers or herbal medicines
+• Restrict dietary salt to < 5 g/day
+• Family history of kidney disease
+• Use any anti-HT available in local
+LIFESTYLE MEASURES FOR ALL CKD PATIENTS:
+• Start with Ca-containing binders
+• Weight control/ weight gain monitoring in children
+• Non Ca-binders can be used if
+• Regular physical activity
+NUTRITION VITAMIN D THERAPY
+LOW POTASSIUM FRUITS/
+• Salt restriction < 5g/d. Protein 0.6-0.8 g/kg/day. VEGETABLES: • Supplement 60,000
+• DO NOT restrict proteins unless documented high protein units cholecalciferol
+user (dairy, white meat are good protein sources, mix Apple, pineapple, papaya, pear, q2W
+different types of dal). tangerine, watermelon, grape, • Correction of acidosis
+• Restrict green leafy vegetables if eGFR <30 ml/min plum, cabbage, carrot, cauliflower, with oral sodium
+• Avoid fruit juices, coconut water and carbonated beverages onion, radish, peppers, chillies, bicarbonate
+• For children: ensure adequate protein intake appropriate brinjal, cucumber, green beans, • Activated vitamin D if
+of stopping
+BP control (<130/80 mm Hg
+Sodium restriction (not
+• Prescribe bed rest unless indicated in adults, <95th centile for
+in children)
+• Restrict salt in children with nephrotic syndrome age in children)
+• Restrict fluids
+Diuretics - loop needed, ACE inhibition (see
+• Use ACE inhibition in children with renal dysfunction,
+(due to toxin/drug) • If retention of urine present
+then catheterize
+• Transfer/ refer to nearest district
+Likely to be : MANAGEMENT hospital/ medical college with
+• Guillain Barre Syndrome (GBS) or MRI facility
+• Hypokalemic periodic paralysis. • Treatment will depend on MRI
+hospital/ medical college with
+and breath holding time low and
+chest expansion poor
+• Transfer/ refer to nearest District
+Hospital/ medical college with
+facility for doing plasma exchange
+sentences, single breath count low kinase
+• Able to breathe on his own
+and breath holding time low and • Transfer/ refer to nearest district
+• If present care of tracheostomy taught to
+chest expansion poor hospital/ medical college with
+care giver
+• Transfer/ refer to nearest district facility for NCS & EMG
+• If not swallowing- Ryles tube in place and
+hospital/ medical college with • After treatment follow up at CHC
+in patient/ signs of danger
+• Interaction with, training of MOs at PHC/UPHC and
+• Follow-up of difficult patients under the guidance of
+ongoing clinical support and supervision
+higher centre.
+carried out for substance use disorders
+• Clinical Psychologist:
+• Follow up visits for treatment monitoring & difficult patients under neurologist at
+• Fever
+counselling health
+prepared to Intubate and ventilate
+CIV 0.01-0.05 mg/kg/h max 10mg/kg/hr * to be
+EEG Monitoring
+Levetiracetam 20-30 mg/kg IV at 5 mg/kg/min (max 3g) or
+Levetiracetam 1500-3000 mg via NGT or Super refractory
+COMPLICATIONS
+Raised ICP SIADH Vasculitis Hydrocephalus
+*If uncomplicated-back referral to Secondary care centre for completing treatment regimen/monitoring.
+CRITERIA FOR DISCHARGE
+Afebrile,hemodynamically stable,seizure Diagnosis and treatment plan made and Continuation of treatment with monitoring can
+free >48 hours initiated. be ensured for the prescribed duration.
+PRELIMINARY MANAGEMENT INVESTIGATIONS
+• Assess and manage ABCs
+• Initiate cardiac monitoring ESSENTIAL DESIRABLE OPTIONAL
+• Maintain O2 saturation >94%
+• Establish IV access • CT Scan head • CTA • MRI/MRA
+• Determine blood glucose and treat accordingly • ECG • Echocardiogram • Holter monitoring
+• Determine time of symptom onset or last known normal, and obtain family • Blood Sugar
+contact information, preferably a cell phone • Lipids
+• Triage and RAPID TRANSFER of patient to nearest district hospital with CT • Renal parameter
+Scan facility or Stroke center with facility for thrombolysis
+• Referal hospital to be notified to handle the referred patient with stroke
+ISCHEMIC: * HAEMORRHAGIC:
+IV tPA (0-4.5 hrs) or • Dysphagia assessment,
+STROKE ONSET TIME: <4.5 HOURS endovascular treatment • Blood pressure/blood sugar monitoring and IV fluids.
+according to eligibility • Prevention of Pneumonia
+and availability • Prophylaxis for deep venous thrombosis etc, monitor and record ECG
+• FLP and carotid doppler (ischemic stroke) scan is negative for blood)
+• Electroencephalogram (if seizures are suspected)
+Rapid Assessment, CODE Stroke, Blood pressure and Blood Sugar monitoring, NIHSS, Intravenous lines
+STROKE ONSET TIME: >4.5 HOURS Endovascular treatment with Mechanical thrombectomy using stent retriever (4.5 hrs to 24hrs) according to
+eligibility
+• Abnormal vaginal discharge
+• Age > 35 years or < 19 years or parity > 4
+• Palpitations, easy fatigability and breathlessness at rest and/ or on
+• Malnourished (BMI < 18.5 kg/m 2 or > 30 kg/m 2)
+mild exertion.
+• Timing and place of next ANC visit based on presence or absence of risk factor
+IDENTIFICATION OF THE FOLLOWING :
+Rest, nutrition, balanced diet and exercise
+Counselling for HIV testing
+• Facility for delivery
+SUPPORTIVE MANAGEMENT
+• Rapid Initial Assessment - evaluate vital signs: PR, BP, RR and Temperature
+∙ PR > 120/min • Establish two IV lines with wide bore cannula (16-18 gauge) • Monitoring of vitals
+∙ Systolic BP < 100 mm Hg • Draw blood for grouping and cross matching • Measurement of
+∙ Tachypnea < 95% • Start RL/ NS, infuse 1 L in 15-20 minutes * input and output
+CLASSIFY DEHYDRATION
+2 of following: 2 of following:
+Not enough signs to a) Restless , irritable a) Lethargy / unconscious
+classify some or severe b) Sunken eyes b) Sunken eyes
+dehydration c) Drinks eagerly, thirsty c) Not able to drink/ drinking poorly
+pressure < 20mm Hg hypotension, cold
+7. Arthralgia
+clammy skin, restlessness.
+8. Hemorrhagic manifestations
+Dengue without Dengue with Severe
+WITHOUT WARNING SIGNS
+• Cold extremities,
+restlessness
+• Fluid accumulation with
+• Acute abdominal pain
+• Paracetamol for fever: avoid NSAIDs • Severe bleeding
+hemoconcentration
+• Daily monitoring: clinical, PCV, • Rising PCV &
+platelets • Impaired consciousness thrombocytopenia without
+clinical symptopms
+• LFT, RFT, • PCR - dengue
+• Positive tourniquet test
+• CPK, albumin • CVP monitoring
+• NS1 antigen (ELISA method) • USG abdomen • USG guided measurement of collapsibility of
+• Dengue IgM IVC for monitoring hypovolemia
+SHOCK
+Assess airway, breathing, circulation & start oxygen inhalation
+Look for anemia, acidosis,
+myocardial dysfunction and
+In case of shock, start bolus and arrange for urgent referral with continuous monitoring
+treat accordingly
+by a health professional to facilities with a PICU.
+HR >120 in >12 month old child)
+Admit, initiate treatment, refer to centre with facility of ICU,
+ventilation, 24 hour monitoring (if required)
+**If there is improvement after 1st bolus and
+history of diarrhea present then:
+Inj Gentamicin 5-7.5 mg/kg single dose /day
+3. If soft tissue infection: consider Inj Cloxacillin Repeat bolus of 20 ml/kg over 30 minutes, with careful
+200mg/kg divided monitoring for hepatomegaly, oxygen saturation, crepitation’s
+6 hourly or Inj Amoxicillin- Clavulanic acid 30 in chest (if any of above appears then stop fluids)
+mg/kg/dose 8hrly)
+When to refer When to Suspect Cardiac Failure Complications
+• Shock does not improve after 2nd • History of underlying heart disease • Respiratory failure ( excessive increase in the respiratory
+fluid bolus • History of forehead sweating/ suck rest suck cycle rates and inability to maintain saturation> 94% with
+• Signs of fluid overload • Murmur oxygen) -non-invasive (CPAP/BIPAP) or invasive
+• No facility for continuous • Hepatomegaly or basilar crept ventilation
+monitoring. • Congestive heart failure- Dobutamine / Milrinone
+• Before referral counsel the parents If it is suspected be careful in giving fluid bolus infusion and Furosemide
+and inform referring facility • Infections on other sites- explore and treat accordingly
+• Lethargic TRIAGE
+• Consider MAM if MUAC is
+• Disinterested in surroundings
+between 11.5- 12.4 cm or WHZ is SAM + GOOD APPETITE + NO MEDICAL
+• Delayed development
+• Jaundice SAM + COMPLICATIONS/ POOR APPETITE/ FAILED
+• Consider MAM if BMI ≤ 2 SD
+• Seizures HOME TREATMENT
+(thinness)
+Hospitalize
+Facilities for supportive
+INFECTIONS • If no response within 48 hrs or critically ill give inj. Ceftriaxone 50 mg/kg, OD for 7-10 days
+monitoring,
+(empirically) • When accepting orally, switch to oral amoxicillin 40-45 mg/kg/dose twice a day for 7 days
+investigations and IVF
+• If prolonged diarrhea (>7 days): Metronidazole 10-12 mg/kg, 8 hrly for 7-10 days (inj.ectable or oral)
+monitoring, investigations Conscious: 50 ml of 10% Dextrose or 1 tsf sugar in 3 tsf water orally
+HYPOGLYCEMIA and IVF
+(RBS <54mg/dL)
+Skin to skin care with mother (infants)
+monitoring, investigations and
+Warming under warmer, incandescent lamp or warmer
+IVF. Plus warmer
+manage shock
+SEVERE and IVF
+DEHYDRATION
+ELECTROLYTE Facilities for supportive
+Potassium: 3-4 mmol/kg/D, orally for 2 wks
+IMBALANCE monitoring, investigations
+Magnesium: 0.4-0.6 mmol/kg/D1 IM followed by oral for 2 wks
+(emperically) and IVF
+Whole blood /PRBC transfusion (10 ml/kg over 3 hrs) : if Hb <4 gm/dL or Hb 4-6.5 gm/dL with respiratory
+ANEMIA monitoring,
+distress with close monitoring and hy. Furosemide (1 mg/kg) at start of transfusion
+B. REHABILITATION PHASE (Transfer to NRC when child meets criteria for discharge* & accepts home available foods)
+FEEDING ELECTROLYTES VITAMINS
+Place of treatment: Facilities for supportive monitoring Place of treatment: Facilities for supportive Place of treatment: Nutritional
+Treatment:
+monitoring rehabilitation center (NRC)
+a. 6 months and above: F75 at least 5 times/day gradually
+Treatment: Treatment:
+Admit or refer to a facility with
+Ambulatory treatment Appropriate: ventilation facility, ICU, round
+Home care following: oxygen by mask or
+with oral Amoxicillin the clock monitoring
+advice. hood, pulse oxymeter, IV fluids,
+and follow up. If plan to refer: Give first dose of
+for screening) • Time of last alcohol use and amount
+• Binge drinking ( men: 5 drinks over 2 hours; women: 4 drinks over 2 hours)
+• Withdrawal state: insomnia, restlessness, anxiety, tremors. Use of alcohol (or
+benzodiazepines) to relieve or avoid withdrawal symptoms.
+H/ o head injury
+Universal • Difficulty in controlling duration of drinking or amount of use
+influence of alcohol
+• Preoccupation with alcohol use with neglect of alternative pleasures or interests
+screening for
+• Increased time spent to obtain/ take alcohol/ recover from its effects
+• Inpatient management with benzodiazepines (diazepam or lorazepam)
+• Frequent titration of medication. Higher dosage may be required.
+• Closer monitoring and nursing care
+• Treatment of additional psychiatric disorder or substance use disorder
+TERTIARY CARE
+apprehension, fear,
+worrying
+Sadness, lack of interest,
+uncontrolled negative
+thoughts
+ATTENTION DEFICIT HYPERACTIVITY DISORDER (ADHD)
+PRESENTATION
+• Restless, always on the move / running, can’t sit in a
+CAUTION
+place,talkative
+type(ODD, Conduct, ADHD-as wellbeing of family members • Performance tackling of misbehaviors)
+above) and severity • Cohesion, mutual understanding and • Learning • Observe:
+• Developmental problems, harmony in the family problems, - Features of ADHD (restless, fidgety, easily distracted,
+emotional disturbances and • Parenting and childrearing practices: • Classroom attention keeps shifting)
+- Speech and language ability, intelligence, academic
+duration and consequencies - T. Risperidone under close supervision (starting
+• Engage with child in mutually enjoyable, pleasurable activities (playing games, dose-0.25 mg, single daily morning dose after
+discussing interesting things or doing activities together) breakfast. Based on response, increase by 0.25 mg
+• Set clear do’s and don’ts and explain to child in clear, simple, short instructions the weekly up to 1 mg single daily dose).
+consequencies (like withholding privileges following misbehavior; use star-charting Not to exceed 1 mg/day
+condition such as
+SYMPTOMS OF DEPRESSION hypothyroidism
+• Loss of interest in usual activities • Depression and anxiety
+• Recent deterioration in school performance symptoms can co-occur
+• Depression more
+weeks depending on response
+such as self-cutting
+• Inform adverse effects: behavioral activation (marked restlessness and REASONS FOR
+• Severe symptoms
+irritability), onset of hypomanic symptoms, and worsening of suicidal ideas. REFERRAL
+verbal and non-verbal social
+and adaptive skills
+PRESENTATION self-care, learning interactions (being solitary or
+and memory
+“in his own world”, poor
+mental age of child • Motor abnormalities (stiffness / spasticity or EMOTIONAL PROBLEMS: to the child,
+• Ascertain if delay is global (all weakness of limbs, unsteady gait) • Excessive crying • Past consultations and
+milestones) or restricted to one • Any other problems (heart murmurs, • Irritability treatment
+area (motor or speech) organomegaly) • Shyness and fears educational history
+MANAGEMENT
+• Normal – reassure parents • Create opportunities for the child to learn with • Develop and maintain regular, stimulating daily
+• Mild delay (“at risk”) – early interset and attention routines
+intervention and follow-up •Engaging and spending time with child in activities • Teach parent to teach child : simple imitation,
+• Explain causation due to some • Offer appreciation pointing, pretend-play; self-help skills (eating,
+damage to brain before, during or • Engage the child to use eyes and ears (different toilet training, bathing, dressing), doing simple
+Depressed Loss of Easy Cognition
+11 21 31 of
+mood interest fatigability/ • Hopelessness (about future)
+Depressive
+and diminished • Helplessness (about others)
+• Advise Behavioral Activation to patients
+• Tab Escitalopram 10 mg-20 mg /day or
+• Practicing activity monitoring - write down your activities / rate your depression / schedule activities that
+Cap. Fluoxetine 20mg -40mg /day
+make you feel good / make a to do list/ set clear and specific goals
+• Handling daily task - monitor sleep /diet and practice good personal hygiene
+• Supportive psychotherapy / Brief Counselling • If patient responds to SSRI in 2 to 4
+• Validate the problems and ensure frequent follow-up weeks, then continue treatment for 6 to 9
+• If no improvement in 4 to 6 weeks, consider pharmacotherapy months and taper and stop
+REFERRAL TO SECONDARY CARE BROAD MANAGEMENT PLANS AT SECONDARY CARE
+Pregnancy / Lactation /
+episode (Venlafaxine 75 – 150 mg, Mirtazapine
+Children / Adolescents • Restart SSRI , In case of resurgence and recurrence 30 mg) or TCA (Amitriptyline 75 -
+• Comorbid medical illness / of depressive symptoms 225mg / Imipramine 75 -225mg)
+Substance use • Observe for switch / activation with Antidepressants • Cognitive Behavioral Therapy /
+DIAGNOSIS smiling or behaviour & occupational
+and fear without
+laughing to poor self-care dysfunction
+? obvious
+self)
+refer to Taluk / District center 2mg HSx1 week f/b in symptoms and adverse effects (excess sleep, organic condition
+3 – 4 mg HS + extrapyramidal symptoms (EPS), tiredness) • Substantial risk of harm to self or others
+FOLLOW-UP AND REHABILITATION: Trihexyphenidyl adjust the dose of risperidone and THP and catatonic symptoms
+• Monitor & manage challenges in (THP) 2mg(morning) accordingly; address questions if any; advise • Comorbid substance use,
+treatment continuation • Psychoeducation: gradual return to work/school; give specific depression/anxiety, intellectual disability
+• If unsatisfactory outcome despite - medical model of follow-up date; liaise with wellness center for • Poor symptom-control or functioning
+regular treatment: psychosis ensuring continuity of care despite regular treatment or poor
+- Liaise with higher centers for - address • Once in 1 – 2 months: Check for symptoms, treatment adherence
+anticonvulsants ( Lamotrigine, Pregabalin). Use of Gabapentin, ∙ Relaxation training, regular exercise, yoga and meditation
+Carbamazepine if chronic pain symptom predominates
+∙ Structured Cognitive Behavioural Therapy, Cognitive restructuring,
+1. No improvement in 2nd line
+Mindfulness and acceptance based approach
+CRB-65 SCORE
+(Paracetamol or other NSAID), TREATMENT
+• Rest, Oral fluids (plenty) • Symptomatic treatment for fever SCORE RISK CLASS SITE OF CARE
+• Oral antihistamines (Tab. CPM 4mg BD) for (Paracetamol or other NSAID), Oral fluids
+Low Risk OP
+CAP and acute respiratory failure
+CONTRA INDICATIONS FOR NON-INVASIVE VENTILATION
+a. Cardiorespiratory arrest
+b. Presence of severe upper airway inflammation & edema
+c. Severe haemodynamic instability - hypotension
+• Reassess at 3-4 weeks – good response: in favour of asthma diagnosis
+• Patient education for compliance, warning signs, triggers, inhaler technique, PEF
+monitoring
+Add low dose • Inhaler technique to be monitored
+oral • Follow-up at 4-12 weeks, assess diseases control by clinical parameters (see Table
+corticosteroids
+• Step-up or step-down treatment as per level of asthma control (see figure 1)
+• Discharge only when symptoms improve, wheezing absent or significantly
+reduced, heart rate <100 bpm, respiratory rate <30/ min, room air sPo2 >94%
+• Schedule follow-up outpatient visit at one week
+LIFE-THREATENING EXACERBATION
+Altered sensorium, orthopnea, cyanosis,
+refer to higher centre with ICU facility
+• Oral prednisolone 0.5 mg/ kg daily for five days
+REFERENCES
+1. Agarwal R, et al. Guidelines for diagnosis and management of bronchial asthma: Joint ICS/ NCCP(I) recommendations. Lung India 2015;32(Suppl 1):S3-S42.
+2. Global Initiative for Asthma (GINA). Global strategy for asthma management and prevention. 2018.
+3. National Institute for Health and Care Excellence (NICE). Asthma: diagnosis, monitoring and chronic asthma management. 2017.
+October/
+This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and
+20-minute interval RED FLAG SIGNS FOR PEOPLE HAVING EXCERBATION ADMISSION CRITERIA
+• Amoxycillin 500 mg TDS/ • Altered sensorium 1. Severe symptoms; sudden worsening of
+resting dyspnea,
+Azithromycin 500 mg OD/ • spO2 <88% despite therapy
+2. Fall in oxygen saturation, cyanosis,
+SYMPTOMS Cough 1 Shortness of 1 Wheezing 1 Chest
+breath tightness
+Tachycardia Restlessness Anxiety 1 Confusion
+Seizure Cyanosis Asterexis 1 Arrhythmia
+SYMPTOMS SIGNS SYMPTOMS SIGNS SYMPTOMS SIGNS
+• Dyspnea or • Tachycardia • Cough with or • Tachypnea • Sudden Shortness • Syncope
+exertion or rest • Pulsus Alterans without Sputum • Tachycardia of Breath • Arrhythmia
+• Chest Pain • Weak Rapid Thready Pulse • Chest Pain • Crackles and Rhonchi • Chest Pain • Tachycardia
+• Wheezing • Pink Frothy Sputum • Fever with Chills, • Hypoxemia • Calf Pain & or
+lit/day
+rigors
+• Restrict extra salt Fevers with Empiric ∙ Suspected renal failure
+intake and chills & rigors/ Antibiotic/ ∙ Persistent haematuria
+increase dietary Anuria hydration
+fibre.
+• Do not restrict
+calcium intake. Medical Expulsive
+• Increase citrate Therapy (MET)
+• Scrotal Elevation/support under asceptic precautions in select cases and/or ‘abnormal semen parameters
+REFER present’
+• Non responders REFER if not trained to do the surgery • Rest all cases be given symptomatic
+• Huge size treatment

@@ -1,0 +1,117 @@
+======================================================================
+  Topic: Primary care guidance
+======================================================================
+  Source Document: Antibiotic Guidelines (Copenhagen)
+  Source: WHO
+  Document URL: https://platform.who.int/docs/default-source/mca-documents/policy-documents/guideline/COK-AD-17-05-GUIDELINE-2018-eng-Antibiotic-Guidelines.pdf
+  Keywords: primary care, general practice, community health, outpatient, clinic, general practitioner, HWC, health centre, first line, initial management
+  Extracted: 2026-07-21 07:24:37
+======================================================================
+
+Foreword
+Appropriate use of antibiotics is important for best health
+outcomes! Clinicians need to make the right choice of antibiotic
+and right dosage for individual patients. Overuse and misuse of
+antibiotics means they will no longer work in the future!
+Therefore it is my pleasure to endorse this handbook as another
+great initiative of the Cook Islands Ministry of Health which will help
+guide and support our clinicians in their treatment of their patients.
+With strengthened commitment from the medical profession and
+the general public I am confident this handbook will be utilised
+It is with immense gratitude that I acknowledge Dr Richard Everts
+who has been instrumental in the development of this handbook
+and who has worked with our clinical staff (laboratory and hospital)
+to improve the standard of services in the Cook Islands.
+Kia manuia,
+The laboratory at Rarotonga Hospital in Avarua is the only microbiology laboratory for the Cook Islands (est.
+population 11,600 in mid-2016). Samples sent to the laboratory in Rarotonga are mainly collected at the Hospital or
+from General Practitioners on Rarotonga, but may be collected from other islands.
+The results of this antibiogram were generated from a range of clinical samples, including pus and wound
+swabs, aspirates, sputum, blood and urine, collected up to the end of May 2017. Susceptibility testing from 2015
+onwards was performed by disk diffusion on Mueller-Hinton agar (or when appropriate Mueller-Hinton agar +
+5% defibrinated horse blood and 20 mg/L β-NAD) and according to EUCAST methods and interpretative criteria.
+Because clinical samples are collected on the minority of patients with infections (especially those patients who are
+failing antibiotic treatment), unselected patients presenting with acute infection will generally have more common
+and antibiotic-susceptible bacterial causes for their infections than is presented in this antibiogram.
+Susceptible results indicate high likely clinical success with that antibiotic, provided compliance, correct dosage
+and surgical intervention if needed.
+Thanks to Geoffrey Wuatai and Peia Ben, Microbiology Laboratory scientists, for their assistance.
+mL/min, ceftriaxone plus ciprofloxacin.
+Gram-positive bacilli – usually a contaminant. Continue empiric antibiotics based on
+likely clinical source. Add ampicillin IV if suspect listeria (e.g. pregnancy, or immune-
+compromised with meningitis)
+Yeast – fluconazole 400 mg orally daily (child: 12 mg/kg up to 400 mg daily)
+sulfamethoxazole or trimethoprim+
+sulfamethoxazole alone Duration of treatment depends on
+Oral step-down options: severity and clinical response. In
+either amoxicillin+clavulanate general, treat acute bone infection
+or cephalexin, plus in adults with high-dose antibiotics
+sulfamethoxazole alone
+Oral step-down Duration of treatment depends
+options: either on severity and clinical
+amoxicillin+clavulanate response. In general, treat
+or cephalexin, plus acute septic arthritis in adults
+Pharyngitis / Amoxicillin 50 mg/kg (up to Azithromycin 500 mg Group A streptococcal
+Tonsillitis 1000 mg) once daily orally for (child 12 mg/kg up to pharyngitis cannot reliably
+10 days (not if suspect EBV 500 mg) orally, daily for be clinically distinguished
+infection) 5 days from viral pharyngitis but is
+more likely if there is rigors
+Empiric and targeted guidelines
+InFectIon FIrst choIce alternatIves comments
+Pneumonia Mild/outpatient: doxycycline 200 Mild/outpatient: 90 to 95% of patients with
+Adult, mg daily. If failing, amoxicillin cephalexin plus acute cough do not benefit
+community- 1 g orally 3 times daily plus doxycycline, amoxicillin from antibiotics, even if
+after 2 to 3 days
+Shigella Trimethoprim+ Ciprofloxacin 500 mg (child: Treatment is indicated for
+gastroenteritis sulfamethoxazole 12.5 mg/kg up to 500 mg) most cases for both clinical
+160+800 mg (child 1 orally 2 times daily for 5 days and public health reasons
+month or older: 4+20
+reduces neonatal GBS infection.
+Risk-based strategy
+A risk-based GBS strategy is used in New Zealand and Australia, as it is more clinically and cost effective than routine
+laboratory screening.
+Chorioamnionitis or GBS prophylaxis?
+Criteria for chorioamnionitis treatment include maternal fever (≥ 38 0C) clinical manifestations such as uterine
+tenderness or purulent amniotic fluid.
+If the mother has chorioamnionitis, take blood cultures and treat with broad-spectrum antibiotics (as per Empiric
+Urological Test all elective patients pre-op for urine infection, even if asymptomatic,
+and treat based on culture results
+Vasectomy, scrotal surgery, Nil Nil If clinical or dipstick evidence
+varicocoele ligation, urodynamics, of infection on day of surgery:
+simple diagnostic cystoscopy cefazolin or trimethoprim+
+severIty oF
+cardItIs deFInItIon duratIon
+Mild or none Any valve lesion(s) graded mild clinically, Minimum of 10 years after most recent
+or by echocardiography, with no clinical episode of acute rheumatic fever or
+evidence of heart failure and no evidence until age 21 years (whichever is longer)
+of cardiac chamber enlargement on chest
+x-ray, ECG or echocardiogram
+Moderate • Any valve lesion of moderate severity Minimum of 10 years after most recent
+clinically (e.g. mild or moderate episode of acute rheumatic fever or
+cardiomegaly), or until age 35 years (whichever is longer)
+• Any moderate severity valve lesion on
+• Any echocardiographic evidence of
+cardiac chamber enlargement
+Severe • Any severe valve lesion clinically Minimum of 10 years after most recent
+(significant cardiomegaly expected, and/ episode of acute rheumatic fever
+or heart failure), or or until age 40 years (whichever is
+send-away gentamicin level testing. When testing gentamicin levels, measure the first level 30 minutes after the end
+of the infusion (1 hour after the start of the infusion) and the second level 6 to 14 hours later. Measure patient weight
+and serum creatinine the same day. Request expert advice from Clinical Pharmacy staff on optimal dosing based on
+computerised AUC (area under the curve) modelling (target AUC24h of 30 to 50 mg/L.hr for endocarditis). Measure
+creatinine at least twice weekly.
+concentration of some penicillin and cephalosporin antibiotic concentrations in the blood, thereby making the
+antibiotic more effective or need to be taken less often.
+clInIcal standard
+cIrcumstances treatment 1 ProbenecId-boosted oral regImen
+Severe sepsis High-dose IV antibiotic Not appropriate
+mouth contains some bacteria that could cause harm on skin wounds.) The leaf mixture itself, or liquid squeezed
+from this mixture, is then applied to the skin. Laboratory scientific studies of Pacific Island natural products show
+that several have antimicrobial activity (see table below). No formal clinical trial of these natural products has been
+published.
+scIentIFIc name cook Islands name actIve Part actIve In-vItro agaInst
+• New Zealand Formulary for Children – www.nzfchildren.org.nz/
+• Sanford (USA) Guide to Antimicrobial Therapy, 2016
+• Starship Clinical Guidelines – www.starship.org.nz/for-health-professionals/starship-clinical-guidelines/
+• Global guidelines for the prevention of surgical site infection. World Health Organization 2016
+contact

@@ -1,0 +1,96 @@
+======================================================================
+  Topic: Abdominal pain
+======================================================================
+  Source Document: Operational and Technical Guidelines on Emergency Care Services at District Hospital
+  Source: NHM
+  Document URL: https://nhsrcindia.org/sites/default/files/OT_emergency%20services%20at%20DH_inside_dt%2003%20march%202023_revised.pdf
+  Keywords: abdominal pain, acute abdomen, abdomen, belly pain, epigastric, appendicitis, gastrointestinal
+  Extracted: 2026-07-21 07:23:56
+======================================================================
+
+Annexure II ......................................................................................................................................................47
+Annexure III .....................................................................................................................................................48
+1. Algorithm for the management of Acute Abdomen ..............................................................48
+2. Algorithm for the management of Altered Mental State ......................................................49
+3. Algorithm for the management of known Diabetic Patient Presenting to Emergency 50
+GBD Global Burden of Disease
+GCS Glasgow Coma Scale
+GI Gastrointestinal
+GTB Greater Trochanteric Bursitis
+HDU High Dependency Units
+Patients present at the Emergency Department of a hospital, with a wide range of illnesses
+that include Medical emergencies (e.g. Cardiac arrest, Respiratory failure, Stroke, Bites, Burns,
+Poisoning, etc.),Surgical emergencies (such as Acute abdominal pain, Appendicitis, Perforation
+Peritonitis, Gangrene, etc.), Trauma-related emergencies (including Road Traffic crash and other
+injuries such as Burns, Gunshot wounds, Drowning, Electrocution, Major falls, etc.), Maternity
+hospitals. At District Hospitals, live observations revealed that emergency cases account for
+10-12% of all OPD patients on a given day. The top three spectra of cases for the adult patients
+were fever, pain abdomen and trauma, and RTIs. Regarding pediatric cases, fever, diarrhea, and
+respiratory distress were the common conditions to be reported in an emergency.9, 10
+There is a felt need to develop and strengthen Emergency to streamline and provide assured
+9 Disease wise classification of patients attending emergency as per scope of services
+(e.g.: chest pain, shortness of breath, seizures, poisoning, animal bites, road traffic
+injuries, acute abdomen, burns etc.).
+3. Performance indicators
+9 Total CPR done in a month. (C/I for doing CPR- mutilated, beheaded, walk-in patient)
+care facility with timely referral needs to be undertaken for specific cases.
+List of emergency conditions
+Cardiovascular Respiratory Gastrointestinal Neurological &
+Emergencies Emergencies Emergencies Psychiatric
+y Acute Coronary y Acute Dyspnoea y Bleeding PR/Malena Emergencies
+Syndrome/MI y Acute Respiratory y Acute Abdomen y Sudden Onset
+y Acute Chest Pain Distress Syndrome y Acute Appendicitis Paralysis- Paraplegia/
+y Arrhythmias (ARDS) y Acute Cholecystitis Hemiplegia
+y Congestive y Acute asthmatic y Severe Jaundice y TIA/Syncope
+provide assured definitive care in accordance with the respective programme such as F-IMNCI.
+ADULT ALGORITHM PAEDATRIC ALGORITHM
+1. Acute abdomen 16. Trauma
+2. Altered mental state 17. Scorpion Sting
+3. Known diabetic patient 18. Snake bite
+lanoitarepO
+Annexure III
+1. Algorithm for the management of Acute Abdomen
+Acute Abdom en CAUTION (Rule Out)
+z DKA
+z ECG to rule out Acute Coronary Syndrome
+z Send relevant investigation immediately- CBC,
+KFT, LFT, RBS, ABG/VBG, X-ray Abdomen,
+POCUS Abdomen, ECG
+z Consider UPT, Trop I (if required), sickling test,
+serum amylase
+D/D of Common Surgical
+z NPO
+Abdomen (Adults)
+Suspected Surgical z Insert Ryle’s tube
+Abdomen
+z Peritonitis z IV Fluid RL/NS
+z Acute Bowel z Pain relief (avoid
+Obstruction NO NSAIDs)
+z Acute Appendicitis z Inj. Pantoprazole
+z Acute Cholecystitis z Antiemetic SOS
+Consider other diagnosis
+Diabetic Ketoacidosis
+Presents with altered mental
+status, vomiting, pain abdomen
+and dehydration
+Confirmation by:
+z Breathing, if wheezing
+cough, cyanosis), vomiting,
+z Circulation, SBP <90 mm Hg or, 95th percentile for age abdominal pain, hypotension,
+in children
+dysrhythmia, chest pain, collapse
+the hands or feet).
+z Enlarged tender lymph node draining bitten limb.
+z Bites over face or abdomen
+Before ASV administration give 0.25 mg of adrenaline subcutaneously.
+ASV requirement should be guided by ongoing signs of envenomation in vasculotoxic
+2. Active Bleeding (Hematemesis, Hemoptysis, Epistaxis, 2. Major Vascular injury • >3 times height of patient
+Hematuria, etc) 3. Stab wounds • >5 stairs
+3. Active seizures (Head/Neck/Chest/Abdomen/Groin) 2. Roll over vehicle
+4. H/o Fainting / Syncope 4. Multiple injuries 3. Co-passenger death
+5. Fever with Delirium 5. Open fractures excluding fractures of 4. Ejection from vehicle
+Y 1. Post-seizure stage Y 1. Minor Head Injury 1. Suspected abuse
+2. Open or closed fractures of hand & feet (Child/Women/Elderly)
+2. Pain abdomen / Loose motions (>3episodes)
+3. Isolated long bone fracture 2. Significant assault
+E 3. Painful Bleeding P/R E 4. GCS-15 with -

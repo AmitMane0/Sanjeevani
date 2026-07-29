@@ -1,0 +1,982 @@
+======================================================================
+  Topic: Symptom assessment
+======================================================================
+  Source Document: Standard Treatment Protocol of Emergency Health Service Package
+  Source: WHO
+  Document URL: https://cdn.who.int/media/docs/default-source/nepal-documents/hss_nepal/standard-treatment-protocol-of-emergency-health-service-package.pdf
+  Keywords: symptom, assessment, evaluation, clinical signs, history, examination, presentation, complaint, clinical assessment, diagnostic
+  Extracted: 2026-07-21 07:25:10
+======================================================================
+
+CHB: Complete Heart Block
+CHF: Congestive Heart Failure
+CIWA: Clinical Institute Withdrawal Assessment
+CK: Creatine Kinase
+CNS: Central Nervous system
+RBG: Random Blood Glucose
+RBS: Random Blood Sugar
+R/E: Routine Examination
+RF: Rheumatoid Factor
+RFT: Renal Function Test
+16. Miscellaneous: Anaphylaxis, Needle stick injuries, Pain management in the
+Emergency
+i. Each system starts with the commonest symptom encountered in the
+emergency room and includes:
+a. Introduction
+b. Causes
+c. Clinical features (common symptoms and signs of presentation)
+d. Differential diagnosis of the related symptoms and signs
+e. Investigations
+f. Management
+d. Investigations
+e. Management and disposition (shown in flowcharts)
+emergency room.
+iv. Competence of the health care provider, availability of resources including
+human resources, lab facilities, diagnostics, medications, infrastructure and
+equipment present in the level of health facility where s/he is working are
+important factors that affect compliance to this STP.
+- Environmental control
+Resuscitation + Initial Adjuncts:
+Assessment -ECG
+-pulse oximetry
+Reassessment of Adjuncts:
+primary survey Foley catheter
+NG tube
+Secondary survey
+Head to toe
+examination
+Log roll (in trauma)
+AMPLE history
+A: Allergies
+M: Medication
+P: Past medical history
+L: Last eaten
+E: Events
+--- Page 26 ---
+STANDARD TREATMENT PROTOCOL OF EMERGENCY HEALTH SERVICE PACKAGE
+Assessment Beware Management
+A Can the patient talk? - airway obstruction - clear mouth
+Look, feel, listen - breathing difficulty - Basic airway
+Talk to the patient. A positive appropriate verbal response indicates a patent airway,
+intact ventilation and brain perfusion.
+Airway assessment
+Look • Conscious / Agitated
+• Colour (Cyanosis)
+M: Monitors, including ECG, pulse oximetry, blood pressure
+A: Assistant; Ambu bag with face mask; Airway devices (ETTs, Syringe, Stylets, LMA);
+I: Intravenous access
+D: Drugs, including induction agent, neuromuscular blocking agent and desired adjuncts
+Oxygenation with
+BVM ventilation or Airway oxygenation
+LMA Yes Assessment BVM
+Maintain optimal
+physiology
+Breathing Management
+Once the airway has been secured, check for adequacy of breathing and oxygenation.
+Breathing assessment
+Look • Respiratory rate
+• Symmetrical chest movement
+Shock is an abnormality of the circulatory system that results from organ hypo perfusion
+and tissue hypoxia.
+Circulation assessment
+Colour of peripheries
+Capillary refill
+(For Basic and Primary levels of health facilities and General Hospitals)
+Hypovolaemic Shock
+Clinical signs
+Skin: cold, pale, sweaty, cyanosed
+Capillary refilling time: >2seconds
+remains in shock).
+Cardiogenic shock
+Assessment and treatment for MI, cardiac tamponade and cardiac arrhythmia
+If there is no clinical evidence of fluid overload, give fluids cautiously (250–500 ml).
+If there is clinical evidence of fluid overload, consider vasopressors.
+Continue RL or NS at 20 ml/kg/hour, not to exceed a maximum of 60 ml/kg in the
+first 2 hours (including the initial bolus).
+Monitor SBP and clinical signs of perfusion (urine output, mental status).
+Consider adding vasopressors (Noradrenaline) if SBP remains <90 and signs of poor
+perfusion continue after fluid resuscitation (estimated 60 ml/kg) even within first 2
+Resuscitation + Initial
+E: Exposure
+Assessment
+Environmental control
+primary survey - ECG
+- pulse oximetry
+Foley catheter
+Log roll (in trauma) NG tube
+Primary Survey
+Look, feel, listen - breathing difficulty with - Basic airway
+Secondary Survey
+Head to toe examination
+Head Examination
+Scalp injuries, ocular injuries, periorbital injuries
+External ear injuries
+Neck Examination
+Tracheal deviation
+Penetrating wounds
+Subcutaneous emphysema
+Chest Examination
+Blunt/ penetrating trauma
+Rib Fractures
+Chest movement
+Abdomino-pelvic Examination
+Blunt /penetrating trauma (distension, tenderness, guarding, rigidity)
+Rectal injuries
+Urethral injuries
+Neurological Examination
+Glasgow coma scale
+Tone, power, reflexes
+Limb Examination
+Abrasions, lacerations, fractures
+DNVS
+Back (Perform Log Roll to examine back)
+Examine the back for any injuries, swellings. Perform per rectal examination.
+--- Page 45 ---
+Additional Emergent Activities
+Mean arterial pressure >65mm Hg
+These evaluations should be done concurrently
+so that decision on targeted temperature
+management (TTM) receive high priority as cardiac
+interventions.
+Obtain 12-lead ECG - Emergent cardiac intervention: Early evaluation
+of 12-lead electrocardiogram (ECG); consider
+hemodynamics for decision on cardiac
+--- Page 56 ---
+History Physical examination
+Onset: Vitals : check for tachycardia, tachypnea, fever,
+sudden/acute onset (within minutes to hours) hypertension/ hypotension, oxygen saturation
+chronic (within days to months) n Use of accessory muscles of respiration and
+Associated symptoms: retractions
+n Cough n Fragmented speech
+n Sputum (colour, amount, blood mixed or n Audible stridor/ wheezes
+Edema
+Confusion
+Past medical/ surgical history
+Investigations
+Chest x-ray
+Pulmonary function tests
+Management
+1. Initial assessment and resuscitation: Maintain airway, breathing, circulation
+2. Establish the most likely cause of dyspnea and initiate treatment.
+3. Acute exacerbation of COPD/ Acute bronchial asthma
+It is a chronic slowly progressive irreversible airflow obstruction characterized by
+progressive dyspnea, chronic intermittent cough with sputum, recurrent lower respiratory
+tract infection with history of risk factors (smoking, indoor or outdoor pollution,etc)
+AE of COPD: Sudden increase in shortness of breath with increase in sputum volume and/
+or change in sputum colour.
+Clinical Features
+Symptoms Signs
+Cough Tachypnea, tachycardia
+n n
+AE of COPD
+Initial assessment Maintain ABC
++Resuscitation
+Target SpO 88-92%
+Bronchial Asthma
+Chronic inflammatory disorder with airway hyper responsiveness characterized by
+variability of symptoms (wheeze, cough, shortness of breath and chest tightness) and
+proven reversibility with bronchodilators.
+Acute severe asthma Life threatening asthma
+High flow oxygen
+exacerbations formoterol corticosteroid (long acting Add-on
+and control (Budesonide- (ICS) or as Beta 2 therapy
+symptoms formoterol) needed low agonist) e.g.
+dose ICS tiotropium
+formoterol
+Coronavirus (MERS-CoV, SARS)
+Fever, high grade, continuous Tachycardia
+Cough, SOB Tachypnea
+Coarse crepitations
+Bronchial breath sounds
+Assessment of severity: CURB-65 score
+Confusion (No orientation to time, place and person OR,
+abbreviated mental test score<8)
+Community acquired pneumonia (CAP)
+Initial assessment +
+Maintain ABC
+Resuscitation
+recommended.
+For Mild pneumonia
+Age less than 65, nonsmoker and no Age more than 65 or smoker or history
+history of antibiotics intake in the past antibiotics intake in the past three months
+three months
+Tab. Amoxycillin 500mg PO TDS X 7days, or Tab. Amoxycillin-clavulanic acid 625 mg PO
+IV antibiotics in last 3 months, following Inj. Azithromycin 500mg IV OD +
+influenza, pneumonia with empyema or Inj. Vancomycin 1gm IV BD, or
+cavitary lesion, history of drug abuse, end Inj. Linezolid 600mg IV BD
+stage renal disease
+Risk of Pseudomonas and MRSA Inj. Cefepime 1gm IV TDS +
+-vomiting, general debility, recumbent position
+Clinical features
+- Productive cough, SOB - Tachycardia
+- Blood stained/ fetid sputum - Tachypnea
+Aspiration Pneumonia
+Initial Assessment +
+(bronchopleural fistula) Important emergency condition.
+Sudden onset shortness of breath Tachypnea, tachycardia
+Pleuritic chest pain Decreased movement of affected side
+Pneumothorax
+Initial assessment
+Repeat CXR
+If no lung expansion,
+symptoms persist or
+If improvement worsen, refer
+Discharge
+Hemoptysis
+Positioning:
+Lateral position (suspected lung with the lesion as
+per clinical examination or CXR should be down)
+Inj. Tranexamic acid 1gm IV stat then
+500mg IV TDS, OR
+Hormone replacement therapy
+Shortness of breath Sinus tachycardia
+Central chest pain Hypotension
+Hemoptysis Peripheral oedema
+Syncope Cyanosis
+Symptoms of deep vein
+thrombosis
+--- Page 72 ---
+Modified Well’s scoring for clinical assessment of suspected PE
+Parameter Points
+Clinical symptoms of DVT (leg swelling, pain with palpitation) 3
+Other diagnosis less likely than pulmonary embolism 3
+Heart rate >100 1.5
+Acute Pulmonary Embolism
+Maintain ABC, Descent to altitude less than 3000 m
+Stabilization and symptomatic management (Rest, warmth and oxygen)
+Definitive management as per flowchart.
+Descent
+ARDS Berlin Definition
+Timing Within 1 week of known clinical insult or new or worsening respiratory
+symptoms
+Chest imaging Bilateral opacities – not fully explained by effusions, lobar/lung collapse, or
+nodules
+Origin of edema Respiratory failure not fully explained by cardiac failure or fluid overload
+Need objective assessment (e.g. Echocardiography) to exclude hydrostatic
+edema if no risk factor present
+Oxygenation
+--- Page 81 ---
+Symptoms of potentially life threatening causes of chest pain
+Classification
+Disorder Location Character Radiation/ Associated features
+4. Cardiac biomarkers
+Management:
+1. Initial assessment and resuscitation
+a. Maintain ABC
+b. Establish the most likely cause and initiate treatment promptly.
+Acute Coronary Syndrome
+UA NSTEMI STEMI
+Symptoms Symptoms Symptoms
+n n n
+±ECG changes + ECG changes ECG : ST elevation
+Unstable Angina/ NSTEMI
+Often described together as NSTE- ACS
+May be indistinguishable at initial evaluation.
+Chest Pain
+Risk Stratification: (TIMI Score)
+a) Age ≥ 65 years
+b) ≥ 3 Coronary artery disease (CAD) risk factors [family history of CAD, diabetes mellitus,
+hypertension, dyslipidemia, smoking, obesity]
+c) Known CAD (≥ 50% stenosis)
+f) Associated factors: Nausea, vomiting, weakness, profuse sweating, pain
+epigastrium, urge to urinate and defecate, feeling of impending doom
+On examination
+a) Restless, sweating
+b) Respiratory: Bilateral crackles
+Indication
+Delay of >120 min from first medical contact (FMC) to Primary PCI
+Ischemic symptoms < 12 hours
+PCI facility not available (consider it as option)
+Agents
+Contraindication
+Absolute Relative
+Prior intracranial hemorrhage Hypertension on presentation (> 180/110
+Surgery within 2 months mm Hg)
+Prior streptokinase use within 6 History of ischemic shock > 3 months
+months CPR > 10 minutes
+Bradyarrhythmias occur due to interruption of electrical impulse in the conducting
+system. It is a rhythm disorder in which the HR is < 60/min.
+Symptomatic bradyarrhythmias
+Chest pain Hypotension
+Immediate management a) Maintain airway
+b) Oxygen via facemask (60-
+Initial assessment + 100%) @ 5-10litres/minute
+resuscitation (ABC) c) Secure IV access
+d) Propped up position
+and inability to sustain vital functions.
+Clinical Features:
+Shortness of breath Tachycardia
+Stage 2 ≥160/100 mmHg
+Hypertensive Urgency (Severe Hypertensive Emergency
+asymptomatic hypertension)
+SBP ≥ 180 mmHg SBP ≥ 180 mmHg
+DBP ≥ 120 mmHg DBP ≥ 120 mmHg
+5) Inj. Sodium nitroprusside: 0.25-10 mcg/kg/min as IV infusion (invasive BP
+monitoring necessary)
+Refer to higher center after stabilization for further evaluation and management.
+Aim: Reduce BP by 10-20% decrease in MAP in the first hour and another 15% over
+the next 12-24 hours.
+GCS (Glasgow coma scale)-level of coma
+Breathing pattern, rate, depth
+Neurological assessment
+a. Pupil size and reaction to light
+b. Brainstem reflexes
+c. Motor function
+Focussed history: Medications, exposure, co-morbidities
+Lab: CBC, blood sugar, RFT, toxicology, blood gas, CSF analysis
+CT, MRI
+1. Initial assessment and resuscitation – maintain ABC
+2. Symptomatic management : Treat raised ICP, hypoglycaemia, drug overdose as
+required
+3. Management of underlying causes.
+Coma
+Coma/ Unconscious patient
+Initial assessment and resuscitation A: Clear Airway
+- Protect C-spine
+- Guedel Airway
+Evaluation of Coma B: Assisted ventilation/
+- Loss of consciousness intubation
+- Brainstem reflexes: vestibulo-
+Structural causes identified
+Management of
+Symptomatic Management
+underlying cause
+1) If increased ICP
+*Perform fundoscopy to rule out papilloedema prior to LP.
+CT- head (prior to LP) if
+History of CNS disease
+History of seizures
+Immunocompromised
+Papilloedema
+Ischemic Haemorrhagic
+Traditional Symptoms (SUDDEN) Sudden loss of consciousness with
+Numbness or weakness of face, arm, focal deficit
+or leg—especially unilateral Headache, vomiting, seizures.
+n Dizziness, gait disturbance, or ataxia n Subarachnoid haemorrhage – severe
+‘worst’ headache of life.
+Non-traditional Symptom (SUDDEN)
+Impaired consciousness or syncope
+Generalized weakness
+Maintain saturation of >94%
+If TIA is suspected: ABCD2 Score
+ABCD2 Score (Score of 4 or more needs admission and evaluation)
+Age ≥ 60 years =1
+BP≥140/90 mmHg at initial evaluation =1
+Clinical features of TIA
+o Speech disturbance with or without weakness =1
+o Unilateral weakness =2
+Duration of symptoms
+o 10-59 minutes =1
+o ≥60 minutes =2
+History of diabetes =1
+If ABCD2 score is less than 4 then the patient can be sent home on single antiplatelet drug
+(Aspirin) but requires detailed investigations within the next 48 hours.
+- Secure airway, clear
+secretions
+Initial assessment+
+- Oxygen
+resuscitation (ABC)
+Progressive, symmetric muscle weakness and areflexia of lower limbs.
+Ascending weakness involving upper limbs and intercostals.
+History of respiratory infection or gastrointestinal upset 1-4 weeks prior to onset of
+weakness.
+Respiratory muscle paralysis- life threatening.
+Osmotic diuresis Inj. 20% Mannitol 100 ml IV over
+30 minutes and 4-6 hrly
+If symptoms worsen, refer to higher
+centre with close monitoring and
+intensive care
+4 GASTROINTESTINAL EMERGENCIES
+Abdominal pain
+Abdominal pain is the most common complaint which brings the patient to the ER. It is
+divided into three types.
+a. Visceral pain:
+--- Page 121 ---
+History:
+Pain: Onset, provocative/ palliative factors, quality, radiation, associated symptoms,
+timing and what the patient has taken for pain.
+Concomitant symptoms: Ask for fever, hematemesis/ melena, vomiting, nausea,
+loose stools, constipation, jaundice, weight loss
+Past medical history and medications
+Clinical Examination:
+Vitals
+Abdominal Examination
+a. Inspection: Signs of distension (ascites, ileus, obstruction), mass (hernia,
+tumour, distended bladder), scars (adhesions), ecchymoses (trauma, bleeding
+Investigations:
+1. Lab tests: CBC, electrolytes, LFT, RFT, amylase, lipase, ABG
+2. Diagnostics:
+Imaging
+- Plain radiograph: abdominal (erect/supine)
+3. ECG
+b. Establish the most likely cause and initiate treatment promptly. (refer to relevant
+Acute Gastritis
+Mild symptoms Moderate/severe symptoms
+Antacid 30ml PO stat Inj. Ranitidine 50mg IV stat, OR
+Tab. Pantoprazole 40mg PO stat stat, OR
+Inj. Ondansetron 4mg IV stat
+Symptoms relieved
+Other causes ruled out
+Symptoms persist
+Discharge on oral medications Admission/ referral after stabilization
+Plan for UGI endoscopy
+or water.
+Common pathogens:
+Pathogens Signs/symptoms Sources
+Virus Vomiting, watery diarrhoea, mild fever Contaminated food and water
+- Rotavirus
+Acute Gastroenteritis
+Initial assessment and Resuscitation (ABC)
+If patient in shock,
+If patient is severely dehydrated,
+Upper GIB Lower GIB
+Site Above ligament of Treitz Below ligament of Treitz
+Symptoms Nausea, vomiting, hematemesis, Diarrhoea, tenesmus, bright
+Signs coffee ground vomitus, pain red blood PR, hematochezia
+epigastrium, melena, vasovagal attack
+Peptic Ulcer Bleed
+Immediate management
+Initial assessment + resuscitation (ABC)
+-Secure IV access: 2 large bore (I6G) cannula
+Oesophageal Variceal Bleeding
+Secure IV access: 2 large bore (I6G) cannula
+Bright red bleeding PR
+4. USG abdomen
+Resuscitation and initial assessment
+Specific management
+Fulminant Hepatic Failure
+Initial assessment + Maintain ABC
+resuscitation A: clear airway (vomitus,
+secretions)
+Acute Appendicitis
+Initial assessment + Resuscitation
+• Maintain ABC
+• Secure IV access
+Inj. Metronidazole 500mg IV stat
+Refer to surgical facility after stabilization
+Reassessment
+Surgical management
+Acute Cholecystitis
+IV access
+Consider Inj. Morphine 0.1mg/
+kg IV stat in case pain persists
+Refer to surgery for reassessment
+and surgical intervention
+Acute Pancreatitis
+A. Secure airway
+Reassess
+Admission/ Refer Discharge after 24- 48 hours
+Still symptomatic Asymptomatic and tolerating oral feeds
+Necrotizing pancreatitis (Start after 24 hours NPO once pain
+Tumours
+4 cardinal features (symptoms) Signs
+Abdominal pain Guarding, rebound tenderness
+Vomiting Rigidity
+1. History of blood in urine
+Ask about painless hematuria/ initial hematuria
+2. Associated features, fever, sore throat, weight loss, weakness
+Symptomatic management
+1) Arrange and crossmatch blood for transfusion
+Start transfusion if active bleeding or if in shock
+SUDDEN onset severe intermittent flank pain radiating to back or groin along
+with a dull aching continuous pain
+(Renal angle tenderness on examination- if associated with hydronephrosis)
+Nausea, vomiting
+Cloudy or blood in urine
+Renal Colic
+Hydration maintained:
+pyelonephritis)
+Inj. Ceftriaxone 1gm IV stat
+Pain control:
+Inj. Diclofenac 75mg IM stat,
+if pain not controlled
+If symptoms persist
+Inj. Hyoscine butylbromide
+10mg IV stat, OR
+Acute Retention of Urine
+Foley catheterization
+CBC
+USG scrotum
+Initial assessment resuscitation
+- Secure IV access
+Necrosis, gangrene if intervention delayed
+Manual reduction
+Commonest site: fallopian tube (91%)
+Classic triad: Pallor
+1. Amenorrhoea 6-8 weeks Features of shock (rapid feeble pulse, low BP)
+Placenta n Lower segment n Upper segment
+NOTE: No P/V examination unless placenta previa is ruled out.
+1. CBC
+3. Iatrogenic
+Clinical features:
+Symptoms and signs
+Bleeding (intra-abdominal and/or vaginal)
+Severe abdominal pain (may decrease after rupture)
+Ruptured Uterus
+Airway: secure airway
+Left lateral position
+Severe: ≥160/110 mmHg
+Mild symptoms
+Slight swelling of ankles extending to face, vulva, whole body
+Alarming symptoms
+Rise in DBP ≥ 90mmHg
+Headache
+Fault in the passage Fault in the passenger
+Bony: contracted pelvis, cephalopelvic Transverse lie
+disproportion Brow presentation
+Congenital malformation of fetus:
+Soft tissue: cervical dystocia, cervical or broad hydrocephalus, fetal ascites
+ligament fibroid Big baby
+Compound presentation
+History Clinical examination
+Age General
+Temperature, rapid and weak pulse,
+Disability affecting pelvic bone
+hypotension, increased respiration, maternal/
+Obstetric history: indication for previous fetal distress, FHS, signs of dehydration,
+C-section, still birth, duration of labour pain decreased urinary output
+Uterine contractions increased or stopped
+Obstructed Labour
+Breathing: oxygen to keep SpO >94%
+Immediate Call for extra help
+management: Maintain ABC
+Initial assessment+ Open 2 wide bore
+Resuscitation (16G) IV cannula
+Send investigations
+1. Maintain ABC
+2. Symptomatic management:
+Antibiotics
+Oral (mild cases): discharge and follow up.
+IV (moderate/severe cases)
+Refer if persistence of symptoms and shock despite resuscitation
+--- Page 167 ---
+Puerperal Pyrexia
+Initial assessment + Airway: secure airway
+Resuscitation Breathing: oxygen to
+keep SpO >94%
+1000ml IV fast and
+reassess
+- Foley catheterisation
+if needed (monitor
+Hyperemesis Gravidarum
+Assess hydration status
+- Start Inj. RL or NS 500ml IV 4 hourly
+- Strict input/output charting
+Mild (Urine acetone-negative/trace, no dehydration)
+Antiemetic:
+Reassess every 4 hours
+Discharge Refer if
+- If symptoms decrease Persistence of symptoms
+- Two consecutive urine acetone negative No urine output
+- Nutritional support
+Hyperthermia
+Seizures
+A. History: Mechanism of injury.
+B. Examination
+1. Glasgow coma scale
+Grades severity of head injury
+D: Disability If GCS <8 airway
+compromise, immediate intubation
+If unstable, continue 1 Log roll
+resuscitation (Examine back as well)
+Organ involved: spleen, liver, bowel Organ involved: liver, colon, diaphragm
+1. History – Mechanism of injury, extent of impact
+2. Examination –
+Look – bruising, swelling, impression marks, distension, laceration
+LOG ROLL: To inspect the back
+Feel – tenderness, guarding, rigidity, crepitus
+Vaginal examination- pelvic injuries
+Rectal examination-pelvic injuries
+Penile examination- blood at the tip of urethral meatus
+Listen- Presence or absence of bowel sounds
+NOTE: A negative physical examination does not always rule out abdominal injury.
+CBC, RFT, LFT, blood grouping
+CXR, C- spine, X-ray pelvis
+eFAST (extended focussed assessment with sonography in trauma)
+(If patient unstable but with negative eFAST, repeat after 10 min)
+CT scan (DO NOT shift a patient with unstable vitals for CT scan)
+D: GCS, dextrostix
+*If potentially massive bleeding,
+Reassessment Consider blood transfusion,
+If unstable, continue Apply pelvic binder,
+resuscitation Immobilization
+can be life threatening in case of disruption of the airway, injury to the great vessels or
+the heart.
+The life threatening chest injuries to be identified during primary assessment are:
+1. Tension pneumothorax
+2. Open pneumothorax
+C: IV access
+Fluid resuscitation
+Reassessment D: GCS < 8
+Consider intubation or refer
+Secondary Survey +
+Treat shock
+PELVIC FRACTURES
+Life threatening condition
+Immobilization- pelvic binder
+- Aggravated by movement and changes in temperature in oral cavity
+2) Fever, headache
+3) Examination reveals tenderness of the offending tooth.
+--- Page 182 ---
+Toothache/ Odontalgia
+Initial assessment + Resuscitation Maintain ABC
+(In cases of trauma with associated
+injuries)
+Tab. Metronidazole 400 mg PO
+TDS* 5 days
+If symptomatically better If symptoms persistent
+Discharge Refer to dental surgeon for further
+Follow- up evaluation and management
+--- Page 183 ---
+as a dental emergency as per the severity of the pain.
+Ellis Classification:
+Class Characteristics On examination Treatment
+Ellis 1 Injury of crown into Non tender, no File down sharp
+enamel only change in colour, edges.
+The patient presents with the complaint of inability to close the mouth fully and
+presents with an open mouth.
+Associated pain in the ear
+weeks) 2. Failure to reduce after multiple
+2. Support lower jaw while yawning attempts
+3. Take Tab. Ibuprofen 400 mg PO SOS 3. History of two prior TMJ
+or, dislocations
+Tab. Paracetamol 500 mg PO SOS
+Gum Bleeding
+Bleeding gums are the most common symptoms of gum disease, however frequent
+bleeding can be an indication of serious health conditions.
+Causes:
+4. Packing with sterile gauze soaked in lignocaine with adrenaline
+5. Pain management
+6. Refer to dental surgeon for further evaluation
+--- Page 186 ---
+3. Drugs: - Diuretics, steroids
+No symptoms at ≥ 3 mEq/L
+If < 3 mEq/L: malaise, weakness
+1. Potassium replacement
+Oral : For mild asymptomatic hypokalemia
+IV : For severe symptomatic hypokalemia
+Inj. KCl 40 mEq in NS 500 ml IV at 10mEq/hr (Caution: running drip too quickly can
+cause life threatening conditions)
+Watch for arrhythmias
+Disposition
+Discharge mild asymptomatic cases and follow up
+Admit – If symptomatic case requiring IV KCl
+--- Page 187 ---
+Hyperkalemia
+Serum K+ <5.5 Serum K+≥ 5.5
+If no symptoms, monitor If no ECG changes, normal renal function
+closely for ECG changes and K+ <6.5mEq/L, lower SLOWLY (stop the
+insulting drug or add diuretics)
+If ECG changes present
+Symptomatic ECG changes
+Treat underlining disease
+Stop K+ intake
+--- Page 191 ---
+Treatment of severe symptomatic hyponatremia
+1. Infusion
+3% Sodium chloride (513 mEq/L)
+Urine osmolality
+If symptomatic,
+Repletion with free water @100 ml per hour orally/ NG tube
+Inj. 5% dextrose IV after calculating water deficit
+Hypoglycemia is also known as low blood sugar. It is a fall in blood sugar level
+below normal.
+Usually symptomatic at serum glucose level below 40 mg/dl (2.2 mmol/L).
+Commonest cause: Overdose of insulin or oral hypoglycemic drugs in a diabetic.
+Neurogenic symptoms Neuroglycopenic symptoms
+Tremor, sweating, palpitation Mental confusion, disorientation, stupor, seizures, coma
+4. Treatment of underlying condition
+Discharge if asymptomatic after 24 hours of observation and follow up
+If symptomatic or recurrent hypoglycemic episodes: Refer to higher center
+--- Page 193 ---
+Hypoglycemia
+Resuscitation and initial assessment Maintain ABC
+Patient conscious Patient unconscious
+Give oral glucose Inj. 50% Dextrose 50ml IV
+in 15 minutes
+Discharge if
+Symptoms
+resolve after
+Hypoglycemia Hypoglycemia Hypoglycemia
+Commonly occurs in type 1 diabetes mellitus but it is not uncommon in type 2
+when complicated by concurrent infections.
+Diagnostic triad:
+Hypoglycemia >300 mg %
+(high plasma glucose)
+pH <7.3
+Polyuria, thirst Signs of dehydration
+( loss of skin turgor, dry tongue)
+Decreased vision
+Examination using a magnifying glass.
+Remove visible foreign body under eyelid with damp cotton.
+Pull out lower eyelid or press down on skin below eyelid.
+and acute organ failure are the factors that influence the prognosis.
+Evaluation of Depth of Burns: (classified by degree of burns):
+Clinical Superficial Partial thickness burn Full 4th degree
+Features burn (2nd degree burn) thickness burn
+--- Page 204 ---
+Evaluation of external of burns (burn size):
+Rule of Nine:
+Initial assessment and resuscitation (ABC)
+Airway
+Breathing
+Two 16G or 18G peripheral IV lines in unburnt skin.
+Send samples for CBC, RFT, LFT, CPK-total, carboxy Hb level, CXR, ECG.
+Start IV fluids using Parkland formula after assessment of burns (Rule of Nine).
+--- Page 205 ---
+• Debridement, Escharotomy
+• IV antibiotics as per need
+Symptomatic airway burns need intubation for airway protection
+5. Disposition
+Following patients can be treated on an outpatient basis:
+- Facial swelling
+- Inhalational injury
+suspected
+Admission / refer to Discharge (after 12
+higher centres hrs observation)
+• Cardiac arrhythmias • Asymptomatic
+• Renal failure, patients
+myoglobinuria • Minor low
+Also known as drunkenness or alcohol poisoning.
+Symptoms depend upon the blood alcohol concentration level (BAC)
+BAC (mg/dl) Symptoms
+<25 Sense of well-being and warmth
+25-50 Euphoria, talkativeness,
+Inj. Haloperidol 5mg IV stat E: watch for hypothermia
+- Warm the patient
+If symptoms subside If symptoms persist/
+and patient conscious worsen
+Discharge on oral - Plan referral after
+Alcohol Use Disorders
+Alcohol use disorder is an important public health concern.
+Alcohol dependence (diagnostic criteria):
+• Craving: a strong compulsion to drink alcohol.
+• Loss of control: urge to drink more and longer.
+• Continue use of alcohol despite harm: liver disease, mental illness,
+• Progressively neglect social responsibility or activity due to alcohol
+• Withdrawal symptoms (on reduction/cessation of alcohol for 24-48 hours)
+-Headache, nausea, vomiting, tremors, sweating, seizures.
+If >3 features for at least 1 month within 12 month period: Alcohol dependence.
+--- Page 213 ---
+Clinical institute withdrawal assessment scale for alcohol revised (CIWA- Ar)
+Clinical Features Score
+Nausea and Vomiting
+Anxiety Disorder
+A commonly encountered disorder with which patients present to the emergency.
+Symptoms:
+(Symptoms present on most days for several weeks to months)
+1. Generalized and persistent anxiety
+2. Worrying about future, difficulty in concentration
+It is defined as an alteration or loss of physical function as a result of expression of an
+underlying physiological conflict or need. It is also known as functional neurological
+symptom disorder.
+Paralysis, blindness
+Motor symptoms: Abnormal movement, gait disturbances, weakness
+Sensory symptoms: Unilateral or bilateral paresthesia
+Seizure like episode known as PNES (psychogenic non epileptic seizures)
+Depressive or anxiety symptoms
+Secondary gain: attention seeking, sympathy seeking, avoid / miss work
+NOTE:
+Symptoms last for minutes to hours
+Does not occur during sleep
+Bowel/ bladder incontinence absent
+Conversion Disorder
+Initial assessment + resuscitation
+- Maintain ABC
+- Inj. Midazolam 3mg IV stat (to break the
+Depressive Disorder
+Depression is a disorder of mood (emotion).
+Diagnostic criteria:
+Core symptoms Other symptoms
+Depressed mood Feeling of worthlessness
+weeks)
+Suicidal ideation /attempts
+At least 2 core symptoms + 3 other symptoms for 2 weeks: DEPRESSION
+Assess risk of suicide:
+Ask about suicidal ideas/thoughts
+Acute Psychosis
+Diagnostic criteria
+1. Delusion
+2. Hallucinations
+4. Disorganized behaviour
+5. Social withdrawal / neglect of responsibilities
+To diagnose: > 2 symptoms persistently present
+Initial management & Maintain
+Poisoning or acute drug overdose/toxicity is an event in the course of a psychiatric or
+social underlying condition. It could either be recreational or an act of intentional harm.
+Risk assessment based approach to poisoning
+1) Resuscitation
+A: Airway
+- Hypo/hyperthermia
+E: Emergency Antidote Administration
+2) Risk Assessment
+• Agent
+Collect pills,
+• Dose Packages, bottles, History from family
+• Time since ingestion
+• Clinical features
+--- Page 225 ---
+Toxicology (Risk Assessment based Approach to Poisoning)
+D: Disability
+Risk Assessment • Agent
+• Dose
+• Duration
+5-15 minutes until atropinization is achieved.
+Note: Doubling the dose is necessary only if the patient has not vomited after ingestion, has
+severe symptoms like unconsciousness, agitation. Watch for atropine toxicity and increase/
+adjust the dose as per clinical progression.
+Signs of Atropinization:
+• Tachycardia, delirium, fever, dry mouth, urinary retention
+• Discontinue atropine infusion
+• When symptoms settle, restart infusion at 75% of previous rate
+4. Pralidoxime
+• Use early, preferably within 24 hours of ingestion of OP
+B: Breathing
+C: Circulation
+Risk Assessment
+Supportive Care and • IV Fluids
+Monitoring • Supplemental oxygen
+Decontamination Gastric Lavage
+Activated Charcoal
+Latent period: 6-24 hours
+GI symptoms: - Nausea, vomiting, pain abdomen
+- Profuse watery diarrhea → fluid/ electrolyte imbalance
+- Jaundice (after 24-72 hours) → Hypoglycemia, coma
+disorder)
+If improvement following daily assessment If deteriorates
+Emergency observation 5 days - Shock
+- Multi-organ failure
+1) Maintain ABC
+2) Symptomatic Management
+- Hypotension: IV fluids
+Inotropes
+Cardiac pacing considered if persistent bradycardia despite atropine
+3) Disposition
+- Close ECG monitoring for 24-48 hours→ Discharge if asymptomatic
+- Hypotension, bradycardia despite medical management→ ICU/CCU
+Symptomatic Management If HR≤ 40 bpm, Inj. Atropine 1
+ml (0.6 mg) IV stat
+If HR further decreases, repeat
+If asymptomatic, monitor for If persistent bradycardia despite
+24-48 hours atropine,
+Refer to higher center
+• Gastric Lavage (if presents within 1hour of ingestion)
+• Activated Charcoal
+3. Symptomatic management
+• Agitation :- Benzodiazepines
+• Hyperpyrexia :- IV fluids , cooling methods
+• Contraindication : cardiac conduction defect
+• Observation for 24-48 hours : discharge if asymptomatic
+• If not, ICU or referral for admission.
+Symptomatic management Agitation:
+- Inj Diazepam 5mg IV stat
+Hyperpyrexia:
+delirium)
+If no symptoms observe for If not:
+24-48 hours and discharge • ICU Admission
+• Referral
+Paracetamol Poisoning
+One of the commonest presentation to the ER due to its easy availability of the drugs.
+Toxic dose :- 200mg/kg (single dose)
+More than 12 gm consumption may be fatal, however, the threshold is less in
+Management (5 steps)
+1) First and immediate transport
+2) Rapid assessment and resuscitation
+3) Antivenom treatment
+4) Supportive treatment
+- photograph
+- If killed, take it along to the expert
+Airway:
+Clear airway (vomitus, secretions)
+Inj. TT 0.5ml IM stat (after correcting coagulopathy)
+Disposition:
+Observe for at least 48-72 hours: Discharge if no further symptoms with warning signs explained.
+Refer if:
+• Respiratory support needed
+Snake bite
+Airway: abnormal sound
+Breathing: Work of breathing
+Incubation period: 10 days to 2 years
+History of a bite by dog or any rabid animal
+Initial Symptoms Later
+• Pain or paresthesia at the wound site. • Hyperactivity
+• Fever • Fluctuating consciousness
+Steroids: Inj. Hydrocortisone 100 mg IV stat.
+Discharge after observation if asymptomatic.
+Refer or admit in case of persistent or worsening symptoms.
+--- Page 251 ---
+Diarrhoea with severe malnutrition Causes severe systemic infection, dehydration,
+(Marasmus or Kwashiorkor) heart failure
+Assessment of dehydration in patients with diarrhoea:
+Look at Well, alert Restless, irritable Lethargic or
+condition unconscious, floppy
+(MRSA) strains
+Brief history of fever, cough, and cold which rapidly progress within few hours.
+High fever, shortness of breath
+Noisy breathing
+Neck hyper extended with the child preferring to lean forward
+Note:
+Throat examination contraindicated unless provision of endotracheal intubation since
+forcible attempts may cause death by sudden reflex spasm of larynx and choking.
+Caution! Direct laryngoscopy angry and swollen epiglottis
+Lumbar puncture:
+LP is indicated only if:
+- There are meningeal signs or symptoms or clinical features that suggest
+meningitis or intracranial infection.
+- 6-12 month old if immunization status of Hib or Streptococcus pneumoniae is
+Oxygen if required
+Secure IV access
+Lower body temperature
+- Apply tepid water
+1. Respiratory compromise (eg. dyspnea, wheeze-bronchospasm, stridor,
+reduced peak expiratory flow, hypoxemia) OR
+2. Reduced BP or associated symptoms and signs of end- organ dysfunction (eg.
+hypotonia, collapse, syncope, incontinence)
+Criteria 2 Two or more of the following that occurs rapidly after exposure to a LIKELY
+2. Respiratory compromise (eg. dyspnea, wheeze- bronchospasm, stridor,
+reduced peak expiratory flow, hypoxemia)
+3. Reduced BP or associated symptoms and signs (eg. hypotonia, collapse,
+syncope, incontinence)
+4. Persistent gastrointestinal symptoms and signs (eg. crampy abdominal pain,
+vomiting)
+Criteria 3 Reduced BP after exposure to a KNOWN allergen for that patient (minutes to
+The diagnosis of anaphylaxis is clinical.
+Anaphylaxis
+Initial assessment Removal of potential causative agent
+and Resuscitation A: Maintain airway
+B: Start oxygen (high flow) via mask to keep SpO >94% (consider
+• Mild symptoms: observe for 4-6 hours and discharge if stable
+• Life threatening symptoms: Admit and closely monitor
+Discharge after patient stable for at least 24 hours
+Discharge medications:
+Pain Management in the ED
+Pain is the most common concern among patients coming to the Emergency Department
+(ED). Approximately 70-80% of all patients present to the ED as their primary complaint.
+Pain is the physiologic response to any noxious stimulus. The pain assessment in the ED
+should determine the duration, location, quality, severity, exacerbating and relieving
+factors. Pain assessment could be performed by various pain scales.
+1. Adjective rating scale
+No pain Mild pain Moderate Severe pain Very severe Worst
+Special situations:
+a) Pain abdomen: Early administration of IV opioids is considered safe for pain
+abdomen management in the ED. It doesn’t affect the accuracy of evaluation or
+diagnosis.
+b) Trauma: Trauma with hemodynamic instability can consider IV opioids (e.g.
+Common Shock: Management and necessary referral
+emergency
+Assessment of unconsciousness: Preliminary management, necessary
+conditions
+treatment and referral
+Fracture, joint subluxation, dislocation: Stabilisation, diagnosis,
+management of pain, referral and counselling
+Burn and scald: Provisional diagnosis, symptomatic treatment, referral
+and counselling
+Poisoning: Preliminary management including gastric lavage, use of
+ANNEX III: Patient Referral Form
+Patient Information: History and Physical Findings:
+Name:
+Age: Sex:
+23. GINA (Global initiative for Asthma) guidelines 2019
+24. Signs and symptoms in clinical practice. First Edition. Devendra Richhariya
+25. Revised WHO classification and treatment of childhood pneumonias in health
+facilities 2014.

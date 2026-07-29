@@ -1,0 +1,89 @@
+======================================================================
+  Topic: Headache
+======================================================================
+  Source Document: Antibiotic Guidelines (Copenhagen)
+  Source: WHO
+  Document URL: https://platform.who.int/docs/default-source/mca-documents/policy-documents/guideline/COK-AD-17-05-GUIDELINE-2018-eng-Antibiotic-Guidelines.pdf
+  Keywords: headache, migraine, tension headache, intracranial, meningitis, encephalitis
+  Extracted: 2026-07-21 07:24:37
+======================================================================
+
+--- Page 8 ---
+Isolates and antibiogram
+Meningitis
+Isolates from cerebrospinal fluid, 1996 to April 2017 (10 isolates): Streptococcus pneumoniae 6, Haemophilus
+influenzae type B 4.
+(modify when include vancomycin (if likely urine or abdominal source, severe penicillin allergy, or any
+identification cephalosporin allergy) or ceftriaxone 2 g IV 12-hourly (child: 50 mg/kg up to 2 g 12-hourly).
+and susceptibility If treating with penicillin or ceftriaxone and suspected meningitis, add vancomycin
+results available)
+Gram-negative cocci – ceftriaxone 2 g IV 12-hourly (child: 50 mg/kg up to 2 g 12-hourly).
+Gram-positive bacilli – usually a contaminant. Continue empiric antibiotics based on
+likely clinical source. Add ampicillin IV if suspect listeria (e.g. pregnancy, or immune-
+compromised with meningitis)
+Yeast – fluconazole 400 mg orally daily (child: 12 mg/kg up to 400 mg daily)
+Biliary tract See Abdomen
+drainage surgery
+or chloramphenicol alone
+Meningitis Dexamethasone (see comments) Severe penicillin allergy In all adults and
+Cause unknown, plus ceftriaxone 2 g IV or any cephalosporin children over 2
+adult and child 12-hourly (child: 50 mg/kg up allergy: vancomycin plus months old initially
+Stop dexamethasone if
+likely on CSF microscopy or If listeria risk factors (see
+meningitis is not caused
+culture first choice column) and
+by S. pneumoniae
+Empiric and targeted guidelines
+InFectIon FIrst choIce alternatIves comments
+Meningitis Ceftriaxone (dose If susceptible to penicillin, use Treat for 7 days
+Haemophilus above) benzylpenicillin
+Notifiable
+allergy: ciprofloxacin or
+chloramphenicol (doses above)
+Meningitis Benzylpenicillin 1.8 g If mild penicillin allergy’: When Neisseria
+Neisseria meningitidis (child: 60 mg/kg up to Ceftriaxone 2 g IV 12-hourly meningitidis infection
+1.8 g) IV, 4-hourly for 5 (child: 50 mg/kg up to 2 g is confirmed, stop
+treatment
+Meningitis Dexamethasone (see If penicillin MIC < 0.125 mcg/ For doses, see Meningitis,
+Streptococcus comments in Meningitis mL, use benzylpenicillin alone. cause unknown (above)
+pneumoniae – cause unknown) If penicillin MIC ≥ 0.25 mcg/mL,
+Treat for 10 to 21 days,
+Neonatal sepsis Ampicillin 50 mg/kg 6- to If failing, consider Consider adding aciclovir
+Includes bacteraemia, 12-hourly plus either meropenemRESTRICTED plus until herpes simplex
+meningitis and gentamicin (4 to 7 mg/ vancomycin. If penicillin encephalitis has been
+pneumonia in child kg IV 24- to 36-hourly) or or cephalosporin allergy, excluded
+< 1 month cefotaxime 50 mg/kg IV 8- consider vancomycin plus Add a macrolide if
+suspected
+products (e.g. TPN)
+If meningitis is suspected,
+Add vancomycin if mother
+add dexamethasone 0.15
+page 53 haemophilus infection
+ruled out
+Meningitis, chlamydia
+and pertussis are
+notifiable
+potent, followed by severe sepsis, endocarditis,
+metalware infections (e.g.
+amoxicillin-clavulanate, meningitis, brain abscess
+orthopaedic internal fixation)
+cefazolin and or neutropenia. Other
+valve endocarditis if if suspect endocarditis,
+and metastatic infection
+susceptible (ask lab to meningitis, brain abscess or
+(30%), especially joint or bone
+test) neutropenia)
+Vancomycin See Dosing of vancomycin – page 68
+BD = 2 times daily; TDS = 3 times daily; QID = 4 times daily.
+1 Double meropenem dose for meningitis.
+dosing for newborns (children < 28 days old)
+Cefaclor 20 to 40 3 times daily
+Cefazolin 75 8-hourly
+Ceftriaxone 50 (meningitis 100) 24-hourly
+Cefuroxime 150 8-hourly
+Cephalexin 50 to 100 4 times daily
+Caution: limited data in breastfeeding.
+Probenecid side effects
+Probenecid can cause nausea and headache – this risk is reduced if probenecid is taken with food. When patients
+are taking an antibiotic with probenecid, please advise the patients to take their antibiotic and probenecid together
+at the same time, with food. Probenecid allergy (rash) is uncommon.

@@ -1,0 +1,384 @@
+======================================================================
+  Topic: Home-care advice
+======================================================================
+  Source Document: Standard Treatment Protocol of Emergency Health Service Package
+  Source: WHO
+  Document URL: https://cdn.who.int/media/docs/default-source/nepal-documents/hss_nepal/standard-treatment-protocol-of-emergency-health-service-package.pdf
+  Keywords: home care, self-care, home management, home remedy, oral rehydration, rest, monitoring, follow-up, home treatment, conservative management
+  Extracted: 2026-07-21 07:25:10
+======================================================================
+
+--- Page 4 ---
+Photograph courtesy:
+Dr. Ashis Shrestha
+Dr. Olita Shilpakar
+I would also like to applaud the support and guidance of the Secretary of Ministry of Health
+and Population (MoHP) Mr. Laxman Aryal, Chief Specialists of MoHP Dr. Roshan Pokhrel and Mr.
+Mahendra Prasad Shrestha, Division Chiefs of MoHP- Chief of Policy Planning and Monitoring
+Division Dr. Gunaraj Lohani, Chief of Quality Standard and Regulation Division Dr. Bikash Devkota,
+Chief of Health Coordination Division Prof. Dr. Jageshwar Gautam. I would like to sincerely thank
+In this regard, I would like to acknowledge the support and guidance of the Secretary of
+Ministry of Health and Population (MoHP) Mr. Laxman Aryal, Chief Specialists of MoHP Dr.
+Roshan Pokhrel and Mr. Mahendra Prasad Shrestha, Director General of Department of
+Health Services Dr. Dipendra Raman Singh, Division Chiefs of MoHP- Chief of Policy Planning
+and Monitoring Division Dr. Gunaraj Lohani, Chief of Quality Standard and Regulation
+Division Dr. Bikash Devkota, Chief of Health Coordination Division Prof. Dr. Jageshwar
+Gautam. I would like to sincerely thank the directors of different Divisions and centres of
+Adult Basic Life Support 28
+Paediatric Basic Life Support 29
+Paediatric Cardiac Arrest Algorithm 30
+Adult Cardiac Arrest Algorithm 31
+Adult Tachycardia with a Pulse Algorithm 32
+Adult Bradycardia Algorithm 33
+Adult Post- Cardiac Arrest Care Algorithm 34
+LIST OF EMERGENCY CONDITIONS 35
+1. Respiratory Emergencies 37
+OP: Organophosphorus Poisoning
+OPIDN: Opioid Induced Delayed Neuropathy
+ORS: Oral Rehydration Solution
+PAD: Peripheral artery disease
+PALS: Paediatric Advanced Life Support
+advantages to patients (e.g., it provides more consistency and treatment efficacy),
+providers (e.g., it gives an expert consensus, quality of care standard, and basis for
+monitoring), supply managers (e.g., it makes demand more predictable and allows
+for pre-packaging), and health policy makers (e.g., it provides focus for therapeutic
+integration of special programs and promotes efficient use of funds).6
+setup by most intubation?
+experienced
+Crash Airway: A patient in cardiopulmonary arrest, deep coma who cannot maintain ventilation
+and oxygenation
+Difficult Airway: A clinical situation in which a conventionally trained anaesthesiologist
+--- Page 48 ---
+STANDARD TREATMENT PROTOCOL OF EMERGENCY HEALTH SERVICE PACKAGE
+Paediatric Cardiac Arrest Algorithm
+1. Start CPR CPR Quality
+• Begin bag- mask ventilation and give oxygen
+3-5min the 1 mg/mL concentration).
+• Consider advanced - Amiodarone IV/IO dose: 5 mg/kg bolus during
+airway No cardiac arrest. May repeat up to 3 total doses for
+refractory VF/pulseless VT or
+Lidocaine IV/IO dose: Initial: 1 mg/kg loading
+• If no signs of return of spontaneous circulation (ROSC), Thrombosis, Coronary
+go to 10.
+• If ROSC, go to Post Cardiac Arrest Care checklist
+--- Page 49 ---
+Adult Cardiac Arrest Algorithm
+• Give oxygen
+Thrombosis, Coronary
+go to 10 or 11.
+• If ROSC, go to post cardiac arrest care.
+• Consider appropriateness of continued resuscitation.
+--- Page 52 ---
+Adult Post- Cardiac Arrest Care Algorithm
+ROSC obtained Initial Stabilization Phase
+Resuscitation is ongoing during the post-ROSC
+required • Maintain normoxia, normocapnia, euglycemia
+• Provide continuous or intermittent
+electroencephalogram (EEG) monitoring
+• Provide lung protective ventilation
+Follows command H’s and T’s
+emergent • TTM Other critical care Hypothermia
+activities • Obtain brain CT management Tension Pneumothorax
+• EEG monitoring Tamponade, cardiac
+Toxins
+• Other critical care
+• If unable to tolerate NIV COPD treated
+• Respiratory/cardiac • Can use oral
+arrest medications/
+• LOC bronchodilator
+therapy.
+Risk factors
+Any cause of immobility/ hypercoagulability
+Prolonged bed rest
+Recent surgery (pelvic/orthopedic)
+Disseminated malignancy
+Management
+Maintain ABC, Descent to altitude less than 3000 m
+Stabilization and symptomatic management (Rest, warmth and oxygen)
+Definitive management as per flowchart.
+Maintain ABC
+Descent
+Admission for intensive
+over 30 minutes.
+monitoring
+--- Page 78 ---
+Tachypnea
+Features of systemic infection, sepsis, shock
+Restlessness, confusion, coma
+Investigations
+CBC, RFT, RBG
+Described as heaviness or feeling of tight band
+Lasts for > 20 minutes
+Not relieved by rest or nitroglycerine
+Precipitating factors: Exertion, large meal, cold, sexual intercourse
+Associated factors: Nausea, vomiting, profuse sweating, desire to urinate/
+Clinical Features:
+Chest Pain
+a) Sudden onset, heavy, squeezing, crushing, stabbing pain, not relieved by rest or
+nitroglycerine
+b) Site: Retrosternal
+epigastrium, urge to urinate and defecate, feeling of impending doom
+On examination
+a) Restless, sweating
+b) Respiratory: Bilateral crackles
+c) Cardiovascular: S3, systolic murmur, pericardial rub
+Avoid carotid massage if carotid bruit is heard.
+B. Pharmacological therapy
+1. Adenosine: - Place patient supine with ECG and BP monitoring
+Rapid IV bolus over 1-2 seconds via large (central) vein, preferably brachial,
+followed by NS flush using a three-way stopcock
+Ventricular Fibrillation
+It is the most important shockable cardiac arrest rhythm. Rapid irregular uncoordinated
+contraction of the ventricles resulting in immediate loss of cardiac output and can be fatal.
+ECG findings
+Cough
+Pink frothy/ blood stained sputum
+Restlessness
+Cold extremities, Cyanosis, tachycardia, hypotension
+Bilateral crepitations on auscultation
+4) Inj. Nitroglycerine: 5-200 mcg/ min as IV infusion
+5) Inj. Sodium nitroprusside: 0.25-10 mcg/kg/min as IV infusion (invasive BP
+monitoring necessary)
+Refer to higher center after stabilization for further evaluation and management.
+Aim: Reduce BP by 10-20% decrease in MAP in the first hour and another 15% over
+- Neurosurgical consultation
+4) If suspected opioid overdose
+- ICU monitoring
+-Inj. Naloxone 0.4-2 mg IV every 3 min
+- Surgical intervention
+30 minutes and 4-6 hrly
+If symptoms worsen, refer to higher
+centre with close monitoring and
+intensive care
+Treat underlying cause Intubation and
+CBC, RFT, uric acid, RBG
+Urine R/E
+Antenatal foetal monitoring
+--- Page 160 ---
+Disposition Watch for signs of MgSO4 toxicity:
+n Re-evaluate/refer for prompt n respiratory rate (<16/min)
+delivery and close monitoring urine output (<30 ml/hr)
+patellar reflex (absent)
+Transfer for
+definitive care
+Intensive monitoring
+Neurological
+intervention
+pressure on air is sucked into moves
+affected side thoracic cavity independently
+of the rest of
+thoracic cavity
+Chest Decreased Decreased Paradoxical Decreased
+Pain: out of proportion to expected and increased by passive stretching
+Paresthesia
+Pallor
+Paralysis
+• Repeat K+ level every 2 hours
+treatment
+• Close ECG monitoring
+• Monitor and discharge If not responsive to treatment
+• Treat underlying cause
+Hyponatremia
+Depletional Euvolemic Dilutional
+Mild - Oral correction Fluid restriction Fluid restriction
+Severe - IV fluids (500- 1000 ml/ day) ± Diuretics
+Correct with NS over
+Correct hypoglycemia
+Disposition:
+Admission for intensive monitoring OR
+Refer to higher center.
+Full thickness <2% in anyone
+No major burn
+Rest should be hospitalized.
+--- Page 206 ---
+following exposure to high voltage lines.
+Lightening injuries may occur due to severe electric shock after being struck by
+lightening causing cardiac or respiratory arrest.
+Alternating current (AC):
+- More dangerous than direct current (DC)
+Cardiac
+Arrhythmias (most common: Ventricular Fibrillation)
+Cardiac arrest
+Seizure, coma
+- Treat cardiac arrhythmias
+- DC shocks if ventricular fibrillation
+- Start CPR if cardiac arrest.
+Admission / refer to Discharge (after 12
+higher centres hrs observation)
+Normal activity 0
+Somewhat more than normal activity 1
+Moderately fidgety and restless 4
+Paces back and forth during most of the interview or constantly thrashes about 7
+Tremor
+Tactile Disturbances
+None 0
+Very mild paresthesias 1
+Mild paresthesias 2
+--- Page 215 ---
+Clinical Features Score
+Moderate paresthesias 3
+Moderately severe hallucinations 4
+Severe hallucinations 5
+1. Generalized and persistent anxiety
+2. Worrying about future, difficulty in concentration
+3. Restlessness, headache, trembling, tingling sensation
+4. Sweating, tachycardia, tachypnea
+5. Disturbed sleep, dizziness, dry mouth
+• Tab Escitalopram 5 mg HS for 5 days
+then 10mg HS for 10 days, then
+follow-up at OPD or psychiatrist.
+(Preferable choice) or,
+• Physical exercise
+Paralysis, blindness
+Motor symptoms: Abnormal movement, gait disturbances, weakness
+Sensory symptoms: Unilateral or bilateral paresthesia
+Seizure like episode known as PNES (psychogenic non epileptic seizures)
+Depressive or anxiety symptoms
+Depressed mood Feeling of worthlessness
+n n
+Loss of interest Feeling of guilt
+in previously Decreased concentration, attention
+• Physical exercise Drug of choice
+• Relaxation techniques • Tab Escitalopram 5mg HS for 5 days then
+• Consult/ follow up 10mg HS for 10 days, then follow-up at OPD or
+psychiatrist. (Preferable choice) or,
+• Tab. Fluoxetine 10 mg PO OD * 6 weeks
+dose further.
+• Consult psychiatrist to increase dose further.
+If insomnia or severe restlessness
+• Tab. Diazepam 5mg-10mg PO HS. Taper and
+stop within 2 weeks
+--- Page 223 ---
+3) Supportive care and monitoring
+A: Airway - Endotracheal intubation
+B: Breathing - Supplemental oxygen
+• Co-morbidities
+Supportive Care
+and Monitoring
+Investigation • Screening
+• Specific
+iv) BP
+v) Axilla for sweating
+If no improvement, increase the dose under strict monitoring and assess every
+5-15 minutes until atropinization is achieved.
+Note: Doubling the dose is necessary only if the patient has not vomited after ingestion, has
+• Tachycardia, delirium, fever, dry mouth, urinary retention
+• Discontinue atropine infusion
+• When symptoms settle, restart infusion at 75% of previous rate
+4. Pralidoxime
+• Use early, preferably within 24 hours of ingestion of OP
+5. Benzodiazepines:
+• For anxiety, restlessness, seizures, atropine toxicity
+• Inj. Diazepam 5-10 mg IV stat and sos
+6. Disposition:
+If stable: Emergency observation
+If not: ICU for cardiac monitoring/ ventilation
+Watch for:
+1) Intermediate syndrome:
+Risk Assessment
+Supportive Care and • IV Fluids
+Monitoring • Supplemental oxygen
+• Benzodiazepines
+Inj. Diazepam 5mg IV stat
+• Treat cardiac arrhythmias
+• Treat metabolic acidosis
+4) Disposition: ICU monitoring
+--- Page 233 ---
+Disposition
+Refer to higher centre
+ICU Monitoring/ CCU Monitoring
+--- Page 234 ---
+Cardiac pacing considered if persistent bradycardia despite atropine
+3) Disposition
+- Close ECG monitoring for 24-48 hours→ Discharge if asymptomatic
+- Hypotension, bradycardia despite medical management→ ICU/CCU
+Refer to higher center
+Consider cardiac pacing
+CCU monitoring
+Discharge and follow up
+Rapid transport to health facility.
+Do's Dont's
+• Early transfer of patient to nearest health • Avoid tight tourniquet
+facility • If already applied, do not release it unless
+• If patient is vomiting or having difficulty in treatment is started.
+• Treat AKI
+5) Care of bitten part:
+• Limb elevation and rest.
+• Wash wound with antiseptic solution
+• If infected, start antibiotics
+History of a bite by dog or any rabid animal
+Initial Symptoms Later
+• Pain or paresthesia at the wound site. • Hyperactivity
+• Fever • Fluctuating consciousness
+• Hallucinations
+(Marasmus or Kwashiorkor) heart failure
+Assessment of dehydration in patients with diarrhoea:
+Look at Well, alert Restless, irritable Lethargic or
+condition unconscious, floppy
+Eyes Normal Sunken Very sunken and dry
+Severity of laryngotracheobronchitis
+Mild Moderate Severe
+General appearance Happy, feeds well Irritable but can be Restless or
+comforted Agitated or
+Altered sensorium
+Stridor Stridor on coughing, Stridor at rest, worse Stridor at rest and
+no stridor at rest when agitated worse on agitation
+Respiratory distress No distress Tachypnea Chest Marked tachypnea
+indrawing Chest indrawing
+of childhood of new pneumonia at health
+pneumonia evidence facility
+Cough and Home care
+cold: no advice Cough and Home care
+pneumonia cold: no advice
+Home care pneumonia
+advice
+Child
+Name of treating health worker: Phone No.:
+Phone No.:
+Mode of transport: Monitoring during transfer:
+Ambulance
+Others: (Please Specify) Treatment received during transfer:
+SN. Name Designation Institution
+1 Mr. Mahendra Prasad Chief Specialist MoHP
+Shrestha
+2 Dr. Dipendra Raman Singh DG DoHS
+3 Dr. Tara Nath Pokharel Director CSD
+5 Mr. Sudip Kumar Aale Sr. PHO MoHP
+6 Ms. Bala Rai Nursing Administrator NSSD
+7 Dr. Sujan Shrestha Medical Officer CSD
+8 Ms. Uma Kumari Rijal Nursing Officer CSD
+9 Ms. Nilam Kumari Singh Nursing Officer CSD
+2 Dr. Shree Ram Tiwari Emergency Medicine Expert/Reviewer MoHP
+3 Dr. Pomawati Thapa Section Chief CSD
+4 Dr. Ashis Shrestha Emergency Medicine Expert/Reviewer Patan Hospital
+5 Dr. Sanu Krishna Shrestha Emergency Medicine Expert/Reviewer Dhulikhel Hospital
+6 Dr. Ajay Singh Thapa Emergency Medicine Expert/Reviewer Grande Int.
+Hospital
+8 Mr. Data Ram Adhikari Member HAAN
+9 Mr. Laxmi Raj Joshi Member HAAN
+10 Dr. Narayan Shrestha Registrar NAC
+11 Dr. Phanindra Prasad Baral Section Chief EDCD
+12 Dr. Roshan Neupane Sr. MS MoHP
+13 Ms. Shankuntala Prajapati Member NNC
+14 Dr. Krishna Raj Joshi MO CSD
+15 Dr. Sujan Shrestha MO CSD
+16 Dr. Khin Pa Pa Naing Technical Officer- Health System WHO Country
+Office Nepal
+1 Mr. Laxman Aryal Secretary MoHP
+2 Dr. Roshan Pokharel Chief Specialist MoHP
+3 Mr. Mahendra Prasad Shrestha Chief Specialist MoHP
+4 Dr. Dipendra Raman Singh DG DoHS
+5 Dr. Bikash Devkota Chief, QSRD MoHP
+21 Dr. Prakash Budhathoki Senior Consultant, Dental Surgeon, CSD
+22 Dr. Pomawati Thapa Section Chief CSD
+23 Dr. Anil Shrestha Executive Director NSI
+24 Dr. Maureen Dar Lay Advisor NHSSP
+25 Dr. Kashim Shah Sr. Program Manager NSI
+26 Mr. Pravin Tiwari TA GIZ
+27 Dr. Krishna Raj Joshi MO CSD
+28 Dr. Sujan Shrestha MO CSD
+29 Mr. Deepak Raj Bhatta PHO CSD
+30 Dr. Ajay Singh Thapa Emergency Medicine Expert/Reviewer Grande Int. Hospital
+31 Dr. Sanu Krishna Shrestha Emergency Medicine Expert/Reviewer Dhulikhel Hospital
+32 Dr. Ashis Shrestha Emergency Medicine Expert/Reviewer Patan Hospital
+33 Mr. Bharat Mani Marhatta Sr. Pharmacy officer CSD

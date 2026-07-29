@@ -1,0 +1,1530 @@
+======================================================================
+  Topic: Referral recommendations
+======================================================================
+  Source Document: IPHS Guidelines for District Hospitals (101-500 beds)
+  Source: NHM
+  Document URL: https://nhm.gov.in/images/pdf/guidelines/iphs/iphs-revised-guidlines-2012/district-hospital.pdf
+  Keywords: referral, transfer, specialist, hospital, secondary care, tertiary care, higher centre, consultation, escalation, admission
+  Extracted: 2026-07-21 07:24:17
+======================================================================
+
+Indian Public Health Standards (IPHS)
+Guidelines for
+District Hospitals
+(101 to 500 Bedded)
+Revised 2012
+Acknowledgements viii
+Executive Summary 1
+GuidelinesforDistrictHospitals 3
+Introduction 3
+Objectives of Indian Public Health Standards (IPHS) for District Hospitals 4
+Definition 5
+GradingofDistrictHospitals 5
+Functions 5
+services 5
+ManpowerRequirements 36
+equipmentnorms 38
+Laboratory Services at District Hospital 58
+Recommended Allocation of Bed Strength 61
+Requirements of Operation Theatre 61
+List of Drugs/Lab Reagents/Other Consumables and Disposables for District Hospitals 62
+Capacity Building 70
+Quality Assurance and Quality Control of Processes and Service Delivery 70
+Statuary Compliance 71
+Rogi Kalyan Samities (RKS)/Hospital Management Committee (HMC) 71
+Citizen’s Charter 72
+Annexures
+AnnexureI Citizen’s Charter 73
+AnnexureII HospitalWasteManagement 76
+AnnexureIIA National Guidelines on Hospital Waste Management
+based upon the Bio-medical Waste (Management & Handling) Rules, 1998 76
+Annexure II B Guidelines to Reduce Environmental Pollution due to Mercury Waste 81
+AnnexureIII Guidelines for Air Borne Infection Control 82
+AnnexureIV Steps for Safety in Surgical Patients 84
+AnnexureV Referral Laboratory Networks 86
+AnnexureVI Special Newborn Care Unit (SNCU) at DistrictHospital 89
+AnnexureVII Management Information System (MIS) Format 95
+AnnexureVIII List of Statutory Compliances 102
+Union Territories (UTs), which have weak public health indicators and/or weak infrastructure.
+Towards this end, the Indian Public Health Standards (IPHS) for Sub-Centres, Primary Health
+Centres (PHCs), Community Health Centres (CHCs), Sub-District and District Hospitals were
+published in January/February, 2007 and have been used as the reference point for public health
+care infrastructure planning and up-gradation in the States and UTs. IPHS are a set of uniform standards envisaged
+diverse needs of the states and regions.
+Our country has a large number of public health institutions in rural areas from sub-centres at the most peripheral
+level to the district hospitals at the district level. It is highly desirable that they should be fully functional and deliver
+quality care. I strongly believe that these IPHS guidelines will act as the main driver for continuous improvement in
+quality and serve as the bench mark for assessing the functional status of health facilities.
+for quality expected from various components of public health care organizations and may be
+used for assessing performance of health care delivery system.
+District Hospital is a hospital at the secondary referral level responsible for a district of a defined
+geographical area containing a defined population. Its objective is to provide comprehensive
+secondary health care services to the people in the district at an acceptable level of quality and
+being responsive and sensitive to the needs of people and referring centres. Every district is expected to have a
+district hospital.
+As setting standards is a dynamic process, need was felt to update the IPHS keeping in view the changing
+protocols of existing National Health Programmes, introduction of new programmes & initiatives especially
+Non-Communicable Diseases and the prevailing epidemiological situation in the country. Three documents
+for District Hospitals (101-200 bedded, 201-300 bedded and 301-500 bedded) have been merged, indicating
+standards for 100, 200, 300, 400 and 500 bedded hospitals in one document. The revision has been carried
+out by a task force comprising of various stakeholders under the Chairmanship of Director General of Health
+Services. Subject experts, NGOs, State representatives, health workers working in the health facilities have also
+been consulted at different stages of revision.
+This document will help the State Governments and Panchayati Raj Institutions, to monitor effectively as to how
+many of the District Hospitals are conforming to IPHS and strive to upgrade the remaining to the desired level.
+I would like to acknowledge the efforts of the Directorate General of Health Services in preparing the guidelines.
+It is hoped that this document will be useful to all the stakeholders. Comments and suggestions for further
+released in early 2007 to provide optimal specialized care to the community and achieve and
+maintain an acceptable standard of quality of care.
+The IPHS for District Hospitals has been revised keeping in view the resources available with
+respect to functional requirements with minimum acceptable standards for such as building,
+manpower, instruments and equipment, drugs and other facilities etc. The task of revision was completed as a
+result of consultations held over many months with task force members, programme officers, Regional Directors
+of Health and Family Welfare, experts, health functionaries, representatives of Non-Government organizations,
+development partners and State/Union Territory Government representatives after reaching a consensus. The
+contribution of all of them is well appreciated.
+In this revised IPHS document, services that a District Hospital is expected to provide have been grouped as
+Essential (Minimum Assured Services) and Desirable (which we should aspire to achieve). Besides the basic
+specialty services, due importance has been given to Newborn Care, Psychiatric services, Physical Medicine and
+Rehabilitation services, Accident and Trauma Services, Dialysis services, Anti-retroviral therapy and Patient Safety
+and Infection control norms. District Hospital should be in a position not only to provide all basic specialty services
+but should aim to develop super-specialty services gradually. District Hospital also needs to be ready for epidemic
+and disaster management all the times. In addition, it should provide facilities for skill based trainings for different
+levels of health care workers.
+ACknoWleDGeMents
+The revision of the existing guidelines for Indian Public Health Standards (IPHS) for different levels of Health
+Facilities from Sub-Centre to District Hospitals was started with the formation of a Task Force under the
+Chairmanship of Director General of Health Services (DGHS). This revised document is a concerted effort made
+possible by the advice, assistance and cooperation of many individuals, Institutions, government and non-
+June 2012 Ministry of Health & Family Welfare
+New Delhi Government of India
+Indian Public Health Standards (IPHS): Guidelines forDIstRICtHosPItAls ix
+--- Page 13 ---
+ExECUTIVE SUMMARY
+District Hospital is a hospital at the secondary diagnostic facilities be made available, in more than
+referrallevelresponsibleforadistrictofadefined 300 bedded hospitals. Every district hospital should
+geographical area containing a defined population. provide facilities of Special Newborn Care Units (SNCU)
+Its objective is to provide comprehensive secondary with specially trained staff. Provisions for Patient Safety,
+health care services to the people in the district at infection control and Health Care workers Safety have
+an acceptable level of quality and being responsive been added. It is desirable that every District Hospital
+and sensitive to the needs of people and referring should have a Post Partum Unit with dedicated staff
+centres. Every district is expected to have a district to provide Post natal services, all Family Planning
+hospital. As the population of a district is variable, Services, Safe Abortion services and immunization in
+the bed strength also varies from 75 to 500 beds an integrated manner.
+depending on the size, terrain and population of the
+Service Delivery
+The requirements have been projected on the basis
+District Hospital should be in a position to provide of estimated case load for hospital of this strength.
+all basic speciality services and should aim to The guidelines of hospital building, planning and
+develop super-specialty services gradually. District layout, signage, disaster prevention measures for
+Hospital also needs to be ready for epidemic and new facilities, barrier free access and environmental
+disaster management all the times. In addition, it friendly features have been included. Provisions for
+should provide facilities for skill based trainings quality assurance in clinics, laboratories, blood bank,
+for different levels of health care workers. In this ward unit, pharmacies, and accident & emergency
+IPHS document, Services that a District Hospital is services have been made. Manpower has been
+expected to provide have been grouped as Essential rationalized and additional manpower has been
+(Minimum Assured Services) and Desirable (which provided for Physical medicine and Rehabilitation
+we should aspire to achieve). The services include Services, Dental, Radiotherapy, Immunization and
+OPD, indoor and Emergency Service. Besides the basic young hearing impaired. National Guidelines on
+specialty Services, due importance has been given to hospital waste management, Guidelines to reduce
+Newborn Care, Psychiatric services, Physical Medicine environmental pollution due to mercury waste,
+and Rehabilitation services, Accident and Trauma Surgical Safety Checklist for safety of Surgical Patients
+A Charter of Patients’ Rights for appropriate
+information to the beneficiaries, grievance redressal Standards are the main driver for continuous
+and constitution of Hospital Management Committee improvements in quality. The performance of District
+for better management and improvement of Hospital can be assessed against the set standards. This
+hospital services with involvement of Panchayati Raj would help monitor and improve the functioning of the
+Institutions (PRI) and NGOs have also been made District Hospitals in the country.
+ Indian Public Health Standards (IPHS): Guidelines forDIstRICtHosPItAls
+--- Page 15 ---
+GuIDelInesFoRDIstRICtHosPItAls
+Introduction The district hospitals cater to the people living in urban
+(district headquarters town and adjoining areas) and
+India’s Public Health System has been developed
+the rural people in the district. District hospital system
+over the years as a 3-tier system, namely primary,
+is required to work not only as a curative centre but
+of healthcare and management of health services
+health organizations. In the fast changing scenario, the
+for defined geographic area. District hospital is an
+objectives of a district hospital need to unify scientific
+essential component of the district health system
+thought with practical operations which aim to integrate
+healthcare services to the people in the district.
+improve its efficiency and effectiveness. By establishing
+Every district is expected to have a district hospital
+a telemedicine link with district to referral hospital
+linked with the public hospitals/health centres down
+(Medical College) with video-conferencing facility
+below the district such as Sub-district/Sub-divisional
+(desirable), the quality of secondary and limited tertiary
+hospitals, Community Health Centres, Primary
+care can be improved considerably at district hospitals.
+Health Centres and Sub-centres. However, at present
+there are 605 district hospitals in 640 districts of the The current functioning of the most of the district
+country as per NRHM data as on 30-6-2010. hospitals in the public sector are not up to the
+expectation especially in relation to availability,
+The Government of India is strongly committed to
+population coverage are not uniform among all the
+taken to that effect in the post independence era.
+district hospitals.
+One such step is strengthening of referral services
+and provision of speciality services at district and As per Census 2001, the population of a district varies
+sub-district hospitals. Various specialists like surgeon, from as low as 32,000 (Yanam in Pondicherry, Lahaul
+physician, obstetrician and gynaecologist, paediatrician, & Spiti in Himachal Pradesh) to as high as 30 lakhs
+orthopaedic surgeon, ophthalmologist, anaesthetist, (Ludhiana, Amritsar districts). The bed strength also
+ENT specialist and dentist have been placed in the varies from 75 to 500 beds depending on the size,
+district headquarter hospital. terrain and population of the district. The second phase
+--- Page 16 ---
+of the facility survey undertaken by the Ministry of District Hospitals have come under constantly
+Health & Family Welfare, Government of India, covering increasing pressure due to increased utilization as
+370 district hospitals from 26 states has revealed that a result of rapid growth in population, increase in
+59% of the surveyed district hospitals have tap water awareness among common consumers, biomedical
+facility; the electricity facility is available in 97% of advancement resulting in the use of sophisticated
+the districts with a stand by generator facility in 92% and advanced technology in diagnosis and therapies,
+of the cases. Almost all the District Hospitals in India and constantly rising expectation level of the use of
+have one operation theatre and 48% of them have an the services. The need for evaluating the care being
+OT specifically for gynaecological purpose. About 73% rendered through district hospitals has gained strength
+of the surveyed district hospitals have laboratories. A of late. There is a need to provide guidance to those
+separate aseptic labour room is found in only 45% of concerned with quality assurance in district hospitals
+the surveyed district hospitals. Only half of the total services to ensure efficiency and effectiveness of the
+numbers of district hospitals have OPD facility for RTI/ services rendered.
+STI. As regards manpower 10% of the district hospitals
+The Bureau of Indian standards (BIS) has developed
+do not have O&G specialists and paediatricians. 80% of
+standards for hospitals services for 30 bedded and 100
+the District Hospitals have at least one pathologist and
+bedded hospitals with primary emphasis on structural
+83% at least one anaesthetist. General duty Medical
+component. However, these standards are considered
+very resource intensive and lack the processes to ensure
+laboratory technicians are available in almost all district
+community involvement, accountability, the hospital
+hospitals. Only 68% of the district hospitals have linkage
+management and citizens’ charter etc. peculiar to the
+with the district blood banks.
+public hospitals. Of late NABH standards are in vogue,
+however they are mainly process based standards and
+Most of the district hospitals suffer from large number
+lack the structural components. In this context a set of
+of constraints such as:
+standards are being recommended for district hospitals
+ Buildings are either very old and in dilapidated calledasIndianPublicHealthStandards(IPHS)for
+conditions or are not maintained properly,
+DistrictHospitals. This document contains the standards
+because of lack of convergence with
+to bring the District Hospitals to a minimum acceptable
+maintenance department.
+functional grade (indicated as Essential) with scope for
+ The facilities at district hospitals require further improvement (indicated as Desirable) in it.
+continued upgradation to keep pace with the
+advances in medical knowledge, diagnostic
+procedures, storage and retrieval of information. Objectives of Indian Public Health
+It has been observed that development of
+hospitals is not keeping pace with the scientific Standards (IPHS) for District
+development.
+Hospitals
+ A typical district hospital lacks modern
+diagnostics and therapeutic equipment, proper
+The overall objective of IPHS is to provide health care
+emergency services, intensive care units,
+that is quality oriented and sensitive to the needs of the
+essential pharmaceuticals and supplies, referral
+people of the district. The specific objectives of IPHS for
+support and resources.
+District Hospitals are:
+ There is a lack of trained and qualified
+1. To provide comprehensive secondary health
+staff for hospital management and for the
+care (specialist and referral services) to the
+management of other ancillary and supportive
+community through the District Hospital.
+services viz. medical records, central sterilization
+department, laundry, house keeping, dietary 2. To achieve and maintain an acceptable
+ There is lack of community participation and 3. To make the services more responsive and
+ownership, management and accountability of sensitive to the needs of the people of the
+district hospitals through hospital management district and the hospitals/centres from where
+committees. the cases are referred to the district hospitals.
+--- Page 17 ---
+Definition at district hospitals. Some may require the intervention
+of highly specialist services and use of sophisticated
+The term District Hospital is used here to mean a
+expensive medical equipment. Patients with such
+hospital at the secondary referral level responsible for
+diseases can be transferred to tertiary and other
+a district of a defined geographical area containing a
+specialized hospitals. A district hospital should however
+defined population.
+be able to serve 85-95% of the medical needs in the
+districts. It is expected that the hospital bed occupancy
+rate should be at least 80%.
+GradingofDistrictHospitals
+The size of a district hospital is a function of the hospital
+bed requirement, which in turn is a function of the size Functions
+of the population it serves. In India the population
+A district hospital has the following functions:
+size of a district varies from 35,000 to 30,00,000
+(Census 2001). Based on the assumptions of the annual 1. It provides effective, affordable health care
+rate of admission as 1 per 50 populations and average services (curative including specialist services,
+length of stay in a hospital as 5 days, the number of beds preventive and promotive) for a defined
+required for a district having a population of 10 lakhs population, with their full participation and in
+will be around 300 beds. However, as the population of co-operation with agencies in the district that
+the district varies a lot, it would be prudent to prescribe have similar concern. It covers both urban
+norms by grading the size of the hospitals as per the population (district head quarter town) and the
+number of beds. rural population in the district.
+Grade I: District hospitals norms for 500 beds 2. Function as a secondary level referral centre
+for the public health institutions below the
+Grade II: District Hospital Norms for 400 beds
+district level such as Sub-divisional Hospitals,
+Grade III: District hospitals norms for 300 beds
+Community Health Centres, Primary Health
+Grade IV: District hospitals norms for 200 beds
+Centres and Sub-centres.
+Grade V: District hospitals norms for 100 beds.
+3. To provide wide ranging technical and
+The disease prevalence in a district varies widely in type administrative support and education and
+and complexities. It is not possible to treat all of them trainingfor primary health care.
+services
+Services that a District Hospital is expected to provide can be grouped as Essential
+(Minimum Assured Services) and Desirable (which we should aspire to achieve). 
+The services include OPD, indoor and Emergency Services.
+Anaesthesia
+Ophthalmology
+Indian Public Health Standards (IPHS): Guidelines forDIstRICtHosPItAls 
+--- Page 18 ---
+Radiation oncology
+Following ancillary services shall be ensured:
+nuclearmedicinespecialist
+Medico-legal/post mortem2
+DiagnosticandotherParaclinicalservicesregarding
+Horticulture (Landscaping)
+Refrigeration
+Hospital Infection Control
+Referralservices
+1 As per guidelines notified by state Government.
+2 Standard procedures for medico-legal cases, management of dead body and post mortem services (if needed) to be followed.
+3 If the case load of deliveries is more than 75 per month
+--- Page 19 ---
+(vi) Education and training
+(vii) Inventory Management
+(viii) Hospital Information System
+(ix) Grievances redressal Services
+Services under various National Health and Family Welfare
+1. Hand washing facilities in all OPD clinics, wards,
+instruments with the approval of executive committee emergency, ICU and OT areas.
+of Rogi Kalyan Samiti/Hospital Management Society.
+2. Safe clinical practices as per standard protocols
+All equipment should have annual maintenance to prevent health care associated infections and
+for unreasonably long time. Outsourcing of services 4. Formation of Infection control team and
+like laundry, ambulance, dietary, housekeeping provision of trained Infection Control nurses.
+Hospital shall develop standard operating
+and sanitation, waste disposal etc. should be
+procedure for aseptic procedures, culture
+preferably arranged by hospital itself. Manpower and
+surveillance and determination of hospital
+outsourcing work could be done through local tender
+acquired infections.
+mechanism.4
+5. Safe Injection administration practices as per
+Self evaluation of hospital services at defined frequency
+prescribed protocols.
+should be done.
+6. Safe Blood transfusion practices need to be
+implemented by the hospital administrators.
+7. Ensuring Safe disposal of Bio-medical waste as
+4 Financial accounting and auditing be carried out as per the rules per rules (National Guidelines to be followed,
+along with timely submission of Statement of Expenditures/Utilization may be seen at AnnexureIIA).
+Certificates.
+--- Page 20 ---
+3. A culture of encouraging reporting of
+2 Pleural Biopsy
+Adverse Events happening in the hospital to
+3 Bronchoscopy
+a hospital committee should be developed
+4 lumbarPuncture
+to find out the cause of the adverse event
+giveninAnnexureIII should be followed.
+11 Fibroptic Endoscopy
+5. Antibiotic Policy – Hospital shall develop its
+12 Peritoneal dialysis
+own antibiotic policy to check indiscriminate
+Universal precautions by Health care workers. 9 Sitz bath
+3. Display Standard operating procedures at 10 CVPline
+strategic locations in the hospitals. 11 Blood Transfusion
+12 Hydrotherapy
+4. Implementation of Infection control practices
+2 Electro Cautery
+control and Bio-medical waste management.
+--- Page 21 ---
+4 Thrombolytic Therapy 2.12 - Breathing Exercises & Postural Drainage
+5 CVPline 3 Disability Certification Services
+6 Defibrilator Shock EyeSpecialistServices(Ophthalmology)
+7 NTG/xylocard Infusion 1 OPDProcedures
+8 ECHO Cardiography 1.1 - Refraction (by using snellen’s chart)
+1.9 - Retrobular Injection (Alcohol etc.)
+5 Laproscopy (Diagnostic and Therapeutic)
+--- Page 22 ---
+2.1 - Therapeutic Removal of Granulations (Nasal,
+Aural, Oropharynx) 7.3 - Tracheostomy
+10 Indian Public Health Standards (IPHS): Guidelines forDIstRICtHosPItAls
+--- Page 23 ---
+8.1 - Audiogram (Pure tone and Impedence) 36 Emergency & Exploratory Laparotomy (Uterine
+perforation, septic abortion, Twisted Ovarian,
+Obstetric&GynecologySpecialistServices
+Pelvic abscess, ectopic pregnancy)
+1 Forceps delivery
+33 Hysterotomy 9 Suprapubic Cystostomy
+34 Sling Operation 10 Urethral Dilatation
+Indian Public Health Standards (IPHS): Guidelines forDIstRICtHosPItAls 11
+--- Page 24 ---
+3 FemoralHerniarepair 1 Cholecystostomy
+4 epigastric/VentralHerniarepair 2 Cholecystectomy: Open and Laparoscopic
+1 Indian Public Health Standards (IPHS): Guidelines forDIstRICtHosPItAls
+--- Page 25 ---
+8 Lymph node biopsy 10 Multiple fingers injury
+9 Excision Biopsy of superficial lumps 11 Crush injury hand
+Indian Public Health Standards (IPHS): Guidelines forDIstRICtHosPItAls 13
+--- Page 26 ---
+fracture dislocation of ankle montaggia fracture 18 Internal fixation of small bone (Single, Two, More
+dislocation than two)
+--- Page 27 ---
+9 Hypertentive disorders (Severe preeclampsia & Investigate, treat and refer if necessary
+Eclampsia)
+Indian Public Health Standards (IPHS): Guidelines forDIstRICtHosPItAls 1
+--- Page 28 ---
+e) Pulmonary Tuberculosis. treat
+f) Viral Hepatitis treat
+If HBs, Ag +ve refer to tertiary care
+g) Leptospirosis/Meningitis and Haemorrhagic fever Confirm by MAT/CSF Analysis and treat
+h) Malignancy Confirm diagnosis refer to tertiary care
+--- Page 29 ---
+treat
+oRtCenter
+--- Page 30 ---
+26 utIs Manage & refer
+27 Failure to Thrive Manage & Refer
+--- Page 31 ---
+d) Genetically Determined treat
+Disorders
+--- Page 32 ---
+ii) Ketosis
+iii) Coma
+0 Indian Public Health Standards (IPHS): Guidelines forDIstRICtHosPItAls
+--- Page 33 ---
+< 15% treat
+>15% treat
+Indian Public Health Standards (IPHS): Guidelines forDIstRICtHosPItAls 1
+--- Page 34 ---
+4 Foreign Body Esophagus Treat (removal)
+5 Foreign Body Bronchus treat
+ Indian Public Health Standards (IPHS): Guidelines forDIstRICtHosPItAls
+--- Page 35 ---
+3 (PUV)/Posterior Urethral Valve Diagnoseandrefer
+4 Cystic Kidney Diagnoseandrefer
+5 Urinary Obstruction Urethrral Catheter Insertion SPC and Referral
+6 Undesended Testis Diagnoseandrefer
+7 Hypospadias and Epispadias Diagnoseandrefer
+ Allaboveand
+1 Stricture Urethra treatment
+2 stoneDiseases treatment/Referral
+3 Cancer - Urinary and Genital Tract treatment/Referral
+4 Trauma Urinary Tact treatment/Referral
+5 Genito Urinary TB treatment/Referral/Followup
+OldAge
+1 Prostate Enlargement and Urinary Retention treatment/Referral
+2 Stricture Urethra treatment
+3 stone treatment/Referral
+4 Cancer treatment/Referral
+(Kidney, Bladder, Prostate, Testis, Penis and Urethra)
+5 Trauma Urinary Tract treatment/Referral
+Indian Public Health Standards (IPHS): Guidelines forDIstRICtHosPItAls 3
+--- Page 36 ---
+of convenience the average size of the district is taken in
+this document as one million population. Based on the
+Size of the hospital
+assumptions of the annual rate of admission as 1 per 50
+The size of a district hospital is a function of the hospital population and average length of stay in a hospital as
+bed requirement which in turn is a function of the size of 5 days, the number of beds required for a district having
+the population it serves. In India the population size of a a population of 10 lakhs will be as follows:
+--- Page 37 ---
+The total number of admissions per year Following facilities/area may also be considered
+= 10,00,000 × 1/50 = 20,000 while planning hospital.
+(Desirable)
+Bed days per year = 20,000 × 5 = 100,000
+= 220 beds (ii) ICubeds =5to10%oftotalbeds
+(iii) Floor space for each ICU = 25 to 30 sq m (this includes
+RequirementofbedsinaDistrictHospitalwouldalsobe
+bed support services)
+determined by following factors:
+b. Geographic terrain (v) Floor space for High = 20 to 24 sq m per bed
+c. Communication network Dependency Unit (HDU)
+d. Location of FRUs and Sub-district Hospitals in (vi) FloorspaceHospital =15to18sqmperbed
+the area beds (General)
+e. Nearest Tertiary care hospital and its distance (vii) Beds space = 7 sq m per bed.
+& travel time
+(viii) Minimumdistance = 2.5 m (minimum)
+each bed
+(x) Minimum area for = 20% of the floor area 
+Area and Space norms of the hospital
+apertures (windows/ (if on same wall)
+Ventilators opening in
+500 beds and above = 6.5 hectare (4.5 hectare for
+bearings, boundaries, topography, surface area, land
+hospital and 2 hectare for residential)
+used in adjoining areas, drainage, soil conditions,
+limitation of the site that would affect planning, maps
+Size of hospital as per number of Beds of vicinity and landmarks or centers, existing utilities,
+nearest city, port, airport, railway station, major bus
+a.GeneralHospital-80to85sqmperbedtocalculate
+stand, rain fall and data on weather and climate.
+total plinth area.(Desirable).
+Factors to be considered in locating a district
+space, entrance hall, registration counter etc. In
+hospital
+addition, Hospital Service buildings like Generators,
+Manifold Rooms, Boilers, Laundry, Kitchen and essential  The location may be near the residential area.
+staff residences are required in the Hospital premises.
+ Too old building may be demolished and new
+In case of specific requirement of a hospital, flexibility
+construction done in its place.
+in altering the area be kept.
+ It should be free from dangers of flooding; it
+b. Teaching Hospital -100to110sqmperbedto must not, therefore, be sited at the lowest point
+calculate total plinth area. of the district.
+Indian Public Health Standards (IPHS): Guidelines forDIstRICtHosPItAls 
+--- Page 38 ---
+ It should be in an area free of pollution of c. There shall be no unwanted/outdated posters
+any kind including air, noise, water and land pasted on the walls of building and boundary
+pollution. of the hospital.
+ It must be serviced by public utilities: water, d. There shall be no outdated/unwanted 
+sewage and storm-water disposal, electricity hoardings in hospital premises.
+and telephone. In areas where such utilities are
+e. There shall be provision of adequate light in the
+not available, substitutes must be found, such as
+night so hospital is visible from approach road.
+a deep well for water, generators for electricity
+f. Proper landscaping and maintenance of trees,
+g. There shall be no encroachment in and around
+taken.
+the hospital.
+Site selection Process
+ii) Signage
+its selection, and planners and architects are confronted
+Signage indicating access to various facilities at
+with the job of assessing whether a piece of land is strategic points in the Hospital for guidance of
+suitable for building a hospital. the public should be provided. For showing the
+directions, colour coding may be used.
+In the already existing structures of a b. Citizen charter shall be displayed at OPD and
+district hospital Entrance in local language including patient
+rights and responsibilities.
+ It should be examined whether they fit into c. Hospital lay out with location and name of the
+the design of the recommended structure
+facility shall be displayed at the entrance.
+ropriately, so that they can be accessed easily.
+ If the existing structures are too old to become e. Florescent Fire Exit plan shall be displayed at
+part of the new hospital, could they be conver-
+each floor.
+ted to a motor pool, laundry, store or workshop
+f. Safety, Hazard and caution signs displayed
+or for any other use of the district hospital.
+prominently at relevant places.
+ If they are too old and dilapidated then they g. Display of important contacts like higher
+police, and ambulance services available in
+nearby area.
+Hospital Building – Planning and Lay out
+h. Display of mandatory information (under RTI
+Hospital Management Policy should emphasize on Act, PNDT Act, MTP Act etc.).
+hospital buildings with earthquake proof, flood proof
+iii) General Maintenance
+and fire protection features. Infrastructure should
+handicapped) friendly. Local agency Guidelines and By- cracks in the walls, no broken windows and glass panes.
+laws should strictly be followed. There should be no growth of algae and mosses on walls
+etc. Hospital should have anti-skid and non-slippery floors.
+i) Appearance and upkeep
+iv) Condition of roads, pathways and drains
+a. The hospital should have a high boundary wall
+with at least two exit gates. a. Approach road to hospital emergency shall be
+all weather motorable road.
+b. Building shall be plastered and painted with
+uniform colour scheme. b. Roads shall be illuminated in the nights.
+--- Page 39 ---
+c. There shall be dedicated parking space ix) Roof Height
+separately for ambulances, Hospital staff and
+The roof height should not be less than approximately
+visitors.
+x) Entrance Area
+e. There shall be no water logging/marsh in or
+around the hospital premises. Barrier free access environment for easy access to non-
+f. There shall be no open sewage/ditches in the ambulant (wheel-chair, stretcher), semi-ambulant,
+hospital. visually disabled and elderly persons as per “Guidelines
+and Space Standards for barrier-free built environment
+v) Environmental friendly features
+for Disabled and Elderly Persons” of CPWD/Min of
+The Hospital should be, as far as possible, environment Social Welfare, GOI.
+friendly and energy efficient. Rain-Water harvesting, Ramp as per specification, Hand- railing, proper
+solar energy use and use of energy-efficient bulbs/ lightning etc. must be provided in all health facilities
+The various types of traffic shall be grouped for entry
+A room to store garden implements, seeds etc. will be
+into the hospital premises according to their nature.
+made available.
+An important consideration is that traffic moving at
+vii) Administrative Block
+All the essential medical and para-medical staff will
+Administrative block attached to main hospital along
+be provided with residential accommodation. If the
+with provision of MS Office and other staff will be
+provided. Block should have independent access and
+then the staff may be paid house rent allowance, but in
+connectivity to the main hospital building, wherever
+that case they should be staying in near vicinity, so that
+feasible.
+Desirable
+accommodate the daily traffic. Size of the corridors,
+Building structure and the internal structure of Hospital
+ramps, and stairs shall be conducive for manoeuvrability
+should be made disaster proof especially earthquake
+1:15 to 1:18. It must be checked for manoeuvrability of Earthquake proof measures – structural and non-
+beds and trolleys at any turning point. structural should be built in to withstand quake as per
+--- Page 40 ---
+readily available when there is a problem.
+scope for future expansion. OPD shall have approach
+Every district hospital shall have a dedicated
+from main road with signage visible from a distance.
+disaster management plan in line with state disaster
+mechanism of mobilization resources. competent staff fluent in local language. The
+All health staff should be trained and well conversant service may be outsourced.
+with disaster prevention and management aspects.  Services available at the hospital displayed at
+Regular mock drill should be conducted. After each drill the enquiry.
+the efficacy of disaster plan, preparedness of hospital  nameandcontactsofresponsiblepersonslike
+and competence of staff shall be evaluated followed by Medical superintendent, Hospital Manager,
+appropriate changes to make plan more robust. Causality Medical officer, Public Information
+Officer etc. shall be displayed.
+Hospital communication
+b. Waiting Spaces
+ 24x7 working telephone shall be available
+for hospital. Additional telephone lines with Waiting area with adequate seating arrangement shall be
+restricted access for priority messages should provided. Main entrance, general waiting and subsidiary
+be installed especially with ISD facilities. All waiting spaces are required adjacent to each consultation
+messages should be written down in the log and treatment room in all the clinics. Waiting area at the
+book in details for follow up especially in scale of 1 sq ft/per average daily patient with minimum
+Diagnostics (lab/x-ray)→Pharmacy→exit
+ Internal communication system for
+connecting important areas of hospitals like
+d. Patient amenities (norms given in following pages)
+Emergency, Wards, OT, Kitchen, Laundry, CSSD,
+answering the enquiries. The anxious excited  Fans/Coolers.
+friends and relatives want to know the welfare  Seating arrangement as per load of patient.
+of their kith and kin and hospital authorities
+e.Clinics
+should calm them down, console them and
+venereology, psychiatry, neonatology, orthopaedic and
+location.
+--- Page 41 ---
+measures shall be taken to reduce the Waiting
+2. lead Aprons and Thermo Luminescent
+Time for registration, consultation, Diagnostics
+Dosimeters (TLD) badges shall be available with
+and pharmacy.
+desirable.
+redress the complaints.
+4. Hospital shall ensure availability of adequate
+ Hospital shall develop standard operating
+number of x-ray films at all the times.
+procedures for OPD management, train the
+ Assessment of each patient shall be done in
+standard format. 6. Mandatory information as per PNDT act shall be
+ To avoid overcrowding hospital shall have displayed at ultrasonography centre. Records
+patient calling systems (manual/Digital). shall also be maintained as per PNDT Act.
+7. Service provided by the department with
+3. Specimen collection centre procedures for safe transportation of the
+4. Television in waiting area patient to the department, handling and safe
+--- Page 42 ---
+8. Isolation ward
+schedule of charges shall be displayed at the entrance
+of department. Timely reporting should be ensured. As per need and infrastructure hospital have following
+wards
+IV) Blood Bank
+to setting up of the Blood Bank. Separate Reporting 7. Infectious Disease Ward
+Room for doctors should be there. 8. Private ward: Depending upon the requirement
+of the hospital and catchment area, appropriate
+Quality Assurance in blood bank
+beds may be allowed for private facility. 10%
+1. Hospital should follow standard operating of the total bed strength is recommended as
+procedure for management of blood bank private wards beds.
+services including policy on rational use of blood
+2. Blood bank shall validate the test results from earmarked for the day care facilities, as many procedures
+external labs on regular basis. can be done on day care basis in modern times.
+30 Indian Public Health Standards (IPHS): Guidelines forDIstRICtHosPItAls
+--- Page 43 ---
+short duration. The area shall be minimum 0.25 hectares
+to be traveled by a nurse from bed areas to treatment
+of land adjoining or within the Hospital premises.
+room, pantry etc. should be kept to the minimum. Ward
+unit will include nursing station, doctors’ duty room,
+centres of two beds to prevent cross infection
+and allow bedside nursing care. respiratory catastrophe, poisoning etc. It should be
+the ultimate medicare the hospital can provide with
+ Every bed shall be provided with IV stand, bed
+highly specialized staff and equipment. The number
+to 10 percent of total medical and surgical patients
+ Dedicated toilets with running water facility
+in a hospital. The unit shall not have less than 4 beds
+and flush shall be provide for each ward.
+nor more than 12 beds. Number of beds may be
+Dependency Wards. For example, in a 500-bedded
+ventilation (except isolation ward) and fans.
+hospital, total of 25 beds will be for Critical Care. Out
+of these, 13 may be ICU beds and 12 will be allocated
+VI) Pharmacy (Dispensary)
+accessibility for OPD patients. from emergency and accident department is also
+essential. This unit will also need all the specialized
+Hospital shall have standard operating procedure
+services, such as, piped suction and medical gases,
+for stocking, preventing stock out of essential drugs,
+Nurses Station
+Numberoftoiletsetc.tobeprovidedaspernumberof Clean Utility Area
+beds of Hospital/OPD load. equipmentRoom
+Indian Public Health Standards (IPHS): Guidelines forDIstRICtHosPItAls 31
+--- Page 44 ---
+normsforFitments
+Sl. Fitments Hospitalforindoor Hospital with outdoor patient Administrative building
+No. patients wards For Male Female Male Female
+male&female
+treatment to casualities arriving in the
+Oxymeter, Cardiac Monitor with Defibrillator,
+hospital. There should be an easy ambulance
+Multiparameter Monitor, Ventilator also.
+approach with adequate space for free passage
+xI) Operation Theatre
+4. Signage of emergency shall be displayed at the
+entry of the hospital with directional signage at Operation theatre usually have a team of surgeons
+key points. anesthetists, nurses and sometime pathologist and
+5. Emergency shall have dedicated triage, radiologist operate upon or care for the patients. The
+7. Emergency should have mobile x-ray/ This unit also needs constant specialized services, such
+laboratory, side labs/plaster room/and minor as piped suction and medical gases, electric supply,
+3 Indian Public Health Standards (IPHS): Guidelines forDIstRICtHosPItAls
+--- Page 45 ---
+ICu ReceivingWard
+In patient Evacuation or holding area
+Transfer Out
+heating, air-conditioning, ventilation and efficient lift have a Sub-Sterilizing unit attached to the operation
+service, if the theatres are located on upper floors. theatre limiting its role to operating instruments on
+accommodation for various facilities as given below:
+photo sensors for water facility. Laminar flow of air
+be maintained in operation theatre. It should have a Reception and admission
+single leaf door with self closing device and viewing Examination and Preparation Room
+window to communicate with the operation theatre. Labour Room (clean and a septic room)
+A pair of surgeon’s sinks and elbow or knee operated Delivery Room
+taps are essential. Operation Theatre should also Neo-natal Room
+Indian Public Health Standards (IPHS): Guidelines forDIstRICtHosPItAls 33
+YCNEGREME
+GeneralWard
+--- Page 46 ---
+Sterilizing Rooms II) Hospital Kitchen (Dietary Service)
+sterilestoreRoom
+The dietary service of a hospital is an important
+scrubbingRoom
+therapeutic tool. It should easily be accessible from
+xIII) Post Partum Unit
+semi solid diets and liquid diet shall be available Food
+It is desirable that every District Hospital should shall be distributed in covered container. Quality and
+have a Post Partum Unit with dedicated staff and quantity of diet shall be checked by competent person
+infrastructure to provide Post natal services, all on regular basis.
+theatre department. It should have a provision of hot
+xIV) Physical Medicine and Rehabilitation (PMR) water supply. Department shall develop and implement
+The PMR department provides treatment facilities the Standard Operating Procedures (SOPs) for transfer
+to patients suffering from crippling diseases and of unsterile and sterile items between CssD and
+disabilities. The department is more frequently visited departments, sterilization of different items, complete
+patients with privacy. It should also have a physical of instruments.
+and electro-therapy rooms, gymnasium, office, store
+IV) Hospital Laundry
+and toilets separate for male and female. Normative
+standards will be followed. It should be provided with necessary facilities for
+drying, pressing and storage of soiled and cleaned
+Hospital Administrative and Support Services linens. It may be outsourced.
+I) Management Information System (MIS)
+V) Medical and General Stores
+Computer with Internet connection is to be provided
+for MIS purpose. Provision of flow of Information Medical and general stores should have vehicular
+from PHC/CHC to district hospital and from there accessibility and ventilation, security and fire fighting
+to district and state health organization should be arrangements. Hospital shall have standard operating
+established. Relevant information with regards to procedure for local purchase, indent management,
+emergency, outdoor and indoor patients be recorded storage preparation of monthly requirement plan and
+Vaccine & Logistics Room: 3.5 m × 3 m in size
+Minimum and maximum Stock shall be 0.5 and 1.25
+Process Hospital Information System
+month respectively. Indent order and receipt of vaccines
+and logistics should be monthly. Timely receipt of
+Channel Channel Channel Channel
+should be ensured.
+--- Page 47 ---
+Ventilation
+Department and Operation Theatre. It shall be located
+The ventilation in the hospital may be achieved by either
+away from general traffic routes used by public.
+natural supply or by mechanical exhaust of air.
+patients and staff depending on the local needs.
+A separate room for body storage shall be provided
+with at least 2 deep freezers for preserving the body. Hospital should be provided with water coolers and
+There shall be a waiting area for relatives and a space refrigeratorinwardsanddepartmentsdependingupon
+for religious rites. the local needs.
+Illumination
+(Excluding requirements for AC, Fire-fighting,
+The illumination and lightning in the hospital should be
+Horticulture and steam).
+done as per the prescribed standards.
+7 stairsandcorridor 100
+8 Dispensaries 300
+Indian Public Health Standards (IPHS): Guidelines forDIstRICtHosPItAls 3
+--- Page 48 ---
+as specified by Guidelines for disabled friendly xIV) Record Maintenance 
+environment should be provided. (Medical Record Department)
+VIII) Waste Disposal System Hospital shall have dedicated medical record
+department to store patient’s record and other data
+National Guidelines on Bio-Medical Waste Management
+pertaining to hospital.
+areatAnnexureIIA.
+Mercury waste management guidelines are placed at xV) Committee Room
+trainings with associated furniture.
+Ix) Housekeeping services
+xVI) Hospital Transport Services
+Hospital shall develop and implement standard operating
+procedure for cleaning techniques, pest control, 1. Hospital shall have well equipped Basic Life
+frequency and supervision of housekeeping activities. support (BLS) and desirably one Advanced Life
+Support (ALS) ambulance.
+Following is the minimum essential manpower
+cum store will be provided to handle day to day
+required for a functional District Hospital of different
+maintenance work. bed strengths as indicated. Efforts shall be made by the
+states/utstoprovidealldesirableservicesincluding
+AMC should be taken for all equipment which need required manpower is available in the concerned
+special care and preventive maintenance done to avoid District/State.
+District Hospital Man Power–Medical
+Specialty 00Beds 00Beds 00Beds 400Beds 500Beds
+Medicine 2 2 3 4 5
+Psychiatry 1 1 1 1 1
+Microbiology 1* 1* 1 1 1
+Forensicspecialist 1* 1* 1 1 1
+AYUSH Doctors# 1 1 1 2 2
+Total 9+ 4+ 50 58 68
+*Desirable
+#If more than one AYUSH doctors are available, at least one doctor should have a recognised PG qualification in relevant system under AYUSH.
+--- Page 49 ---
+District Hospital Man Power – Nurses and Para-Medical
+Cadre 00Beds 00Beds 00Beds 400Beds 500Beds
+Staff Nurse 45 90 5 80 5
+Paramedicals 31 42 66 81 100
+Total Strength 05 66 5 9 9
+District Hospital Man Power – Administration
+Cadre 00Beds 00Beds 00Beds 400Beds 500Beds
+HospitalAdministrator 1 1 1 2 2
+Housekeeper/manager 1 2 3 4 5
+Medical Records officer 1 1 1 1 1
+Note: Manpower for the services which are outsourced are not shown here i.e services like Mali, Dhobi, Waste handler, Aya, Peon, OPD Attendant, Ward
+Boys, Parking attendant, Plumber, Electrician, Mistry, Vehicle drivers, Security and Sanitary workers etc.
+--- Page 50 ---
+District Public Health Unit 1nursefor6bedsforGeneralWard
+1nursefor4bedsspecialward
+This unit may be located in the District Hospital. The Unit
+1nursefor1bedforICu
+shall be responsible for carrying out and coordinating
+measures required in epidemic and disaster situations equipment norms are worked out keeping in mind
+and emergency response the assured service recommended for various grades
+1. oneepidemiologist of the district hospitals. The equipment required are
+2. oneentomologist
+worked out under the following headings. Some of the
+xIII. Endoscopy Equipment
+S.No. Cadre Number xIV. Anaesthesia Equipment
+1 Doctor: MBBS with PG in Obstetrics 1 xV. Furniture & Hospital Accessories
+and Gynecology:
+xVI. PostMortemequipment
+xx. Refrigeration & AC
+No.of Requirement Requirement HR require-
+xxI. HospitalPlants
+Deliveriesin ofBed ofLabour ment Staff
+xxII. Hospital Fittings & Necessities
+amonth table Nurses
+xxIII. transport
+The detailed information on service norms for equipment
+Specific requirements for nursing staff can be calculated for 100-200 bedded, 201-300 bedded and 301 to 500
+according to Indian Nursing Council Norms, as given below beds district Hospitals is given in the Table I to xxIII.
+--- Page 51 ---
+16 Peak Expiratory Flow Rate (PEFR) Meter (Desirable) 1 2 2
+* To be provided as per need.
+--- Page 52 ---
+27 WallClock 1 1 2
+28 BP Apparatus & Stethoscope 2+2 3+3 4+4
+Equipment for Eclampsia Room (for 300-500 Bedded Hospital)
+Sl.No. Equipment No.
+1 ICU Beds 2
+6 Airway (Female) 2
+7 nebuliser 1
+--- Page 53 ---
+HotAiroven 1 (desirable)
+Ethylene oxide (ETO) Sterilizer 1 (desirable)
+--- Page 54 ---
+7. Suction Catheter size # 10, 12 Fr 15. Cotton, surgical gauze
+8. Endotracheal Tube size # 2.5, 3, 3.5 mm 16. Normal saline, 10% Dextrose infusion bottle
+--- Page 55 ---
+Watercontainer 1
+Hub cutters 2
+5 KVA Generator with POL for immunization purpose 1 (If hospital has other Generator for general purpose this
+is not needed.)
+* The district hospitals have high delivery loads. After delivery newborns are to be given zero dose immunization. Hence a separate ILR and Deep freezer may
+be provided near Labour room. Other ILR and Deep freezer may be provided for regular immunization.
+For Monitoring and Effective programme management for immunization following are to be used
+3 Operating Microscope (ENT) 2 1 2
+4 Head light (ordinary) (Boyle Davis) 1 2 3
+--- Page 56 ---
+15 Torch 1 1 2
+16 Trial Frame Adult/Children 1 1 2
+--- Page 57 ---
+ Artery forceps-three each.
+ Needle holder- three. 17. Chairs for waiting patients-20.
+--- Page 58 ---
+6 Semi auto analyser 1 1
+7 Micro pipettes of different volumes 10 10
+--- Page 59 ---
+46 Knife Sharpner 1 1
+47 Air Conditioner with Stabilizer 1 1
+--- Page 60 ---
+** To be provided for salt and Urine analysis for Iodine.
+***For analysis of Fluoride wherever applicable.
+--- Page 61 ---
+35 Paediatric Surgery Set 1 2 2
+36 Mini Surgery Set* 2 2 2
+--- Page 62 ---
+xII. PMR* Equipment
+Sl.No. Name of the Equipment ForallDistrict Sl.No. Name of the Equipment ForallDistrict
+Hospitals Hospitals
+1 Skeleton traction set 3 17 Crutches/Mobility device Asperneed
+2 Interferential therapy unit 2 sets
+16 Wheel chair Asperneed
+Prosthetic workshop.
+--- Page 63 ---
+25 Patient trolley*
+--- Page 64 ---
+xV. Furniture & Hospital Accessories
+Sl.No. Name of the Equipment 0-00Bedded 0-00Bedded 0-500Bedded
+1 Doctor’s chair for OP Ward, Blood Bank, Lab etc. 30 50 60
+20 Fowler’s cot 1 2 3
+21 Ortho Facture Table* 1 1 1
+22 Hospital Cots (ISI Model) 200 300 480
+23 Hospital Cots Paediatric (ISI Model) 10 15 40
+24 Wooden Blocks (Set)* 3 5 7
+25 Back rest* 6 8 10
+39 Stretcher/Patience Trolley (SS) 5 10 15
+40 Instrument Tray (SS) Assorted 50 60 75
+--- Page 65 ---
+^ At least one screen per five beds except female wards.
+--- Page 66 ---
+6 Draw sheet 100 150 200
+7 Doctor’s overcoat 60 90 150
+8 Hospitalworkerotcoat 250 400 500
+9 Patients house coat (for female) 600 900 1500
+10 Patients Pyjama (for male) Shirt 300 400 600
+23 Mackin tosh sheet (in meters) 200 300 500
+24 Apronforcook 
+--- Page 67 ---
+** At least one for Medical Record sand one for IDSP.
+--- Page 68 ---
+22 CentralA/Cforot 1 1 1
+* One cooler per 8 beds in the wards.
+xxI. Hospital Plants
+1 Generator40/50kV 
+8 Cold storage for mortuary* 
+--- Page 69 ---
+1 CeilingFans* 50 70 120
+10 Water purifier*   
+11 Solar water heater*   
+12 Neon sign for hospital*   
+13 Gardenequipment*   
+14 Borewell motor OHT*   
+4. Energy Linear Accelerator 9. High Dose Linear Accelerator 1
+5. Treatment Planning System 10. Linear Accelerator.
+--- Page 70 ---
+ O2 therapy devices  Defibrillator-one
+ ICubed  Arterial Blood Gas (ABG) Analysis machine- one.
+Laboratory Services at District Hospital
+The District Hospital Laboratory shall also serve the purpose of public health laboratory and should be able to
+perform all tests required to diagnose epidemics or important diseases from public health point of view. Following
+facilities will be ensured at all district hospital laboratories. For advanced diagnostic tests, a list of National
+Reference Laboratories has been provided as Annexure V.
+Sl.No. Speciality Diagnostic Services/Tests
+ 
+Bacterial culture and sensitivity
+--- Page 71 ---
+Liver function tests
+Kidney function tests
+--- Page 72 ---
+XII Respiratory Pulmonary function tests
+* Specimen collection and transport media only.
+--- Page 73 ---
+Recommended Allocation of Bed Strength
+Sl. Item Type District Headquarters Hospital
+No.
+0-00Bedded 0-00Bedded 500Bedded
+21 Burns Ward Beds - 5 10
+* Including post – caesarean patients.
+Note: The hospital may earmark 5 – 10 additional beds for AYUSH Services, for which dedicated paramedical staff may be provided.
+Requirements of Operation Theatre
+Sl.No. Item District Headquarters Hospital
+0-00Bedded 0-00Bedded 0-500Bedded
+1 Elective OT-Major 1 2 3
+3 Ophthalmology/ENT OT 1 1 1
+(Separate emergency OT for Obstetrics, Minor OT by side of Gynae. OT).
+--- Page 74 ---
+List of Drugs/Lab Reagents/Other Consumables and Disposables for
+DistrictHospitals
+The List of the drugs given under is not exhaustive and exclusive but has been provided for delivery of minimum
+assured services.
+16 Tab. Isoniazid + Thiacetazone 46 STI syndromic drug kit
+17 Tab. Furazolidone 47 Inj. Crystalline penicillin 5 lac unit
+--- Page 75 ---
+4 Tab. Tinidazole 300 mg 1 Inj. Dextrose 5% 500 ml bottle
+5 Tab. Chloroquinne/Hydry Chloriquinne 2 Inj. Dextrose 10% 500 ml bottle
+--- Page 76 ---
+20 Steroid + Antibiotic ear drops (OTEK AC plus ear
+drops) 17 Inj. Metoclopramide
+--- Page 77 ---
+25 Hydrochlorthiazide 12.5, 25 mg 33 Inj. Lignocaine Hcl 2%, 4%
+26 Warfarinsod5mg 34 Inj. Phenabarbitone 200 mg
+--- Page 78 ---
+17 Clotrimazole + Clindamicin 100 + 100 mg, 
+11 Cream Framyctin 1% 20 gm tube/100 gm Vaginal Tav.
+--- Page 79 ---
+1 Tab. Vit "A" & "D"  b) 5 ml
+2 Tab. Ascorbic acid 100 mg  c) 10 ml
+--- Page 80 ---
+22 Urine Bags 53 Anti Rabies Serum (ARS)
+23 Venflow 54 Coir Mattress
+--- Page 81 ---
+* This is not an exhaustive list for an emergency situation in any Sick Newborn Care Units. A stock of 1 set per bed per month should always be maintained
+in the unit
+--- Page 82 ---
+Capacity Building 4. Hospital Transportation Management
+trainingofallcadresofworkersatperiodicintervals 5. Hospital Security & Safety Management
+is an essential component of the IPHS for district
+6. Hospital Finance & Accounting Management
+hospitals. Both medical and paramedical staff should
+undergo continuing medical education (CME) at
+7. HospitalInfrastructure/equipmentMaintenance
+intervals. Management
+District hospitals also should provide the opportunity for
+8. Hospital housekeeping & General Upkeep
+the training of medical and paramedical staff working
+Management
+beprovisionfortakingtrainingfeedbackandassessing 11. Laundry Management
+training effectiveness.
+12. HospitalWasteManagement
+Quality Assurance and Quality ClinicalProcesses
+1. Outdoor Patient (OPD) Management
+Intensive Care)
+Quality of service should be ensured at all levels.
+3. Hospital Emergency and Disaster Management
+Standard treatment protocols for locally common
+diseases and diseases covered under all national 4. Maternity and Child Health Management
+programmes should be made available at all district
+hospitals. Hospital should develop and implement 5. Operation Theatre and CSSD Management
+standard operating procedures for the critical
+6. Hospital Diagnostic Management
+administrative and clinical processes. Relevant
+work instructions and clinical protocols should be 7. Blood Bank/Storage Management
+displayed at point of use. For proper monitoring and
+delivery of services District hospitals would develop 8. Hospital Infection Control Management
+and implement checklists for various processes ie.
+9. Data and Information Management
+Housekeeping Checklist, BMW Checklist, Surgical
+Safety Checklist etc. District Hospitals should prepare 10. HospitalReferralManagement
+themselves and try get certification/ Accreditation
+against prevalent standards like ISO, NABH, NABL, JCI 11. Pharmacy Management
+Administrative Processes
+Quality Control
+1. Patient Registration, Admission & Discharge
+InternalMonitoring
+a) Management Information System
+2. Hospital Stores & Inventory Management
+Hospital should collect data pertaining to performance 
+3. Procurement & Outsourcing Management of different departments and hospital as a whole.
+--- Page 83 ---
+A standard format for capturing key performance District Monitoring Committees formed under NRHM
+indicators is given in Annexure VII. This is only a shall monitor the upgradation of Hospitals to IPHS.
+suggestive format and States may modify it as per Annual Jansamvad may also be held as a mechanism of
+their requirement. These performance indictors shall monitoring.
+regularly be monitored and analyzed. The findings
+of MIS shall be discussed in meetings of Rogi Kalyan Monitoring of laboratory
+Samiti and hospital monitoring committee. Corrective
+and preventive actions shall be taken to improve the Internal Quality Assessment Program
+performance.
+b) Internal Audit
+RecordMaintenance
+Internal audit of the services available in the hospital
+should be done on regular basis (preferably quarterly). Computers have to be used for accurate record
+Findings of audit shall be discussed in meetings of maintenance and with connectivity to the District
+hospital monitoring committee and corrective and Health Systems, State and National Level.
+preventive action shall be taken. Internal audit shall
+be done through hospital monitoring committee.
+This shall comprise of civil surgeon/CMO, medical Statuary Compliance
+superintendent, deputy medical superintendent,
+departmental in charge, Nursing Administrator and Hospital shall fulfil all the statuary requirements 
+hospital manager. and comply to all the regulations issued by local
+bodies, state and union of India. Hospital shall
+c) Medical audit
+have copy of these regulations/acts. List of statuary 
+A medical audit committee shall be constituted in and regulatory compliances is given in the 
+the hospital. Audit shall be done on regular basis AnnexureVIII.
+(preferably monthly). Sample size for audit shall be
+decided and records of patients shall be selected
+randomly. Records shall be evaluated for completeness Rogi Kalyan Samities (RKS)/
+against standard content format, clinical management
+of a particular case. HospitalManagement
+Committee (HMC)
+d) Death review
+Review of the all mortality that occurs in the hospital
+Each district hospital should have a Rogi Kalyan
+shall be done on fortnightly basis. All maternal deaths
+Samiti/Hospital Management Committee with
+at hospital shall come under this preview. A facility
+involvement of PRIs and other stakeholders as per
+based maternal death review format is given in
+utilize the same for the improvement of service
+information exchange. These audits shall be carried
+rendered by the District Hospital. Regular meeting
+out by Rogi Kalyan Samiti of the hospital.
+of RKS should be ensured. Outsourcing of support
+services like Laundry, Housekeeping , Waste Disposal,
+Service/performance evaluation by independent deliverables and penalty clauses if service is not
+agencies delivered.
+--- Page 84 ---
+Citizen’s Charter the services available, user fees charged, if any, and a
+grievance redressal system. Citizen’s Charter always
+Each District hospital should display prominently a should be in local language. A modal citizen’s charter is
+citizen’s charter for the district hospital indicating givenasinAnnexureI
+--- Page 85 ---
+2. Access to services 3. Right of making decision regarding treatment
+4. Right for privacy and confidentiality
+This is a general hospital. It provides medical care to
+5. Right to religious and cultural freedom
+all patients who come to hospital. Emergency services
+6. Right for Safe and Secure Treatment
+are available 24 x 7 without any discrimination. The
+7. Right for grievance redressal
+management of this hospital is responsible for ensuring
+8. Right to Emergency Care
+the delivery of services.
+3. Standards of Services 5. General Information
+1. This is secondary care level multispecialty
+This hospital provide quality of service on the minimum
+hospital.
+assured services set by Indian Public Health Standards
+2. This hospital has
+(IPHS).
+a. ............... Beds
+4. Your Rights in the Hospital b. ............... Doctors
+1. Right to access to all the services provided by c. ................ Nurses
+the Hospital d. ............... Ambulances
+6. Services Available
+Multi Speciality OPD Indoor Treatment/Wards 4hrsEmergency MaternityServices
+service)............................................................................ ........................................................................................
+Location guide maps and directional signages have been ........................................................................................
+put up at strategic points in the hospital.
+AYUSH Services:
+8. Casualty & Emergency Services Homeopathic
+ All Emergency Services are available round the
+clock Medical Facilities Not Available:
+ specialist doctors are available on call from Neurosurgery
+resident doctors.
+………………………...............................................................
+ Medico legal services are available.
+ Referral Services to higher centre in case
+10. Diagnostic services
+facilities for treatment are not available in the
+hospital  List of tests available with charges are
+displayed at respective departments and
+ Round the clock ambulance services with basic
+Evening .....................pm to.................. pm.
+c. Haematology
+Various outpatient services available in the hospital are d. Cytology
+detailed below (as available):
+e. Histopathology including FNAC
+ent CAtscan
+skinandVD Colordopler
+--- Page 87 ---
+ Suggestions/Complaint boxes are also provided
+11. Indoor Patient Services
+at enquiry counter and........... in the hospital.
+There are following wards in the hospital  If we cannot, we will explain the reasons and
+the time we will take to resolve.
+Generalward Bedallocated BedAvailable
+patients.
+........................................................................................
+ Please help us in keeping the hospital and its
+surroundings neat and clean.
+IntensiveCareward
+ICu  Beware of Touts. If you find any such person in
+premises tell the hospital authorities.
+snCu
+Facilities for IPD patients  The Hospital is a “No Smoking Zone” and
+smoking is a Punishable Offence.
+1. All patients admitted in General Wards of the
+Hospital are treated free of cost.  Please cooperate with the hospital
+administration for normalizing the situation in
+2. Free diet 3 times a day as per requirement of
+3. 24 hour nursing services.
+suggestions. These may be addressed to the
+4. 24 hour availability of duty doctor. Medical Superintendent of the Hospital.
+--- Page 88 ---
+Annexure II
+HosPItAlWAsteMAnAGeMent
+Annexure II A : nAtIonAlGuIDelInesonHosPItAlWAste
+MANAGEMENT BASED UPON THE BIO-MEDICAL WASTE
+(MANAGEMENT & HANDLING) RULES, 1998
+Environment and Forest, Govt. Of India on 20th July, before transportation for disposal. These categories of
+1998. The guidelines have been prepared to enable each Bio-medical waste are mentioned as below:
+hospital to implement the said Rules, by developing
+Category No. 1- Human Anatomical Waste
+comprehensive plan for hospital waste management,
+in term of segregation, collection, treatment, This includes human tissues, organs, and body parts.
+transportation and disposal of the hospital waste.
+Category No. 2- Animal Waste
+Policy on Hospital Waste Management
+This includes animal tissues, organs, body parts,
+carcasses, bleeding parts, fluid, blood and experimental
+animal used in research; waste generated by veterinary
+management of all potentially infectious and hazardous
+hospitals and colleges: discharge from hospital and
+waste in accordance with the Bio-Medical Waste
+animal houses.
+laboratories, wastes from production of biological,
+Schedule of the Bio-Medical Waste (Management &
+toxins, dishes and devices used for transfer of cultures.
+Handling) Rules, 1998.
+Category No. 4- Waste sharps
+Municipal Authority.
+This includes waste generated form laboratory and
+The trolleys which are used to collect hospital waste
+washing, cleaning, housekeeping and disinfecting
+should be designed in such a way that there should
+9 Incineration ash Plastic Bag Black
+10 Chemical waste(solid) Plastic Bag Black
+--- Page 90 ---
+2. Transportation of Waste for Disposal Outside
+require pre-treatment (decontamination/
+The Hospital.
+disinfection) at the site of generation such as
+plastic and sharp materials, etc. should be a. Notwithstanding anything contained in
+labelled as given in Schedule III and IV of
+storageofWaste BMW, 1998.
+Storage refers to the holding of Bio-medical waste for Treatment of Hospital Waste (Please see
+a certain period of time at the site of generation till its
+Rule 5. Schedule V & VI)
+Transportation
+b. Attainment of prescribed temperatures in
+1. Transportation of Waste Within The Hospitals: both the chambers of incineration while
+incinerating the waste.
+a. Within the hospital, waste routed must
+be designated to avoid the passage of c. Not to incinerate PVC plastic materials.
+--- Page 91 ---
+Incineration: The incinerator should be It may be noted there are multiple options
+installed and made operational as per available for disposal of certain category of
+specifications under the BMW Rules, 1998 waste. The individual hospital can choose
+(schedule V) and an authorization shall the best option depending upon treatment
+be taken from the prescribed authority facilities available.
+shall be given before disposal.
+Waste (Management & Handling) Rules
+1998. In case of small hospitals, Joint ii. The affluent generated from the hospital
+facilities for incineration can be developed should conform to limits as laid down in
+depending upon the local policies of the the Bio-medical Waste (Management &
+Hospital and feasibility. The plastic Bags Handling) Rules, 1998 (Schedule V).
+made of Chlorinated plastics should not be iii. The liquid and chemical waste should
+incinerated. not be used for any other purpose.
+Personal Protection
+Autoclave and Microwave Treatment:
+Standards for the autoclaving and Hospital and health care authorities have to ensure
+Microwaving are also mentioned in the that the following personal protective equipment are
+Bio-medical Waste (Management & provided.
+--- Page 92 ---
+1. Gloves categoriesofpersonnelincludingadministrators
+to make them aware about safe hospital waste
+a. Disposablegloves
+management practices.
+4. Plastic Aprons. experienced trainers should be used. Hand on
+training about colour coded bags, categorization
+5. Special Foot wear, e.g., gum boots for Hospital
+and chemical disinfections can be given to
+waste Handler.
+Immunization against Hepatitis B and Tetanus shall be
+6. training should be interactive and should
+given to all hospital staff.
+include, demonstration sessions, Behavioural
+All the generators of Bio-medical waste should adopt science approach should be adopted with
+All the sanitation workers engaged in the handling and Management & Administration
+transporting should be made aware of the risks involved
+1. The Head of the Hospital shall form a
+in handling the Bio-medical waste.
+waste Management Committee under his
+first aid. Necessary investigations and follow up action the performance of the waste disposal. This
+as per requirement may be carried out. Committee should be responsible for making
+hospital specific action plan for hospital waste
+management and for its supervision, monitoring
+Reporting Accident & Spillages
+The procedure for reporting accidents (as per Form III of the bio-medical waste handlers.
+BMW Rules. 1998) should be followed and the records
+2. The Heads of each hospital will have to take
+should be kept. The report should include the nature authorization for generation of waste from
+of accidents, when and where it occurred and which appropriate authorities well in time as notified
+to the concerned authorities as per BMW
+2. Each and every hospital must have well planned rules format (Form II and Form III respectively)
+awareness and training programme for all (Please see pages 19 & 20 of BMW Rules).
+--- Page 93 ---
+register any mercury spills/leakages.
+jewellery should be removed at the time of
+handling mercury. After handling mercury, 3. Hospitals and health centres should work to
+hands must be carefully washed before eating create awareness among health workers and other
+or drinking. Appropriate personal protective stakeholders regarding the health and safety hazards
+vi. Limited patient movement/transportation for
+b. Microbial: Bacteria, virus, mold spores. essential purpose only.
+--- Page 96 ---
+Surgical safety check list in the operation theatre
+SignIn (Period before induction of Time Out (Period after induction & SignOut(Period from wound closure
+anesthesia) before surgical incision) till transfer of patient from OT room)
+ Patient has confirmed Confirm all team members have Nurse Verbally confirm with the team:
+ Identity introducedthemselvesbyname
+SignatureofSurgeon
+SignatureofNurse
+--- Page 98 ---
+Annexure V
+REFERRAL LABORATORY NETWORKS
+Referral Laboratory Network for Advanced diagnostic facilities
+IDSPLevel-4Labs IDSP Level – 5
+Labs
+Anthrax DRDe CMC, Vellore IGIB NICED, Calcutta BJMC nICD
+IVRI
+--- Page 100 ---
+DRDE,
+nICD
+--- Page 101 ---
+Annexure VI
+SPECIAL NEWBORN CARE UNIT (SNCU) AT 
+DIstRICtHosPItAl
+The SNCU at the district hospital is expected to provide 3. Special Newborn Care Ward: This is an
+the following services: additional 10 beds, where both the mother and
+the newborn can stay together for neonates
+6. Follow-up of high risk newborns.
+5. Newborn corner with facilities for neonatal
+7. Referral services.
+warmer and resuscitation at the labor room
+8. Immunization services.
+Special Newborn Care Units (SNCU) are a special
+newborn unit meant primarily to reduce the case fatality 7. Teaching and Training Room.
+among sick children born within the hospital or outside, 8. DayandNightShelter for mothers of out born
+including home deliveries within first 28 days of life. neonates with I.E.C. facilities e.g., T.V. with
+Audio- Video facilities.
+1. Main Special Newborn Care Unit: This should andautoclaving.
+have at least12 beds, which would cater to the 10. DutyRoom for doctors and Nurses.
+sickest child in the Hospital. It will have space
+11. Place for Promotion of Breast feeding and
+for nursing work station, Hand Washing and
+ Should be accessible from the main entrance of  Hand washing and gowning area within the
+MainsnCu
+the hospital.
+ Changing Room within the Main SNCU
+spacerequirement  Nursing Work Station within the Main SNCU
+ Washing, Drying and Autoclave room-150 sq.ft.
+from the SNCU. (there should be 3 divisions for the 3 functions).
+--- Page 103 ---
+Carpet Medium low Good Good High Publicareas
+Rubber High High Good Very good low Patient care areas
+--- Page 104 ---
+and early exposure to direct light may adversely affect 45 db.
+the development of other neurosensory systems.  Peak intensity should not be more than 80 db.
+--- Page 105 ---
+Entrance, R: Refrigerator, RW: Radiant Warmer, SC: Storage cabinet, W: Weghing scale, WB: Wash Basin WP: Window, WS: Work
+sta�on, Viewing window: Doctors’ office cum Teaching Room and Step-Down units are located on opposite side of the corridor.
+Plan
+for
+Purulia
+District
+Hospital
+Plan for Outborn Sick Newborn Care Unit, District Hospital, Purulia
+(Not to Scale)
+Available Pa�ent Care Area: 300 sq � Approx Ancilliary Area: sq � Approx
+ Preferably should have experience in accredited  Computer data entry operator.
+Level II unit.  Group D staff (2 per shift).
+--- Page 107 ---
+MAnAGeMentInFoRMAtIon
+SYSTEM (MIS) FORMAT
+HospitalMonthlyReportFormat-
+VolumeIndicators
+Name of the hospital:
+CS/CMS/CSI:
+Hospital Manager:
+Month & Year :
+Sl.No. Title Value
+(A) Hospital Statistics
+1 Total OPD Attendance
+1 (a) old
+2 (a) old
+2 (b) new
+3 totalIPDAdmissions
+4 BPL IPD admissions
+5 No. of Deaths
+6 No. of patients attended in Emergency
+13 No. Major surgeries Done
+(C)Maternal&ChildHealth
+14 No. of Normal Deliveries in Hospital
+15 No. of Normal Deliveries - (BPL Category)
+16 No. of C-Section Deliveries
+Total opd attendance
+IPD ATTENDANCE
+IPD/Admissions/Deaths/ Total  BPL Discharge Death Referred Absconding LAMA
+Referrals Admissions
+a MaleMedicalward
+b FemaleMedicalward
+j ICu
+k nICu
+--- Page 109 ---
+l ent
+m BURN Ward
+o Isolation Ward
+total
+PerformanceIndicators
+Sl.No. Title Metric How Value/Details
+1 Bed occupancy Rate Rate Total Patient Bed Days ÷ (Functional Beds in
+(BOR) Hospital × Calendar Days in month) × 100 Bed
+Patient days- Sum of daily patient census for
+whole month
+Death, LAMA, absconding)
+4 lAMARate Rate/1000Adm Total No. of LAMA cases × 1000 ÷ Total No. of
+Admissions
+5 Nurse to Bed ratio Ratio Total No. of Nurses ÷ Total
+Hospital Beds
+(B)Dispensary
+6 numberofdrugsexpired number Number (volume and type)
+10 Anaesthesia related numbers Count
+mortality
+--- Page 110 ---
+14 Infant Mortality (less than numbers No. of infant dying under one year of age
+one year)
+15 Percentage of mothers percent no. of mothers leaving hospital in less than 48
+leaving hospital in less hrs of delivery x 100 ÷ Total No. of delivery
+than 48 hrs.
+16 Percentage of mothers Percent No of institutional deliveries, receiving JSY
+(E)BloodBank
+17 PercentageofDemand numbers No. of Units issued x 100 ÷ No. of Units
+met by Blood Bank Demanded by the hospital
+(F)LaboratoryServices
+18 Validation by external numbers Number of validation per month
+d. Broken seats & tiles
+e. Waterlogging
+--- Page 111 ---
+Laundry services Total no of bed sheets washed in a month/
+Patient bed days in a month
+(I) HOSPITAL INFECTION CONTROL
+26 numberofCulture number Number of Culture Surveliance with details of
+survelianceconducted departments in which they are conducted.
+31 Total No. of guards number Count
+available per day
+--- Page 112 ---
+Suggesti ons Received
+37 Waiting time for Inminutes Survey
+OPD Consultation
+38 Waiting time at Inminutes Survey
+Dispensary
+40 Number of RKS meeting number Count
+held in the month
+100 Indian Public Health Standards (IPHS): Guidelines forDIstRICtHosPItAls
+--- Page 113 ---
+47 Any other Major Details Attach details if any
+events/Remarks
+Indian Public Health Standards (IPHS): Guidelines forDIstRICtHosPItAls 101
+--- Page 114 ---
+SEISMIC SAFETY GUIDELINES
+Seismic safety of non-structural  iii) Hazard survey and prioritization.
+elements of Hospitals/Health facility iv) Reducing non-structural hazards.
+ Health Facility/Hospital should remain intact and Step I: Understanding Earthquakes and
+functional after an earthquake to carry on routine
+Safety requirements
+after an earthquake.
+ The structural elements of a building carry the
+ Hospital accommodates large number of patients weight of the building like columns, beams,
+who cannot be evacuated in the event of slabs, walls, etc.
+earthquake.
+ The Non-structural elements do not carry
+ Hospitals have complex network of equipment weight of the building, but include windows,
+specialised furniture, ducting, wiring, electrical,
+doors, stairs, partition and the building contents:
+mechanical fittings which are vulnerable due to
+furniture, water tank, hospital equipment,
+medical equipment, pharmacy items and basic
+ The Non-structural element may value very high installation like water tanks, medical gases,
+from 80% to 90% incase of Hospital unlike office pipelines, air conditioning, telecommunications,
+buildings due to specialized medical equipment. electricity etc.
+ Even if building remains intact, it may be rendered
+non-functional due to damage to equipment, Step II: Earthquakes hazard identification in
+pipelines, fall of partitions and store material, etc. the hospital
+ While the safety of building structure is the duty of
+ Tall, narrow furniture like cupboards can fall on
+and block exits and obstruct evacuation.
+ii) Earthquake Hazard Identification in the
+hospital.  Pipes can break and disrupt water supply.
+--- Page 116 ---
+This involves systematic survey and categorisation of all
+the help of structural engineers.
+hazards in each area of the hospital and action thereof.
+3. To secure the furnishings and equipment to Hospital/health facility should have a Committee
+the walls, columns or the floors with help of dedicated to undertake this task and monitor on
+engineers and technicians. continuous ongoing basis.
+10 Indian Public Health Standards (IPHS): Guidelines forDIstRICtHosPItAls
+--- Page 117 ---
+Name and Address of facility: within 42 days of delivery
+........................................................................................ IV. Days since delivery/abortion:
+Block: .............................................................................. V. Date and time of admission:
+District: ..................... State:.......................... VI. Date/Time of death:
+3. Admission at Institution Where Death Occurred or from Where it was Reported;
+I. Type of facility where died:
+PHC 24 x 7 PHC sDH/rural District MedicalCollege/ Private PvtClinic Other
+Hospital Hospital tertiary Hospital Hospital
+--- Page 118 ---
+II.Stage of pregnancy/delivery at admission:
+Abortion Ectopic pregnancy notinlabour Inlabour Postpartum
+III. Stage of pregnancy/delivery when died:
+IV. Duration of time from onset of complication to admission:
+V.Condition on Admission:
+stable unconscious serious Brought dead
+VI. Referral history:
+Referred from another centre ? How many centres? Type of centre?
+4.AntenatalCare
+Specific medical surgicalprocedures rescuscitation procedures undertaken
+7.CauseofDeath
+--- Page 119 ---
+Note: To facilitate the investigation, for detailed
+Questions refer to annexures on FBMDR.
+Indian Public Health Standards (IPHS): Guidelines forDIstRICtHosPItAls 10
+--- Page 120 ---
+ESR : Erythrocyte Sedimentation Rate OT : Operation Theatre
+EVRC : Enterovirus Research Centre PMR : Physical Medicine and Rehabilitation
+FRU : First Referral Unit PNC : Post Natal Care
+HSADL : High Security Animal Diseases Laboratory POL : Petrol Oil and Lubricant
+ICTC : Integrated Counselling and Testing Centre PPH : Post Partum Haemorrhage
+RCH : Reproductive & Child Health
+IGIB : Institute of Genomics and Integrative Biology
+RKS/HMC : Rogi Kalyan Samiti/Hospital Management
+IVRI : Indian Veterinary Research Institute
+Committee
+IUCD : Intra-urine Contraceptive Devise
+JE : Japanese Encephalitis SOPs : Standard Operating Procedures
+KEM : King Edmund Memorial Hospital STM : School of Tropical Medicines
+LAMA : Left Against Medical Advice TENS : Transcutaneous Electrical Nerve Stimulation
+LTs : Laboratory Technicians VCRC : Vector Control Research Centre
+--- Page 121 ---
+ReFeRenCes
+1. Indian Standard Basic Requirement for Hospital 4. Indian Public Health Standards (IPHS) for
+Planning; Part 2 Upto 100 Beded Hospital, Community Health Centres; Directorate General
+Bureau of Indian Standards, New Delhi,  of Health Services, Ministry of Health & Family
+January, 2001. Welfare, Govt. of India.
+2. Rationalisation of Service Norms for
+5. Population Census of India, 2001; Office of the
+Secondary Care Hospitals, Health & Family
+Registrar General, India.
+Welfare Department, Govt. of Tamil Nadu.

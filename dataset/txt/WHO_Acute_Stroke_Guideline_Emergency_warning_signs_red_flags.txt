@@ -1,0 +1,204 @@
+======================================================================
+  Topic: Emergency warning signs (red flags)
+======================================================================
+  Source Document: Clinical Guideline of Acute Stroke Management
+  Source: WHO
+  Document URL: https://extranet.who.int/ncdccs/Data/MNG_D1_1.%20Clinical%20guideline%20of%20Acute%20Stroke%20.pdf
+  Keywords: emergency, red flag, warning sign, life-threatening, critical, urgent, danger, emergency department, triage, red flags, escalation, immediate, critical care
+  Extracted: 2026-07-21 07:24:30
+======================================================================
+
+B. Management of Ischemic Stroke 8-20
+B.1. Evaluation and management of acute stroke
+B.1.1. Orders and steps of emergency medical services
+B.1.2. Referral and patient transfer
+B.1.3. Emergency room management of Acute Stroke
+B.1.4. Diagnosis of Stroke
+B.1.5. Treatment decisions by stroke team
+DWI diffusion-weighted imaging
+ECG electrocardiography
+ED emergency department
+EEG electroencephalography
+EMS emergency medical service
+FLAIR fluid attenuated inversion recovery
+ICA internal carotid artery
+improve outcome, but the time available for treatment is limited. Healthcare providers, hospitals,
+and communities must develop systems to increase the efficiency and effectiveness of stroke
+care. The “7 D’s of Stroke Care”— detection, dispatch, delivery, door (arrival and urgent triage in
+the emergency department [ED]), data, decision, and drug administration — highlight the major
+steps in diagnosis and treatment and the key points at which delays can occur.
+The goal of stroke care is to minimize brain injury and maximize patient recovery. The
+community-oriented “Stroke Chain of Survival” that links actions to be taken by patients, family
+members, and healthcare providers to maximize stroke recovery are the following:
+- Rapid recognition and reaction to stroke warning signs;
+- Rapid emergency medical services (EMS) dispatch;
+- Rapid EMS system transport and hospital pre-notification;
+- Rapid diagnosis and treatment in the hospital;
+I60-I60.9: Subarachnoid Hemorrhage
+A.3. Users of this Guideline
+The guidelines would be used by personnel of Emergency Aid, Stroke Units, Neurological Clinics
+and Neurosurgery and Rehabilitation specialists.
+A.4. Objective
+These guidelines are directed to emergency room personnel sand stroke specialists for
+management of acute ischemic stroke, TIAs, Intracerebral and subarachnoid hemorrhages and
+their prevention in the modern era.
+Goals for management of patients with suspected stroke algorithm
+Recognition of stroke symptoms
+Emergency medical service:
+- Support ABC; give oxygen if needed by nasal cannula
+- Perform pre-hospital assessment of stroke
+- Notification to the receiving hospital
+- Check blood sugar if possible
+Arrival to Emergency
+department: 10min
+Immediate general assessment and stabilization:
+- Assess ABC and vital signs
+- provide oxygen if hypoxemic
+- Activate stroke team
+Aft er arrival to
+- Order Immediate brain CT scan
+- Obtain 12-lead ECG
+E mergency
+depa rtment: 25min
+Immediate neurological assessment by stroke team or specialist of stroke:
+- Review patient history
+- Establish symptomsonset
+thrombolysis? candidate
+After arrival to
+Emergency
+depart ment: 60min Candidate
+1 0 11 - Start general stroke treatment
+Any patient suspected of having a stroke should be transported as quickly and safely as
+possible to the nearest hospital with staff experienced in acute stroke management and
+emergency brain imaging. The emergency aid to the stroke patients can be taken in a
+short time in following orders:
+• Pre-hospital recognition stroke symptoms;
+• Transportation to the hospital with stroke unit;
+• Evaluation of general condition and neurological status of patients in stroke unit;
+• Immediate clinical and neuroimaging diagnosis;
+• Immediate starting of general and specific appropriate treatment;
+Step 1: Identify signs of a possible stroke
+Step 2: Call 103 immediately (activate EMS system)
+This is an important step because EMS responders can transport the patient to a hospital that
+provides acute stroke care and notify the hospital that the patient is coming. The hospital staff
+stroke victims are driven to the ED by family members or friends.
+Step 3. Emergency medical service assessments and actions
+Table 1. EMS personnel assessments and actions
+Assessments Actions
+symptoms, time zero is the last time
+the patient was seen to be normal
+Consider triage at a stroke center, if possible Transport the patient quickly.
+Assess neurologic status while the patient is being Bring a family member or witness to
+transported confirm time zero
+--- Page 13 ---
+B.1.3. Emergency management in the Emergency Department (ED)
+Time goal: 10 min
+Step 4: Within 10 minutes of the patient's arrival in the ED, take the following actions
+Obtain a 12-lead ECG and assess for arrhythmias.
+Do not delay the CT scan to obtain the ECG. The ECG is taken to identify a recent or ongoing
+acute MI or arrhythmia (such as atrial fibrillation) as a cause of embolic stroke. Life-threatening
+arrhythmias can happen with or follow a stroke.
+B.1.4. Diagnosisof stroke
+--- Page 14 ---
+Table 6. Emergency diagnostic tests in acute stroke patients
+In all patients
+1 Brain Imaging: CT or MRI
+B.1.6. Treatment of Ischemic Stroke
+B.1.6.1. General stroke treatment
+The term “general treatment” refers to treatment strategies aimed at stabilizing the critically
+ill patient in order to control systemic problems that may impair stroke recovery; the
+management of such problems is a central part of stroke treatment. General treatment
+• Alteplase (actilyse) 0.9 mg/kg, with 10% of the dose given as a bolus followed by
+a60 min infusion, maximum dose is 90 mg;
+• Patient should be admitted to stroke unit or emergency department with a skilled
+care facility and close observation unit;
+• Neurological examination should be repeated during rt-PA infusion in every15
+• CT scan to detect possible bleeding for any patient with neurological worsening
+after administration of rt-PA;
+• Management life-threatening hemorrhagic complications by (1) discontinuing
+ongoing infusion of rt-PA, (2) obtaining blood samples for coagulation testing, (3)
+obtaining surgical consultation as needed and (4) implementation of other
+brain and it most commonly caused by arterial hypertension and subsequent small vessel
+disease and amyloid angiopathy (primary ICH) or by vascular malformation (secondary ICH).
+The clinical signs of ICH range from asymptomatic bleeding to sudden death. Immediate stages
+are:
+• Mild to severe head ache
+progression of symptoms and impaired consciousness occur more often after ICH.
+C.1. Diagnosis of ICH
+• ICH is a medical emergency of the highest degree with frequent early neurological
+deterioration or death. Vomiting, early change in level of consciousness and high
+elevation of blood pressure in a patient with acute stroke suggest ICH.
+A focal neurologic deficit referable to
+signs of brain
+the hem orrhage with minimal signs Surgical Consider immediate cerebral stem
+of brain stem dysfunction but a candidate? angiography and surgical compression or
+moderat e to large lesion on CT scan treatment deterioration
+functions The risk of stroke its complications and mortality is directly
+related to the degree of hypertension
+Immediate and accurate Needed assessment of severity of speech and motor
+neurologic examination impairments by NIH and NINDS scale, and unconsciousness by
+GCS
+C.2.1. Airway and Oxygenation
+Although intubation is not required for all patients, airway protection and adequate ventilation are
+critical. Patients who exhibit a decreasing level of consciousness or signs of brain stem
+dysfunction are candidates for aggressive airway management. Intubation should be guided by
+imminent respiratory insufficiency rather than an arbitrary cutoff such as a specific Glasgow
+• Non-aneurysmal SAH, mostly in the perimesencephalic cisterns - 10%
+D.1. Manifestations and Diagnosis of SAH
+• SAH is a medical emergency that is frequently misdiagnosed. A high level of suspicion
+for SAH should exist in patients with acute onset of severe headache.
+• CT scanning for suspected SAH should be performed, and lumbar puncture for analysis
+V 6-3 Present or absent V Deep coma
+Management algorithm 1
+Sudden severe headache, Urgent CT scan
+nauseas, vomiting, (noncontrast)
+unconscious, meningismus,
+CVS, RS, fluid balance (intravenous 0.9%
+NaCl) and ICP managing
+- If GCS<8 urgent intubation, central vein
+and arterial catetherization Conservative therapy In 1-3 grade if
+- Neurosurgeon consult in 4-5 gradeif patient condition
+- If there is slight focal neurologic improve till 1-3 grade is stable urgent
+symptoms  manage pain (Fentanyl, in first 3 days urgent surgery
+50mcg/1сс, st), if sedation needs Propofol surgery
+perfusion
+--- Page 33 ---
+• Hyperventilation: Hypocarbia causes cerebral vasoconstriction. Reduction of cerebral blood
+flow is almost immediate, although peak ICP reduction may take up to 30 minutes after pCO
+is changed. Reduction of pCO to 35–30 mm Hg, best achieved by raising ventilation rate at
+constant tidal volume (12–14 mL/kg), lowers ICP 25% to 30% in most patients. Failure of
+with coughing, straining, suctioning, or "bucking" the ventilator. Nondepolarizing agents, such
+as vecuronium or pancuronium, with only minor histamine liberation and ganglion-blocking
+effects, are preferred in this situation. Patients with critically elevated ICP should be
+pretreated with a bolus of a muscle relaxant before airway suctioning. Alternatively, lidocaine
+may be used for this purpose.
+consciousness after acute SAH.
+Management of Seizures
+• The administration of prophylactic anticonvulsants may be considered in the immediate
+post-hemorrhagic period
+• The routine long-term use of anticonvulsants is not recommended but may be
+50ml/hr.
+• Avoid quick correction of sodium level in hyponatremia (during 24hours ≤20mEq/lor 1,5-
+2mEq/l/hr) , to avoid potential danger of central pontinemyelinolysis (CPM) with rapid
+correction.
+E.2. Prevention and management of other complications in Strokes
+• Provide educational programs to increase awareness of stroke at the population level;
+• Provide educational programs to increase stroke awareness among professionals
+(paramedics/emergency physicians);
+• Provide a community awareness for prevention of stroke and urgent referral to
+emergency medical service if stroke occurs;
+• Blood pressure should be checked regularly. It is recommended that high blood
+pressure should be managed with lifestyle modification and individualized
+indications to CEA, stenosis at a surgically inaccessible site, re-stenosis after earlier
+CEA, and post-radiation stenosis. Patients should receive a combination of
+clopidogrel and aspirin immediately before and for at least 1 month after stenting;
+• It is recommended that endovascular treatment may be considered in patients with
+symptomatic intracranial stenosis;
+stroke patients (3rdlevel) district hospitals (1st level)
+(2nd level)
+Emergency medical Transport the patient Transport the patient Transport the
+service quickly to stroke unit or quickly to patient to primary
+(Recognize the emergency department neurological or care unit
+signs of stroke using emergency
+the “Face-Arm- department
+Speech Test)

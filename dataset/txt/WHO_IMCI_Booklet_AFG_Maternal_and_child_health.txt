@@ -1,0 +1,755 @@
+======================================================================
+  Topic: Maternal and child health
+======================================================================
+  Source Document: IMCI - Integrated Management of Childhood Illness (Booklet)
+  Source: WHO
+  Document URL: https://platform.who.int/docs/default-source/mca-documents/policy-documents/operational-guidance/AFG-MN-62-01-OPERATIONALGUIDANCE-2015-eng-IMCI-Booklet.pdf
+  Keywords: maternal, pregnancy, antenatal, postnatal, child, paediatric, neonatal, newborn, infant, IMCI, obstetric, gynecological, prenatal, perinatal
+  Extracted: 2026-07-21 07:25:16
+======================================================================
+
+--- Page 1 ---
+INTEGRATED MANAGEMENT OF CHILDHOOD ILLNESS
+SICK CHILD
+AGE 2 MONTHS UP TO 5 YEARS
+ASSESS AND CLASSIFY THE SICK CHILD TREAT THE CHILD, continued
+UNICEF
+MoH
+Check for General Danger Signs ..................................... 2
+Then Ask About Main Symptoms: Plan A: Treat Diarrhoea at Home ............................ 12
+Does the child have cough or difficult breathing? ................ 2 Plan B: Treat Some Dehydration with ORS ............. 12 SICK YOUNG INFANT
+Does the child have diarrhoea? ....................................... 3 Plan C: Treat Severe Dehydration Quickly .............. 13
+AGE BIRTH UP TO 2 MONTHS
+Does the child have fever? ............................................. 4
+Classify malaria ..................................................... 4
+Classify measles .................................................... 4 Immunize Every Sick Child, As Needed .................... 13 ASSESS, CLASSIFY AND TREAT THE SICK YOUNG INFANT
+Does the child have an ear problem? ............................... 5
+Then Check for Malnutrition and Anaemia ....................... 6
+Assess, Classify and Identify Treatment
+Then Check the Child’s Immunization, Vitamin A Give Follow-up Care
+supplementation and Deworming Status ........................ 6
+Check for Possible Bacterial Infection ............................................ 22
+Assess Other Problems ................................................... 6 Pneumonia ............................................................. 14
+Then ask: Does the young infant have diarrhoea? .......................... 23
+Persistent Diarrhoea ............................................... 14
+Then Check for Feeding Problem or Low Weight ........................... 24
+Dysentery ............................................................... 14
+Then Check the Young Infant’s Immunization Status ...................... 25
+TREAT THE CHILD Malaria (Low or High Malaria Risk) ......................... 15
+Assess Other Problems .................................................................. 25
+Fever-Malaria Unlikely (Low Malaria Risk) .............. 15
+Teach the Mother to Give Oral Drugs at Home Measles with Eye or Mouth Complications .............. 15 Treat the Young Infant and Counsel the Mother
+Ear Infection ........................................................... 16
+Oral Antibiotic............................................................ 7 Pallor ...................................................................... 16
+Oral Antimalarial ....................................................... 8 Very Low Weight .................................................... 16 Oral Antibiotic ................................................................................. 26
+Paracetamol .............................................................. 8 Intramuscular Antibiotics ................................................................ 26
+Vitamin A .................................................................. 8 To Treat Diarrhoea, See TREAT THE CHILD Chart .................. 12-13
+Iron ........................................................................... 8 COUNSEL THE MOTHER Immunize Every Sick Young Infant ................................................. 27
+Mebendazole ............................................................ 8 Treat Local Infections at Home ....................................................... 27
+Correct Positioning and Attachment for Breastfeeding .................... 28
+Food
+Teach the Mother to Treat Home Care for Young Infant ........................................................... 28
+Assess the Child’s Feeding ..................................... 17
+Local Infections at Home
+Feeding Recommendations .................................... 18
+Give Follow-up Care for the Sick Young Infant
+Treat Eye Infection withTetracycline Eye Ointment.... 9 Counsel About Feeding Problems........................... 19
+Dry the Ear by Wicking .............................................. 9 Local Bacterial Infection ................................................................. 29
+Give These Treatments in Clinic Only Advise the Mother When to Return to RECORDING FORMS
+Health Worker ......................................................... 20
+Intramuscular Antibiotic ........................................... 10 SICK YOUNG INFANT .................................................. 31
+Quinine for Severe Malaria ...................................... 10 Counsel the Mother About SICK CHILD .................................................................... 33
+Prevent Low Blood Sugar ........................................ 11
+Her Own Health ........................................................... 21
+Treat Convulsing child with diazepam ..................... 11 MALARI RISK ...................................................................................... 34
+WEIGHT FOR AGE CHART ............................................ on back cover
+--- Page 2 ---
+ASSESS AND CLASSIFY THE SICK CHILD
+1) ASK THE MOTHER WHAT THE CHILD’S PROBLEMS ARE
+Determine if this is an initial or follow-up visit for this problem—
+If initial visit assess as follows; if a follow-up for this problem go to follow-up
+manage the airway
+ASK: ►If cough or sore throat give Ampicillin & T G RE en A t T a M m E ic N in T and refer
+ Child is unable to drink or breastfeed VERY SEVERE DISEASE ►If diarrhea, hydrate (Plan C)(U, rgernet pares-rsefeersrasl t reaatmnednt s airfe in cbohldi lpdri nt.)d id not
+ Child vomits everything respond to hydration, refer
+ Child had convulsions If YES ►If fever give quinine (if malaria endemic), Ampicillin, Gentamicin
+LOOK:
+and Paracetamol ( If fever 38.5 C or more)
+ Child is lethargic or unconscious
+► Treat the child to prevent low blood sugar
+ Child is convulsing now
+►If severe malnutrition give Vit A and refer
+3) IF NO DANGER SIGNS ASSESS COUGH, FEVER, DIARRHOEA, THROAT/EAR PROBLEM:
+Does the child have cough or difficult breathing? If yes...
+►Give first dose Ampicillin & Gentamicin
+ASK How many days? Stridor or chest indrawing SEVERE ►Treat wheeze if present treat with aerosolized salbutamol
+Fast breathing: 2 to 12 months old 50 or more breaths each minute
+12 to 59 months old 40 or more breaths each minute
+*If referral is not possible, manage the child as described in Integrated Management of Childhood Illness, Treat the Child, Annex: Where Referral Is Not Possible, and WHO guidelines for inpatient care.
+--- Page 3 ---
+Does the child have diarrhoea? If yes...
+► Give fluid for severe dehydration (Plan C). OR
+LOOK Two of the following signs: If child also has another severe illness:
+- Refer URGENTLY to hospital & tell mother to give frequent
+Yes  Lethargic or unconscious SEVERE sips of ORS & breastmilk on the way.
+If child has sunken eyes?  Sunken eyes Yes DEHYDRATION ►If cholera exists in your area & child is 2 years or older give
+ Child unable to drink or drinks poorly antibiotic for cholera.
+If child lethargic or unconscious
+ Skin pinch goes back very slowly ►Give Zinc after rehydration
+If skin pinch is slow or very ►Give fluid and food for some dehydration (Plan B).
+Two of the following signs: ►If child also has a severe classification:
+slow?
+Yes  Restless, irritable SOME - Refer URGENTLY to hospital & tell mother to give
+if child drinks poorly or eagerly/  Sunken eyes Yes DEHYDRATION frequent sips of ORS & breastmil on the way.
+►Follow-up in 2 days if not improving
+thirsty  Child drinks eagerly, thirsty ►Give Zinc
+ Skin pinch goes back slowly
+►Advise mother when to return immediately.
+►Give fluid and food to treat diarrhoea at home (Plan A).
+Ask/look If child is irritable or Not enough signs to classify as some or NO ►Advise mother when to return immediately.
+restless severe dehydration Yes DEHYDRATION ►Give Zinc
+►Advise the mother on feeding a child who has PERSISTENT
+PERSISTENT DIARRHOEA.
+ASK if diarrhea more than 14 Diarrhea for more than 14 days DIARRHOEA ►Give Zinc, folic acid & Vitamin A
+--- Page 4 ---
+Does the child have fever? If yes...
+(by history or feels hot or temperature 37.5°C** or above)
+►Give quinine for severe malaria (first dose) in malaria endemic area
+Check stiff neck VERY SEVERE ►Give first dose of Ampicillin & Gentamicin
+Yes FEBRILE ►Feed child with breastmilk or sugar water to prevent low blood sugar
+DISEASE ►Give one dose of paracetamol in clinic for high fever (38.5°C or above).
+►Refer URGENTLY to hospital.
+ASK if child had measles in last 3 ►Give Vitamin A, if hasn’t received does of vitamin A during last 3 months
+months ►Give first dose of Ampicillin & Gentamicin.
+LOOK for measles (Generalized Clouded cornea or SEVERE ►If clouding of the cornea or pus draining from the eye, apply tetracycline eye
+Yes MEASLES*** ►Refer URGENTLY to hospital.
+or red eyes) if yes:
+►Advise the mother to continue feeding the child.
+►Give Vitamin A if child has not received it within 3 months
+Eye infection or
+LOOK for ►If pus draining from the eye, treat eye infection with tetracycline eye
+- clouded cornea Yes small mouth ulcers Yes MEASLES WITH ointment.
+- mouth ulcers EYE OR MOUTH ►If mouth ulcers, treat with gentian violet.
+- eye infection COMPLICATIONS*** ►Advise the mother to continue feeding the child.
+► Follow-up in 2 days.
+No Simple measles now
+or in last 3 months Yes Simple Measles now ►Give Vitamin A if child has not received it within 3 months
+or within last 3 ►Counsel the mother to continue feeding the child
+months ►Follow-up in 2 days if no improvement
+DECIDE if high or low malaria risk
+--- Page 5 ---
+4) Does the child have an ear problem? If yes….
+►Give first dose of an antibiotic ( Ampicillin + Gentamicin) .
+Ask if there is ear pain Tender swelling behind ear Yes MASTOIDITIS ►Give first dose of paracetamol for pain.
+Pus draining from ear longer than 14 days Yes CHRONIC EAR ►Follow-up in 5 days.
+INFECTION
+5) Does the child have a throat problem? If yes...
+ASK if there is throat pain ►Give Amoxicillin for 5 days
+Throat pain and 2 of the following:
+6) Check for malnutrition
+►Give Vitamin A.
+LOOK FOR  Visible severe wasting OR SEVERE ►Treat child to prevent low blood sugar
+ Oedema of both feet. Yes MALNUTRITION ►Refer URGENTLY to hospital.
+ Visible wasting
+►Assess the child`s feeding and counsel the mother on feeding
+- If feeding problem, follow-up in 5 days
+ Oedema of both feet
+►Advise mother when to return immediately
+ Very Low weight for age Yes VERY LOW ►Follow-up in 30 days
+WEIGHT ►Give mebendazole if child is 1 year or older and has had no mebendazole within last 6 months.
+ Determine weight for age ►If Very low weight for age, follow-up in 30 days.
+ Not very low weight for age
+and no other signs of Yes ►If child is less than 2 years old, assess the child’s feeding and counsel the mother on feeding
+NOT VERY LOW - If feeding problem, follow-up in 5 days.
+malnutrition. WEIGHT
+7) Check for anemia
+SEVERE
+Yes
+ANAEMIA
+► Refer URGENTLY to hospital
+LOOK FOR  Severe palmar pallor
+►Assess the child`s feeding and counsel the mother on feeding - If feeding problem, follow-up in 5 days.
+ Palmar pallor
+►Give Iron
+►Give oral antimalarial if high malaria risk
+Is it some or severe?  Some palmar pallor Yes
+ANAEMIA ►Deworm if child has not received mebendazole within the last 6 months (only if child is 1 year or older)
+►Advise mother when to return immediately ►Follow-up in 14 days
+ No palmar pallor
+Yes ► If child is less than 2 years old, assess the child’s feeding and counsel the mother on feeding
+NO ANEMIA - If feeding problem, follow-up in 5 days.
+8) Check immunizations (for 2-23 months), Vitamin A and de-worming status (for all 2-59 months)
+AGE VACCINE
+If age 2-23 months: Birth BCG OPV-0 VITAMIN A • Is child age 6 months or older? DEWORMING For a child 1 year or older who has not received a
+IMMUNIZATION SCHEDULE: 6 weeks Penta-1 OPV-1 SUPPLEMENTATION STATUS deworming drug in the last 6 months give
+1 1 0 4 w w e e e e k k s s P P e e n n t t a a - - 2 3 O O P P V V - - 2 3 STATUS: • H th a e s p c r h e il v d io r u e s c e 6 iv m ed o n v th it s a ? m in A in Mebendazole one dose.
+--- Page 7 ---
+TREAT THE CHILD
+CARRY OUT THE TREATMENT STEPS IDENTIFIED ON
+THE ASSESS AND CLASSIFY CHART
+2 months up to 4 months (4 - <6 kg)
+1/2 1/2 1/4
+► Determine the appropriate drugs and dosage for the child’s age or
+weight. 4 months up to 12 months (6 - <10 kg) 1 1 1/2
+12 months up to 5 years (10 - 19 kg)
+► Tell the mother the reason for giving the drug to the child. 1 1 1
+► Explain carefully how to give the drug ►FOR DYSENTERY:
+Give antibiotic recommended for Shigella for 5 days.
+SECOND-LINE ANTIBIOTIC FOR SHIGELLA: METRONIDAZOLE
+► Explain that all the oral drug tablets or syrups must be used to finish CIPROFLOXACIN COTRIMOXAZOLE METRONIDAZOLE
+the course of treatment, even if the child gets better. Give two times daily for 5 (trimethoprim + ط Give three times daily for 5 days
+days sulphamethoxazole)
+ط Give two times daily for 5 days
+► Watch the mother practise measuring a dose by herself 12 months up to <3 years 1
+(10 - <14 kg) 1/2
+► Ask the mother to give the first dose to her child 3 years to 5 years 1
+(14-19 kg) 1
+► Label and package the drug ►FOR CHOLERA:
+SECOND-LINE ANTIMALARIAL: QUININE 2 months up to 6 months (4 - <6 kg) NONE NONE
+► FOR CHLOROQUINE: 6 months up to 12 months (6 - <10 kg) 1/2 TABLET 1/4 TABLET
+ Explain to the mother that she should watch her child carefully for 30 minutes after giving a dose of chloroquine. If the
+12 months up to 5 years (10 - <19 kg) 1 TABLET 1/2 TABLET
+child vomits within 30 minutes, she should repeat the dose and return to the clinic for additional tablets.
+ Explain that itching is a possible side effect of the drug, but is not dangerous.
+► FOR SULFADOXINE + PYRIMETHAMINE: Give single dose in clinic.
+AGE or WEIGHT (150 mg base) (50 mg base per 5 ml) (500 mg sulfadoxine  Give mother two doses to give at home: one next day, one on day 14.
+DAY 1 DAY 2 DAY 3 DAY 1 DAY 2 DAY 3 +25 mg pyrimethamine) ► For severe malnutrition, give one dose before referral to hospital.
+2 months up to 12 months 1/2 1/2 1/2 7.5 ml 7.5 ml 5.0 ml 1/2 ► For vitamin supplementation for a child 6 months or older who receive no vitamin A within the last
+(4 - <10 kg) 6 months, give first dose in clinic
+12 months up to 3 years 1 1 1/2 15.0 ml 15.0 ml 5.0 ml 1 ► For persistent diarrhea, give one dose
+ For Diarrhea give one dose daily for 10 days.  For persistent diarrhoea, give 1 tablet for 14 days
+1 mg/day ► Give one dose of mebendazole if
+AGE ZINC TAB 20mg  child is 1 year of age or older, and
+ the child has had none in the last 6 months
+Up to 6 months 0.5 tablet   mg if the child is less than 2 years
+ 500 mg if the child is 2years of age or older
+6 months up to 5 years 1 tablet
+► Check the mother’s understanding before she leaves the clinic.
+ Roll clean absorbent cloth into a wick.
+ Place the wick in the child’s ear.
+ Remove the wick when wet.
+► Treat Eye Infection with Tetracycline
+► Clean both eyes 3 times daily.
+ Wash hands. ► Treat the mouth ulcers twice daily
+ Ask child to close the eye.
+ Use clean cloth and water to gently wipe away pus.  Wash hands
+ Wash the child’s mouth with clean soft, wet cloth with salt wrapped around the finger
+► Then apply tetracycline eye ointment in both eyes 3 times daily.  Paint the mouth with half-strength gentian violet
+ Wash hands again
+ Ask the child to look up.
+ Squirt a small amount of ointment on the inside of the lower lid.
+ Wash hands again. ► Soothe the Throat & Cough
+► Treat until redness is gone.  Safe remedies to recommend as needed:
+► Do not use other eye ointments or drops, or put anything else in the eye. - Breastmilk for exclusively breastfed infant.
+- warm soup, sweet tea, warm water, milk with bee honey, khatmi, zard choba
+ Harmful remedies to discourage:
+--- Page 10 ---
+GIVE THESE TREATMENTS ONLY IN CLINIC ► Intramuscular Antibiotic
+FOR CHILDREN BEING REFERRED URGENTLY WHO CANNOT TAKE AN ORAL ANTIBIOTIC:
+► Explain the reason for the medication
+► Give first dose of intramuscular Ampicillin and Gentamycin and refer child urgently to hospital.
+► Determine the dose appropriate for the child’s weight (or age).
+IF REFERRAL IS NOT POSSIBLE:
+► Repeat the Ampicillin every 6 hours and Gentamycin injection every 12 hours until the child has
+► Use a sterile needle and sterile syringe. Measure the dose accurately.
+improved.
+► Then change to an appropriate oral antibiotic to complete 10 days of treatment.
+► If child cannot be referred, follow the instructions provided.
+AMPICILLIN (4 times daily) GENTAMICIN (twice daily)
+Dose: 50 mg per kg PER DOSE Dose: 3.75mg per kg PER DOSE
+500 mg = 100MG/ML 20 mg = 10MG/ML
+2 months up to 4 months (4 - < 6 kg) 2.0 ml = 200 mg 1.5 ml = 15 mg
+► Diazepam for the convulsing child
+4 months up to 9 months (6 - < 8 kg) 3.0 ml = 300 mg 2.25 ml = 22.5 mg
+Manage the Airway 9 months up to 12 months (8 - < 10 kg) 4.0 ml = 400 mg 3.0 ml = 30 mg
+► Turn the child on his/her side to avoid aspiration. 12 months up to 3 years (10 - < 14 kg) 5.0 ml = 500 mg 3.75 ml = 37.5 mg
+► Do not insert anything in the mouth. 3 years up to 5 years (14 - 19 kg) 7.0 ml = 700 mg 5 ml = 50 mg
+► If the lips and tongue are blue, open the mouth and make sure the airway is clear.
+► If necessary, remove secretions from the throat through a catheter inserted through
+the nose. ► Quinine for Severe Malaria
+Give Diazepam Rectally FOR CHILDREN BEING REFERRED WITH VERY SEVERE FEBRILE DISEASE:
+► Check which quinine formulation is available in your clinic.
+► Draw up the dose from an ampoule of diazepam into a tuberculin syringe.
+► Give first dose of intramuscular quinine and refer child urgently to hospital.
+Then remove the needle.
+► Insert the syringe 4 to 5 cm into the rectum and inject the diazepam solution. AGE or WEIGHT INTRAMUSCULAR QUININE
+* quinine salt
+For High Fever IF REFERRAL IS NOT POSSIBLE:
+► Sponge the child with tepid water. ► Give first dose of intramuscular quinine.
+► Give antipyretic ► The child should remain lying down for one hour.
+► Repeat the quinine injection at 4 and 8 hours later, and then every 12 hours until the child is
+able to take an oral antimalarial. Do not continue quinine injections for more than 1 week.
+Treat the Child to prevent Low Blood sugar
+► If low risk of malaria, do not give quinine to a child less than 4 months of age.
+--- Page 11 ---
+Treat Wheezing
+ Children with wheezing and
+GENERAL DANGER SIGN  Give one dose of pre referral antibiotic and one
+OR STRIDOR or chest indrawing dose of rapid acting bronchodilator and refer immediately
+STRIDOR or chest indrawing
+fast breathing but NO GENERAL  Treat for PNEUMONIA & ► Prevent Low Blood Sugar
+DANGER SIGN, NO STRIDOR give oral salbutamol for 5 days, If child is 6 or more
+than 6 months old
+► Best option: Counsel the mother to breastfeed the child if the child is able
+ Children with ONLY wheezing  Treat for NO PNEUMONIA: COUGH OR COLD ► Second Best: Give sugar water if the child is unable to breastfeed
+Give oral salbutamol for 5 days , If child is 6 or more Make sugar water by dissolving 4 level teaspoons of sugar
+than 6 months old (20 grams) in a 200-ml cup of clean water
+► If necessary: If the child is not able to swallow give 50 ml of milk or sugar water by
+nasogastric tube
+RAPID ACTING ORAL ORAL
+(See FOOD advice on COUNSEL THE MOTHER chart)
+►Plan A: Treat Diarrhoea at Home ►Plan B: Treat Some Dehydration with ORS
+Hydrate child with ORS while in clinic over 4-hour period
+Consider the following four principles:
+ AMOUNT OF ORS TO GIVE DURING FIRST 4 HOURS.
+12 months 2 years 5 years
+► TELL THE MOTHER:
+- Breastfeed as much & as often as the child will take WEIGHT < 6 kg 6 - < 10 kg 10 - < 12 kg 12 - 19 kg
+- If child exclusively breastfeeds or is less than 6 months old, give ORS or clean water
+In ml 200 - 400 400 - 700 700 - 900 900 - 1400
+after breastmilk as much as child will take
+- If the child is not exclusively breastfed, give ORS solution, soup, rice water, yoghurt
+drinks, or clean water.
+* Use the child’s age only when you do not know the weight. The approximate amount of ORS required (in ml) can
+- Give frequent small sips from a cup.
+also be calculated by multiplying the child’s weight (in kg) times 75.
+- If the child vomits, wait 10 minutes. Then continue, but more slowly.
+- Continue giving extra fluid until the diarrhoea stops.  If the child wants more ORS than shown, give more.
+- Offer the child a drink after each loose stool  For infants under 6 months who are not breastfed, also give 100-200 ml clean water during this
+period.
+►TEACH THE MOTHER HOW TO MIX AND GIVE ORS & GIVE HER 2 PACKETS OF ORS ► SHOW THE MOTHER HOW TO GIVE ORS SOLUTION.
+TO USE AT HOME. Tell her to give as much as the child will take after breastfeeding  Give frequent small sips from a cup.
+ If the child vomits, wait 10 minutes. Then continue, but more slowly.
+2. CONTINUE FEEDING
+ Continue breastfeeding whenever the child wants.
+3. GIVE ZINC ► AFTER 4 HOURS:
+ Reassess the child and classify the child for dehydration.
+4. WHEN TO RETURN  Select Plan A, B or C according to the new classification.
+ Begin feeding the child in clinic.
+► IF THE MOTHER MUST LEAVE BEFORE COMPLETING TREATMENT:
+ Show her how to prepare ORS solution at home.
+► Plan C: Treat Severe Dehydration Quickly
+►FOLLOW THE ARROWS. IF ANSWER IS “YES”, GO ACROSS. IF “NO”, GO DOWN.
+START HERE · Start IV fluid immediately. If the child can drink, give ORS by mouth while the drip is set up. Give 100 ml/kg
+Ringer’s Lactate Solution (or, if not available, normal saline), divided as follows:
+Can you give * Repeat once if radial pulse is still very weak or not detectable.
+immediately? AGE First give Then give
+30 ml/kg in: 70 ml/kg in:
+Infants
+(under 12 months) 1 hour* 5 hours
+Children
+(12 months up to 5 years) 30 minutes* 2 1/2 hours
+ Reassess the child every 1- 2 hours. If hydration status is not improving, give the IV drip more rapidly.
+ Also give ORS (about 5 ml/kg/hour) as soon as the child can drink: usually after 3-4 hours (infants) or 1-2
+hours (children).
+ Reassess an infant after 6 hours and a child after 3 hours. Classify dehydration. Then choose the appropriate
+plan (A, B, or C) to continue treatment.
+Is IV treatment
+available nearby
+(within 30 minutes)? YES  Refer URGENTLY to hospital for IV treatment.
+ If the child can drink, provide the mother with ORS solution and show her how to give frequent sips during
+the trip.
+Are you trained to
+ Start rehydration by tube (or mouth) with ORS solution: give 20 ml/kg/hour for 6 hours (total of 120 ml/kg).
+(NG) tube for
+ Reassess the child every 1-2 hours:
+rehydration?
+- If there is repeated vomiting or increasing abdominal distension, give the fluid more slowly.
+- If hydration status is not improving after 3 hours, send the child for IV therapy.
+NO YES  After 6 hours, reassess the child. Classify dehydration. Then choose the appropriate plan (A, B, or C) to
+continue treatment.
+Can the child drink?
+NOTE:
+ If possible, observe the child at least 6 hours after rehydration to be sure the mother can maintain hydration
+giving the child ORS solution by mouth.
+Refer URGENTLY to
+hospital for IV or NG
+The purpose of follow-up care is to assess
+ If the treatment given was effective
+ Whether the child develops a new illness and requires assessment and treatment for this new problem—use the ASSESS AND CLASSIFY chart
+ Whether the child needs referral. Use the boxes that match the child’s previous diagnoses.
+► PNEUMONIA
+After 2 days: ► DYSENTERY
+-Check the child for general danger signs
+-And reassess cough or difficulty breathing by using the ASSESS & CLASSIFY Chart: After 2 days:
+ Ask is the child breathing slower
+ Is there less fever Assess the child for diarrhoea. > See ASSESS & CLASSIFY chart.
+Ask:
+ Is the child eating better - Are there fewer stools?
+- Is there less blood in the stool?
+-Follow the treatment plans below: - Is there less fever?
+- Is there less abdominal pain?
+ If chest indrawing or a general danger sign, give a dose of second-line antibiotic or intramuscular - Is the child eating better?
+ampicillin & gentamycin. Then refer URGENTLY to hospital.
+Treatment:
+ If breathing rate, fever and eating are the same, change to the second-line antibiotic and advise
+the mother to return in 2 days. Refer if this child had measles within the last 3 months.  If the child is dehydrated, treat dehydration.
+ If number of stools, amount of blood in stools, fever, abdominal pain, or eating is the
+ If child has slower breathing, less fever, or is eating better, complete the 5 days of antibiotic. same or worse:
+Change to second-line oral antibiotic recommended for Shigella in your area.
+Give it for 5 days. Advise the mother to return in 2 days.
+► PERSISTENT DIARRHOEA
+Exception: refer to hospital if the child is
+After 5 days: - is less than 12 months old, or
+- was dehydrated on the first visit, or
+Ask: - had measles within the last 3 months
+- Has the diarrhoea stopped?
+- How many loose stools is the child having each day?  If fewer stools, less blood in the stools, less fever, less abdominal pain, and eating better,
+continue giving the same antibiotic until finished.
+ If the diarrhoea has not stopped (child is still having 3 or more loose stools per day), do a full
+reassessment of the child. Give any treatment needed. Then refer to hospital.
+ If the diarrhoea has stopped (child having less than 3 loose stools per day), tell the mother to
+follow the usual feeding recommendations for the child’s age.
+--- Page 15 ---
+If fever persists after 2 days:
+ If the treatment given was effective Do a full reassessment of the childlooking for other causes of the problem. > See ASSESS & CLASSIFY
+chart.
+ Whether the child develops a new illness and requires assessment and Assess for other causes of fever.
+treatment for this new problem—use the ASSESS AND CLASSIFY chart
+ Whether the child needs referral. Use the boxes that match the child’s
+previous diagnoses.  If the child has any general danger sign , treat as VERY SEVERE DISEASE
+► MALARIA (Low or High Malaria Risk)
+ If the child has stiff neck, treat as VERY SEVERE FEBRILE DISEASE.
+ If the child has any cause of fever other than malaria, provide treatment.
+If fever persists after 2 days, or returns within 14 days:
+ If malaria is the only apparent cause of fever:
+Do a full reassessment of the child looking for other causes of the problem. > See ASSESS - Treat with the first-line oral antimalarial. Advise the mother to return again in 2 days if the fever
+& CLASSIFY chart. persists.
+- If fever has been present for 7 days, refer for assessment.
+ If the child has any general danger sign or stiff neck, treat as VERY SEVERE
+FEBRILE DISEASE.
+► MEASLES WITH EYE OR MOUTH COMPLICATIONS
+ If malaria is the only apparent cause of fever: After 2 days:
+- Treat with the second-line oral antimalarial. (If no second-line antimalarial is
+► If mouth ulcers are the same or better, continue using half-strength gentian violet for a total of 5
+days.
+► Advise the mother to continue feeding the child
+PNEUMONIA, PERSISTENT DIARRHOEA, DYSENTERY
+MALARIA, FEVER, MEASLES
+GIVE FOLLOW-UP CARE
+After 14 days:
+ Care for the child who returns for follow-up using all the boxes that match the child’s
+ Give iron. Advise mother to return in 14 days for more iron.
+previous classifications.
+ Continue giving iron every 14 days for 2 months.
+ If the child has any new problem, assess, classify and treat the new problem as on the
+ If the child has palmar pallor after 2 months, refer for assessment.
+ASSESS AND CLASSIFY chart.
+► EAR INFECTION ► VERY LOW WEIGHT
+After 5 days: After 30 days:
+Reassess for ear problem. > See ASSESS & CLASSIFY chart. Weigh the child and determine if the child is still very low weight for age.
+Measure the child’s temperature. Reassess feeding. > See questions at the top of the COUNSEL chart.
+Treatment: Treatment:
+ If there is tender swelling behind the ear or high fever (38.5°C or above), refer URGENTLY to  If the child is no longer very low weight for age, praise the mother and encourage
+hospital. her to continue.
+ Acute ear infection: if ear pain or discharge persists, treat with second line antibiotic for five more  If the child is still very low weight for age, counsel the mother about feeding problem
+days . Continue wicking to dry the ear. Follow-up in 5 days. found. Ask the mother to return again in one month. Continue to see the child monthly
+until the child is feeding well and gaining weight regularly or is no longer very low weight
+ Chronic ear infection: Check that the mother is wicking the ear correctly. Encourage her to continue.
+for age.
+Exception:
+the 5 days of antibiotic, tell her to use all of it before stopping.
+If you do not think that feeding will improve, or if the child has lost weight, refer the
+child.
+► FEEDING PROBLEM
+IF ANY MORE FOLLOW-UP VISITS ARE NEEDED
+NEXT FOLLOW-UP VISIT
+ Counsel the mother about any new or continuing feeding problems. If you counsel the mother to make
+significant changes in feeding, ask her to bring the child back again. •
+ If the child is low weight for age, reweigh the child 30 days after the initial visit to measure the child’s ALSO, ADVISE THE MOTHER
+weight gain.
+WHEN TO RETURN IMMEDIATELY.
+COUNSEL THE MOTHER
+FOOD
+► Assess the Child’s Feeding
+Ask questions about the child’s usual feeding and feeding during this illness. Compare the mother’s answers to the Feeding Recommendations
+for the child’s age in the box below.
+ASK - ► Do you breastfeed your child?
+- How many times during the day?
+- Do you also breastfeed during the night?
+► Does the child take any other food or fluids?
+- What food or fluids?
+- How many times per day?
+- What do you use to feed the child?
+- If very low weight for age: How large are servings? Does the child receive his own serving? Who feeds the child and how?
+► During this illness, has the child’s feeding changed? If yes, how?
+EAR INFECTION
+FEEDING PROBLEM ASSESS FEEDING
+up to 2
+ reastfeed as often Years  Give family foods
+as the child wants, at 3 meals each
+day or night, at least day such as:
+8 times in 24 hours.  Breastfeed as
+ add complementary foods 3 times per often as the child wants.  Three tablespoons of pulses
+day after breastfeeding:  Give once adequate servings of: (mash, dal, liti, chickpeas,
+ Shola: half cup of rice flour, half cup of cow's or  Shola or beans) or
+teaspoon of sugar, 1 teaspoon of oil or ghee. (pumpkin, carrots) + 1 teaspoon
+Bake the mixture. Ground the lank bread into
+powder. Boil 1 cup of water with half cup of milk.  Breastfeed as often as the child  Give family food 5 times per day. of oil. With one cup of rice or
+Add the powdered lank bread and stir for 2 wants. boiled potato or aash.
+ Breastfeed as often as the child minutes)  Add complementary foods  Give once daily, "finger foods" or  Also, twice daily, give "finger
+wants, day and night, at least  Mash porridge (Cook for 20 minutes 1 and half
+8 times in 24 hours. t
+ Do not use bottle or pacifiers
+√ Lety:
+Feeding Recommendations For a Child Who Has PERSISTENT ASH MOQAWI MASH ABA: √ FERNY
+DIARRHOEA Make flour of 1 glass rice, 1 glass Cook 1 and half table Half glass rice flour, Half glass of flour, half glass of
+corn, beans, after that roast each spoon vetch or LETY for 20 half glass cow’s or cow or goat milk, one and half
+like cereals, pulses, eggs and oil.
+ For other foods, follow feeding recommendations for the
+child’s age and give extra two meals for 4 weeks.
+--- Page 19 ---
+Counsel the Mother About Feeding Problems
+If the child is not being fed as described in the above recommendations, counsel the mother accordingly. In addition:
+► If the mother reports difficulty with breastfeeding, assess breastfeeding. (See YOUNG INFANT chart.)
+As needed, show the mother correct positioning and attachment for breastfeeding.
+►If the child is less than 6 months old and is taking other milk or foods:
+- Build mother’s confidence that she can produce all the breastmilk that the child needs.
+- Suggest giving more frequent, longer breastfeeds day or night, and gradually reducing other milk or foods.
+If other milk needs to be continued, counsel the mother to:
+- Make sure other milk is correctly and hygienically prepared and given in adequate amounts.
+- Finish prepared milk within an hour.
+► If the mother is using a bottle to feed the child:
+- Recommend substituting a cup for bottle.
+- Show the mother how to feed the child with a cup.
+► If the child is not being fed actively, counsel the mother to:
+- Sit with the child and encourage eating.
+- Give the child an adequate serving in a separate plate or bowl.
+► If the child is not feeding well during illness, counsel the mother to:
+- Breastfeed more frequently and for longer if possible.
+- Use soft, varied, appetizing, favourite foods to encourage the child to eat as much as possible, and offer
+frequent small feedings.
+- Clear a blocked nose if it interferes with feeding.
+► Expect that appetite will improve as child gets better.
+► Follow-up any feeding problem in 5 days.
+FEEDING RECOMMENDATIONS
+FLUID
+► Advise the Mother to Increase Fluid During Illness
+FOR ANY SICK CHILD:
+► Breastfeed more frequently and for longer at each feed.
+► Increase fluid. For example, give soup, rice water, yoghurt drinks or clean water.
+FOR CHILD WITH DIARRHOEA:
+► Giving extra fluid can be lifesaving. Give fluid according to Plan A or Plan B on TREAT THE CHILD chart.
+WHEN TO RETURN
+►Advise the Mother When to Return to Health Worker
+FOLLOW-UP VISIT
+Advise the mother to come for follow-up at the earliest time listed for
+tthe child’s problems.
+If th e child has: Return for
+follow-up in:
+PNEUMONIA
+ACU TE EAR INFECTION WHEN TO RETURN IMMEDIATELY
+CHRONIC EAR INFECTION 5 days
+FEEDING PROBLEM Advise mother to return immediately if the child has any of these signs:
+ANY OTHER ILLNESS, if not improving
+Any sick child  Not able to drink or breastfeed
+PAL LOR 14 days  Becomes sicker
+VERY LOW WEIGHT FOR AGE. 30 days  Develops a fever
+If child has NO PNEUMONIA:  Fast breathing
+NEXT WELL-CHILD VISIT COUGH OR COLD, also return if:  Difficult breathing
+Advise mother when to return for next immunization according to
+immunization schedule. If child has Diarrhoea, also return if:  Blood in stool
+ Drinking poorly
+--- Page 22 ---
+ASSESS, CLASSIFY AND TREAT THE SICK YOUNG INFANT
+FROM BIRTH UP TO 2 MONTHS
+ASSESS CLASSIFY IDENTIFY
+TREATMENT
+ASK THE MOTHER WHAT THE YOUNG INFANT’S PROBLEMS ARE
+USE ALL BOXES THAT MATCH INFANT’S
+ Determine if this is an initial or follow-up visit for this problem. SYMPTOMS AND PROBLEMS TO
+- if follow-up visit, use the follow-up instructions on the bottom of this chart. CLASSIFY THE ILLNESS.
+- if initial visit, assess the young infant as follows:
+CHECK FOR POSSIBLE BACTERIAL INFECTION SIGNS CLASSIFY AS TREATMENT
+ Unable to suck or poor suck or ► Treat convulsions if present now
+ ASK: Has infant had convulsions Classify  Convulsions or ► Give first dose of intramuscular
+ ASK: Is The infant vomiting everything ALL  Fast breathing (60 breaths per minute antibiotics.
+  A L S O K O /L K O : O Is K i : n f I a s n i t n i f s a c n o t n u v n u a l b s l i e n g to n s o u w c k } YOUNG  o S r e m ve o r r e e ) c h o e r st indrawing or ► Treat to prevent low blood sugar.
+ 
+o c
+u 6 h
+n 0 e t s b t if r i e m n a d o t r h r a e s w t i i n h n a g o n . n e 6 0 m inute M Y IN U C O F S A U A T L N N M B G T E INFANTS   
+ P
+W B P
+ LOOK for skin pustules. Are there many or severe pustules?
+ Moving only when stimulated
+ LOOK: Does the infant move only if stimulated
+ LOOK: Is the infant unconscious  Red umbilicus or draining pus OR LOCAL ► Give oral amoxycillin .
+ Some skin pustules OR BACTERIAL ►Mother to treat local infections at home.
+ Pus draining from eyes (no swelling; INFECTION ► Mother to give home care for young
+no redness) infant.
+► When to return immediately
+ Jaundice started in first 24 hours of  Encourage breastfeeding to prevent
+life and is still present OR SIGNIFICANT low blood sugar
+ ASK if Jaundice started in first 24 hours of life? Sever jaundice seen in sclera OR JAUNDICE  Advise mother how to keep the infant
+ ASK age
+Classify Jaundice extending to palms and/or warm on the way to the hospital
+ LOOK for Jaundice : JAUNDICE soles OR  Refer URGENTLY to hospital
+Jaundiced Infant age 2 weeks or more
+-Is it severe jaundice seen in the sclera?
+-Is it extending to palms and/or soles?  Jaundice exists on day 2 to 13 of life NOT ►Reassure mother,
+--- Page 23 ---
+ASK: Does the young infant have diarrhoea?
+Two of the following signs: ►If infant does not have POSSIBLE
+SERIOUS BACTERIAL INFECTION:
+ Lethargic or unconscious
+- Give fluid for severe dehydration
+ Is the infant: for  Sunken eyes (Plan C).
+Lethargic or unconscious? DEHYDRATION  Skin pinch goes back very OR
+Restless and irritable? slowly. SEVERE ►If infant also has POSSIBLE
+DEHYDRATION SERIOUS BACTERIAL INFECTION:
+ Look for sunken eyes - Refer URGENTLY to hospital with
+classify as dehydration NO DEHYDRATION (Plan A).
+ Diarrhoea lasting 14
+► If the young infant is dehydrated,
+If diarrh oea 14 days or more SEVERE treat dehydration before referral
+PERSISTENT unless the infant has also POSSIBLE
+days or more DIARRHOEA SERIOUS BACTERIAL INFECTION.
+► Refer to hospital.
+ Blood in the stool ►Advise the mother to keep the
+If blood in stool BLOOD young infant worm on the way to
+IN STOOL hospital.
+►Refer urgently to hospital.
+* These thresholds are based on axillary temperature. The thresholds for rectal temperature readings are approximately 0.5°C higher.
+** If referral is not possible, see Integrated Management of Childhood Illness, Treat the Child, Annex: “Where Referral Is Not Possible.”
+BACTERIAL INFECTION
+DIARRHOEA
+ASK: LOOK, LISTEN,FEEL:  Not well attached to breast or ► Advise the mother to breastfeed as often and for
+Classify
+as long as the infant wants, day and night.
+FEEDING  Not suckling effectively or
+f f
+i m
+i n
+ Does the infant usually receive advise to increase frequency of feeding.
+any other foods or drinks?  Receives other foods or drinks
+If yes, how often? or ► If receiving other foods or drinks, counsel
+ What do you use to feed the infant?
+FEEDING mother about breastfeeding more, reducing
+ Low weight for age or PROBLEM other foods or drinks, and using a cup.
+substitutes and using a cup.
+► If thrush, teach the mother to treat thrush at
+ Has the infant breastfed in the previous hour?
+home.
+If the infant has not fed in the previous hour, ask the mother to put her infant to ► Advise mother to give home care for the young
+the breast. Observe the breastfeed for 4 minutes. (If the infant was fed during infant.
+the last hour, ask the mother if she can wait and tell you when the infant is willing
+to feed again.) ► Follow-up any feeding problem or thrush in
+ Is the infant able to attach? 2 days.
+Follow-up low weight for age in 14 days.
+not well attached good attachment
+TO CHECK ATTACHMENT, LOOK FOR:
+ Not low weight for age and no NO FEEDING ► Advise mother to give home care for the young
+- Chin touching breast other signs of inadequate PROBLEM infant.
+- Mouth wide open feeding. ►Praise the mother for feeding the infant well.
+- Lower lip turned outward
+- More areola visible above than below the mouth
+(All of these signs should be present if the attachment is good.)
+ Is the infant suckling effectively (that is, slow deep sucks, sometimes
+pausing)?
+not suckling at all not suckling effectively suckling effectively
+--- Page 25 ---
+THEN CHECK THE YOUNG INFANT’S IMMUNIZATION STATUS:
+Birth BCG OPV-0
+--- Page 26 ---
+TREAT THE YOUNG INFANT AND COUNSEL THE MOTHER
+►Give an Appropriate Oral Antibiotic
+For local bacterial infection:
+First-line antibiotic : ________________AMOXICILLIN_____________________________________________________
+Second-line antibiotic: ________________COTRIMOXAZOLE_______________________________________________
+* Avoid cotrimoxazole in infants less than 1 month of age who are premature or jaundiced.
+COTRIMOXAZOLE AMOXYCILLIN
+(trimethoprim + sulphamethoxazole) ط Give three times daily for 5 days
+5 kg 1.25 ml* 2.5 ml *
+Avoid using undiluted 40 mg/ml gentamicin. The dose is 1/4 of that listed.
+► Referral is the best option for a young infant classified with POSSIBLE SERIOUS BACTERIAL INFECTION. If referral is not possible, give ampicillin and
+gentamicin for at least 5 days. Give ampicillin every 6 hours plus gentamicin every 8 hours. For infants in the first week of life, give gentamicin every 12
+--- Page 27 ---
+TR EAT THE YOUNG INFANT AND COUNSEL THE MOTHER
+►To TREAT CONVULSIONS, See TREAT THE CHILD Chart
+►To Treat Diarrhoea, See TREAT THE CHILD Chart
+►Immunize Every Sick Young Infant, if Needed
+► Teach the Mother to Treat Local Infections at Home
+► Explain how the treatment is given.
+--- Page 28 ---
+► Teach Correct Positioning and Attachment for Breastfeeding
+► Show the mother how to hold her infant ► Show her how to help the infant attach.
+- touch her nipple to the infant’s lips
+- when infant’s mouth is open wide move infant quickly onto her breast,
+infant’s lower lip well below the nipple
+► Try again if attachment or suckling are not good
+► Advise Mother to Give Home Care for the Young Infant
+► Breastfeed frequently as often on demand, day or night whether infant is sick or well
+► Make sure the infant stays warm at all times
+► Follow-up Visit
+If the infant has: Return for follow-up in:
+LOCAL BACTERIAL INFECTION
+ANY FEEDING PROBLEM 2 days
+NOT SIGNIFICANT JAUNDICE 2 day
+► When to Return Immediately:
+Advise the mother to return immediately if the young infant has any of these signs:
+Breastfeeding or drinking poorly Fast breathing
+Difficult breathing Blood in stool
+--- Page 29 ---
+GIVE FOLLOW-UP CARE FOR THE SICK YOUNG INFANT
+After 2 days: Reassess feeding: See ―Check for Feeding Problem or Low Weight‖
+► Reinforce the same feeding advice and counsel for new feeding problems. Follow-up in 2 days if you counsel the mother to make
+significant changes.
+► REFER THE CHILD if you do not think that feeding will improve, or if the young infant has lost weight
+► LOW WEIGHT, LOW BIRTH WEIGHT
+After 14 days: Check for weight gain—weigh the infant again then reassess feeding: See ―Check for Feeding Problem or Low Weight‖
+► ENCOURAGE THE MOTHER & CONTINUE FEEDING if the infant no longer has low weight for age
+► ENCOURAGE THE MOTHER, CONTINUE FEEDING & CHECK WEIGHT IN 14 DAYS if the infant is still low weight for age but
+is feeding well
+► COUNSEL MOTHER ABOUT FEEDING & FOLLOW UP EVERY 2 WEEKS UNTIL GAINING WEIGHT if the infant is still low
+weight for age and still has a feeding problem
+► REFER TO HOSPITAL if you do not think that feeding will improve, or if the young infant has lost weight
+--- Page 30 ---
+► LOCAL BACTERIAL INFECTION
+After 2 days: See if the treatment is working and to see if the child needs to be referred
+For infected umbilicus and skin pustules
+► REFER TO HOSPITAL if pus or redness remains or is worse OR if infant has signs of possible serious bacterial infection
+► CONTINUE SAME TREATMENT if pus and redness are improved
+For eye infection
+► CONTINUE SAME TREATMENT until no pus or redness if pus is still draining from the eye(s) or if eyes are improving
+►BACTERIAL INFECTION UNLIKELY
+After 2 days: See if child develops a bacterial infection that needs treatment or referral
+Do same exam as before ―Check for Possible Bacterial Infection‖ and follow the same treatment protocol
+► THRUSH
+After 2 days: Reassess white patches or ulcers in mouth. Reassess feeding exam: See ―Check for Feeding Problem or Low Weight‖
+► REFER TO HOSPITAL if thrush is worse, or the infant has problems with attachment or suckling
+► If thrush is the same or better, and if the infant is feeding well, continue half-strength gentian violet for a total of 5 days.
+LOCAL INFECTIONS
+DYSENTERY
+--- Page 31 ---
+Name: ____________________________________ Age: __________ Weight: __________ kg Temperature: ________°C
+What are the child’s problems? __________________________________________________ Initial visit? ___ Follow-up Visit? ___ Date:
+ASSESS CLASSIFY
+GENERAL DANGER SIGNS (circle signs present) Yes___ No ___
+Wheeze ( If wheeze, go to treatment of wheezing)
+DIARRHOEA? Yes ___ No ___
+For how long? ____days • Child is irritable or restless
+Not able to drink or drinks poorly • Lethargic or unconcious
+Sunken eyes • Drinks eagerly /thirsty
+ANEMIA Yes___ No____
+Palmar pallor (severe or some)
+CHECK CHILD’S IMMUNIZATION & VIT A SUPPLEMENTATION Circle immunizations/Vitamin A needed today.
+BCG Penta-1 Penta-2 Penta-3 Measles Vit A
+OPV 0 OPV 1 OPV 2 OPV 3 OPV4 Mebendazole
+ASSESS CHILD’S FEEDING if child has ANAEMIA OR LOW WEIGHT or is less than 2 years old.
+Do you breastfeed your child? Yes____ No ____
+If Yes, how many times in 24 hours? ___ times
+If Yes, do you breastfeed during the night? Yes___ No___
+Does the child take any other food or fluids? Yes___ No ___
+If Yes, what food or fluids?
+How many times per day? ______ times
+What do you use to feed the child?
+Does the child receive own serving? Yes___ No____
+Who feeds the child and how?
+During the illness, has the child’s feeding changed? Yes ____ No ____
+If Yes, how?
+ine-pyrimethamine)
+___Mebendazole
+___Rehydrate child (Plan A, Plan B or Plan C)
+___Zinc
+___Apply tetracycline eye ointment

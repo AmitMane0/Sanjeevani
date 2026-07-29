@@ -1,0 +1,30 @@
+======================================================================
+  Topic: Cough
+======================================================================
+  Source Document: Clinical Guideline of Acute Stroke Management
+  Source: WHO
+  Document URL: https://extranet.who.int/ncdccs/Data/MNG_D1_1.%20Clinical%20guideline%20of%20Acute%20Stroke%20.pdf
+  Keywords: cough, respiratory tract, bronchitis, pneumonia, respiratory infection, cough management
+  Extracted: 2026-07-21 07:24:30
+======================================================================
+
+includes respiratory and cardiac care, fluid and metabolic management, blood pressure
+control, the prevention and treatment of conditions such as seizures, venous
+thromboembolism, dysphagia, aspiration pneumonia, other infections, or pressure
+ulceration, and occasionally management of elevated intracranial pressure. It is common
+practice to actively manage neurological status and vital physiological functions such as
+of increase d ICP, and urine studies, ECG, head tumors, head trauma, etc.
+treatment of secondary CT or MR scan, consider
+complications (pneumonia, cerebral angiography, chest Workup and treatment as
+DVT, urinary tract X ray specifically indicated
+infection), nursing care
+• Muscle relaxants: Neuromuscular paralysis in combination with adequate sedation can
+reduce elevated ICP by preventing increases in intrathoracic and venous pressure associated
+with coughing, straining, suctioning, or "bucking" the ventilator. Nondepolarizing agents, such
+as vecuronium or pancuronium, with only minor histamine liberation and ganglion-blocking
+effects, are preferred in this situation. Patients with critically elevated ICP should be
+are recommended to reduce the incidence of venous thromboembolism;
+• Early mobilization is recommended to prevent complications such as aspiration
+pneumonia, DVT and pressure ulcers;
+• It is recommended that low-dose subcutaneous heparin or low molecular weight
+heparins should be considered for patients at high risk of DVT or pulmonary embolism;

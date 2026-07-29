@@ -1,0 +1,263 @@
+======================================================================
+  Topic: Fever
+======================================================================
+  Source Document: Standard Treatment Protocol of Emergency Health Service Package
+  Source: WHO
+  Document URL: https://cdn.who.int/media/docs/default-source/nepal-documents/hss_nepal/standard-treatment-protocol-of-emergency-health-service-package.pdf
+  Keywords: fever, pyrexia, hyperthermia, temperature, febrile, febrile child, fever management
+  Extracted: 2026-07-21 07:25:10
+======================================================================
+
+6. Gynaecology and Obstetrical Emergencies: Ectopic pregnancy, Antepartum
+Haemorrhage, Ruptured uterus, Pregnancy Induced Hypertension (PIH), Obstructed
+labour, Postpartum Haemorrhage, Puerperal pyrexia, Hyperemesis gravidarum
+7. Orthopedics and Trauma: Head Injury, Abdominal and Pelvic Injuries, Chest
+injuries, Musculoskeletal Injuries, Compartment Syndrome, Traumatic Amputation,
+14. Snake Bite, Animal Bite-Rabies, Insect Bite.
+15. Paediatric Emergencies: Diarrhoea, Acute Respiratory Tract Infection-Acute
+epiglottitis, laryngitis and laryngotracheobronchitis, Pneumonia, Febrile
+Convulsions
+16. Miscellaneous: Anaphylaxis, Needle stick injuries, Pain management in the
+P: is patient responding to pain?
+U: is patient unresponsive?
+E Exposure and temperature control
+--- Page 27 ---
+Capillary refill
+Heart rate
+Temperature of the peripheries
+Blood pressure
+Urine output
+--- Page 43 ---
+Mean arterial pressure >65mm Hg
+These evaluations should be done concurrently
+so that decision on targeted temperature
+management (TTM) receive high priority as cardiac
+interventions.
+- Other critical care management:
+• Unstable cardiogenic shock
+• Continuously monitor core temperature
+• Mechanical circulatory support (esophageal, rectal, bladder)
+required • Maintain normoxia, normocapnia, euglycemia
+STANDARD TREATMENT PROTOCOL OF EMERGENCY HEALTH SERVICE PACKAGE
+History Physical examination
+Onset: Vitals : check for tachycardia, tachypnea, fever,
+sudden/acute onset (within minutes to hours) hypertension/ hypotension, oxygen saturation
+chronic (within days to months) n Use of accessory muscles of respiration and
+n Sputum (colour, amount, blood mixed or n Audible stridor/ wheezes
+not) n Profound diaphoresis
+n Fever n Agitation/ altered mental status
+Chest pain
+Orthopnea, paroxysmal nocturnal dyspnoea
+Clinical Features
+Symptoms Signs
+Fever, high grade, continuous Tachycardia
+Cough, SOB Tachypnea
+Sputum (rusty, blood stained) Hypotension
+- Blood stained/ fetid sputum - Tachypnea
+- Chest pain on deep inspiration - Signs of consolidation
+- Fever, high grade, sudden onset
+Investigations:
+• CBC
+Sudden onset shortness of breath Tachypnea, tachycardia
+Pleuritic chest pain Decreased movement of affected side
+Fever, cough Decreased vocal resonance
+H/O underlying disease Decreased/ absent breath sounds over affected side.
+H/O trauma to chest Chest/E- (Tension Pneumothorax):
+Clinical Features:
+Coughing up of blood, bright red frank blood or blood mixed with sputum
+Chest pain, SOB, fever
+Clubbing, lymphadenopathy
+Investigations
+Syndrome sided chest or crushing right side. Sweating, shortness of
+epigastric region tightness breath
+Pneumonia Focal chest Pleuritic sharp None, Fever, dyspnea
+Pulmonary Focal chest Pleuritic None, Tachycardia, dyspnea
+embolism
+Physical stress/ emotional stress
+Anemia
+Fever
+Thyrotoxicosis
+Heart failure
+Inflammation of the meninges Inflammation of the brain
+n n
+Fever , headache, vomiting, neck Fever, altered mental status, focal
+stiffness deficit, seizures.
+LP-usually normal.
+1. Fever
+2. Headache
+3. Altered mental status
+Aphasia or dysarthria Pontine haemorrhage- pinpoint
+Memory deficit or spatial orientation pupil, hyperpyrexia
+or perception difficulties Cerebellar haemorrhage – headache,
+Visual deficit or diplopia vertigo, nystagmus, ataxia
+Treat raised ICP
+Control blood sugar: 140-180 mg/dl (Treat if <60mg/dl)
+Temperature <38 degrees C
+Maintain saturation of >94%
+If TIA is suspected: ABCD2 Score
+Pain: Onset, provocative/ palliative factors, quality, radiation, associated symptoms,
+timing and what the patient has taken for pain.
+Concomitant symptoms: Ask for fever, hematemesis/ melena, vomiting, nausea,
+loose stools, constipation, jaundice, weight loss
+Past medical history and medications
+Common pathogens:
+Pathogens Signs/symptoms Sources
+Virus Vomiting, watery diarrhoea, mild fever Contaminated food and water
+- Rotavirus
+Bacteria Watery diarrhoea, vomiting Improperly refrigerated rice,
+Sudden onset, starts around the umbilicus and shifts towards the right lower quadrant within
+a few hours
+Nausea, vomiting, fever, loss of appetite
+Important signs:
+1. Mc Burney’s point tenderness: Maximum tenderness at the junction between
+T Tenderness in right iliac fossa 2 4-6 probable
+R Rebound tenderness in right iliac fossa 1
+E Elevated temperature (>37.5°c ) 1
+L Leukocytosis 2
+7-9 very
+Sudden onset of severe right upper quadrant pain. (mediate to right shoulder or
+back)
+Fever, vomiting, sweating, tachycardia
+Murphy’s sign: right upper quadrant tenderness on inspiration
+Acute cholecystitis: usually related to gallstone
+Causes
+Peptic ulcer disease
+Enteric fever
+Trauma
+Foreign body
+Sudden onset of pain
+Fever, nausea, vomiting
+Initially localized tenderness, later becomes diffuse
+Guarding, rigidity, rebound tenderness
+1. History of blood in urine
+Ask about painless hematuria/ initial hematuria
+2. Associated features, fever, sore throat, weight loss, weakness
+3. Tachycardia, hypotension
+Nausea, vomiting
+Cloudy or blood in urine
+Fever with chills (in the presence of infection)
+Sites of impaction of calculi in the urinary tract
+Renal calyces
+Scrotal swelling, redness
+Decreased frequency of urine
+History Clinical examination
+Age General
+Temperature, rapid and weak pulse,
+Disability affecting pelvic bone
+hypotension, increased respiration, maternal/
+--- Page 166 ---
+Puerperal pyrexia
+It is defined as the rise of temperature reaching 100.4 degrees Fahrenheit (38oC) or more
+on two separate occasions 24 hours apart within the first 10 days following delivery.
+Causes:
+Wound infection
+Pain abdomen
+Foul smelling discharge PV
+--- Page 167 ---
+Puerperal Pyrexia
+Initial assessment + Airway: secure airway
+Resuscitation Breathing: oxygen to
+TDS X 5days 8 hrly.
+- Tab. Paracetamol 500mg PO - Inj. Paracetamol 1gm IV over
+6hrly until fever subsides 15-30 minutes
+- Inj. Metronidazole 500 mg IV 8
+hrly
+iv. Tachycardia (Pulse 100 or more per minute)
+v. Hypotension
+vi. Rise in temperature
+vii. Decreased urine output
+viii. Progressive emaciation
+Penetrating injury n
+Hyperglycemia
+Hyperthermia
+Seizures
+Assessment
+- Pain could range from dull aching to throbbing in nature
+- Pain may be localized or radiating to surrounding structures
+- Aggravated by movement and changes in temperature in oral cavity
+2) Fever, headache
+3) Examination reveals tenderness of the offending tooth.
+Pain abdomen, nausea, vomiting
+Fever, high grade
+Confusion, coma, seizures
+Tachycardia, hypotension, tachypnea
+- Hypoglycemia
+- Seizures
+- Hypo/hyperthermia
+E: Emergency Antidote Administration
+2) Risk Assessment
+Agitation/ delirium - Benzodiazepines
+Seizures - Benzodiazepines/ Barbiturates
+Body temperature - External rewarming/cooling
+Impaired renal function - Rehydration/ Hemodialysis
+4) Investigation
+Atropine Toxicity
+• Tachycardia, delirium, fever, dry mouth, urinary retention
+• Discontinue atropine infusion
+• When symptoms settle, restart infusion at 75% of previous rate
+effects.
+• Dry skin and mucosa, flushing, hyperpyrexia
+• Tachycardia
+• Mydriasis
+3. Symptomatic management
+• Agitation :- Benzodiazepines
+• Hyperpyrexia :- IV fluids , cooling methods
+4. Antidote
+• Physostigmine (cholinesterase inhibitor) indicated only if patient has agitation/
+Symptomatic management Agitation:
+- Inj Diazepam 5mg IV stat
+Hyperpyrexia:
+- Internal cooling,
+- IV fluids (Inj.NS 500ml IV
+Initial Symptoms Later
+• Pain or paresthesia at the wound site. • Hyperactivity
+• Fever • Fluctuating consciousness
+• Hallucinations
+• Hydrophobia (furious rabies)
+Redness, painful itchy lump over the skin for few hours
+Fluid filled blisters
+Moderate to severe cases may present with high grade temperature, anaphylaxis,
+and multisystem involvement.
+Management:
+≥ 10 years As much as wanted 2000 ml/day
+• Show the mother to mix and give ORS.
+• If diarrhoea persists, repeated vomiting, marked thirst, fever, or blood in stool, take
+the child to health center.
+Treatment plan B
+(MRSA) strains
+Clinical features:
+Brief history of fever, cough, and cold which rapidly progress within few hours.
+High fever, shortness of breath
+Noisy breathing
+Dyspnea, dysphagia, drooling of saliva
+Mild
+Moderate to severe
+Treat fever with paracetamol
+Admission
+15mg/kg/dose
+Cough, difficulty in breathing
+Fever, dyspnea, tachypnea
+Diminished air entry, crepitations
+Chest indrawing, grunting, cyanosis
+in drawing
+pneumonia 3 years up to 5 years (14–19 kg) 3 tabs twice a day x 5 days (30 tabs)
+Febrile Convulsions
+Characteristics
+Seizures during fever occurring between 6 months to five years of age.
+Absence of infection of central nervous system.
+Occurs with rise of temperature (fever ≥102°F).
+Short duration (15 minutes or less).
+Generalized tonic with no neurological deficit postictal.
+--- Page 261 ---
+Resuscitation
+Maintain ABC
+Secure IV access
+Symptomatic management
+Lower body temperature
+- Apply tepid water
+- Antipyretic (PR/IV)
+Reason for referral: At the time of referral:
+GCS
+Temperature
+Provisional diagnosis at the time of referral: R/R
+Pulse

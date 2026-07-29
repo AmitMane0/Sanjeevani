@@ -1,0 +1,235 @@
+======================================================================
+  Topic: Stroke symptoms
+======================================================================
+  Source Document: STW Manual Volume 1 - Standard Treatment Workflows
+  Source: ICMR
+  Document URL: https://www.icmr.gov.in/icmrobject/custom_data/pdf/downloadable-books/STW_Manual_v1.pdf
+  Keywords: stroke, CVA, cerebrovascular, FAST, hemiplegia, paralysis, aphasia, ischaemic, haemorrhagic, transient ischaemic
+  Extracted: 2026-07-21 07:23:32
+======================================================================
+
+URINARY TRACT INFECTION
+NEUROLOGY
+APPROACH TO ACUTE PARALYSIS
+DEMENTIA
+EPILEPSY
+HEADACHE
+NEUROINFECTIONS
+STROKE
+OBG
+ANTENATAL MANAGEMENT
+LOOK FOR RISK FACTORS • Look for immediate intervention INDICATORS:
+• Prior valvular heart disease or indicators
+CHF or MI • Assess stroke risk & need for • Systolic BP 90 mmHg, HR > 150 or
+• Prior TIA or stroke or embolic anti-coagulation <50/min
+episode • Assess bleeding risk • Ongoing Angina
+• Hypertension, DM, COPD,CKD, • Need for rate control • CHF or TIA or stroke
+Obesity • Consideration for rhythm control • Major bleed on Oral Anti-coagulants
+STROKE RISK SCORE BLEEDING RISK SCORE
+CHOICE OF ANTI-COAGULATION:
+CHA DS -VAS SCORE HAS-BLED SCORE • Vitamin K antagonist
+- Hypertension 1 - Abnormal renal/ liver function 1 or 2
+• Take measures to reduce/ modify risk of bleeding
+- Aged > 75 years 2 - Stroke 1
+• Dietary modification & regular monitoring
+- Diabetes mellitus 1 - Bleeding tendency or 1
+- Stroke/ TIA/ TE 2 predisposition 1
+- Vascular disease [prior MI, PAD or aortic 1 - Labile INR 1 MEASURES TO REDUCE HIGH BLEEDING RISK:
+plaque] - Age (e.g. >65) • Control SBP to less than 140 mmHg
+• Careful ECG evaluation • Prior MI
+• Electrolytes
+• Start OAC if indicated (based on Stroke risk) • Bundle branch block
+• 12 lead ECG
+• Start Metoprolol if HR >110/ min & no evidence of CHF • QT interval
+• Manage precipitating factors if any CAD Normal Heart
+• Troponins
+• Assess stroke, bleeding risk & coagulation parameters Abnormal LVH
+• Prothrombin time, INR (Coagulation
+• Detailed echocardiogram
+- Drugs : bronchodilators, steroids
+2. Risk factor control
+3. Other atherosclerotic CV disease : PVD, stroke
+4. Secondary prevention : Statins, BB, ACE-I
+RISK CATEGORIZATION A. Very high: B. High Risk:
+ABSOLUTE CONTRA-INDICATIONS TO THROMBOLYIC THERAPY:
+Previous intra-
+cerebral Ischemic stroke CNS neoplasm or Recent (within 1 Recent (within 1 Known bleeding Aortic dissection Severe
+hemorrhage or stroke of in last 6 AV malformation month) major month) major GI tendency (except uncontrolled
+unknown months trauma/ surgey/ bleed menstrual bleed) hypertension
+etiology head injury
+High risk: same-day transfer
+ESSENTIAL INVESTIGATIONS Intermediate risk: transfer for PCI withing 72 h Non-invasive
+1. Hemogram Low risk: transfer if pursuing invasive Invasive evaluation ischaemic testing
+2. Creatinine treatment
+3. Sugar, HbA1C
+UA/NSTEMI: RISK CATEGORIZATION: UA/NSTEMI: RISK CATEGORY MANAGEMENT:
+4. Fasting lipids
+6. ECG Based on clinical features, GRACE score & TIMI score A)Low risk:
+7. Troponin T/ Troponin I A).Very high risk: 1.Conservative management: Aspirin, clopidogrel, BB
+• Periaural abscess or cellulitis
+ENT examination by primary • Routine hemogram including blood • High grade fever, dizziness and toxic appearance
+physician (Tele-otoscopy sugar (fasting and postprandial) • Severe headache with neck stiffness/ vomiting /
+interpreted by physician) • CT/ MRI in suspected complications altered sensorium.
+• Hearing evaluation by (refer to red flags) • Facial palsy/ Neurological defecits
+diarrhea, bleeding); heat
+• Rule out pre-existing kidney disease
+WHAT IS AKI? exposure or heat stroke
+• Ultrasound of KUB region
+Increase in Serum • Pregnancy-related
+• Unexplained hypertension or anemia
+• Diuretics - eGFR > 45 : thiazide,
+• Longstanding diabetes, hypertension, CVD, stroke, PVD
+<45 ml/min: furosemide; <30
+• Systemic diseases (e.g. connective tissue disease)
+Ministry of Health and Family Welfare, Government of India
+Standard Treatment Workflow (STW) for the
+ICD 10 G82, G83
+PRESENTATION WITH ACUTE ONSET (WITHIN HOURS TO DAYS) PARAPLEGIA OR QUADRIPLEGIA
+PROXIMAL DISTAL
+∙ Epidural abscess
+∙ Spinal cord stroke
+Presence of Lower Motor Neuron
+(LMN) signs like wasting, absent
+• Guillain Barre Syndrome (GBS) or MRI facility
+• Transfer/ refer to nearest district
+• Hypokalemic periodic paralysis. • Treatment will depend on MRI
+hospital/ medical college with
+and other investigation
+DISCHARGE CRITERIA MANAGEMENT MANAGEMENT
+• Check pulse, BP and respiration • Check pulse, BP and respiration
+• Cause of acute paralysis established
+• Intubate if unable to complete • Check serum electrolytes, creatine
+• Progression of weakness has stopped
+FOR COGNITION
+FOR DEPRESSION FOR AGITATION
+• Donepezil: 5 mg once after breakfast x 1 month, then 10 mg after breakfast to continue
+• Escitalopram 10 mg • Identification of
+If any side effect/ not tolerating: Rivastigmine to be used start dose 1.5 mg BD / 1 month then 3
+at PHC
+ATYPICAL MIGRAINE Analgesics for pain • CT/ MRI with MR angiogram or CT
+Management at Hemiplegia, visual Refer to higher angiogram if required
+district hospital impairment, centre with • Migraine prophylaxis after ruling out
+vertigo imaging facility stroke and other diseases
+TRIGEMINAL AUTONOMIC CEPHALGIAS Indomethacin Refer to
+Rapid onset peri orbital and temporal (25mg TID) for tertiary care
+HEMORRHAGE HEMORRHAGE
+Folic Acid 5 mg/day to be added along with AEDs in all women of child bearing age. Polytherapy and valproate to be avoided in women with epilepsy
+Angiogram, Stroke unit Intravenous UFH /
+Surgery,
+clipping/ admission and subcutaneous Antibiotics/
+DIAGNOSIS
+Vascular-ischemic/hemorrhagic
+stroke
+SYMPTOMS
+Infections
+Standard Treatment Workflow (STW) for the Management of
+ICD-10-I63, I64
+WARNING SIGNS (BEFAST)
+• Numbness or weakness, especially on one side of
+• BALANCE : Loss of balance or
+the body
+coordination
+WHAT IS STROKE? • Loss of consciousness or altered consciousness
+• EYES : Sudden blurred or double vision/
+• Decreased vision in one or both eyes
+• Swallowing difficulties
+to speak or understand
+• Paralysis of any part of the body, including face
+• TIME : Act fast
+• Sudden, severe headache with no known cause
+• Sudden new onset of headache or loss of
+• Sudden giddiness, vomiting and
+imbalance
+TYPES OF STROKE
+Transient Ischemic Attack
+Intracerebral haemorrhage
+(TIA)
+Focal collection of blood
+Ischemic stroke Subarachnoid haemorrhage Cerebral venous Transient episode of
+within the brain
+Focal cerebral, spinal, or Bleeding into the thrombosis Thrombosis of neurologic dysfunction caused
+contact information, preferably a cell phone • Lipids
+• Triage and RAPID TRANSFER of patient to nearest district hospital with CT • Renal parameter
+Scan facility or Stroke center with facility for thrombolysis
+• Referal hospital to be notified to handle the referred patient with stroke
+MANAGEMENT
+ISCHEMIC: * HAEMORRHAGIC:
+IV tPA (0-4.5 hrs) or • Dysphagia assessment,
+STROKE ONSET TIME: <4.5 HOURS endovascular treatment • Blood pressure/blood sugar monitoring and IV fluids.
+according to eligibility • Prevention of Pneumonia
+and availability • Prophylaxis for deep venous thrombosis etc, monitor and record ECG
+• Activated partial thromboplastin time • Chest radiography (if lung disease is suspected)
+• ECG • Lumbar puncture (if subarachnoid hemorrhage is suspected and CT
+• FLP and carotid doppler (ischemic stroke) scan is negative for blood)
+• Electroencephalogram (if seizures are suspected)
+Rapid Assessment, CODE Stroke, Blood pressure and Blood Sugar monitoring, NIHSS, Intravenous lines
+STROKE ONSET TIME: >4.5 HOURS Endovascular treatment with Mechanical thrombectomy using stent retriever (4.5 hrs to 24hrs) according to
+eligibility
+DISCHARGE PLANNING
+REHABILITATION
+(checklist : drugs, diet, compliance,
+Aspirin (in ischemic stroke)
+Physiotherapy
+exercises, health education)
+Vocational training
+month and 6th month
+STROKE UNIT MANAGEMENT
+· Medical and Nursing staff : control of blood pressure; control of diabetes; swallow assessment; DVT prophylaxis; antiplatelet drugs
+· Rehabilitation staff:
+AND INFORMED CONSENT ∙ Complete Blood Count
+• Blood grouping & cross matching
+∙ Need for hysterectomy ∙ Fasting Blood Sugar & Post Prandial Blood Sugar
+∙ Alternative treatment options ∙ Renal Function Test
+∙ Risks and benefits ∙ Liver Function Test
+CHILD (2-59 MONTHS OF AGE WITH FEBRILE ILLNESS (WITH WARNING SIGNS)
+GOOD PERIPHERAL PERFUSION POOR PERIPHERAL PERFUSION**
+With fast pulse, cold peripheries, poor pulse volume, CRT >3 seconds
+Admit or initiate treatment as per IMNCI guidelines2
+(Fast pulse: HR> 180 in < 12 month old child,
+HR >120 in >12 month old child)
+Admit, initiate treatment, refer to centre with facility of ICU,
+CHECK FOR HISTORY OF
+fever, difficulty in breathing
+(that includes fast breathing
+and chest indrawing) of less
+Similar illness in past, if
+difficult breathing. cold extremities, altered
+sensorium, cyanosis.
+Fast breathing (2-12 Fast breathing (2-12months>50; 1-5 years>40 ;>5
+months >50; 1-5 years >20 ) and/or chest indrawing with any of the
+Cough and cold,
+duration and consequencies - T. Risperidone under close supervision (starting
+• Engage with child in mutually enjoyable, pleasurable activities (playing games, dose-0.25 mg, single daily morning dose after
+discussing interesting things or doing activities together) breakfast. Based on response, increase by 0.25 mg
+• Set clear do’s and don’ts and explain to child in clear, simple, short instructions the weekly up to 1 mg single daily dose).
+consequencies (like withholding privileges following misbehavior; use star-charting Not to exceed 1 mg/day
+• If failed trial of Clonidine/ Moderate ADHD: • Trial of Methylphenidate in moderate / severe ADHD under expert supervision
+T. Atomoxetine (starting dose-10 mg single daily • Recognize and treat comorbid disorders such as bipolar disorder, substance use disorder, and
+morning dose after breakfast. Increase up to internalizing disorders and manage
+1mg/ kg/day under close supervision). • Pharmacological management of older children / adolescents with severe aggression /
+Monitor adverse effects and response impulsivity with Risperidone and/or Lithium
+depression 3 4 or more Ethambutol)/ Anabolic Steroids/ Propanolol
+• Rule out associated comorbid medical condition –
+Diabetes, Stroke, Epilepsy, Cancer, Coronary Artery
+Rule out Bipolar Disorder / Grief / Adjustment
+Disorder Disease and Auto Immune disorder
+THE PASSAGE Calculus Stricture Prostatitis Calculus impaction
+THAT PARALYSE Neurological diseases e.g. spinal cord compression, Drug induced eg. opiods, anticholinergics,
+DETRUSOR transverse myelitis, stroke, head injury anti-histaminics, anti-diarrhoeals, flavoxate
+INVESTIGATIONS
+As AUR is an acute emergency, no investigation is required before catheterization to relieve symptoms. The volume of urine
+region/ intravenous pyelography (if KFT (if required)
+• Ureter: stone, malignancy, genito- urinary
+normal) • Urine for acid fast
+tuberculosis
+• Magnetic resonance imaging of Kidney bacilli - 3 samples
+Urine analysis
+Ultrasonography
+• Cystoscopic clot evacu- Ultrasonography Ultrasonography Urine acid fast bacilli
+Computed
+ation may be per- Investiga- Xray KUB Computed Urine tuberculosis culture
+OF SWELLING? SWELLING
+Fever Absent • Traumatic
+• Ischaemic
+PAINLESS
+(e.g. torsion)

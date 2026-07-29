@@ -1,0 +1,636 @@
+======================================================================
+  Topic: Emergency warning signs (red flags)
+======================================================================
+  Source Document: Operational Guidelines for Management of Common Emergencies at HWC
+  Source: NHM
+  Document URL: https://nhsrcindia.org/sites/default/files/2021-07/Emergency%20OGs%20at%20HWC.pdf
+  Keywords: emergency, red flag, warning sign, life-threatening, critical, urgent, danger, emergency department, triage, red flags, escalation, immediate, critical care
+  Extracted: 2026-07-21 07:24:03
+======================================================================
+
+VIII. Records and Registers 29
+IX. Capacity building & Competencies required for HWC Staff in
+Emergency care at Primary Care Settings 30
+X. Practices and Protocols to be followed 35
+XI. Quality indicators (Observation) 36
+Annexure 2: Estimating the burn surface area 47
+Annexure 3: Elements of the SAMPLE history 48
+Annexure 4: Triage for Emergency conditions at
+the Health and wellness centre 49
+Annexure 5: Assessing conscious level of the patient 54
+diseases and trauma.
+There is no empirical data available on the number of lives or disability-
+adjusted life-years (DALYs) saved through emergency medical care.
+Nevertheless, it is clear that many of the conditions that contribute to
+the burden of disease in low-income and middle-income countries can be
+death and disability in India. In 2016 nearly 1.5 lakh lives were lost to road
+traffic injuries alone, costing almost 3% of the GDP2.
+Emergency services are defined as acute medical/surgical/trauma care
+that is delivered within t he first few hours of the onset of a condition which
+threatens the life or well-being of a patient, can help better manage the
+most commonly presenting injuries and diseases to ensure better clinical
+outcomes. However, currently in India, emergency services are confined
+to tertiary level only with limited access to secondary care and assured
+advanced referral transport system.T he absence of organized emergency
+care at primary and secondary health care level further worsens the
+situation. Therefore, to ensure timely intervention for better survival,
+comprehensive emergency services should be made available round
+the clock at the primary level with assured referral linkages wherever
+required.
+--- Page 9 ---
+Emergency management at primary level can be initiated even with limited
+resources by ensuring community preparedness and awareness. Provision
+of a proper platform including infrastructure, capacity building of human
+--- Page 10 ---
+II. Aims & Objectives
+ To develop operational guidelines for Emergency Services at primary
+health care aligning with National Health Policy 2017.
+ To specify the required knowledge & skill for identification and
+burn emergencies and acute injuries and timely referral.
+ To specify the roles and responsibilities of program officers at various
+levels for placing efficient management of emergency conditions in
+health.
+ To develop a systematic referral system protocol for the patients from
+Urban Primary Health Centre) provide an opportunity to ensure early
+identification, prompt stabilization and safe transport to higher centres
+of care, of critically ill patients, thus saving lives.
+ These Operational Guidelines are intended for State and District
+Program Managers and service providers to strengthen Emergency
+Medical services. Other companion documents include training
+manuals and standard treatment guidelines would be updated and
+ This guideline does not provide protocols or details on the management
+of specific emergencies. Information on clinical care and standard
+protocols for capacity building of front-line workers in emergency
+care will be provided in an accompanying training manuals for Primary
+Health Care Team on emergency management in primary care.
+Operational Guidelines for Management of Common Emergencies, Burns and Trauma at Primary Care Level 5
+the MO at the PHC.
+It is important to practice certain technical protocols at HWC (SC/
+PHC/UPHC) which help in efficient delivery of emergency services and
+minimize the risk of acquired infections while managing the patients
+during emergency. Some of the important components for this are good
+ambience, patient friendly facilities, computerized registration, infection
+control practices, biom edical waste management, autoclave and laundry.
+Efficient and timely Health Systems Strengthening is essential for smooth
+operationalization of services. So, to effectively respond and manage
+emergency medical services it is important to ensure assured ambulance
+services (BLS/ALS), trained manpower, equipment, drugs etc.
+Operational Guidelines for Management of Common Emergencies, Burns and Trauma at Primary Care Level 7
+--- Page 14 ---
+V. Services Delivery Framework
+The emergency conditions in health, which will require timely
+identification and management, can be largely categorized into 3 types:
+ Trauma/Accidental/Injuries: This refers to any sudden physical
+for the same should be guided taking into consideration the extent
+and also separately for the pediatric and adult cases.
+ Medical and Surgical Emergency: Medical emergency is “the sudden
+onset of a medical or surgical condition manifesting itself by acute
+symptoms of sufficient Severity (including severe pain) such that the
+absence of immediate medical attention could reasonably be expected
+to result in placing the patient’s health in serious jeopardy.”
+The services to handle the emergency health conditions require information
+and awareness to recognize the need and urgent supportive actions.
+Management of various conditions, as per the level of competencies at
+community or facility level, they are broadly explained below:
+--- Page 15 ---
+Since most emergencies start at home, any system to promote the
+early recognition of emergency conditions should be based in the
+community.
+Community action aims to empower people to gain control over decisions
+Initiatives for health education and health promotion help in sensitizing
+the community for this.
+Discussion on the prevention and safety measures in case of emergency
+conditions like accidents, fire etc. and generating awareness regarding
+when and how to seek medicalc are, including engaging referral transport
+are key activities.
+The approaches for promoting emergency health care at community
+may include the following:
+ Community awareness (Promotive): identification and response
+to critical emergencies both traumatic and non-traumatic (chest
+pain, stroke, respiratory problems etc.)
+ Medical (Preventive and curative): Directed at early identification
+ Guidance to school teachers, volunteers, VHNSC and other self-
+help groups for imparting preventive and promotive education on
+management of emergency health conditions.
+B. Management of Emergency Health Conditions
+Including
+ Assessment and triaging of the emergency conditions.
+ Early transport, (preferably through ALS/BLS) after possible first aid
+and stabilization.
+ ABCDE management if first responder or trained personnel
+available.
+ Follow up of the emergency cases treated at higher centers.
+ Facility/community based rehabilitation (Palliative care).
+ Mock drills of the staff at regular intervals to be conducted by the
+concerned institute to handle the emergency conditions.
+ Development of Digital Referral Directory for ease of coordination
+and to reduce thet ime period.
+where available, will provide care via the community platforms.
+Community participation for prevention and as first responders will
+be crucial for the management of emergency situations in health.
+Primary School teacher at rural level will also act as a link between
+community and family level via educating the children. Adequate
+medical and surgical emergencies:
+The front line health worker after suitable training, should be capable
+for initial assessment, identifying life-threatening conditions, seeking
+medical care and arranging for referral transport. He/She should be
+trained in identifying emergency conditions that need priority referral
+and provide at least basic management before referral to assured care
+at higher level.
+--- Page 18 ---
+Following emergency conditions need priority referral after
+providing possible initial management and stabilization as
+per the level and capacity of service providers
+ Scene safety: Ensure safety of self, patients and the public. Provide
+reassurance at all times. Remove the patient from the source of
+emergency situation safely.
+EARLY IDENTIFICATION
+1. Quick initial assessment of patients coming for Emergency is vital
+for saving lives and reducing morbidity and call for help including
+transport/
+2. Triage the patient to assess the type and severity of illness/injury.
+‘Red’ and ‘Yellow’ category patients will need referral to a higher
+facility (as per Referral protocols- Annexure 1)
+Triage is a process of sorting patients after their initial assessment
+and prioritizing themf or treatment according to their clinical acuity.
+The most common triaging method is the 4-level colour coded system
+ Red - Immediate
+ Yellow – Urgent
+ Green - Non- Urgent
+ Black- Dead
+At village or community level the ideal color coding by four levels may
+2. Remove any possible threat aggravating injuries, and provide
+possible first aid.
+3. While emergency services are reaching, use the ABCDE approach (if
+trained providersa re available). (Details in Annexure 6):
+ A: Airway control and Neck immobilization (if required) by
+--- Page 21 ---
+The management of specific emergency situation/conditions will
+be explained in detail in the training modules for health workers.
+(immobilization, bleeding control etc. in detail to be covered in training
+Activities like hand washing, wearing of gloves and PPE, segregation
+of biomedical waste are important practices for preventing infections.
+Such critical practices need to be included in the HWC activity calendar
+(Fit India Movement).
+General measures at SHC-HWC level
+(using AVPU scale), pulse rate, blood pressure, respiratory rate and
+temperature.
+3. Triage, examine and assess the type and severity of injury. Red
+and yellow category patients are referred to higher facility as high
+priority. (Refer Annexure 4).
+list of records to be maintained are mentioned in subsequent
+sections.
+c. The management of specific emergency situation/conditions will
+be explained in detail in the training modules for Primary Health
+Care Team.
+C. At Health & Wellness Centre/PHC/UPHC Level
+As per the IPHS norms, 24 hours emergency services including
+appropriate management of injuries and accidents, first aid, suturing of
+16 Operational Guidelines for Management of Common Emergencies, Burns and Trauma at Primary Care Level
+before referral will be provided at Health & Wellness Centre- PHC/PHC/
+UPHC Level.
+Approach to emergency management at PHC/UPHC and
+CHC/UCHC
+These include both (1) common interventions and (2) specific activities,
+(depending on the nature of the emergency and level of facility) which
+are listed below:
+Common activities for PHC/UPHC and CHC/UCHC
+HWC like below which are necessary for all patients directly reporting to
+PHC/UPHC Health and Wellness Centre:
+a. Triage
+b. Initial assessment & management with the ABCDE approach
+c. Clinical interventions such as insertion of IV line(s)
+--- Page 24 ---
+D. At CHC/UCHC Level
+Following additional emergency services should also be provided 24 hours
+at the CHC level:
+ Surgery for strangulated hernia, acute appendicitis, perforated
+Specific activities for PHC/UPHC and CHC/UCHC
+At PHC/UPHC At CHC/UCHC
+Following emergency services should All the services, including the general
+be provided 24 hours at the PHC/ measures for case management, that
+UPHC level: are expected at the PHC, following
+additional emergency services should
+ CPR for resuscitation
+also be provided 24 hours at the CHC
+referred patient gets an ambulance, a phone call is made to the referred
+facility to be in readiness for receiving this case, a discharge summary is
+given and if the patient is critically ill, the EMT of the ambulance will be
+explained about the case by the first responder so that he/she can maintain
+the vitals till reaching to referred facility.
+Referral linkages may be strengthened to ensure timely referral to
+appropriate facilities, depending on the severity of the condition.
+ For handling emergency cases at secondary care facilities, availability
+of physician, paediatrician, obstetrician, anaesthesiologist,
+orthopaedic surgeon, general surgeon is of vital importance. Such
+--- Page 28 ---
+ It is important to confirm that the facility is capable of handling the
+type of emergency for which the patient is being referred. Inform
+the facility about referral and to be in readiness for receiving the
+patient.
+ At community and HWC-SC, the patient should be stabilized to
+the extent possible before transfer. At PHC and CHC, the doctor
+and critical care staff should be trained appropriately for quick
+identification, triaging, stabilization and referral for such cases
+which cannot be managed here.
+and priorities of the system. To avoid undue referrals and to instill
+accountability of referral it is essential that a senior person examines
+and undertakes a daily or monthly audit of the emergency referrals.
+ This will help in understanding the gaps so that required corrective
+actions can be taken. A monthly report on the gaps and actions
+filling the gaps needs to be submitted to the CMO.
+(Note:
+i. During emergency, the nearest appropriate facility should be used for referral.
+ii. Disease specific referral pathway placed at Annexure 1).
+22 Operational Guidelines for Management of Common Emergencies, Burns and Trauma at Primary Care Level
+VI. Support Services
+ Responsive Call Centre 108 and 102 – a 24x7 working Call Centre can
+ensure timely availability of transport for attending to emergency.
+ A well-equipped transport ambulance with Emergency Medical
+Technician will ensure prompt and continuous care of the patient
+during transport to a Higher Health Care Centre.
+appropriate guidance from the Higher Centre in stabilizing the patient
+and timely referral.
+ District level Program Officers – for operationalizing emergency care
+services in Health and Wellness Centers. Capacity building of staff,
+establishing referral network and performance monitoring.
+A. E mergency Medical Technician (EMT) as Part of
+National Ambulance Service
+All the cases which are being transferred from the site of emergency
+condition to the health facility, should be trained in triage, basic
+management and resuscitation given first aid by the EMT at the site of
+emergency condition or during transportation.
+Their qualification should be as per the National Ambulance Service
+guidelines. A brief of his/her TOR and qualification is placed below:
+ASHA/ANM/  Family level- IEC and Social Behaviour Change
+MPW Communication (SBCC) activities for awareness
+generation on the preventive aspects of emergency
+health conditions and preparedness for disaster
+management will be a key role of the frontline workers
+the community to undertake first aid measures for
+management of trauma, burns, medical& surgical
+emergency conditions. Mobilization of community
+members to attend camps or use of VHSND to raise
+awareness on Dos and Don’ts for prevention and primary
+Leverage the existence of Scouts& Guides and NCC for
+generating awareness and preparedness of students and
+lay public for emergency situations.
+ Guide patients to nearest health facilities/Referral
+centre.
+ Guide the community to undertake first aid measures for
+management of trauma, burn, medical& surgical emergency
+conditions.
+ Co-ordinate and participate in the outreach activities of
+Type of Role
+provider
+ Emergency conditions including disaster risk reduction
+and rehabilitation.
+ Coordinating with the Panchayat and ULB leaders to
+identify risk factors for Drowning, poisoning, snake bite
+etc. and take corrective action as appropriate.
+ Initial assessment, identification of life-threatening
+conditions, initial management including Basic Care
+Life Support and arrangement of referral transport as
+receiving/referred facility.
+ Follow up of patients referred to higher centre for
+emergency care.
+ Record maintenance, reporting on the appropriate portal,
+e.g. IDSP.
+ Maintenance of emergency drugs and equipment.
+ Co-ordinate and participate in outreach activities.
+Supportive supervision through joint visits with ASHA/
+ Provide appropriate Preventive/Promotive/Curative/
+Rehabilitative activities at the health facility (District
+Hospital/CHC/PHC) for emergency cases.
+ Should be adequately trained in emergency and trauma
+care.
+ Ensure timely provision of high quality services,
+ Assessment of the type, frequency and outcome of
+emergencies managed at the health facility so to address
+the gaps in the emergency service provision.
+ Medico – legal records, reporting and documentation
+during transfer.
+MLHPs for handling emergencies.
+Program  The Programme Manager for HWCs may also be the
+Officer Programme manager for Emergency Services at
+Primary level.
+ May coordinate with other Programme managers at both
+block and district level for implementation.
+ Monitor the operationalisation of emergency services at
+primary level.
+ Facilitate in gap analysis and filling.
+ Ensure, facilitate registration and re addressal of
+grievances due to emergency services at HWCs.
+ Preparing an action plan for operationalizing the
+emergency services in the district with special focus on
+primary care facilities.
+ Undertake the mapping of district hospital and FRU
+for finding the gaps in existing Emergency/Casualty
+department trauma and other emergencies also asp er GOI
+guideline.
+Following manual or computerized records shall be maintained:
+ OPD/Treatment Register: One common register for patients of
+OPD/Emergency containing demographic details along with clinical
+findings, chief complaint (if any), and provisional diagnosis along
+with treatment provided.
+with reason for referral. Information of follow up of cases also to be
+recorded.
+ Record for handing over and taking over of critical care equipment
+at all levels.
+ Medico legal register
+ Patient/Community feedback register
+ At Risk Register for vulnerable patients in the catchment area
+ Emergency Register: One register for patients of Emergency containing
+demographic details along with clinical findings, chief complaint (if any),
+and provisional diagnosis along with treatment provided.
+--- Page 36 ---
+IX. Capacity Building & Competencies
+Required for HWC Staff in Emergency
+Care at Primary Care Settings
+States are encouraged to develop their own training modules giving in
+and counselling. For provision of assured emergencies at community
+level, there is a need to create first responders who are trained in BLS/
+ACLS and also aware of various protocols of emergency situations and
+30 Operational Guidelines for Management of Common Emergencies, Burns and Trauma at Primary Care Level
+Service Training Content Duration
+Provider
+ASHA/  To know what is a medical emergency To be defined
+ANM/ in training
+ To learn common medical emergencies
+MPW-M guidelines.
+ Learn to apply critical thinking in an emergency
+ Learn problem solving and communication skills
+ To work as a team
+referral facility and right referral mode of
+transport
+CHO  To know what is a medical emergency
+ To work as a team and team leader
+ Information of referring to the referral health
+care facility
+Medical  To know what is a medical emergency.
+Officer
+at PHC/
+UPHC  Learn problem solving and communication skills
+and
+Wellness  Recognition of Critical Illness and Injury
+Centres
+ General Principles: Patient Stabilization and
+ Acute Coronary Syndrome/CCF + Neuro
+ OBG: PPH & ECLAMPSIA Principles of
+Emergency Management and skills
+ Neonatal: Assessment, Resuscitation,
+Stabilization before transfer
+1. Careful hand washing practices
+2. Use of PPE (Personal Protective Equipment)
+3. Use of Standard precautions for triage
+4. Segregation and safe transportation of biomedical waste
+5. Cleaning methods (e.g. sequence of rooms, correct use of
+Productivity
+SHC-HWC level PHC/UPHC level CHC level
+1. Total no. of emergency cases 1. Total no. of emergency cases
+received per month received per month
+ Number of trauma cases per month  Number of trauma cases per month
+performed per month
+ Number of Acute Respiratory
+Infection/Pneumonia cases  Number of emergency surgical
+managed per month procedures performed per month
+ Number of pain cases managed per 2. Total number of referral cases
+of ambulance
+ Time between dispatch of ambulance to initiation of treatment
+ Response time at emergency for initial assessment
+ Number of complaints received (from 104/GRS) about emergency
+service provision per month.
+ Response time by the referral facility
+below:
+1. If any medico-legal case is brought to a CHO at HWC, she/he should,
+if warranted, provide emergency first aid management to save life/
+stabilize, and refer to MO at PHC without any delay, with proper
+documentation of first aid provided.
+ The doctor on duty examines the patient and prepares medico
+legal report in computerized format. In case doctor is unable
+to provide computerized report immediately, manual report
+is provided to the patient and computerized report is provided
+within one week.
+as integral part of 12 primary care services. The Technical/Programme
+Officer, in-charge of HWC at State and District level should also be the
+nodal officer for emergency care guideline at primary level.
+It is expected that program managers at State, District and Block level will
+conduct monthlyr eview. The critical indicators given in the guideline shall
+be monitored and required corrective actions need to be taken.
+The MD NHM at State level shall undertake quarterly review. The key
+by the States every quarter.
+There should be display of the mapped facilities in the patient service areas
+and also in the Out Patient Department and Emergency Department.
+The same should also be shared with concerned EMT of the emergency
+ambulance.
+Operational Guidelines for Management of Common Emergencies, Burns and Trauma at Primary Care Level 43
+Annexure 1: Sample Plan of Referral to be Adopted by
+the Community
+Any emergency being received at primary care level needs to be quickly
+triaged and initial management including resuscitation if required should
+be provided. There after such cases which cannot be further managed
+needs to be referred to higher level of emergency care.
+Following is the referral plan for such commonly presenting emergency
+conditions. To ensure appropriate management and timely referral to the
+appropriate health facility where assured care can be given to the case,
+the emergency conditions have been categorized into 3 types. First- the
+conditions which can be managed at the HWC- SC by HWC team, second-
+the conditions which can be managed at the HWC- PHC by MO and third
+--- Page 55 ---
+Annexure 4: Triage for Emergency Conditions at the
+Health and wellness Centre
+Triage System
+Triage means initial quick assessment followed by sorting out or
+categorizing patients as per their severity of illness/injury, so initiate
+resuscitation for saving life, if it is so required. Thereafter, right kind
+a. Red tag (Including FAST Track): Those patients who present with
+abnormal vitals or have a problem which can be fatal (as guided by
+Triage form), very soon if not resuscitated/managed:
+ For all Patients tagged as red: “DO URGENT RESUSCITATION”,
+undertake basic management & “EARLIEST APPROPRIATE
+REFERRRAL”, if required.
+b. Yellow tag: Those patients who presented with stable vital signs
+or has become stable in red zone, and have a problem (as guided
+by Triage form) which needs investigations or observation or
+both.
+ For all Patients tagged as yellow: “DO NOT LET THEM
+c. Green tag: Those patients who presented with stable vital signs
+and have a minor problem for example simple cough or fever, minor
+scratches or wounds (as guided by Triage form) which does not need
+any observation or investigation.
+Operational Guidelines for Management of Common Emergencies, Burns and Trauma at Primary Care Level 49
+and discharge. Request to follow up in out-patient department
+if required.
+Re-triage
+ If a YELLOW tagged patient deteriorates it should be re-triaged as
+RED
+ If a GREEN tagged patient deteriorates it should be re-triaged as
+YELLOW
+ Please document the date& time and reason for re-triage
+ Red triaged patient should be given priority over other patients
+(Yellow & Green) and need to be transferred to higher/appropriate
+facility at the earliest.
+--- Page 57 ---
+Triage Form for Medical Emergency at the Health and
+Wellness Centre
+RED- Do urgent resuscitation, basic management & earliest appropriate
+referral
+PHYSIOLOGICAL
+ Simple skin rash
+ Alert
+Management of GREEN Triage patients:
+Manage Green Patients appropriately and discharge. Request to follow up in
+out-patient department if required
+Patient Name: Re-triage: (Please tick)
+Age/Sex:
+Yellow Red
+Date/Time of Triage: Date/Time of Re triage:
+Pulse: Green Red Sign:
+Name & Designation of
+BP:
+Red Yellow Triage officer:
+SpO2:
+Green Yellow
+Respiratory rate:
+NO RED TO GREEN (ALWAYS RETRIAGE RED
+AVPU:
+TO YELLOW AND REFER)
+Sign:
+Triage officer:
+SBC=Single Breath Count, SBP= Systolic Blood Pressure, DBP= Diastolic Blood Pressure
+Operational Guidelines for Management of Common Emergencies, Burns and Trauma at Primary Care Level 53
+Disability AVPU/GCS, Assess & monitor AVPU/GCS + pupils
+Pupils Blood If GCS< 9 &/or rapidly deteriorating- ET intubation
+glucose by emergency physician for airway protection
+Assess & monitor Blood Glucose level by finger
+prick test
+Annexure 7: Drugs for Management of Emergencies
+at HWCs
+The following list of drugs is indicative and not exhaustive of emergency
+drugs and consumables that should be available at the facility. (Kindly refer
+to ‘Operational Guideline of Comprehensive Primary Health Care through
+Health and Wellness Centre’ for further details and drug prescription/
+dispensation protocols.).
+Emergency Drugs Available at HWC-SC as per Essential Drug List
+for SHC & PHC level
+S. No. Drug Formulation Strength
+--- Page 65 ---
+Emergency Drugs Available at HWC-PHC in Addition to HWC-SC
+as per Essential Drug List for SHC & PHC level
+spine board
+11. Temporary splints for fractures
+12. Medicine Trolley with emergency 1
+drugs(e.g. Adrenaline, Hydrocortisone)
+13. IV Stand 1
+...............................................................................
+Summary of Management (Procedures, Critical Interventions, Drugs
+given for Management):
+..............................................................................................................................................................................................................
+the fire, should be removed
+showing any chest
+immediately as it retains heat.
+movement, begin chest
+ Pour normal water on affected compression/CPR as
+should be removed
+or any other item, if it is
+immediately and safely
+stuck to the skin due to
+ Don’t use ice or ice packs on the burn. Only a doctor
+the patients who need
+damage the patient.
+immediate care
+ Avoid delay in referral
+ In case of mass causality, avoid
+delay of the patients who need
+ Rule 9-for assessment of
+degree of burn
+chilled, until the chills end required)
+ Give 1 tablet(500mg)  Take to nearest
+Paracetamol by mouth (if fever emergency urgently if
+is more than 101’F) having:
+ See the doctor  Difficulty breathing
+ Take to nearest emergency
+ Chest pain
+urgently if having:
+Operational Guidelines for Management of Common Emergencies, Burns and Trauma at Primary Care Level 69
+10 to 15 minutes. Avoid picking pressure for another
+at nose. If the bleeding still 10 to 15 minutes. If the
+continues, seek emergency bleeding still continues,
+care. seek emergency care.
+ To prevent re-bleeding, don’t  Don’t pick or blow nose
+pick or blow nose and don’t and don’t bend down
+Complete Blood Count
+and call ambulance/visit
+emergency. Refer to higher centre if:
+ Seek medical advice if:  The bleeding lasts for
+more than 30 minutes
+(Adult- 500mg) if unbearable Paracetamol (Adult-
+500mg)
+Get immediate medical
+attention immediately if  Try to identify the
+headache: underlying cause
+ Develops suddenly and  Accompanies a fever;
+ Refer to higher facility
+ Progressively worsens over
+immediately
+the course of a single day or
+persists for several days
+Arm weakness, Speech
+difficulties and Time
+to call emergency
+services.
+ Start Monitoring vital
+abnormal swelling followed by
+ If mild injury Initial
+any medication, immediately
+management of the
+remove any obstruction in
+supportive measures
+ 70% of snakebites are from
+immediately.
+non-venomous species
+ If anti venom serum
+not available refer
+species actually envenomate
+immediately to higher
+the patient
+health facility.
+harm there is evidence of
+ G, H: Get to the Hospital envenomation. Monitor
+immediately! as per the Snake bite
+protocols.
+ Traditional remedies have no
+then, after providing
+ Don’t waste valuable time:
+first aid, immediately
+medical treatment is most
+refer to higher centre
+discontinue
+• If vomiting occurs, seek
+immediate medical
+attention, call 108 and 102
+for ambulance.
+S. No. Name and Designation Institute
+7. Dr Praveen Aggarwal Professor & Head, Department of
+Emergency Medicine, AIIMS New Delhi
+8. Dr Rakesh Lodha Professor, Department of Pediatrics, AIIMS
+New Delhi
+Surgery, AIIMS, New Delhi
+15. Dr Tej Prakash Sinha Associate Professor, Department of
+Emergency Medicine, Jai Prakash Narayan
+Apex Trauma Center, New Delhi
+16. Dr Prof Deepak Aggarwal Professor, Neurosurgery, Jai Prakash
+Narayan Apex Trauma Center, New Delhi
+17. Dr Prof. L R Murmu Professor, Emergency Department,
+AIIMS New Delhi
+18. Dr. Ashok Kumar Professor & Head, Anaesthesia,
+NMCH Bihar
+19. Prof. Atul Saxena, Professor & Head, Department of
+Emergency Medicine, Baroda Medical
+college, Vadodara (Gujarat)
+20. Dr R K Srivastava Associate Professor, Burns and Plastic Unit,
+31. ECG Electrocardiogram
+32. ECG Electrocardiogram
+33. EMT Emergency Medical Technician
+34. FAST Focused Assessment with Sonography in Trauma
+35. FGD Focussed Group Discussion

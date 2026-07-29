@@ -1,0 +1,92 @@
+======================================================================
+  Topic: Symptom assessment
+======================================================================
+  Source Document: Acute Abdominal Pain in Pregnancy
+  Source: NICE
+  Document URL: https://www.rcp.ac.uk/media/pnsglw10/acute-care-toolkit-15_act_pregnancy_nov19_0.pdf
+  Keywords: symptom, assessment, evaluation, clinical signs, history, examination, presentation, complaint, clinical assessment, diagnostic
+  Extracted: 2026-07-21 07:24:25
+======================================================================
+
+Observations and laboratory measures have different ranges and not the National Early Warning Score (NEWS2), which
+in pregnancy. Physiological monitoring of women who are has not been validated in pregnancy. There is no nationally
+pregnant and require acute assessment should use the standardised MEOWS chart; therefore, all women should
+Modified Early Obstetric Warning Signs (MEOWS) scoring have their observations recorded on the locally agreed
+MEOWS chart.
+CXR is equivalent to a week’s exposure to background
+radiation in London and is therefore safe throughout
+pregnancy. ‘Recurrent presentations or
+> Ultrasound, CT scans of head and chest, and MRI are readmission during pregnancy
+safe throughout pregnancy. Gadolinium contrast
+Acute care toolkit 15: Managing acute medical problems in pregnancy
+Common clinical
+Case study presentations of medical
+problems in pregnancy
+A woman attended the emergency
+Palpitations
+collapsed with severe chest and abdominal
+Palpitations are a common physiological symptom during pregnancy.
+pain, and had a cardiac arrest. She underwent
+Differential diagnoses of palpitations other than an arrhythmia in
+echocardiogram or CT aorta at the time of
+> Thyrotoxicosis
+presentation may have prevented her death,
+Supraventricular tachycardias are common. Management is the same
+and this opportunity was missed.
+Red flags in a pregnant patient Red flags in a pregnant patient
+presenting with palpitations: presenting with breathlessness:
+> Palpitations in a woman with a family history of > Sudden-onset breathlessness
+sudden cardiac death > Orthopnoea
+> Palpitations in a woman who has structural heart > Breathlessness with chest pain or syncope
+> Persistent, severe tachycardia > Breathlessness with associated tachycardia
+Breathlessness
+Physiological breathlessness is a common symptom in pregnancy is worse at rest or talking and relieved by mild exertion. Peripartum
+affecting up to 75% of women. Its onset can be in early pregnancy cardiomyopathy can occur in the third trimester or postpartum;
+and it is not always due to the bulky uterus. Women with physiological pre-existing and undiagnosed heart disease may deteriorate from
+Subarachnoid haemorrhage Can occur Can occur More common More common
+Clinical pointers:
+> Posterior reversible encephalopathy syndrome (PRES) can Red flags in the history and examination of a
+present with headache in the third trimester. PRES is pregnant patient presenting with headaches:
+associated with headaches, seizures and cortical blindness,
+or persists for more than 48 hours
+is multifocal segmental cerebral artery vasoconstriction on
+cerebral angiography. > Has associated symptoms – fever, seizures, focal
+neurology, photophobia, diplopia
+> Cerebral vein thrombosis can be associated with pregnancy,
+> Pre-eclampsia: blood pressure >140/90 mmHg and urinary mental wellbeing when she presents to acute medical services during
+protein : creatinine ratio (PCR) >50: refer to obstetric team pregnancy and the postpartum period.
+> Posterior reversible encephalopathy syndrome (PRES): treat Mental illness can affect anyone, but those with a history of mental
+hypertension, give intravenous magnesium sulphate as per health problems such as postpartum psychosis and bipolar affective
+NICE pre-eclampsia guidelines5 disorder are more likely to develop new symptoms during pregnancy
+and the postpartum period, even if they have been well for a number
+> Reversible cerebral vasoconstriction syndrome (RCVS): self-limiting
+perinatal psychiatric services have expertise in this area for women
+1–3 months of onset
+who experience symptoms during this time.
+> Idiopathic intracranial hypertension: can worsen as weight
+increases. Acetazolamide is safe in pregnancy
+Red flags in a pregnant or postpartum patient
+> Stroke: no contraindication to thrombolysis, thrombectomy
+or stenting during pregnancy for ischaemic stroke presenting with psychiatric symptoms and signs:
+> Recent significant change in mental state or
+‘ Those with a history of mental emergence of new symptoms
+> New thoughts or acts of violent self-harm
+health problems such as
+as a mother or estrangement from the baby
+affective disorder are more likely
+to develop new symptoms during
+pregnancy.’
+Abnormal liver function tests in pregnancy
+Consider the patient’s medical history, previous pregnancy history
+and gestation of pregnancy when interpreting abnormal liver
+function tests in pregnancy.
+> Venous blood gas and lactate, U&E Supportive AKI care
+Institute in all cases with: twice a day while creatinine rising > Sepsis – antibiotics
+> creatinine >77 μmol/L > Fluid chart, regular fluid assessment within an hour
+> creatinine rise of 26 μmol/L and observations > Review drug chart/
+> <20 mL/hr urine for 12 hours thromboprophylaxis
+heart rate, confusion, > Ultrasound (obstruction)
+pale and cold skin Fluid therapy in AKI > Liver profile – if low, platelets
+> Review history and > If hypovolaemic, give blood file (fragmented RBC/PLT),
+past results if MEOWS crystalloid 250 mL, followed LDH, bilirubin, reticulocytes
+triggering – high-flow by 125 mL/hr*. Reassess

@@ -1,0 +1,168 @@
+======================================================================
+  Topic: Stroke symptoms
+======================================================================
+  Source Document: Emergency and Injury Care at District Hospitals (NITI/AIIMS Study)
+  Source: AIIMS
+  Document URL: https://www.niti.gov.in/sites/default/files/2023-02/AIIMS_STUDY_2_0.pdf
+  Keywords: stroke, CVA, cerebrovascular, FAST, hemiplegia, paralysis, aphasia, ischaemic, haemorrhagic, transient ischaemic
+  Extracted: 2026-07-21 07:22:27
+======================================================================
+
+--- Page 9 ---
+MESSAGE
+Emergency conditions such as Acute coronary syndrome, stroke, respiratory diseases,
+maternal and pediatric emergencies and injuries are the leading causes of death and
+disabilities in India. Trauma is the leading cause of death among young, who often are
+1. Disposition Time 86
+2. Chest Pain: 87
+3. Stroke: 89
+4. Trauma 90
+5. Incidence of Violence: 92
+7. Snake / Scorpion bite 6. Two or more long bone fracture 6. Steering wheel injury
+E 8. Burn >20% BSA (Burn of special areas) E 7. Pelvic fracture 7. Prolonged extrication time from
+9. Hanging /Drowning / Electrocution / Heat Stroke 8. Visible neck swelling vehicle
+D D 9. Suspected sexual assault 8. Roll over vehicle
+10. Flail chest with paradoxical respiration 9. Stuck between 2 heavy vehicles
+ Adult patients (n=1312): Fever (29%), Pain Abdomen (22%), Trauma and road-
+traffic injuries (18%), Respiratory Distress (9%), Chest Pain (8%), Pregnancy-related
+(7%), altered mental status (6%), Stroke (5%), Snake bite (5%) and Poisoning (3%).
+ Pediatric patients (n=250): Diarrhoea (6%), Trauma and road traffic injuries (5%),
+Fever (5%), Pain abdomen (4%), Respiratory distress (3%), Seizures (3%), Snake
+assist ambulance services were present only in 3%.
+ Provision of specialized care during ambulance transport were largely poor: only 12%
+hospitals had mobile Stroke/ STEMI (for heart attack) program.
+ Most of the hospitals lacked Pre-hospital arrival notification system.
+Physical Infrastructure
+>300 beds (205 Minutes).
+ On study of efficiency of various time-bound procedures that need to be conducted for
+optimal management of Chest Pain, Stroke and Trauma; most of the District Hospitals
+fared worse.
+ Violence between relatives of the care-seekers and health care providers were noticed
+transfer-in/out and handling of death. Further, policies for triaging (17%) and disaster
+management were found only in 26% of District Hospitals.
+ Specific protocols for definitive care for chest pain, suspected sepsis, stroke, trauma and
+cardiac arrest were found lacking across hospitals. Similar patterns were seen for Disaster
+management planning and systems to enforce continuous quality improvements.
+All around the world, acutely ill and injured people seek care every day. O P P R E O R T A O T C IO O N L A S L INPATIENT
+Frontline providers manage children and adults with injuries and infec-
+tions, heart attacks and strokes, asthma and acute complications of
+pregnancy. An integrated approach to early recognition and manage-
+ment saves lives. This visual summary illustrates the essential functions
+communicable diseases (NCDs), showing a shift toward NCDs (Table 2). From 1990 to 2016
+the number of DALYs due to most NCDs increased. The increase in all-age DALYs rate between
+1990 and 2016 was highest for diabetes (80·0% [95% UI 71·6–88·5]), ischaemic heart disease
+(33·9% [24·7–43·6]), and sense organ diseases (mainly vision and hearing loss disorders; 21·7%
+[20·1–23·3]). Of the individual NCDs that are in the top 30 leading causes of DALYs in 2016.(6)
+India’s Constitution “right to life”, if any hospital fails to provide timely medical treatment to a
+person result’s in the violation of person’s “right to life”.(8) India always had a disproportionately
+small health budget because of its ambitious growth aspiration and fastest growing population,
+with one doctor for every 1,700 people and 21% of the world’s burden of disease.(9) In India
+almost 23% of all trauma is transportation-related, with 13,74 accidents and 400 deaths every day
+direct contact with patients admitted in the same premises. The live data recording done
+by the Co-assessors was observation of the treatment process and procedures of patients
+especially having three conditions: chest pain, stroke and trauma.
+The process involved for live data collection (as per the data collection tool) was as
+follows:
+of EMS (Emergency medical Service) of the region as per requirement.
+2. Regular maintenance of ambulances should be done.
+3. The ALS ambulances can be used for mobile stroke unit as well as for STEMI programme.
+12.2 Hospital Ambulance Services:
+It was observed that out of 34 hospitals, 30 had in-house ambulances. Only 3% hospitals get pre-
+Pre Hospital Notification 0 2 12 1 5 13
+Trained Paramedics for Ambulances 0 4 11 1 5 13
+Mobile Stroke Unit 0 1 13 0 0 19
+Tele Medicine Facility 2 2 11 2 1 15
+*n=number of hospitals
+arrest, 3% district hospital had alert system for trauma, 3% district hospital had alert
+system for chest pain, only 3%district hospital had alert system for sepsis and 5% district
+hospitals had alert system for stroke (table 19 and figure 20).
+Table 19: Summary of Emergency Care protocols in District Hospitals
+District Hospitals District Hospitals
+Chest Pain 1 0 14 0 0 19
+Sepsis 1 2 12 0 0 19
+Stroke 2 0 13 0 0 19
+Figure 20: Representation of Emergency Care protocols in District Hospitals
+Suggestions:
+The time from entry of patient at emergency department to admission/transfer-out/discharge is
+disposition time.
+Ideally for time sensitive conditions (STEMI, stroke, trauma, cardiac arrest), patients should be
+immediately seen after arrival in emergency department. For red triage, patient should be seen
+within 10 min; for yellow triage, patient should be seen within 30 min and for green triage,
+3. Jai Prakash Narayan District Hospital, Bhopal
+4. Southern Railway Hospital, Madras
+3. STROKE:
+A stroke is a medical condition in which poor blood flow to the brain results in cell death. There
+are two main types of stroke: ischemic, due to lack of blood flow, and haemorrhagic, due to
+bleeding. Both result in parts of the brain not functioning properly.
+The management of stroke was also not observed well in district hospitals due to lack of
+thrombolysis and CT scan machine.
+Door to Doctor was achieved within 10 minutes in 73% hospitals. But Door to CT completion
+was performed within 25 minutes in 29% (for 6 patients only out of 22 patients of stroke). Door
+to thrombolytic was nearly absent in all hospitals as given in table 36 and figure 33.
+Table 36: Overall Summary of Stroke Management in District Hospitals N (%)
+District Hospitals >300 District Hospitals <300
+beds (n=15) (Pts=8) beds (n=19) (Pts=14)
+Key Performance Indicators of Stroke
+Yes No Yes No
+Door to Doctor (<10 min) 7 1 9 5
+Door to Thrombolytic (<60 min) 1 6 0 9
+Door to First Pass (<90 min) 1 5 1 9
+*n= number of hospitals, Pts=Number of red patients of stroke, 8 patients were observed from district hospitals >300 beds;
+14 patients were observed from district hospitals <300 beds
+Figure 33: Representation of Stroke Management in District Hospitals
+Emergency and Injury Care at District
+Hospitals in India
+Figure 34: Chart of Stroke Management of patients in District Hospitals
+Factors affecting Stroke Management:
+1. Lack of manpower
+2. Lack of training
+1. Thrombolysis near home – Hub and Spoke Model (figure 32)
+2. Develop Tele-stroke programme
+3. Stroke management by PPP (Public-Private Partnership) model in district hospitals
+Best Practice for CT Scan in District Hospitals:
+1. District Hospital, Tenali
+1-9 2-15
+1 [0] 2 [3]
+Stroke 5 1% 22 4.1%
+1-2 1-9
+3 [2] 3 [1]
+requirement.
+ Regular maintenance of ambulance should be done.
+ The ALS ambulances can be used for mobile stroke unit as well as for
+Hospital Ambulance
+Services STEMI programme.
+ Develop PCI centres in multi-speciality hospitals
+ Thrombolysis near home – Hub and Spoke Model
+ Develop Tele-stroke programme
+Stroke Management
+ Stroke management by PPP (Public-Private Partnership) model in district
+hospitals
+ Dedicated emergency nurse coordinator (ENC)
+the level of ambulance
+services?
+Do you have mobile stroke Admin interview /
+9. SCORE
+unit? Mobile stroke unit visit
+a. Do you have Tele-
+Medicine facility? Admin interview /
+Tele-stroke facility a. YES/NO
+b. If no, did you start this
+visit (whether the
+Interview
+Verify written SOP &
+13. Do you have alert system: Stroke? SCORE
+Section-D: Safety & Security (Score: 1-No, 2- Partial, 3- Yes)
+mins thrombolysis, door to balloon
+5. SCORE
+(% of patients receiving time 90 mins PCI) 2. Stroke: (door
+interventions is documented, to needle time 60 mins) 3. Trauma
+at-least 50%) resuscitation (30 min of arrival) ]
+Score (1-5) Score (1-5) Score (1-5) Score (1-5) Score (1-5)
+Any Other Reason Please Specify
+2. STROKE
+Instructions: Please, score YES/ NO below the objective elements (check points) in the table.
+If No, than reason should be score for the categories provided below based on scale (1-5). The
+(Please tick one check box for one patient) (Please tick one check box for one patient)
+1. Chest Pain Patients 1. Respiratory distress
+2. Stroke 2. Diarrheal disease
+3. Altered Mental status 3. Altered Mental status

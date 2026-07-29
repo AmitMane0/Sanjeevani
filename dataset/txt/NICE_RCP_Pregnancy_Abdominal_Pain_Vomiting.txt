@@ -1,0 +1,27 @@
+======================================================================
+  Topic: Vomiting
+======================================================================
+  Source Document: Acute Abdominal Pain in Pregnancy
+  Source: NICE
+  Document URL: https://www.rcp.ac.uk/media/pnsglw10/acute-care-toolkit-15_act_pregnancy_nov19_0.pdf
+  Keywords: vomiting, emesis, nausea, gastritis, food poisoning, enteric
+  Extracted: 2026-07-21 07:24:25
+======================================================================
+
+‘Make a positive diagnosis;
+protracted in second
+vomiting stage of
+don’t simply exclude a labour
+Biliary disease Can occur throughout pregnancy and postpartum
+Table 5. Pregnancy-related causes of abnormal liver function tests
+First trimester Second trimester Third trimester Postpartum
+Hyperemesis gravidarum Most common Unusual Unusual Does not present postpartum
+Acute fatty liver of pregnancy Does not occur Occurs rarely Most common Occurs rarely
+HELLP* syndrome Does not occur Occurs rarely Most common Can occur
+> Pruritus: consider intrahepatic cholestasis of pregnancy are not validated in pregnancy. Diagnosis of AKI in pregnancy
+remains a challenge, due to limited evidence-based guidance.
+> Nausea and vomiting in first trimester: consider
+A creatinine >77 μmol/L should trigger investigations for AKI in
+hyperemesis gravidarum
+pregnancy. However, most pregnant women do not have a
+> New medication: think of drug-induced liver injury pre-pregnancy or early pregnancy renal profile as a baseline;

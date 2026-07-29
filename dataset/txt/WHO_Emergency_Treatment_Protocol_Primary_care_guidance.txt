@@ -1,0 +1,562 @@
+======================================================================
+  Topic: Primary care guidance
+======================================================================
+  Source Document: Standard Treatment Protocol of Emergency Health Service Package
+  Source: WHO
+  Document URL: https://cdn.who.int/media/docs/default-source/nepal-documents/hss_nepal/standard-treatment-protocol-of-emergency-health-service-package.pdf
+  Keywords: primary care, general practice, community health, outpatient, clinic, general practitioner, HWC, health centre, first line, initial management
+  Extracted: 2026-07-21 07:25:10
+======================================================================
+
+CHB: Complete Heart Block
+CHF: Congestive Heart Failure
+CIWA: Clinical Institute Withdrawal Assessment
+CK: Creatine Kinase
+CNS: Central Nervous system
+GI: Gastro-Intestinal
+GIB: Gastrointestinal Bleeding
+GPEM: General Practice and Emergency Medicine
+GRBS: General Random Blood Sugar
+GTCS: Generalized Tonic- Clonic Seizure
+MAO: Monoamine Oxidase
+MAP: Mean Arterial Pressure
+MDGP: Medicine Doctor in General Practice
+MI: Myocardial Infarction
+MO: Medical Officer
+a. Introduction
+b. Causes
+c. Clinical features (common symptoms and signs of presentation)
+d. Differential diagnosis of the related symptoms and signs
+e. Investigations
+d. Investigations
+e. Management and disposition (shown in flowcharts)
+iii. Management of each disease/emergency condition starts with the resuscitation
+and initial management in case the patient presents in an unstable condition
+followed by the recommended pharmacological and definitive management.
+This includes doses, routes and duration of the pharmacological agent and
+Crash Airway: A patient in cardiopulmonary arrest, deep coma who cannot maintain ventilation
+and oxygenation
+Difficult Airway: A clinical situation in which a conventionally trained anaesthesiologist
+experience difficulty with mask ventilation, difficulty with tracheal intubation or both
+Failed Airway: If unable to intubate by multiple attempts or failure to intubate and oxygenation
+saturation with Tem 2 perature = 34 -37 degrees Celsius
+non-rebreathing Flow rate = 20 L/minutes
+mask or on clinician
+4. Wait for flow to be warm
+discretion if oxygen
+Rule out 8. Increase flow rate by 2 litres per minute every 3-5 minute
+pneumothorax until desired oxygen saturation is reached
+clinically and with
+USG
+6 Start on BiPAP Oxygen flow = 10-15 litres per minute
+Rule out Consult if not maintaining oxygen saturation at IPAP 15 and
+pneumothorax EPAP 12
+(For Basic and Primary levels of health facilities and General Hospitals)
+Hypovolaemic Shock
+Clinical signs
+Skin: cold, pale, sweaty, cyanosed
+Capillary refilling time: >2seconds
+Cardiogenic shock
+Assessment and treatment for MI, cardiac tamponade and cardiac arrhythmia
+If there is no clinical evidence of fluid overload, give fluids cautiously (250–500 ml).
+If there is clinical evidence of fluid overload, consider vasopressors.
+Septic shock
+Initial 1000 ml RL or NS bolus
+Continue RL or NS at 20 ml/kg/hour, not to exceed a maximum of 60 ml/kg in the
+first 2 hours (including the initial bolus).
+Monitor SBP and clinical signs of perfusion (urine output, mental status).
+Consider adding vasopressors (Noradrenaline) if SBP remains <90 and signs of poor
+perfusion continue after fluid resuscitation (estimated 60 ml/kg) even within first 2
+STANDARD TREATMENT PROTOCOL OF EMERGENCY HEALTH SERVICE PACKAGE
+Adult Tachycardia with a Pulse Algorithm
+Assess appropriateness for clinical condition. Doses/Details
+Heart rate typically ≥ 150/ min if tachyarrhythmia.
+Synchronized cardioversion:
+Adult Bradycardia Algorithm
+Assess appropriateness for clinical condition.
+Heart rate typically < 50/min if bradyarrhythmia.
+Identify and treat underlying cause
+AE of COPD: Sudden increase in shortness of breath with increase in sputum volume and/
+or change in sputum colour.
+Clinical Features
+Symptoms Signs
+Cough Tachypnea, tachycardia
+If no
+improvement, Criteria for discharge
+refer • Clinically stable for 48-
+72 hours
+• Can speak 2 sentences
+Influenza A and B
+Coronavirus (MERS-CoV, SARS)
+Fever, high grade, continuous Tachycardia
+Blood pressure (SBP< 90mmHg or DBP< 60mmHg)
+Age >65 years
+CURB 65 0-1 Outpatient
+CURB 65 2 Inpatient (ward)
+CURB 65 >3 Inpatient (ICU)
+Others
+-vomiting, general debility, recumbent position
+Clinical features
+- Productive cough, SOB - Tachycardia
+seals as lung collapses. bronchus doesn’t close Acts as a one-way valve.
+(bronchopleural fistula) Important emergency condition.
+Sudden onset shortness of breath Tachypnea, tachycardia
+Mitral stenosis
+Bleeding disorders
+Clinical Features:
+Coughing up of blood, bright red frank blood or blood mixed with sputum
+Chest pain, SOB, fever
+Positioning:
+Lateral position (suspected lung with the lesion as
+per clinical examination or CXR should be down)
+Inj. Tranexamic acid 1gm IV stat then
+500mg IV TDS, OR
+Pregnancy/ postpartum
+Hormone replacement therapy
+Shortness of breath Sinus tachycardia
+--- Page 72 ---
+Modified Well’s scoring for clinical assessment of suspected PE
+Parameter Points
+Clinical symptoms of DVT (leg swelling, pain with palpitation) 3
+Other diagnosis less likely than pulmonary embolism 3
+Heart rate >100 1.5
+It is a non-cardiogenic pulmonary edema that occurs during rapid ascent to high altitude
+>3000 meters in objects without prior acclimatization.
+Cough, shortness of breath (out of proportion to exertion)
+Fatigue, chest tightness
+acclimatization.
+It is the neurological deterioration in a person with AMS or HAPE.
+Headache, confused, drowsy, comatose
+Nausea, vomiting, dizziness
+Acute pneumothorax Brainstem lesions
+GBS, myasthenia gravis
+Clinical features Severe dyspnea Dyspnoea
+Tachypnea Tachypnea
+Cyanosis Cyanosis
+Acute Respiratory Distress Syndrome (ARDS)
+ARDS Berlin Definition
+Timing Within 1 week of known clinical insult or new or worsening respiratory
+symptoms
+Chest imaging Bilateral opacities – not fully explained by effusions, lobar/lung collapse, or
+Severe PaO/FiO ≤100 mm Hg with PEEP ≥ 5cm H2O
+2 2
+Rapid onset dyspnea
+Tachypnea
+Acute Coronary Syndrome
+The term ACS applies to patients with suspicion of myocardial ischemia. It includes a
+clinical spectrum of ischemic discomfort resulting from atheromatous plaque rupture in
+a coronary artery leading to complete or near complete obstruction of coronary artery
+with thrombus.
+Myocardial infarction (NSTEMI)
+ST elevation MI (STEMI)
+UA NSTEMI STEMI
+Often described together as NSTE- ACS
+May be indistinguishable at initial evaluation.
+Chest Pain
+Retrosternal
+Acute Myocardial Infarction
+A clinical syndrome characterized by sudden onset of severe chest pain due to complete
+occlusion of coronary artery by thrombus.
+WHO Criteria
+3. Increase in cardiac markers- Troponin, CPK- MB
+*Diagnosis of MI if 2 out of 3 criterias are met
+a) Sudden onset, heavy, squeezing, crushing, stabbing pain, not relieved by rest or
+Pulmonary embolism
+Drugs (sympathomimetic)
+Palpitation
+Shortness of breath
+0 (Male) Low None
+Or 1 (Female)
+1 (Male) Moderate None or Oral anticoagulant (as per clinical judgement)
+Tab. Warfarin 5 mg OD (target INR 2-3)
+≥ 2 High Oral anticoagulant
+30% cases due to AVRT (AV re-entrant tachycardia)
+10% cases due to AT (Atrial tachycardia)
+Sudden onset of palpitations
+AV dissociation (Different rates of P and QRS)
+RSR’ complexes with a tall ‘left rabbit ear’
+Dizziness, syncope
+Chest pain
+accumulation of fluid in alveolar and interstitial spaces of lung
+‘Flash’ pulmonary edema = Dramatic form of acute decompensated heart failure
+Sudden onset shortness of breath
+Cough
+Echo
+Management
+1) Initial Management
+a. ABC : A- Maintain airway
+B- Start oxygen therapy (60-100%) via face mask
+Rapid accumulation of fluid in the pericardial cavity causing decrease in cardiac output
+and inability to sustain vital functions.
+Shortness of breath Tachycardia
+Persistent severe hypotension with SBP less than 90 mmHg due to diseases of heart or
+major blood vessels.
+Cold clammy extremities
+Mental confusion
+DBP ≥ 120 mmHg DBP ≥ 120 mmHg
+No target organ damage Target organ damage- life threatening
+Clinical Features of hypertensive emergency:
+Headache, vomiting, focal neurological deficit
+Chest pain, palpitation, dizziness
+4. Hypoxic ischemic encephalopathy
+5. Drug overdose
+GCS (Glasgow coma scale)-level of coma
+Breathing pattern, rate, depth
+and common)
+LP-usually normal.
+1. Fever
+2. Headache
+Disposition:
+Admission.
+Discharge after completing antibiotics dose and clinical improvement
+--- Page 112 ---
+B: Breathing
+C: Circulation
+Start empirical therapy within 1 hour of clinical diagnosis. Inj. Dexamethasone
+Inj. Ceftriaxone 2mg IV stat. 10mg IV 15 min
+Inj. Vancomycin 15-20mg/kg/dose IV stat. before the first dose
+2. Haemorrhagic stroke 20%
+3. TIA (transient ischemic attack) – focal deficit with complete recovery in 24 hours.
+Ischemic Haemorrhagic
+Traditional Symptoms (SUDDEN) Sudden loss of consciousness with
+Age ≥ 60 years =1
+BP≥140/90 mmHg at initial evaluation =1
+Clinical features of TIA
+o Speech disturbance with or without weakness =1
+o Unilateral weakness =2
+Guillain Barre Syndrome (GBS)
+GBS is an acute neuropathy causing weakness of limbs and areflexia.
+Progressive, symmetric muscle weakness and areflexia of lower limbs.
+Ascending weakness involving upper limbs and intercostals.
+Raised intracranial pressure (ICP)
+ICP higher than 20 mmHg is considered as raised ICP.
+Features of raised ICP: Headache, vomiting, drowsiness, papilloedema
+Early sign of herniation: Unilateral pupillary dilatation
+loose stools, constipation, jaundice, weight loss
+Past medical history and medications
+Clinical Examination:
+Vitals
+Abdominal Examination
+4. Erosive gastritis: NSAIDS, alcohol, steroids
+5. Stress gastritis: trauma, burns
+Clinical features:
+Pain epigastrium, burning in nature
+Dyspepsia
+Mushroom poisoning
+Drugs- Isoniazid, aspirin, valproate
+Jaundice, pain abdomen, constipation
+Flapping tremor
+Bleeding abnormalities (ecchymosis, petechiae)
+Features of encephalopathy
+Grade Clinical Features
+I Reversal of sleep wake pattern, confusion, slurred speech, slow response
+II Drowsy, lethargic, flapping tremor, moderate confusion
+Appendicitis is the painful inflammation of the vermiform appendix.
+It is one of the most common causes of acute abdomen.
+Right lower quadrant abdominal pain
+Sudden onset, starts around the umbilicus and shifts towards the right lower quadrant within
+Acute Cholecystitis
+Cholecystitis is the inflammation of the gall bladder.
+Sudden onset of severe right upper quadrant pain. (mediate to right shoulder or
+back)
+parenchyma+peri pancreatic tissues Tissue necrosis present
+No tissue necrosis
+Pain abdomen
+Nausea, vomiting
+Hernia is defined as an abnormal protrusion of a viscous or a part of a viscous through an
+artificial or natural opening with a sac.
+Clinical classification
+Types Clinical Features
+Reducible Hernia gets reduced on its own / cough impulse present.
+Irreducible Hernia cannot get reduced
+Impacted feces
+Tumours
+4 cardinal features (symptoms) Signs
+Abdominal pain Guarding, rebound tenderness
+Inflammatory bowel disease
+Carcinoma colon
+Phase Clinical features
+Initial phase (within 2 hours of onset) Sudden severe pain abdomen, localized to epigastrium
+Second phase (2-12 hrs. after onset) Generalized pain abdomen. Rigidity (board like)
+Foreign body
+Surgery, drain
+Sudden onset of pain
+Fever, nausea, vomiting
+Post streptococcal glomerulonephritis Bleeding disorders
+n n
+1. History of blood in urine
+Ask about painless hematuria/ initial hematuria
+Renal Colic
+Renal colic is the pain caused by obstruction of urinary tract due to renal calculi.
+SUDDEN onset severe intermittent flank pain radiating to back or groin along
+with a dull aching continuous pain
+Neuropathic Trauma, mass lesion, stroke, diabetes, multiple sclerosis
+Medications Antipsychotics, antidepressants
+Inability to pass urine, painful urge to pass urine
+Suprapubic pain and pain abdomen
+It is a condition wherein the testis rotate in its axis compromising its blood supply.
+It should be intervened as soon as possible within 12-24 hours to prevent gangrene.
+Occurs in children and adolescent males
+Sudden onset of severe pain in the scrotum, groin, and lower abdomen
+Para phimosis
+Inability to cover or place back the glans due to retracted prepucial skin.
+Painful swollen glands penis
+Necrosis, gangrene if intervention delayed
+An ectopic pregnancy is any pregnancy outside the uterine cavity.
+Commonest site: fallopian tube (91%)
+Classic triad: Pallor
+Bleeding per vagina after 22 weeks of pregnancy but before the birth of the baby is
+known as APH.
+Features Placenta previa Abruptio placenta
+Nature of bleeding Painless bleeding Painful bleeding
+2. Scar rupture
+3. Iatrogenic
+Symptoms and signs
+Bleeding (intra-abdominal and/or vaginal)
+Mild: ≥140/90 mmHg
+Severe: ≥160/110 mmHg
+Mild symptoms
+Slight swelling of ankles extending to face, vulva, whole body
+ligament fibroid Big baby
+Compound presentation
+History Clinical examination
+Age General
+Temperature, rapid and weak pulse,
+Primary: Haemorrhage occurs within 24 hrs following birth
+Secondary: Haemorrhage occurs beyond 24 hrs and within puerperium
+Bleeding PV
+Tachycardia, hypotension (>20-25% loss of blood volume)
+Respiratory tract infection
+Wound infection
+Fever
+hospital admission. The etiology is not well understood and it is thought to be caused by
+endocrine, infectious, psychosocial, and hereditary factors.
+Nausea
+Vomiting- multiple episodes with retching
+Note: Do not wait for radiological confirmation (Chest X-ray) in case of tension
+pneumothorax.
+Diagnose clinically.
+--- Page 175 ---
+bone at the fracture site.
+2. Closed fractures: Higher chances of infection. No communication with the exterior.
+Swelling or a gross deformity of limb
+Pain
+Infections
+Burns
+Pain: out of proportion to expected and increased by passive stretching
+Paresthesia
+residual limb.
+It can also cause life threatening hemorrhage.
+Severe bleeding
+7. Cracked tooth syndrome
+8. Malignancies
+1) Pain associated with the underlying cause.
+- Pain could range from dull aching to throbbing in nature
+--- Page 184 ---
+The patient presents with the complaint of inability to close the mouth fully and
+presents with an open mouth.
+8. Leukemia
+9. Drugs
+1. Bleeding from the gums associated with swelling and pain around the gums
+2. Features of underlying disease conditions
+Renal tubular acidosis
+3. Drugs: - Diuretics, steroids
+No symptoms at ≥ 3 mEq/L
+If < 3 mEq/L: malaise, weakness
+4. Burns, rhabdomyolysis
+5. Pseudohyperkalemia: hemolyzed sample
+Muscle weakness, tingling, flaccid paralysis
+Abdominal distension, ileus
+/ dilutional Cirrhosis
+hyponatremia Nephrotic syndrome
+Generalized weakness, muscle cramps
+• Diarrhoea, vomiting • Drugs- NaHCO, penicillin
+• Renal loss – Diabetes insipidus • Hypertonic saline
+Lethargy, muscle twitching, confusion, coma
+Signs of dehydration, exaggerated reflexes
+Usually symptomatic at serum glucose level below 40 mg/dl (2.2 mmol/L).
+Commonest cause: Overdose of insulin or oral hypoglycemic drugs in a diabetic.
+Neurogenic symptoms Neuroglycopenic symptoms
+Tremor, sweating, palpitation Mental confusion, disorientation, stupor, seizures, coma
+Acidosis Serum bicarbonate <15 mEq/L
+pH <7.3
+Polyuria, thirst Signs of dehydration
+Acute adrenal crisis is the sudden decline of adrenal cortical function characterized by
+shock. It is a medical emergency.
+Pain abdomen, nausea, vomiting
+Fever, high grade
+Common ocular emergency
+Foreign body- Husks, sand, twigs
+Redness of the affected eye.
+Acute sensation of foreign body
+severity of the burns, the presence of inhalation injury, the patient’s comorbid condition
+and acute organ failure are the factors that influence the prognosis.
+Evaluation of Depth of Burns: (classified by degree of burns):
+Clinical Superficial Partial thickness burn Full 4th degree
+Features burn (2nd degree burn) thickness burn
+(1st degree burn (3rd
+Symptomatic airway burns need intubation for airway protection
+5. Disposition
+Following patients can be treated on an outpatient basis:
+Partial thickness burn < 15% in age 10-50 years
+Partial thickness burn <10% in age <10 years and > 50 years
+- Cause tetanic contraction of muscles
+- Can result in ventricular fibrillation
+Skin
+Cutaneous burns at the site of entry of circuit
+12 MENTAL HEALTH EMERGENCIES
+Alcohol intoxication
+It is a clinically harmful condition which follows ingestion of a large amount of alcohol.
+Also known as drunkenness or alcohol poisoning.
+Symptoms depend upon the blood alcohol concentration level (BAC)
+BAC (mg/dl) Symptoms
+Resuscitation and
+- Remove vomitus, secretions
+initial management
+- Prevent aspiration-left lateral
+position
+Alcohol use disorder is an important public health concern.
+Alcohol dependence (diagnostic criteria):
+• Craving: a strong compulsion to drink alcohol.
+--- Page 213 ---
+Clinical institute withdrawal assessment scale for alcohol revised (CIWA- Ar)
+Clinical Features Score
+Nausea and Vomiting
+No nausea or vomiting 0
+--- Page 214 ---
+Moderate 3
+Moderately severe 4
+--- Page 215 ---
+Moderate paresthesias 3
+Moderately severe hallucinations 4
+5. Disturbed sleep, dizziness, dry mouth
+Anxiety Disorder
+Initial management and
+Maintain ABC
+resuscitation if needed
+underlying physiological conflict or need. It is also known as functional neurological
+symptom disorder.
+Paralysis, blindness
+Motor symptoms: Abnormal movement, gait disturbances, weakness
+Depressive Disorder
+Initial management and Maintain
+resuscitation if needed ABC
+If patient stable
+To diagnose: > 2 symptoms persistently present
+Acute Psychosis
+Initial management & Maintain
+Psychosocial management Pharmacological management
+• Dose Packages, bottles, History from family
+• Time since ingestion
+• Clinical features
+• Patient factors/ Co-morbidities
+• Dose
+• Duration
+• Co-morbidities
+Supportive Care
+Trade Name: Diethyl OP: Chlorpyrifos [Durmet/ Dhanuban/ Radar]
+Dimethyl OP: Methyl parathion [Metacid/ Parahit], Dichlorovos [Nuvan]
+Onset of action is within minutes
+Garlicky smell
+Note: Doubling the dose is necessary only if the patient has not vomited after ingestion, has
+severe symptoms like unconsciousness, agitation. Watch for atropine toxicity and increase/
+adjust the dose as per clinical progression.
+Signs of Atropinization:
+1) Heart rate > 80 beats/minute
+ATROPINE (1ml= 0.6 mg)
+Inj. Atropine 3-5 ampules IV bolus, reassess.
+Increase dose as per clinical progression until
+atropinization
+Antidotes
+products containing anticoagulants known as Coumadin derivatives or super
+warfarin.
+1) Initially nausea, vomiting, pain abdomen, chest discomfort
+2) Hepatic- liver dysfunction, deranged coagulation profile, bleeding manifestations
+n 2 2 3
+Very toxic fumigant
+1) Fishy odor in breath
+2) Nausea, vomiting, pain abdomen
+Most common and potentially life threatening: Amanita phalloides
+Also known as death cap.
+Latent period: 6-24 hours
+GI symptoms: - Nausea, vomiting, pain abdomen
+• It binds to receptors in the voltage gated sodium channels and manifests
+parasympathetic over activity.
+CVS Hypotension, bradycardia, complete heart block, MI
+GI Nausea, vomiting, pain abdomen
+• Roots, seeds or entire plant is consumed to obtain hallucinogenic and euphoric
+effects.
+• Dry skin and mucosa, flushing, hyperpyrexia
+• Tachycardia
+More than 12 gm consumption may be fatal, however, the threshold is less in
+hepatic impairment.
+Stage Clinical features Investigations
+Stage-1 (0-24 hours) Nausea, vomiting, Malaise Normal lab reports
+Stage- 2 (24-48 hours) • Rt. Upper quadrant pain • LFT deranged
+It is an important public health problem with an estimated 20,000 snake bites each
+year as per WHO.
+Clinical features of three medically important groups of snakes
+Clinical Cobra Krait Viper
+features
+Family Elapidae Elapidae Viperidae
+it can also occur following bites by cats, monkeys, foxes, jackals and bats.
+Incubation period: 10 days to 2 years
+History of a bite by dog or any rabid animal
+Initial Symptoms Later
+WHO approved regimen for Rabies PEP (ID)
+Dose Route Duration No. of Injection Sites
+sites per clinic Visit
+0.1 ml Each Site ID 1 week 2-2-2-0-0 -Deltoid
+- Day 0 OR
+Commonly encountered insect bites are wasp stings, hornet stings, mosquito bites,
+spider bites, ticks and mite bites.
+Clinic features:
+Redness, painful itchy lump over the skin for few hours
+Fluid filled blisters
+Staphylococcus aureus, including community-acquired methicillin-resistant S. aureus
+(MRSA) strains
+Brief history of fever, cough, and cold which rapidly progress within few hours.
+High fever, shortness of breath
+Streptococcus pneumoniae
+Hemophilus influenzae
+Cough, difficulty in breathing
+Fever, dyspnea, tachypnea
+Lumbar puncture:
+LP is indicated only if:
+- There are meningeal signs or symptoms or clinical features that suggest
+meningitis or intracranial infection.
+- 6-12 month old if immunization status of Hib or Streptococcus pneumoniae is
+manifests with respiratory distress and vascular collapse.
+It is a serious, life threatening generalized or systemic hypersensitivity reaction.
+Clinical criteria for diagnosis:
+Anaphylaxis is likely when any one out of the three criterias are met:
+Criteria 1 Acute onset of an illness (minutes to hours) involving the skin, mucosal tissue or
+--- Page 263 ---
+Cutaneous Respiratory Cardiovascular Neurological (45%) Gastro-intestinal
+(90%) (70%) (45%) (45%)
+• coma
+Investigations:
+The diagnosis of anaphylaxis is clinical.
+Anaphylaxis
+Initial assessment Removal of potential causative agent
+ED. These group of drugs have beneficial effects physiologically and should be titrated to
+effect after the initial dose as patients may differ in their responses to these drugs. Fear of
+inducing addiction has led the clinician to underuse opioids, however, its short- term use
+for acute pain management has not shown any dependence.
+Opioids analgesics commonly used in the ED are:
+SpO
+Referring Health Center: Referred to:
+Name/address of health centre: Name/address of health centre:
+Name of treating health worker: Phone No.:
+Phone No.:
+19. Manual of Medical Emergencies. Third Edition. Gopal Prasad Acharya.
+20. Emergency. 3rd Edition. 2015. PAHS.
+21. Tansen Clinical Guidelines. 2018. United Mission Hospital Tansen
+22. The ICU book. 4th Edition. Paul Marino.
+23. GINA (Global initiative for Asthma) guidelines 2019
+24. Signs and symptoms in clinical practice. First Edition. Devendra Richhariya
+25. Revised WHO classification and treatment of childhood pneumonias in health
+facilities 2014.
+26. Reproductive Health. Clinical protocol for medical officers. 2019. Government of
+Nepal. Ministry of Health and Population.
+27. National HIV testing and treatment guidelines. May 2020. Government of Nepal.

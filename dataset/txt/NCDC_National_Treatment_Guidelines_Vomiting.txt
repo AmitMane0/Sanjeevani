@@ -1,0 +1,134 @@
+======================================================================
+  Topic: Vomiting
+======================================================================
+  Source Document: National Treatment Guidelines for Antimicrobial Use in Infectious Diseases
+  Source: NCDC
+  Document URL: https://ncdc.mohfw.gov.in/uploads/resource/1769332642_File622.pdf
+  Keywords: vomiting, emesis, nausea, gastritis, food poisoning, enteric
+  Extracted: 2026-07-21 07:23:44
+======================================================================
+
+Case Definitions And Diagnosis For Common Infections .................................................................................................................................. 59
+DIARRHEA ................................................................................................................................................................................................... 59
+ENTERIC FEVER ......................................................................................................................................................................................... 59
+SPONTANEOUS BACTERIAL PERITONITIS ........................................................................................................................................... 59
+ACUTE PANCREATITIS ............................................................................................................................................................................. 59
+The published reports in the country reveal an increasing trend of drug resistance in common diseases of public health
+importance i.e. Cholera: showing high level of resistance to commonly used antimicrobials e.g. Furazolidone (60-80%),
+Cotriamoxazole (60-80%) and Nalidixic Acid (80-90%), Enteric fever: Chloramphenicol, Ampicillin, Cotriamoxazole (30-
+50%), Fluoroquinolones (up to 30%), Meningococcal infections: Cotriamoxazole, Ciprofloxacin and Tetracycline (50-100%),
+Gonococcal infections: Penicillin (50-80%), Ciprofloxacin (20-80%). Resistance is also seen in Meningococcal infections,
+antimicrobials at national level in specific national health programmes (e.g. RNTCP, National AIDS Control Programme,
+National Malaria Control Programme etc.). etc
+For other pathogens of public health importance like enteric fever, diarrhoeal disease, respiratory infections etc., the individual
+hospitals are following their own antimicrobial policies and hospital infection control guidelines.
+Reliable Indian data on antimicrobial resistance (AMR)for important pathogens of public health importance is an essential pre-
+Entero-pathogenic
+E. coli
+Food poisoning
+S. aureus,
+B. cereus,
+500mg oral 1 dose
+TID x 7-10 d
+Enteric fever S.Typhi, Outpatients: Majority of strains
+S.Paratyphi A Cefixime 20mg/kg/day Cotrimoxazole 960 mg BD arenalidixic acid
+for 14 days or for 2 weeks resistant.
+ Single dose oral azithromycin 10 mg/ kg (ceiling dose of 1 gm) or Doxycycline (50mg for less than 3 years
+and 100 mg for those above).
+(3) Enteric Fever
+(a) For OPD cases-
+ Oral Cefixime 20 mg/kg/day (max dose of 1200) for 14 days or azithromycin 10-20 mg/kg (ceiling dose of 1
+I. All children with septic shock should receive coverage for methicillin-resistant Staphylococcus aureus (MRSA)
+initially at recognition of the event.
+II. Coverage for enteric organisms should be added whenever clinical features suggest genitourinary
+and/or gastrointestinal sources (eg, perforated appendicitis or bacterial overgrowth in a child with short gut
+syndrome).
+ Clinical features suggestive of drug intolerance:
+One or more symptoms developed during or following drug administration including gastrointestinal symptoms e.g.
+nausea, vomiting, diarrhoea, abdominal pain and feeling faint.
+If patients are unable to give an allergy history, the doctor caring in the patient should take reasonable steps to contact
+someone who can provide a reliable allergy history. It is the prime responsibility of the prescribing doctor to ensure that:
+in otitis media
+100mg/kg/day
+Ampicillin Hypersensitivity reaction, nausea, Intravenous 100-400 mg/kg/day 500 mg-1gm q 6 hourly
+diarrhea, exfoliative dermatitis, seizures, or in 4 doses (IV)
+precipitates infectious mononucleosis Oral
+Azithromycin Leukopenia, transient elevation of liver Oral 10 mg/kg/day once 500mg daily
+enzymes, renal toxicity. daily
+Enteric fever 20
+mg/kg/day once daily
+Azetronam Rash, Diarrhoea , vomiting, AST, ALT Intravenous 30 - 120mg/kg/day 1-2g q 8 hourly, Max
+elevation Q 6-8 hourly dose 8gm in 24 hours
+In cystic fibrosis max
+20mg/kg/day in 2
+divided doses for
+enteric fever.
+Cefotaxime Arrythmia, transient elevation of liver Intravenous 100mg/kg/day in 3-4 1-2gm 6-8 hourly
+enzymes, renal toxicity. divided doses,
+in G6PD deficiency Intravenous Avoid in infants less
+than 3 months
+Ciprofloxacin Nausea, vomiting, abdominal discomfort, Oral 20-30mg/kg/day in 2 250-750mg q 12 hourly
+arthralgia, photosensitivity transient divided doses
+elevation of liver enzymes Intravenous
+Clarithromycin Transient elevation of liver enzymes, Intravenous 15mg/kg/day in 2 250-500mg bid
+renal toxicity, nausea, abdominal cramps divided doses
+Oral
+Clindamycin Diarrhea, nausea, pseudomembranous Oral 40-60mg/kg/day in 3- 150-300 mg q 6-8
+colitis, skin rash, Erythema multiforme , 4 divided doses hourly (oral, iv)
+raised ALT AST, thrombocytopenia, Intravenous Severe infections 300-
+Pneumocystis
+jirovecii pneumonia
+Ertapenem Diarrhoea, nausea, vomiting, headache, Intravenous 3-12 years: 13 years and above
+hallucination, seizures, arrhythmia, 15mg/kg/day twice 1gm IV infusion/ IM
+pseudomembranous colitis, dose Intramuscular daily. (not to exceed once daily in 3-5 ml of
+Erythromycin Arrhythmia Jaundice Oral 40on 4 divided doses 250-500mg q 6 hourly
+Furazolidine Avoid alcohol, tyramine containing food, Oral 100mg 3-4 times a 100mg 3-4 times a day
+Mao inhibitors, Nausea headache, day 5mg/kg in 3-4
+dizziness, fall in BP, urticarial, safety in divides doses (not
+pregnancy unknown below one year)
+Gentamicin Nephrotoxicity ototoxicity and optic Intravenous 5-7.5 mg/kg/day in 2- 1.3-6 mg/kg/day in 3
+neuritis Intramuscular 3 divided doses divided doses
+Imipenemcilastin Nausea, diarrhea, rash Oral Intravenous 500mg once daily
+Linezolid Peripheral and optic neuropathy, Oral 10mg/kg/dose 6-8 400-600 mg q 12
+thrombocytopenia, hypertension, Intravenous hourly (oral, IV) hourly
+enzymes, renal modification in renal Oral (IV) divided doses in divided doses 6gm/day
+failure meningitis in meningitis
+Metronidazole Nausea, metallic taste, disulfuran like Intravenous 7.5 mg/kg/day dose 3 500-700 q 8 hourly
+reaction with alcohol, peripheral Oral times/day
+neuropathy 30-50mg/kg/day in 3
+10mg/kg/day once
+daily
+Tigecycline Nausea, vomiting, allergic reactions, Intravenous Above 10 years 100mg followed by
+photosensitivity, pseudo tumor cerebri, 50mg every 12 hurly
+pancreatitis. infusion over 30-60
+frequency of stools. A decrease in consistency (i.e., soft or liquid) and an increase in frequency of bowel movements to ⩾3
+stools per day have often been used as a definition for epidemiological investigations.
+“Infectious diarrhea” is diarrhea due to an infectious etiology, often accompanied by symptoms of nausea, vomiting, or
+abdominal cramps.
+“Acute diarrhea” is an episode of diarrhea of <14 days in duration. “Persistent diarrhea” is diarrhea of >14 days in
+duration.
+If diarrhoea present WITH vomiting, low grade fever with no mucus in stools think of viral infection.
+If diarrhoea present WITH vomiting, abdominal cramps, blood and mucus in stools WITH fever, think
+of bacterial infection.
+If diarrhoea present WITH blood and mucus in stool WITH no fever, think of amoebiasis.
+If profuse diarrhoea present (rice water stools) WITH vomiting, think of cholera.
+If diarrhoea present WITH excessive vomiting (especially if in more than one member of the
+household or group) think of food poisoning.
+ENTERIC FEVER
+Acute non-complicated disease: Acute typhoid fever is characterized by prolonged fever, altered bowel function (constipation
+in adults, diarrhea in children), headache, malaise and anorexia. Bronchitic cough and exanthem (rose spots on chest ,
+abdomen, and trunk) may be seen in the early disease.
+Complicated disease: Severe disease can have abdominal pain, occult blood in stools, malena, perforation peritonitis,
+myocarditis, pneumonitis and enteric encephalopathy.
+Case definition
+Confirmed case of typhoid fever
+Acute bacterial meningitis (ABM) is a potentially life-threatening neurological emergency.
+Patients generally presents with short history of high-grade fever with prominent headache, neck stiffness, photophobia,
+nausea, vomiting and altered mental status (lethargy to coma). Infants, elderly, and immunocompromised patients may show
+only mild behavioural changes with low-grade fever and little clinical evidence of meningeal inflammation.
+Patients with ABM should be rapidly hospitalized and assessed for consideration of lumbar puncture (LP) if clinically safe.
+Cystitis: The typical symptoms of cystitis are dysuria, urinary frequency, and urgency. Other symptoms are nocturia,
+hematuria, suprapubic discomfort, and hesitancy.
+Pyelonephritis : severe pyelonephritis present as high fever, rigors, nausea, vomiting, flank or loin pain.symptoms are acute in
+onset and symptoms of cystitis may not be present. Fever is the main distinguishing feature between cystitis and
+pyelonephritis.

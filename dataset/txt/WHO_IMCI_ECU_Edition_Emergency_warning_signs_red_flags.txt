@@ -1,0 +1,415 @@
+======================================================================
+  Topic: Emergency warning signs (red flags)
+======================================================================
+  Source Document: Integrated Management of Childhood Illness (ECU Edition)
+  Source: WHO
+  Document URL: https://knowledgehub.health.gov.za/system/files/elibdownloads/2023-05/2022%20IMCI%20chart%20booklet_final.pdf
+  Keywords: emergency, red flag, warning sign, life-threatening, critical, urgent, danger, emergency department, triage, red flags, escalation, immediate, critical care
+  Extracted: 2026-07-21 07:25:41
+======================================================================
+
+IMCI process for all Young Infants 2 Assess, Classify and Identify Treatment Cotrimoxazole 38 Ear Infection 49
+TB Treatment 39 Possible Streptococcal Infection 49
+General Danger Signs 24
+Assess, Classify and Identify Treatment Cough or Difficult Breathing 25 Antimalarials 40 Measles 49
+Possible Bacterial Infection 3 Wheezing 25 Salbutamol for Wheeze 40 HIV Infection not on ART 50
+Caregiver’s Health 10
+Immunisation Status 34
+Maternal Danger Signs 10 Treat for Local Infections
+Other Problems 34
+Treat the Young Infant Caregiver’s Health 34 Dry the Ear by Wicking 44
+ALL YOUNG INFANTS
+(Birth up to two months)
+• Provide Emergency Newborn Care
+HAS THE INFANT • Resuscitate using the Helping Babies Breathe (HBB) approach
+• Keep baby warm (p. 11)
+IF THE INFANT BEEN BROUGHT TO THE FACILITY IF THIS IS A FOLLOW-UP VISIT: IF THE YOUNG INFANT HAS BEEN BROUGHT FOR
+BECAUSE S/HE IS SICK (INITIAL VISIT): • Complete the YOUNG INFANT assessment A ROUTINE POST-NATAL OR WELL CHILD VISIT:
+• URGENTLY ASSESS and CLASSIFY for POSSIBLE including ASSESS and CLASSIFY for POSSIBLE • Complete the YOUNG INFANT assessment
+SERIOUS BACTERIAL INFECTION (p. 3) SERIOUS BACTERIAL INFECTION (p. 3) including ASSESS and CLASSIFY for POSSIBLE
+• Then complete the YOUNG INFANT assessment (p. 4 - 10) • Provide FOLLOW-UP CARE (p. 15) SERIOUS BACTERIAL INFECTION (p. 3)
+cotrimoxazole 2.5 ml if older than 1 month (p. 38)
+• If there is abundant pus or purulent discharge or eyelids are
+swollen, irrigate with normal saline immediately. Repeat
+hourly until referral
+• Test for low blood sugar, and treat or prevent (p. 11)
+• Breastfeed if possible
+• Keep the infant warm on the way (p. 11) • Refer URGENTLY
+• Purulent (small amount) or sticky discharge of eyes
+• Red umbilicus
+• Keep the infant warm (p. 11)
+• Refer URGENTLY
+• Jaundice appearing after 24 hours of age
+AND
+• Palms and soles not yellow
+ECIDNUAJ • Advise the caregiver to return immediately if palms and soles
+appear yellow (p. 15)
+• Follow-up in 1 day (p. 15)
+• Breastfeed or give frequent sips of ORS if possible
+• Keep the infant warm on the way to hospital (p. 11)
+• Restless, irritable
+• Sunken eyes
+TNETSISREP AEOHRRAID
+• Start treatment for dehydration if present
+• Refer urgently
+• Blood in the stool
+CLASSIFY
+DIARRHOEA
+• If fast breathing, chest indrawing or grunting, give cotrimoxazole 2.5 ml if older than 1 month (p. 38)
+• If there is abundant pus or purulent discharge or eyelids
+are swollen, irrigate with normal saline immediately.
+Repeat hourly until referral.
+• Keep the infant warm on the way (p. 11)
+• One or more abnormal signs
+HTRIB
+• Mother is HIV-positive -VIH
+DESOPXE
+• Do a HIV PCR test immediately. Reclassify the child on the basis of the result
+• Give infant ART prophylaxis (p. 12)
+• Give cotrimoxazole prophylaxis from 6 weeks (p. 38)
+• Assess feeding and provide counselling (p. 16 - 22) • Ask about the caregiver’s health, and ensure that she is receiving the necessary care and treatment.
+- If mother not on ART: start ART immediately
+- If mother on ART: check the mother’s VL at delivery and if suppressed repeat VL every 6 months while
+breastfeeding
+• If the mother is available: counsel, offer HIV testing and reclassify based on the result
+• If the mother is not available: do an HIV antibody (rapid) test to determine if the infant was HIV exposed
+If the antibody test is positive, immediately do an HIV PCR to determine if the infant is HIV–infected and
+manage accordingly
+• Mother HIV-negative
+• Is not gaining weight
+• Has no indications to refer urgently to hospital:
+THEN ASSESS BREASTFEEDING:
+• Has the baby breastfed in the previous hour?
+• Test for low blood sugar, and treat or prevent (p.
+11)
+• Refer URGENTLY to hospital—make sure that the
+baby is kept warm (p. 11)
+• Not well attached to breast
+• Give first dose of ceftriaxone IM (p. 12)
+• Refer URGENTLY —make sure that the baby is kept warm
+• Milk incorrectly or
+unhygienically prepared
+(DaPT-IPV-HB-Hib2) • Refer to the EPI Vaccinator’s Manual for more information
+ASSESS THE CAREGIVER’S HEALTH
+• Check for maternal danger signs and refer urgently if present MATERNAL DANGER SIGNS
+• Check that mother has received post-natal care according to Maternity Guidelines • Excessive vaginal bleeding
+• Check for anaemia and breast problems • Foul smelling vaginal discharge
+• Repeat the blood glucose in 15 minutes
+• If still low repeat the bolus of 2ml/kg and continue IV infusion
+• Refer URGENTLY and continue feeds during transfer
+• If neonatalyte not available add 1 part 50% dextrose water to 4 parts water to make 10% solution
+IMCI PROCESS FOR ALL YOUNG INFANTS (Birth up to two months) 11
+• Explain how the treatment is given
+• If there is SEVERE DEHYDRATION commence intravenous rehydration, give the first dose of ceftriaxone IM (p. 12) and REFER
+URGENTLY
+Teach the Caregiver to treat Local Infections at home
+• Assess any needs of the family and provide or refer for management
+5. WHEN TO RETURN
+FOLLOW-UP VISITS nt has:up in: WHEN TO RETURN IMMEDIATELY:
+If the infant has: Follow-up in: Advise caregiver to return immediately if the young infant has any of these signs:
+JAUNDICE 1 day • Breastfeeding poorly or drinking poorly
+LOCAL BACTERIAL INFECTION: Purulent discharge of eye • Irritable or lethargic
+• If initial visit, assess the child as follows:
+ASSESS CLASSIFY TREATMENT
+CHECK FOR GENERAL DANGER SIGNS
+ASK LOOK CLASSIFY • If child is unconscious or lethargic, give oxygen (p. 36)
+ALL
+CHILDREN
+• Is the child able to drink or • Is the child lethargic Any general VERY SEVERE • Test for low blood sugar, then treat or prevent (p. 35)
+breastfeed? or unconscious? • Give any pre-referral treatment immediately
+danger sign DISEASE
+• Does the child vomit • Is the child • Quickly complete the assessment
+everything? convulsing now? • Keep the child warm
+• Has the child had convulsions • Refer urgently
+during this illness?
+A CHILD WITH ANY GENERAL DANGER SIGN NEEDS URGENT ATTENTION AND REFERRAL:
+Quickly complete the assessment, give pre-referral treatment immediately and refer as soon as possible
+24 ASSESS AND CLASSIFY THE SICK CHILD AGE 2 MONTHS UP TO 5 YEARS
+THEN ASK ABOUT MAIN SYMPTOMS
+IF YES, LOOK, LISTEN, CLASSIFY
+COUGH OR • Any general danger sign
+ASK: FEEL:
+DIFFICULT OR
+• Give first dose cotrimoxazole (p. 38)
+• Test for low blood sugar, then treat or prevent (p. 35)
+• Keep child warm (p.11), and refer URGENTLY
+• Fast breathing
+AINOMUENP
+• If coughing for more than 14 days, assess for TB (p. 33)
+• Soothe the throat and relieve the cough (p. 44)
+• Advise caregiver when to return immediately (p. 45)
+• Follow-up in 2 days (p. 47)
+• No signs of pneumonia or very severe disease
+• Soothe the throat and relieve cough (p. 44)
+• Follow up in 5 days if not improving (p. 47)
+• Yes to any question
+EREVES
+NOITARDYHED • Start treatment for severe dehydration (Plan C, p. 43)
+• Test for low blood sugar, then treat and prevent (p. 35)
+• Give frequent sips of ORS on the way
+• Give zinc for 2 weeks (p. 41)
+• Advise the caregiver when to return immediately (p. 45)
+• Not enough signs to classify as
+severe or some dehydration
+NOITARDYHED
+• Give fluid and food for diarrhoea at home (Plan A, p. 42)
+• Start treatment for dehydration
+• Give additional dose of Vitamin A (p. 34)
+• Follow-up in 5 days (p. 47)
+• Dehydration present
+• Age less than 12 months
+YRETNESYD
+• Keep child warm (p. 11)
+• Test for low blood glucose, and then prevent or treat (p.
+• Treat for 3 days with ciprofloxacin (p. 37)
+• Advise when to return immediately (p. 45)
+37.5° C or above
+LOOK
+ASK: • Any general danger sign
+AND FEEL: OR
+• Stiff neck or bulging fontanelle
+• Give one dose of paracetamol for fever 38°C or above (p.
+40)
+• None of the above signs
+REVEF
+• If fever present for more than 7 days, consider TB (p. 33)
+• Treat for other causes
+• Follow-up in 2 days if fever persists (p. 49)
+• Any general danger sign
+DETCEPSUS
+• Malaria test positive
+AIRALAM
+• If age less than 12 months, refer URGENTLY
+• If older than 12 months, treat for malaria (p. 40)
+• Give paracetamol for fever 38°C or above (p. 40)
+• Notify confirmed malaria cases
+• If fever present for more than 7 days, assess for TB (p. 33)
+MEASLES Use this chart if the child has Fever and Generalised rash
+WITH Runny nose or Cough or Red eyes
+ASK: LOOK: CLASSIFY • Any general danger sign
+FOR OR
+• PNEUMONIA MEASLES
+• Give first dose of amoxicillin (p. 37) unless child is
+receiving IM ceftriaxone for another reason
+• REFER URGENTLY
+• Immunise all close contacts within 72 hours of exposure
+(a close contact is defined as who has been in the same
+• Give ceftriaxone IM (p. 35)
+• Give first dose of paracetamol (p. 40)
+• Pus seen draining from the ear and discharge is reported for less than 14 days
+• Ear pain which wakes the child at night
+CHILDREN FOR One or more of the following:
+• Any danger sign
+• Any other RED or YELLOW classification
+MALNUTRITION • Weighs 4 kg or less
+• Give stabilizing feed or F75 (p. 35)
+• Give dose of Vitamin A (p. 34)
+• Weight for length/ Height z-score < -3
+• MUAC ≤ 11.5 cm
+• Assess for possible HIV & TB infection (p. 32 & 33)
+• Provide RUTF or other supplements according to local guidelines (p. 41)
+• Make sure that the has a birth certificate, and is receiving a child support grant if eligible.
+• Refer to other available services if indicated (CHW, social worker, community based organisations)
+• Refer to other available services if indicated (CHW, social worker, community based
+eligible. Refer to other available services if indicated (CHW, social worker, community based
+organisations)
+• Advise caregiver when to return immediately (p.45)
+• If feeding problem follow up in 7 days (p. 48)
+• If no feeding problem, follow-up after 14 days (p. 48)
+AIMEANA
+• Some palmar pallor
+• OR
+• Assess feeding and counsel regarding any feeding problems (p. 17 - 23)
+• Treat for worms if due (p. 34)
+• Follow-up in 14 days (p. 48)
+• No pallor. ON
+• Counsel and offer HIV testing for the child. Reclassify based on the test result
+• Counsel the caregiver about her health, and provide treatment as necessary
+• If mother is not on ART: start ART immediately
+• If mother is on ART: check the mother’s VL and if suppressed repeat VL every
+6 months while breastfeeding
+- To make sugar water: Dissolve 4 level teaspoons of sugar (20 grams) in a 200ml cup of prevent
+---clean water. • Give oxygen (p. 36) 15 - 25 kg 2 up to 5 years 7.5 mg (1.5 ml)
+• If the child is not able to swallow: • REFER URGENTLY
+- Insert nasogastric tube and check the position of the tube • If convulsions have not stopped after 10
+minutes, repeat the dose once while waiting
+- 10% Glucose - 5 ml for every kg body weight - by nasogastric tube OR intravenous line
+- Keep warm
+- Refer urgently and continue feeds during transfer WEIGHT Age Dose
+• If neonatalyte is not available, add 1 part 50% dextrose water to 4 parts water to make 10% 3.5 - < 5.5 kg 1 up to 3 months 312 mg (1.25 ml)
+solution
+• Encourage the caregiver to continue breastfeeding
+and giving F-75 during referral WEIGHT F - 75 14 - < 17.5 kg 3 up to 5 years 1 g (4 ml)*
+• Give one feed immediately. Repeat two hourly 3.0 - < 5 kg 60 ml ≥17.5 kg 5 years and older 1.5 g (5.5 ml)**
+until the child reaches the hospital
+• Keep the child warm (p. 12) 5 - < 8 kg 90 ml *Give 2ml in each thigh
+• Give Co-Artem with fat-containing food/milk to ensure adequate absorption
+• Give a dose for fever 38oC or above
+• Give first dose immediately
+• For pain: give paracetamol every 6 hours until free of pain
+• Second dose should be taken at home 8 hours later. Then twice daily for two more days
+• Each dose is 2 mg elemental iron for every kilogram weight. Elemental iron content depends on the preparation you have amounts according to directions from the referring facility, or according to
+• Check the strength and dose of the iron syrup or tablet very carefully local guidelines
+• Tell caregiver to keep Iron out of reach of children, because an overdose is very dangerous
+• Give Iron with food if possible. Inform the caregiver that it can make the stools look black RUTF 500Kcal/92gm sachet
+• REMEMBER: Do not give Iron if the child is receiving the RUTF, as RUTF contains sufficient iron
+e.g. suspected meningitis,
+severe malnutrition
+• Start IV fluid immediately. If the child can drink, give ORS by mouth while the drip is set up. Weigh the child or estimate the weight
+• Too much IV fluid is
+Can you give Within the first half hour: Plan for the next 5 hours: dangerous in very sick
+intravenous (IV) YES children. Treatment
+Rapidly give 20 ml IV for each kilogram weight, before More slowly give 20 ml IV for each kilogram weight, every hour, during
+fluid immediately? should be supervised
+referral (weight x 20 gives ml needed). referral.
+very closely in hospital
+dehydration, but give
+• Give Normal Saline IV Normal Saline only 10
+• REFER URGENTLY for further management ml per kilogram over
+one hour
+• Reassess the child every 1- 2 hours while awaiting transfer. If hydration status is not improving, give the IV drip more rapidly
+• Then give sips of ORS
+Is IV treatment • Also give ORS (about 5 ml per kilogram each hour) as soon as the child can drink: usually after 3 - 4 hours (infants) or 1 - 2 hours
+while awaiting urgent
+available nearby
+referral
+(within 30 YES • Refer URGENTLY to hospital for IV treatment
+minutes)? • If the child can drink, provide caregiver with ORS solution and show her how to give frequent sips during the trip, or give ORS by
+nasogastric tube
+NO NOTE: If possible, observe the child at least 6 hours after rehydration, to be sure the caregiver can
+maintain hydration giving the child ORS by mouth.
+Refer URGENTLY
+to hospital for IV
+ASSESS AND CLASSIFY THE SICK CHILD AGE 2 MONTHS UP TO 5 YEARS 43
+DYSENTERY
+SOME DEHYDRATION - if diarrhoea not improving
+Advise caregiver to return immediately if the child has any of these signs:
+MALARIA - if fever persists
+2 days
+PNEUMONIA AND COUGH OR COLD PERSISTENT DIARRHOEA
+After 2 days After 5 days:
+• Check the child for general danger signs • Ask:
+• Assess the child for cough or difficult breathing - Has the diarrhoea stopped?
+• Ask: - Is the child’s breathing slower? See ASSESS & CLASSIFY (p. 25) - How many loose stools is the child having per day
+- Is the child eating better? Treatment:
+Treatment: • Check if zinc is being given
+• If there is chest indrawing or a general danger sign, give first dose of ceftriaxone IM. (p. 35) Also give first dose • If the diarrhoea has not stopped reassess child, treat for dehydration, then
+cotrimoxazole (p. 38) unless the child is known to be HIV-negative. Then REFER URGENTLY refer
+• If breathing rate, fever and eating are the same, or worse, check if caregiver has been giving the treatment correctly. If • If the diarrhoea has stopped:
+yes, refer. If she has been giving the antibiotic incorrectly, teach her to give oral medicines at home. Follow-up in 2 days - Counsel on feeding (p. 17 - 20)
+• If wheezing has not improved, refer • Assess the child for diarrhoea. See ASSESS & CLASSIFY (p. 26)
+• If no longer wheezing after 5 days, stop salbutamol. Advise caregiver to re-start salbutamol via spacer if wheezing starts Ask:
+again, and return to clinic immediately if child has not improved within 4 hours - Are there fewer stools?
+- Is there less blood in the stool?
+- Is there less fever?
+Treatment:
+After 2 days (for some dehydration) or 5 days (for no visible dehydration, but not improving):
+• If general danger sign present, or child sicker, REFER URGENTLY
+• Assess the child for diarrhoea
+• If child dehydrated, treat for dehydration, and REFER URGENTLY
+• Check if zinc is being given
+• If number of stools, amount of blood, fever or abdominal pain is the same
+• If diarrhoea still present, but NO VISIBLE DEHYDRATION, follow-up in 5 days
+• Assess and counsel about feeding (p. 17 - 20)
+ASSESS AND CLASSIFY THE SICK CHILD AGE 2 MONTHS UP TO 5 YEARS 47
+NOT GROWING WELL • Is the child finishing the weekly amount of RUTF? Are there any new problems?
+LOOK FOR:
+After 14 days: • General danger signs, medical complications, fever and fast breathing. If present or there is a new
+• Weigh the child and determine if the child is still low weight for age problem, assess and classify accordingly
+• Determine weight gain • Weight, MUAC, oedema and anaemia
+• If the child is gaining weight well, praise the caregiver. Review every 2 weeks until GROWING WELL Treatment:
+• If the child is still NOT GROWING WELL If any one of the following are present, refer:
+- Check for TB and manage appropriately • Any danger sign, RED or YELLOW CLASSIFICATION or other problem
+- Check for HIV infection and manage appropriately • Poor response as indicated by:
+- Check for feeding problem. If feeding problem, counsel and follow-up in 5 days - oedema
+Treatment: • If there is tender swelling behind the ear or the child has a high fever, REFER
+• If the child has any general danger sign or stiff neck or bulging fontanelle, treat for SUSPECTED MENINGITIS (p. 27) and URGENTLY
+REFER URGENTLY
+• If fever has been present for 7 days, assess for TB (p. 33) ACUTE EAR INFECTION:
+• Treat for other causes of fever After 5 days:
+• Assess for other causes of fever • If some improvement, continue dry wicking, and review in 14 days
+Treatment: • If no improvement, refer
+• If the child has any general danger signs, bulging fontanelle or stiff neck, treat as SUSPECTED SEVERE MALARIA (p. 27)
+and REFER URGENTLY
+POSSIBLE STREPTOCOCCAL INFECTION
+• If malaria rapid test was positive at initial visit and fever persists or recurs, REFER URGENTLY
+• If malaria test was negative at the initial visit, and no other cause for the fever is found after reassessment, repeat the test:
+• - If malaria test is negative or unavailable, refer After 5 days:
+• Check that the necessary specimens have been sent and that contacts have been immunised
+• If child has any danger sign or severe classification, provide prereferral treatment, and REFER URGENTLY
+• If child is still feverish, has mouth or eye complications, DIARRHOEA WITH SOME DEHYDRATION, PNEUMONIA or has lost
+weight, refer
+GIVE FOLLOW-UP CARE
+HIV INFECTION NOT ON ART SUSPECTED SYMPTOMATIC HIV INFECTION
+All children with confirmed HIV should be initiated on ART Children with this classification should be tested immediately with an age-
+appropriate HIV test, and reclassified on the basis of their test result
+Children whose caregivers are not willing and able to start ART should be referred to the counselor
+CHILDREN: Follow the
+Check for the following:
+six steps - General danger signs or any severe classification
+- Infant <1 month of age
+- Child weighs less than 3 kg
+• Tablets (except 60mg) must not be chewed, divided or crushed. They should be swallowed whole, with • Lamivudine is very well tolerated and can be taken with our without food
+or without food • Tablets are scored and can be easily divided. They may be crushed and mixed with a small
+• A hypersensitivity (allergic) reaction to abacavir may occur in a very small number of children. This amount of water or food—if this is done they must be given immediately
+usually happens in the first six weeks of treatment • Side-effects are minimal ,but include headache, tiredness, abdominal pain and red cell aplasia
+- Symptoms tend to worsen in the hours immediately after the dose, and worsen with each • If side-effects are mild continue treatment
+subsequent dose • If the child has severe symptoms, REFER URGENTLY
+- Common side-effect symptoms include fever and rash (usually raised and itchy), gastrointestinal
+symptoms (nausea, vomiting, abdominal pain) and respiratory symptoms (dyspnoea, sore throat,
+LAMIVUDINE / 3TC (choose one option)
+- If the child has at least 2 of the above, do NOT stop the medicine but call for advice or
+refer URGENTLY Weight Solution: 10 mg/ml Tablet: 150 mg Tablet: 300 mg
+- If a hypersensitivity reaction is confirmed, abacavir will be stopped
+≤3 kg or neonate Consult with expert
+• Uncommon but important side effects of Tenofovir include reduced bone density and reduced kidney • Tablets must not be chewed, divided or crushed. They should be swallowed whole
+function • Capsules may be opened and powder content dispersed in water or mixed with a small amount
+• Creatinine and estimated GFR are done before starting Tenofovir and then monitored at month 3, 6 of food (e.g. yogurt, to disguise peppery taste) and immediately ingested
+and 12, and thereafter every 12 months • Side-effects include skin rash, sleep disturbances and confusion/abnormal thinking. REFER
+• If eGFR <80 ml/min: start or change to ABC in place or TDF and refer children who develop these symptoms
+• ASK: Does the child have any problems? • If VL is >1000 copies/mL, begin step-up adherence support and repeat VL after 3 months
+• Has the child received care at another health facility since the last visit? If the repeat VL is:
+• Check for General Danger Signs (p. 24) - <50 copies/mL, return to routine VL monitoring
+• Check for ART Danger Signs - 50-1000 copes/mL, continue step-up adherence support and repeat VL after 6 months
+- Severe skin rash If present, REFER URGENTLY - >1000 copies/mL, refer the child to be managed for possible treatment failure
+- Difficulty breathing and severe abdominal pain
+PROVIDE ART
+AND ANAEMIA (P. 30 AND 31):
+IF ANY OF THE FOLLOWING ARE PRESENT, STEP 5: PROVIDE ROUTINE CARE
+• Record the child’s weight, height and head REFER THE CHILD (NON-URGENTLY)
+circumference
+• Not gaining weight for 3 months despite • Check that the child’s immunisations are up to date (p. 34)
+CSG and other grants
+• Ask about side-effects. Ask specifically about • CD4 count significantly lower than before
+the side-effects in the table on p. 59 or < 50 cells/mL • Ask about the health of the mother, father, and siblings. Remember that VL suppression is critical
+in all family members living with HIV
+ASSESS CLINICAL PROGRESS: (P. 53) • Viral load >1000 copies despite adherence
+SIDE EFFECTS OF ARVs
+SIGNS/SYMPTOMS MANAGEMENT
+Yellow eyes (jaundice) or abdominal pain • Stop medicines and REFER URGENTLY
+Rash • If on abacavir, assess carefully. Are there any signs & symptoms of Abacavir hypersensitivity: Is there any fever, nausea, vomiting, diarrhoea or
+abdominal pain? Is there generalized fatigue or achiness? Is there any shortness of breath, cough or pharyngitis? If the child has at least 2 of the
+above, do NOT stop medicine but call for advice or refer URGENTLY
+• If on efavirenz or nevirapine:
+• If the rash is severe and associated with symptoms such as fever, vomiting, oral lesions, blistering, facial swelling, conjunctivitis and skin peeling,
+STOP all mediciness and refer URGENTLY
+• If the rash is mild to moderate, with no systemic symptoms; the medicine can be continued with no interruption but under close observation
+Nausea and vomiting • Advise that the medicines should be given with food. If persists for more than 2 weeks or worsens, call for advice or refer. If vomiting everything, or
+vomiting associated with severe abdominal pain or difficult breathing, REFER URGENTLY
+Diarrhoea • Assess, classify and treat using diarrhoea charts (p. 4, 26, 42-43). Reassure caregiver that if due to ARV, it will improve in a few weeks. Follow-up as
+per Chart Booklet (p. 47). If not improved after two weeks, call for advice or refer
+all lesions have crusted. Chlorphenamine 0.1 mg/kg/dose 6–8 hourly NB: only • Chronic infection with continued
+• Usually lasts for about 1 week. children >2 years). appearance of new lesions for >1 month;
+• Refer urgently if severe rash or complications (e.g. • Typical vesicles evolve into non-healing
+pneumonia, jaundice, meningitis, myocarditis, hepatitis). ulcers that become necrotic and crusted.
+• Vesicles in one area on one side of HERPES • Keep lesions clean and dry. • Duration of disease longer.
+25mg/kg/dose 6 hourly OR Flucloxacillin, oral, 500mg 6
+hourly.
+• Refer urgently if child has fever and or if infection
+extends to the muscles.
+62 SKIN PROBLEMS
+suspected
+• Severe and acute reaction due to STEVEN • Stop medication • May be caused by a number of drugs
+many drugs, the commonest being JOHNSON • REFER URGENTLY including nevirapine, cotrimoxazole,
+cotrimoxazole or nevirapine. SYNDROME (SJS) • Assess for dehydration (p. 26) and give fluids according to efavirenz, antiepileptics, antibiotics,
+• Lesions involve the skin as well as the plan A, B or C (p. 42-43). antifungals and traditional medications.

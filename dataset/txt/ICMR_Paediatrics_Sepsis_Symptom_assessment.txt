@@ -1,0 +1,42 @@
+======================================================================
+  Topic: Symptom assessment
+======================================================================
+  Source Document: Paediatrics STWs - Sepsis and Septic Shock
+  Source: ICMR
+  Document URL: https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952338_paediatrics_sepsis_and_septic_shock_in_children.pdf
+  Keywords: symptom, assessment, evaluation, clinical signs, history, examination, presentation, complaint, clinical assessment, diagnostic
+  Extracted: 2026-07-21 07:22:36
+======================================================================
+
+SEPSIS AND SEPTIC SHOCK IN CHILDREN
+ICD-A41.9, R65.21
+WHEN TO SUSPECT (2-59 MONTHS)? CHECK FOR HISTORY OF
+Sepsis
+to be suspected: Decreased Prior treatment
+Immunization (age appropriate)
+dysfunction
+EXAMINATION
+GENERAL PHYSICAL EXAMINATION VITAL SIGNS SYSTEMIC EXAMINATION
+Lethargy Petechial rash Pulse volume (High volume as Heart rate and Respiratory: Signs of respiratory
+well as low volume/feeble respiratory rate distress – retraction, nasal flaring,
+SIGNS OF SEVERE DEHYDRATION
+Diarrhoea plus any two of these: Lethargy or unconscious, not able to drink or drinks poorly, Sunken eyes, skin pinch goes back very slowly
+INVESTIGATIONS- (Based on symptoms and available facility)
+Essential – Complete blood counts, peripheral blood Desirable - Blood culture, blood gas, relevant cultures (based Optional- PCT , USG
+film, urine routine, blood sugar, CRP, serum on symptoms), chest X-ray, specific illness- Malaria – rapid to guide the fluids
+electrolytes, renal function test, liver function test malarial antigen test, Dengue- dengue NS1, IgM, CSF study
+MANAGEMENT
+DIAGNOSTIC ALGORITHM
+CHILD (2-59 MONTHS OF AGE WITH FEBRILE ILLNESS (WITH WARNING SIGNS)
+GOOD PERIPHERAL PERFUSION POOR PERIPHERAL PERFUSION**
+ventilation, 24 hour monitoring (if required)
+**If there is improvement after 1st bolus and
+history of diarrhea present then:
+Start O with face mask @ 4-6 lit/min, or hood
+Give 70 ml/kg over 5 hours in infants and over 2
+#For suspected Dengue follow Dengue Fever STW
+When to refer When to Suspect Cardiac Failure Complications
+• Shock does not improve after 2nd • History of underlying heart disease • Respiratory failure ( excessive increase in the respiratory
+fluid bolus • History of forehead sweating/ suck rest suck cycle rates and inability to maintain saturation> 94% with
+• Signs of fluid overload • Murmur oxygen) -non-invasive (CPAP/BIPAP) or invasive
+• No facility for continuous • Hepatomegaly or basilar crept ventilation

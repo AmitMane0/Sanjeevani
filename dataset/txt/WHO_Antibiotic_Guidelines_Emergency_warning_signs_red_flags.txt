@@ -1,0 +1,76 @@
+======================================================================
+  Topic: Emergency warning signs (red flags)
+======================================================================
+  Source Document: Antibiotic Guidelines (Copenhagen)
+  Source: WHO
+  Document URL: https://platform.who.int/docs/default-source/mca-documents/policy-documents/guideline/COK-AD-17-05-GUIDELINE-2018-eng-Antibiotic-Guidelines.pdf
+  Keywords: emergency, red flag, warning sign, life-threatening, critical, urgent, danger, emergency department, triage, red flags, escalation, immediate, critical care
+  Extracted: 2026-07-21 07:24:37
+======================================================================
+
+54 » Children > 28 days old
+61 » Adults
+63 – Critically ill adult patients
+65 – Calculation of Glomerular Filtration Rate
+66 » Dosing of gentamicin
+Immune compromise Ceftriaxone. Severe penicillin allergy Take two sets of blood
+and sepsis Add gentamicin if or any cephalosporin cultures and give antibiotics
+Neutropenia (absolute neutropenia or cell- allergy: vancomycin immediately
+neutrophil count of < 0.5 mediated immune plus ciprofloxacin If use gentamicin, replace
+x 109/L or < 1.0 x 109/L compromise Oral step-down option: after 48 to 72 hours
+days (double dose in
+morbidity, pandemic strain)
+critically ill; GFR 30 to
+60 use 30 mg 2 times Notifiable
+daily; GFR 10 to 30 use
+Staphylococcus aureus aureus – bloodstream
+infection
+Necrotising Call surgeon immediately If unsure or meropenem Clues to necrotising
+fasciitis, cellulitis for debridement and culture not available, ceftriaxone infections: very severe
+or myositis of deep tissue samples plus vancomycin plus pain and tenderness;
+indicates non-urine source (e.g. bone, joint,
+skin and soft tissues)
+Urinary If oral therapy Ampicillin plus Critically ill children may need higher doses
+tract appropriate, gentamicin 5 to 7.5 mg/
+Cover ceftriaxone-resistant gram-negative
+membranes have ruptured. The antibiotics are probably effective if there is at least 1 hour before the birth.
+Continue until the baby is born.
+Women who have intact membranes and require pre-labour elective or emergency caesarean section do not require
+prophylaxis for GBS infection.
+Discontinue prophylactic antibiotics if pre-term labour does not establish (and membranes are intact).
+Management of the newborn baby
+Based on Observation of mother and baby in the immediate postnatal period: consensus statements guiding practice.
+(New Zealand Ministry of Health, 2012. www.health.govt.nz/.../observation-mother-baby-immediate-postnatal-period)
+Watch for signs of neonatal GBS infection for at least 48 hours, including respiratory distress, apnoea, unstable
+temperature, tachycardia, lethargy, poor-feeding, shock or ‘unwell’. Any baby with these signs should be evaluated
+or vaginal), prolapsed repair
+Caesarean section (elective Cefazolin Amoxicillin+ Give antibiotics before incision (not after
+or emergency) clavulanate, or cord clamp)
+either vancomycin
+or azithromycin
+--- Page 63 ---
+Dosing of antibiotics
+dosIng For crItIcally Ill adult PatIents
+Infections in ICU are more likely to be caused by resistant organisms and at high microbial loads. Treatment of
+severely ill patients with infections is also difficult because of changes in antibiotic pharmacokinetics due to renal
+failure, oedema and low albumin; as a result, underdosing of antibiotics is common.
+antIbIotIc dose In crItIcal Illness adjustments 1, 2
+Cefazolin Loading dose: 2 g IV if not oedematous; GFR > 150: increase maintenance dose
+2.5 g if oedematous to approx 110 to 125%
+1 For calculation of GFR see page 65 Calculation of Glomerular Filtration Rate.
+2 Adjust by changing the dose or the interval between doses.
+dosing for critically ill adult patients
+--- Page 64 ---
+Metronidazole Loading dose: 15 mg/kg IV No change in renal impairment except if
+GFR < 10: halve maintenance dose
+--- Page 65 ---
+plus the time elapsed after birth (post-natal age).
+2 For ease of nursing administration, 5 mg/kg given 48-hourly for 1 or 2 doses is an option.
+3 The dose upper limit does not apply to critically ill children with severe sepsis or septic shock. Use up to 10 – 12 mg/kg
+IV 24-hourly for Pseudomonas aeruginosa infections in cystic fibrosis.
+Gentamicin dosing by nebuliser for Pseudomonas aeruginosa infections in
+and give 35 mg/kg if next dialysis is in 3 days.
+• For CAPD (does not remove vancomycin from serum), dose as per ClCr less than 20 mL/min.
+• For critically ill patients – see page 63 and 64.
+Administration
+Infuse each vancomycin dose in 100 to 250 mL 0.9% sodium chloride or 5% dextrose (not more than 5 mg/mL) not

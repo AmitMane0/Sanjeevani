@@ -1,0 +1,52 @@
+======================================================================
+  Topic: Emergency warning signs (red flags)
+======================================================================
+  Source Document: Intrapartum Care for Women with Medical Conditions (NG121)
+  Source: NICE
+  Document URL: https://www.ncbi.nlm.nih.gov/books/NBK576723/bin/bm1.pdf
+  Keywords: emergency, red flag, warning sign, life-threatening, critical, urgent, danger, emergency department, triage, red flags, escalation, immediate, critical care
+  Extracted: 2026-07-21 07:24:23
+======================================================================
+
+o fetal monitoring
+o antimicrobial therapy
+o management for the woman immediately after the birth
+ Intrapartum care for women with intrapartum haemorrhage:
+o management of intrapartum haemorrhage
+(PICo).
+These frameworks guided the development of review protocols, the literature
+searching process, and critical appraisal and synthesis of evidence. They also
+facilitated development of recommendations by the relevant committee.
+Full literature searches, critical appraisal and evidence reviews were completed for
+all review questions.
+The review questions and evidence reports corresponding to each question (or group
+[M] Intrapartum Management for What is the most appropriate Intervention
+care for women the woman management for women with
+with sepsis immediately after sepsis in the first 24 hours after
+the birth the birth?
+[N] Intrapartum Management of What is the optimal Intervention
+haemorrhage
+[O] Intrapartum Mode of birth What is the optimal mode of Intervention
+care for women birth (emergency caesarean
+with breech section or continuation of
+presenting in labour) for women with breech
+baby
+[Q] Intrapartum Mode of birth What is the optimal mode of Intervention
+with a large-for- section or continuation of
+gestational age labour) for women with a large
+presented in a summary table in the corresponding evidence report and in a more
+detailed evidence table (see Appendix E of each evidence report).
+ Included studies were critically appraised using an appropriate checklist as
+specified in Developing NICE guidelines: the manual (NICE 2014). Further detail
+on appraisal of the evidence is provided below.
+the phenomenon of interest
+Assessing risk of bias in qualitative reviews
+The risk of bias in qualitative studies was assessed using the Critical Appraisal Skills
+Programme (CASP) checklist for qualitative studies (see Appendix H in Developing
+NICE guidelines: the manual; NICE 2014). The overall risk of bias was derived by
+because of obstetric complications or other reasons the guideline committee
+prioritised the following review questions for economic considerations.
+ What is the optimal mode of birth (emergency caesarean section or continuation
+of labour) for women with breech presenting in the first or second stage of labour?
+of labour) for women with a large for gestational age baby?
+Intrapartum care for women with existing medical conditions or obstetric complications

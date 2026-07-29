@@ -1,0 +1,173 @@
+======================================================================
+  Topic: Cough
+======================================================================
+  Source Document: Antibiotic Guidelines (Copenhagen)
+  Source: WHO
+  Document URL: https://platform.who.int/docs/default-source/mca-documents/policy-documents/guideline/COK-AD-17-05-GUIDELINE-2018-eng-Antibiotic-Guidelines.pdf
+  Keywords: cough, respiratory tract, bronchitis, pneumonia, respiratory infection, cough management
+  Extracted: 2026-07-21 07:24:37
+======================================================================
+
+positive)). 18 (0.98%) blood cultures were probably contaminated.
+Likely ‘true’ isolates identified as: Staphylococcus aureus 68, E. coli 18, Klebsiella spp. 18, Group A streptococci 16,
+Streptococcus pneumoniae 12, Pseudomonas aeruginosa 6, other beta-haemolytic streptococci 4, other enteric
+gram-negative bacilli 3, other non-fermentative gram-negative bacilli 3, Neisseria meningitidis 2, Salmonella typhi 1,
+others 3.
+Salmonella typhi 0 0 0 0 1 0 0
+Staphylococcus aureus 4 4 1 5 0 8 4
+Streptococcus pneumoniae 0 0 1 0 0 0 0
+E. coli 2 1 0 0 0 1 2
+Neisseria meningitidis 0 0 0 0 0 0 2
+Chest infections
+Isolates from sputum, 9 July 2007 to 31 December 2014 (n= 429). Micro-organisms identified as: Klebsiella spp. 132,
+Streptococcus pneumoniae 82, Group A streptococci 77, Haemophilus influenzae 45, Pseudomonas aeruginosa 44,
+Staphylococcus aureus 18, other enteric gram-negative bacilli 11, and other non-fermentative gram-negative bacilli 10.
+Isolates and antibiogram
+Meningitis
+Isolates from cerebrospinal fluid, 1996 to April 2017 (10 isolates): Streptococcus pneumoniae 6, Haemophilus
+influenzae type B 4.
+Urinary organisms
+plus trimethoprim+
+sulfamethoxazole
+Bordetella See Whooping cough
+pertussis
+Brain abscess Ceftriaxone plus Chloramphenicol. Aspiration for diagnostic
+Under 1 year or
+x-ray coryzal phase is over
+“wheezy bronchitis”
+in children See Pneumonia Inhaled hypertonic 3% saline may help
+Bronchitis Nil Most cases viral. Purulent sputum
+alone is not an indication for
+Acute in adults,
+antibiotics. Give antibiotics if suspect
+no underlying
+pneumonia (fever, tachycardia,
+lung disease
+tachypnoea, chest signs or CRP > 30)
+Bronchitis Nil For antibiotic choice Benefit of antibiotics minimal if
+Exacerbation in see Pneumonia – adult, not pneumonia. Give antibiotics
+adults with COPD community-acquired if suspect pneumonia (fever,
+tachycardia, new chest signs or CRP
+> 30) or if severe COPD
+prosthetic joint)
+Common cold Nil Antibiotics do not prevent
+Upper respiratory tract bacterial infection. Nasal
+viral infection purulence or discoloured
+sputum alone do not
+See also Sinusitis or
+predict response to
+Pneumonia
+antibiotics
+Conjunctivitis Mild: cleansing and Moderate or severe: Swab neonates or if suspect
+Notifiable, especially
+outbreak
+COPD See Bronchitis –
+Exacerbation in patients
+with COPD
+Pneumocystis jirovecii
+complement deficiency, for staphylococcal
+pneumonia (‘PJP’), TB, or
+cell-mediated immune infection
+Aspergillus spp. infection
+pandemic) and severe or circumstances (see bacterial infection. recommended if severely
+high-risk (see comments) comments), Tamiflu® See guidelines for ill (e.g. respiratory failure)
+pneumonia. Cover any or at risk of severe illness
+(oseltamivir) 75 mg
+recent Staphylococcus (immune-compromised,
+Laryngitis / For croup, prednisone 1 If severe and suspect Almost always viral
+Croup mg/kg orally, as a single bacterial infection, see
+dose Pneumonia
+Leptospirosis Doxycycline 100 mg orally Benzylpenicillin, Start within 1 week of onset
+(child 8 years or older: 2 ampicillin, amoxicillin
+< 1 month, see factors for penicillin-resistant
+chloramphenicol 1 g (child: or with the first dose
+Neonatal sepsis Streptococcus pneumoniae (see
+25 mg/kg up to 1 g) IV of antibiotic then
+comments) or if S. pneumoniae
+6-hourly alone 6-hourly for 4 days.
+or Staphylococcus aureus is
+meningitis is not caused
+culture first choice column) and
+by S. pneumoniae
+penicillin or cephalosporin
+Add benzylpenicillin 2.4 g
+oral trimethoprim+ penicillin-resistant
+IV, 4-hourly or ampicillin or
+sulfamethoxazole (see S. pneumoniae include
+amoxicillin 50 mg/kg 4- to
+page 71) in place of recent penicillin or
+Meningitis Dexamethasone (see If penicillin MIC < 0.125 mcg/ For doses, see Meningitis,
+Streptococcus comments in Meningitis mL, use benzylpenicillin alone. cause unknown (above)
+pneumoniae – cause unknown) If penicillin MIC ≥ 0.25 mcg/mL,
+Treat for 10 to 21 days,
+plus ceftriaxone plus do not use benzylpenicillin
+Includes bacteraemia, 12-hourly plus either meropenemRESTRICTED plus until herpes simplex
+meningitis and gentamicin (4 to 7 mg/ vancomycin. If penicillin encephalitis has been
+pneumonia in child kg IV 24- to 36-hourly) or or cephalosporin allergy, excluded
+< 1 month cefotaxime 50 mg/kg IV 8- consider vancomycin plus Add a macrolide if
+to 12-hourly. If cefotaxime ciprofloxacin
+Bordetella pertussis
+for hyperbilirubinaemia
+(paroxysmal cough,
+and do not co-administer
+apnoea) pneumonia is
+with calcium-containing
+suspected
+infections
+Peritonitis See Abdomen
+Pertussis See Whooping cough
+a b c dE F g hIj k l m no pq r s t u v w x y z
+adenitis, tonsillar exudates,
+times daily for 10 days times daily; adult 300 mg
+no cough, and age 3 to 14
+once daily) for 10 days
+Benzathine penicillin G IM years.
+Empiric and targeted guidelines
+InFectIon FIrst choIce alternatIves comments
+Pneumonia Mild/outpatient: doxycycline 200 Mild/outpatient: 90 to 95% of patients with
+Adult, mg daily. If failing, amoxicillin cephalexin plus acute cough do not benefit
+community- 1 g orally 3 times daily plus doxycycline, amoxicillin from antibiotics, even if
+acquired doxycycline plus roxithromycin, purulent sputum. Shortness
+negative bacillus infection
+(3 to 6 weeks)
+Pneumonia Mild: Augmentin plus either Mild: cephalexin plus
+Adult, suspect doxycycline or trimethoprim+ either doxycycline
+aspiration sulfamethoxazole. If failing, or trimethoprim+
+ciprofloxacin or
+gentamicin
+Pneumonia Cover any recent Staphylococcus Mild: ciprofloxacin plus
+Adult, hospital- aureus isolate either amoxicillin+
+acquired Mild: doxycycline plus clavulanate, cephalexin
+Pneumonia See Neonatal sepsis
+Child < 1 month
+Pneumonia Mild: doxycycline (8 years or Mild: chloramphenicol. In all age groups, 25%
+Child > 1 month older), or amoxicillin+ If failing, cephalexin plus to 60% of pneumonia is
+clavulanate. If failing, either doxycycline (8 years caused by bacteria. Consider
+amoxicillin+clavulanate or older) or ciprofloxacin. antibiotics if the child looks
+plus either doxycycline or Or ciprofloxacin plus very sick, is short of breath,
+ciprofloxacin either doxycycline or or has chest auscultation or
+chloramphenicol x-ray signs of pneumonia
+Severe: penicillin IV plus
+doxycycline (8 years or Severe: ciprofloxacin plus
+Varicella-zoster orally 5 times a day for multi-dermatome shingles), after onset of rash, except
+virus infection 7 days third trimester pregnancy or if ophthalmic zoster or
+VZV pneumonia give aciclovir immune-compromised
+Treat shingles with
+IV initially (10 to 12.5 mg/kg
+daily for 3 days
+Upper See Common cold
+respiratory tract
+viral infection
+Urinary tract Fluconazole 200 mg If pyelonephritis, use Frequently a contaminant or
+Vertebral See Bone – vertebral
+osteomyelitis
+Whooping cough Azithromycin 500 mg orally Trimethoprim+sulfamethoxazole Admit if cyanotic spells;
+(Bordetella pertussis) day 1 then 250 mg orally 160+800 mg (child > 1 month: refer if < 6 months.
+daily for 4 days (child 10 mg/ 4+20 mg/kg up to 160+800) 2 Treatment after early
+kg/day up to 500 mg orally times daily for 14 days paroxysmal cough phase
+day 1 then 5 mg/kg/day up (approx 21 days) has
+to 250 mg orally daily for 4 no effect on illness or
+Vancomycin (IV)2 60 12-hourly
+1 Amoxicillin proven effective in daily dosing for pharyngitis and 2 times daily for pneumonia (see empiric and targeted
+guidelines section).
+2 See guidelines for dosing in infants and children for gentamicin (page 67) or vancomycin (page 68).

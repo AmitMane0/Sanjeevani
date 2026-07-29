@@ -1,0 +1,124 @@
+======================================================================
+  Topic: Referral recommendations
+======================================================================
+  Source Document: Antibiotic Guidelines (Copenhagen)
+  Source: WHO
+  Document URL: https://platform.who.int/docs/default-source/mca-documents/policy-documents/guideline/COK-AD-17-05-GUIDELINE-2018-eng-Antibiotic-Guidelines.pdf
+  Keywords: referral, transfer, specialist, hospital, secondary care, tertiary care, higher centre, consultation, escalation, admission
+  Extracted: 2026-07-21 07:24:37
+======================================================================
+
+It is with immense gratitude that I acknowledge Dr Richard Everts
+who has been instrumental in the development of this handbook
+and who has worked with our clinical staff (laboratory and hospital)
+to improve the standard of services in the Cook Islands.
+Kia manuia,
+IntroductIon
+These guidelines are based on:
+• Rarotonga Hospital microbiology laboratory results for culture isolates and antimicrobial susceptibility testing,
+from records going back as far as 1996 and up to April 2017 (see Isolates and Antibiogram section)
+• Recent international guidelines, including the Australian Therapeutic Guidelines, US Sanford Guide, and
+• The availability and cost of antibiotics in the Cook Islands
+• Convenience, safety and a low risk of antibiotic resistance in the future.
+These guidelines are intended for use in the hospital and the community, by doctors, pharmacists and nurses, on all
+of the Cook Islands. In individual patient circumstances, recommendations in these guidelines may be over-ruled by
+the prescriber’s judgement or the prescriber may seek advice from an Infectious Diseases or Microbiology Specialist.
+For example, treatment of individual patients should take into account co-morbidities, drug tolerance, contra-
+indications and allergies, potential adverse drug interactions and patient living circumstances and wishes. Empiric
+expenses incurred by the use of, reliance on, or interpretation of the information within this handbook.
+Acknowledgements
+These guidelines have primarily been developed by Dr Richard Everts, Infectious Diseases Specialist and
+Microbiologist (see Contacts). Thanks to my New Zealand Infectious Diseases, Respiratory and Paediatric Specialist
+colleagues and to Cook Islands Ministry of Health staff for their input. A special thanks to all the Rarotonga Hospital
+and community microbiology laboratory, pharmacy and medical staff who have contributed.
+The preparation of this handbook has been supported by the World Health Organization.
+--- Page 7 ---
+Isolates and antibiogram
+The laboratory at Rarotonga Hospital in Avarua is the only microbiology laboratory for the Cook Islands (est.
+population 11,600 in mid-2016). Samples sent to the laboratory in Rarotonga are mainly collected at the Hospital or
+from General Practitioners on Rarotonga, but may be collected from other islands.
+The results of this antibiogram were generated from a range of clinical samples, including pus and wound
+with sinusitis, otitis plus chloramphenicol be done safely. If > 2.5 cm or
+media or mastoiditis not responding to antibiotic
+alone, consider referral for
+neurosurgical drainage
+Brain abscess Cover any recent Vancomycin plus Swab nose for MRSA
+Candida sp.
+Consider anti-candida hygiene). If resistant species (e.g.
+natural product (see page 78) Candida krusei), consult specialist
+a b cdE F g hIj k l m n o p q r s t u v w x y z
+eyelids glued in morning eye drops during day gonococcal conjunctivitis
+or purulent discharge) +/- chloramphenicol 1% systemically. Consult
+ointment at bedtime specialist if meningococcal
+conjunctivitis. If contact
+lens wearer swab and
+InFectIon FIrst choIce alternatIves comments
+Endocarditis Benzylpenicillin 1.8 g Mild or non-IgE- If MRSA positive in recent
+Unknown cause or (3 MU) (child: 50 mg/kg up mediated penicillin past, hospital-acquired
+awaiting culture to 1.8 g) IV 4-hourly plus allergy: cefazolin 2 g endocarditis, suspect
+results flucloxacillin 2 g (child: 50 (child: 50 mg/kg up intravenous drug abuse
+Consult Infectious Diseases
+intra-abdominal cancer
+Specialist, Cardiologist
+and/or on-line reference
+such as UpToDate or
+Epidural See Bone – vertebral
+abscess
+Epiglottitis Cover any recent Chloramphenicol alone. Refer for hospital
+Staphylococcus aureus Or cephalexin plus assessment
+isolates doxycycline (8 years or
+following antibiotics or include high fever,
+up to 500 mg) orally
+hospitalization tachycardia, leucocytosis,
+2 times daily for 3 to 5
+(Clostridium difficile) severe abdominal pain or
+If recent antibiotics or the stool. Do not give
+guideline
+hospitalization add antibiotics to children
+metronidazole 400 mg with bloody diarrhoea
+orally 3 times daily for 10 without fever because can
+> 6 weeks give topical only.
+If prolonged, refer to ENT
+Specialist
+Parotitis See Salivary gland
+infections
+to India or South Asia, or recent
+empyema, lung abscess (4 to
+admission to overseas facility with
+6 weeks), S. aureus infection
+high prevalence of resistant GNR
+gentamicin
+Pneumonia Cover any recent Staphylococcus Mild: ciprofloxacin plus
+Adult, hospital- aureus isolate either amoxicillin+
+acquired Mild: doxycycline plus clavulanate, cephalexin
+or chloramphenicol.
+ciprofloxacin
+compromise and sepsis gentamicin. If gram-negative bacilli (e.g.
+– page 22 possible abdominal with meropenemRESTRICTED) if If transporting to hospital
+or pelvic infection, infection with those bacteria and delay is likely to be
+add metronidazole. If in past or recent travel to greater than 30 minutes
+gentamicin with ciprofloxacin
+If < 1 month see Flucloxacillin plus
+Neonatal sepsis ceftriaxone If transporting to hospital
+and delay is likely to be
+If failing, add
+kg up to 500 mg all the above antibiotics <1 month, treat with IV antibiotic
+orally 4 times daily or Pseudomonas (see UTI – pyelonephritis, child).
+aeruginosa, use Consider admission to hospital if
+If recent resistant
+ciprofloxacin 12.5 mg/ age < 3 to 6 months
+(significant cardiomegaly expected, and/ episode of acute rheumatic fever
+or heart failure), or or until age 40 years (whichever is
+longer), and then specialist review
+• Any severe valve lesion on
+for consideration of the need for
+• Heart Foundation of New Zealand. Group A Streptococcal Sore Throat Management Guideline. 2014 Update.
+Auckland, Heart Foundation of New Zealand
+• New Zealand antimicrobial resistance data from hospital and community laboratories 2015. Institute of
+Environmental Science and Research Limited (ESR), Wellington, New Zealand. Surv.esr.cri.nz/antimicrobial/
+antimicrobial_resistance.php
+contact
+Richard Everts Sunview Heights, RD 1, Nelson, New Zealand 7081
+Infectious Diseases Specialist Ph. (0064) 27 463 3284
+and Medical Microbiologist Fax (0064) 3 544 4551
+richard.everts@nbph.org.nz

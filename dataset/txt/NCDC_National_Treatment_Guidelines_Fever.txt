@@ -1,0 +1,308 @@
+======================================================================
+  Topic: Fever
+======================================================================
+  Source Document: National Treatment Guidelines for Antimicrobial Use in Infectious Diseases
+  Source: NCDC
+  Document URL: https://ncdc.mohfw.gov.in/uploads/resource/1769332642_File622.pdf
+  Keywords: fever, pyrexia, hyperthermia, temperature, febrile, febrile child, fever management
+  Extracted: 2026-07-21 07:23:44
+======================================================================
+
+K. Infections in Burn and Plastic Surgery ...................................................................................................................................................... 26
+L. Fungal Infections ...................................................................................................................................................................................... 27
+M. Febrile Neutropenia .................................................................................................................................................................................. 27
+N. Post-Cardiovascular Surgery Infections .................................................................................................................................................... 29
+O. Pediatric Infections ................................................................................................................................................................................... 31
+Case Definitions And Diagnosis For Common Infections .................................................................................................................................. 59
+DIARRHEA ................................................................................................................................................................................................... 59
+ENTERIC FEVER ......................................................................................................................................................................................... 59
+SPONTANEOUS BACTERIAL PERITONITIS ........................................................................................................................................... 59
+ACUTE PANCREATITIS ............................................................................................................................................................................. 59
+The published reports in the country reveal an increasing trend of drug resistance in common diseases of public health
+importance i.e. Cholera: showing high level of resistance to commonly used antimicrobials e.g. Furazolidone (60-80%),
+Cotriamoxazole (60-80%) and Nalidixic Acid (80-90%), Enteric fever: Chloramphenicol, Ampicillin, Cotriamoxazole (30-
+50%), Fluoroquinolones (up to 30%), Meningococcal infections: Cotriamoxazole, Ciprofloxacin and Tetracycline (50-100%),
+Gonococcal infections: Penicillin (50-80%), Ciprofloxacin (20-80%). Resistance is also seen in Meningococcal infections,
+antimicrobials at national level in specific national health programmes (e.g. RNTCP, National AIDS Control Programme,
+National Malaria Control Programme etc.). etc
+For other pathogens of public health importance like enteric fever, diarrhoeal disease, respiratory infections etc., the individual
+hospitals are following their own antimicrobial policies and hospital infection control guidelines.
+Reliable Indian data on antimicrobial resistance (AMR)for important pathogens of public health importance is an essential pre-
+K .Infections in Burn and Plastic Surgery
+L. Fungal Infections
+M. Febrile Neutropenia
+N. Post-Cardiovascular Surgery Infections
+O. Pediatric Infections
+500mg oral 1 dose
+TID x 7-10 d
+Enteric fever S.Typhi, Outpatients: Majority of strains
+S.Paratyphi A Cefixime 20mg/kg/day Cotrimoxazole 960 mg BD arenalidixic acid
+for 14 days or for 2 weeks resistant.
+Inpatients: Ceftriaxone changed to oral
+2 g IV BDfor 2 weeks cefixime when
++/-Azithromycin 500 patient is afebrile to
+mg BD for 7 days finish total duration
+of 14days.
+(GABHS), or Azithromycin and prevention of long term
+Group C, G Amoxicillin 500 mg 500mg OD for 5 sequaelae such as rheumatic
+Streptococcus, Oral TDS for 10 days fever
+days or
+Benzathine
+modify as per the
+report. If patient
+has only fever,
+with no features
+of severe sepsis
+treat for 4-6 wks.
+S. pneumoniae Treat children <2 years
+Acute otitis media H. influenzae Amoxicillin+clavulanate Ceftriaxone If >2 years, afebrile and
+Morexella 90/6.4mg /kg/day bid or 50mg/kg I/M no ear pain- consider
+catarrahalis cefpodoxim /cefuroxime for 3 days analgesics and defer
+Routine antifungal prophylactic therapy in critically ill patients is NOT recommended. Fungal therapy is usually started
+based on positive cultures or systemic evidence of fungal infection. It is advised to take paired cultures if fungal infection is
+suspected. Evidence includes persistent sepsis / SIRS despite broad spectrum antibiotic (exclude sepsis, abscess, drug fever,
+DVT etc). Treat according to identification and antifungal sensitivity of Candida isolate.
+Fluconazole IV/oral 800 mg OD first day (12mg/kg) and then 400 mg OD (6mg/kg from second day) if fluconazole
+interactions e.g. rifampicin, carbamazepine, phenytoin, efavirenz, nevirapine, cyclosporin, dexamethasone, tacrolimus
+etc.
+M. FEBRILE NEUTROPENIA
+Febrile Neutropenia- definition
+ Neutropenia-ANC<500/mm3 and expected to fall below 500/mm3 in 48hrs
+ Fever -single oral temperature of 38.3oC (1010 F) on one occasion or 38oC (100.40 F) on at least 2 occasions (1 hour
+apart)
+ Neutropenic patients may not have usual signs of infection. Redness, tenderness and fever may be the only signs.
+Protocol:
+ Critical examination of areas usually harboring infections, including but not limited to, oral cavity, axillary region,
+ No need to add glycopeptide in the initial regimen (except in specific situations, given below)
+Reassess after 48 hours:
+If blood cultures are negative, haemodynamically stable but still febrile
+ Reculture blood
+ Add amikacin for 3 days
+ Add colistin (instead of amikacin) if indicated (see below)
+If blood cultures are negative, haemodynamically unstable but still febrile
+ Inj Colistin (+/-Carbapenem) + glycopeptide + Echinocandin/L-Ampho B
+Blood culture growing Gram negative bacilli
+ Patient afebrile - continue the empirical antibiotic till antibiotic sensitivity is available.
+ Rationalise as per susceptibility profiles
+When to add glycopeptides?
+5. Positive blood culture for gram-positive bacteria, before final identification and susceptibility testing is available
+6. Severe mucositis
+When to add empirical colistin in febrile neutropenic patients?
+1. Heamodynamic instability.
+2. Colonisation with carbapenem resistant gram-negative bacteria.
+3. Previous infection with carbapenem resistant gram-negative bacteria.
+4. GNB in blood, sensivity pending, persistent fever with haemodynamic instability.
+Empirical Antifungal Therapy
+ No response to broad spectrum antibiotics (3-5 days)-add L-Ampho B / echinocandin
+ When a patient is located at a remote area and may not have access to emergency healthcare services, febrile
+neutropenia can be lifethreatening. Under such circumstances, availability of broad-spectrum oral antibiotics with the
+patient can help them gain time to reach emergency healthcare service.
+Useful tips
+ Febrile after 72 hrs-CT chest and consider empirical antifungal.
+ If fever persists on empirical antibiotics, send two sets blood cultures/day for 2 days
+ Send further cultures if clinical deteriaration
+ Unexplained persistent fever in otherwise stable patient doesn’t require change in empirical antibiotic regimen.
+Continue the regimen till ANC is >500 cells/mm3
+ If glycopeptide started as a part of empirical regimen, STOP after 48 hrs, if no evidenc of Gram positive infection
+ Antibiotic treatment should be given for at least seven days with an apparently effective antibiotic, with at least four
+days without fever.
+ Once Neutrophil count has recovered, with no culture positivity and heamodynamically stable; antibiotics can be
+stopped and patient observed, even if remains febrile. Evaluate for fungal infection, if at risk.
+Antibiotic Prophylaxis
+Though quinolone prophylaxis is recommended by International guidleines, it is not useful in Indian scenario due to high
+Macrolide antibiotics should be considered in following clinical scenarios where the likelihood of mycoplasma pneumonia is
+high:
+a. Children with a subacute presentation with prolonged low grade fever, persistent cough, chest signs out of
+proportion to the radiographic abnormality (usually showing perihilar streaky infiltrates).
+b. Children with CAP (acute pneumonia like presentation with radiological evidence of patchy or lobar
+Vancomycin is recommended. Vancomycin is less effective than the first line drugs for the commoner
+Methicillin sensitive strains of Staphylococcus aureus.
+ Children may continue to be febrile for 5-7 days after starting antibiotic therapy in the case of S. pneumoniae and
+H. influenzae and for 10-14 days in the case of Staphylococcus aureus. The clinical response to therapy should be
+assessed with parameters such decrease in fever, normalization of lab parameters such as CBC count, CRP,
+decrease in drain volume, clearing in chest x-ray, improvement in the overall condition of the patient.
+ The decline in toxicity and fever are good signs of likely response. In case of complete non response after 96
+hours of treatment, high spiking fever and persistent drainage, second line treatment may be instituted.
+Vancomycin should be substituted instead of the first line cloxacillin or co-amoxyclav.
+ All children with non response should be evaluated for presence of pus pockets in the pleural cavity by an
+ultrasound chest. Here the key lies in better drainage rather than in a change of antibiotics. Extraneous causes of
+fever should also be evaluated.
+VENTILATOR ASSOCIATED PNEUMONIA:
+Treat as per the sensitivity pattern of your ICU.
+ Single dose oral azithromycin 10 mg/ kg (ceiling dose of 1 gm) or Doxycycline (50mg for less than 3 years
+and 100 mg for those above).
+(3) Enteric Fever
+(a) For OPD cases-
+ Oral Cefixime 20 mg/kg/day (max dose of 1200) for 14 days or azithromycin 10-20 mg/kg (ceiling dose of 1
+gm) for 7-10 days. Antibiotic therapy should be continued till one week post-fever defervescence.
+(b) For inpatients
+ Inj Ceftriaxone 100 mg/ kg/day and shift to oral cefixime once fever resolves. Antibiotic therapy should be
+continued till one week post-fever defervescence.
+ Second line:
+a) Ofloxacin 15mg/kg/d in two divided doses for 10-14 days. Antibiotic therapy should be continued till one
+week post-fever defervescence.
+b) Chloramphenicol (50- 75mg/kg/day PO) x 14 days
+c) TMP-SMX (8 mg/kg/day of TMP PO) x 14 days
+Cefixime (8-10 mg/kg/day BD) to be given for 7-10 days
+Co Amoxycillin+Clavulanic Acid (30-50 mg of Amoxicillin) for 7-10 days.
+b) Complicated / Severe UTI (Febrile UTI, Systemic toxicity, renal angle tenderness or with any urinary
+structural abnormality) and all UTI in children less than 2 months should be treated with parenteral
+antibiotics.
+Inj. Piperacillin Tazobactum 90mg/kg/dose IV 6h) or Inj. Meropenem (20-40mg/kg/dose 8h) To be given for
+10-14 days
+FEBRILE NEUTROPENIA
+1st Line 2nd Line 3rd Line
+Ceftazidime (150 mg/kg/day in Piperacillin + Tazobactam (200- Meropenem (60 mg/kg/day in 3 div
+mg/kg/day IV in 4 divided doses) liposomal Amphotericin B 1-5 mg
+kg/day, usually 3 mg/kg/day
+ Patients without an identified etiology who become afebrile within first 3-5 days of therapy and are clinically well
+with ANC of > 200 cells/cmm can be shifted to oral antibiotics (Cefixime or Co- Amoxy- Clavulanic acid) and
+therapy should be continued for minimum 7 days.
+ However, if fever persists or ANC remains <200 parenteral therapy should be continued with 2nd line antibiotics
+ In clinically stable patients without an identified etiology but with persistent neutropenia, therapy can be stopped after
+2 weeks.
+i) Aztreonam OR
+ii) Ciprofloxacin plus Clindamycin
+4. Patients at increased risk of fungal infection (immunocompromised with persistent fever
+on broad spectrum antibiotics) or with an identified fungal source.
+Add the following antifungals to the antimicrobial regimen
+TUBERCULOSIS IN CHILDREN
+Refer to RNTCP guidelines
+ACUTE RHEUMATIC FEVER (ARF)
+Antibiotic Dose Route Frequency Duration
+Primary prophylaxis for rheumatic fever (Treatment of group A streptococcal tonsillo-pharyngitis)
+The primary goal of treating an ARF attack is to eradicate streptococcal organisms and bacterial antigens from the
+pharyngeal region. The antibiotic therapy is very effective if started within 9 days after onset of symptoms to prevent
+rheumatic fever specially carditis.
+Benzathine Penicillin G* weight ≥ 27 kg :- 1.2 million units Deep Only once Single dose
+[After sensitivity testing] weight < 27 kg :- 0.6 million units intramuscular Single dose
+Adult dose
+500mg
+Secondary prophylaxis for rheumatic fever
+It involves continuous administration of antibiotics in patients with a previous attack of RF and/or rheumatic heart
+disease. It is mandatory for all patients who have had an attack of RF, whether or not they have residual rheumatic
+below warrants the initiation of antibiotic therapy.
+Risk factors for Early onset sepsis are :
+(a) Maternal fever (Temperature > 380C) before delivery or during labor
+(b) Membranes ruptured for more than 24 hours before delivery.
+(c) More than three vaginal examinations during labor.
+Condition Likely causative Empiric antibiotics Alternative Comments
+Organisms antibiotics
+Post-op fever with Usually not due to None Look for hematoma, DVT,
+hemodynamic stability infection transfusion related fever
+Surgical site infection S. aureus, Entero- Treat based on culture and
+bacteriaceae, sensitivities
+6. Clinical Diagnosis: The antibiotic treatment chosen must be based on presumptive diagnosis made on some assumption
+regarding the nature of disease. The treating doctor may not have difficulty in choosing the appropriate antibiotic to treat a
+disease caused by a single microorganisms e.g scarlet fever, typhoid, anthrax, as microbiological diagnosis is implicit in
+clinical diagnosis. However, diseases such as pneumonia, meningitis and urinary tract infection can be caused by spectrum
+of bacterial species and doctor may be wrong if he has to guess which antimicrobial agent to use. In such instances one
+therapy is sufficient (simple UTI can be adequately treated with 3 days of antibiotic).
+9. All IV antibiotics may only be given for 48 – 72 hours without review and consideration of oral alternatives. New
+microbiological or other information (e.g. fever defervescence for at least 24h, marked clinical improvement; low CRP)
+should at this stage often permit a switch to oral antibiotic(s), or switch to an IV narrow spectrum alternative, or cessation
+of antibiotics (no infection present).
+1. Severe sepsis as defined by more than one organ failure of new onset and/or elevated serum lactate.
+2. Clinical failure of other classes of antibiotics over 48 hours in terms of worsening inflammatory markers, unresolving
+fever and new/worsening hemodynamic instability.
+3. Underlying severe immuno-suppression – Neutropeniea, immuno-suppressive therapy, Diabetic Ketoacidosis (DKA)
+4. The organism is susceptible to only carbapenems / linezolid, as per culture report.
+The following criteria has been proposed for initiating Colistin –
+1. Pan-resistant organism as per culture report with evidence of invasive disease – fever/ leucocytosis/elevated
+procalcitonin (PCT) or culture from a sterile site.
+2. Clinical failure of all other classes of antibiotics over 72 hours.
+2. Initial empiric treatment for severe, life-threatening infections (associated with multi-organ dysfunction, septic shock)
+caused by Gram-negative bacteria.
+ Febrile neutropenia
+ Ventilator associated / nosocomial pneumonia
+ Pyelonephritis / complicated urinary tract infections
+Indications for Ertapenem use:
+Ertapenem has excellent in-vitro and in-vivo activity against ESBL producing Enterobacteriaceae, but lacks activity against
+Pseudomonas aeruginosa, and is therefore not considered appropriate for the treatment of conditions like febrile neutropenia
+and serious nosocomial infections. Ertapenem does not select Carbapenem-resistant Pseudomonas aeruginosa (at least in the
+short-term). Its use should be restricted to severe Gram-negative or polymicrobial community acquired infections confirmed to
+ Serious (e.g. bacteraemia, osteomyelitis) coagulase negative staphylococcal and MRSA infections and penicillin
+resistant enterococcal infections
+ Empiric therapy in febrile neutropenic patients not responding to first line therapy
+ Continuous ambulatory peritoneal dialysis (CAPD) associated peritonitis
+ Prosthetic valve endocarditis
+in 2-3 doses hours, max doses
+1.5mg/Kg
+Amoxycillin Fever, rash, diarrhea, abdominal cramps, Oral 20-50mg/Kg/day, 3-4 250-500mg q 8 hourly
+AST ALT elevation. doses
+Amoxycillin- Rash, diarrhea, abdominal, AST ALT Oral, 40mg/kg/day 375mg 8hourly
+Azithromycin Leukopenia, transient elevation of liver Oral 10 mg/kg/day once 500mg daily
+enzymes, renal toxicity. daily
+Enteric fever 20
+mg/kg/day once daily
+Azetronam Rash, Diarrhoea , vomiting, AST, ALT Intravenous 30 - 120mg/kg/day 1-2g q 8 hourly, Max
+20mg/kg/day in 2
+divided doses for
+enteric fever.
+Cefotaxime Arrythmia, transient elevation of liver Intravenous 100mg/kg/day in 3-4 1-2gm 6-8 hourly
+enzymes, renal toxicity. divided doses,
+“Acute diarrhea” is an episode of diarrhea of <14 days in duration. “Persistent diarrhea” is diarrhea of >14 days in
+duration.
+If diarrhoea present WITH vomiting, low grade fever with no mucus in stools think of viral infection.
+If diarrhoea present WITH vomiting, abdominal cramps, blood and mucus in stools WITH fever, think
+of bacterial infection.
+If diarrhoea present WITH blood and mucus in stool WITH no fever, think of amoebiasis.
+If profuse diarrhoea present (rice water stools) WITH vomiting, think of cholera.
+If diarrhoea present WITH excessive vomiting (especially if in more than one member of the
+household or group) think of food poisoning.
+ENTERIC FEVER
+Acute non-complicated disease: Acute typhoid fever is characterized by prolonged fever, altered bowel function (constipation
+in adults, diarrhea in children), headache, malaise and anorexia. Bronchitic cough and exanthem (rose spots on chest ,
+abdomen, and trunk) may be seen in the early disease.
+myocarditis, pneumonitis and enteric encephalopathy.
+Case definition
+Confirmed case of typhoid fever
+A patient with fever (38°C and above) that has lasted for at least three days, with a laboratory-confirmed positive culture
+(blood, bone marrow, bowel fluid) of S. typhi.
+Probable case of typhoid fever
+A patient with fever (38°C and above) that has lasted for at least three days, with a positive serodiagnosis or antigen detection
+test but without S. typhi isolation.
+SPONTANEOUS BACTERIAL PERITONITIS
+ACUTE BACTERIAL MENINGITIS
+Acute bacterial meningitis (ABM) is a potentially life-threatening neurological emergency.
+Patients generally presents with short history of high-grade fever with prominent headache, neck stiffness, photophobia,
+nausea, vomiting and altered mental status (lethargy to coma). Infants, elderly, and immunocompromised patients may show
+only mild behavioural changes with low-grade fever and little clinical evidence of meningeal inflammation.
+Patients with ABM should be rapidly hospitalized and assessed for consideration of lumbar puncture (LP) if clinically safe.
+Ideally, patients should have fast-track brain imaging before LP, but initiation of antibiotic therapy should not be delayed
+polymorphonuclear leucocytes.
+Pyogenic meningitis should be differentiated from tubercular meningitis, which has relatively longer history of low to high
+grade of fever, constitutional symptoms, and CSF shows lymphocytic predominance, normal to mildly reduced sugar and
+raised proteins.
+BRAIN ABSCESS
+vascularized capsule. The most important investigation to diagnose brain abscesses is cranial imaging, either cranial
+tomography (CT) or magnetic resonance imaging (MRI).
+Headache is the most common presenting symptom of brain abscess. Fever is generally present but its absence does not rule
+out the diagnosis. Mostly patients have a focal neurologic deficit such as hemiparesis, apahasia, visual field defects depending
+on the location of abscess.
+INFECTIVE ENDOCARDITIS
+Bacterial endocarditis is a life-threatening infectious disease. Clinical manifestations of bacterial endocarditis include fever,
+toxaemia, clubbing, splenomegaly, anaemia, microscopic haematuria, a new onset or changing murmur, evidence of immune
+phenomena such as roth spots, osler nodes.
+Minor Criteria
+1. Predisposition such as predisposing heart condition, or injection drug use
+2. Fever defined as temperature >38°C
+3. Vascular phenomena (including those detected by imaging only): major arterial emboli, septic pulmonary infarcts,
+infectious (mycotic) aneurysm, intracranial haemorrhage, conjunctival haemorrhages, and Janeway’s lesions
+and staph aureus. Trauma and underlying skin lesion can lead to the development of cellulitis. Cellulitis may also develop due
+to the spread of adjacent infections like osteomyelitis.
+Clinical findings: Clinically rapidly intensifying pain and redness is a common presentation. Fever and lymphadenopathy may
+be present. The borders in cellulitis are not well demarcated. Though group A streptococci and staphylococcus are the most
+common organisms rarely organisms like H influenza, pneumococcus may also cause cellulitis.
+Cystitis: The typical symptoms of cystitis are dysuria, urinary frequency, and urgency. Other symptoms are nocturia,
+hematuria, suprapubic discomfort, and hesitancy.
+Pyelonephritis : severe pyelonephritis present as high fever, rigors, nausea, vomiting, flank or loin pain.symptoms are acute in
+onset and symptoms of cystitis may not be present. Fever is the main distinguishing feature between cystitis and
+pyelonephritis.
+Prostatitis: Acute bacterial prostatitis presents as dysuria, frequency and pain in pelvis or perineal area. Fever and chills are
+usually present and symptoms of bladder outlet obstruction are common.
+PNEUMONIA
+--- Page 62 ---
+Sudden onset of fever, productive cough, chest pain, shortness of breath and (in some cases) pleuritic chest pain; systemic
+symptoms like headache, bodyache and delirium are more severe with atypical pneumonia.
+For assessment of the severity of pneumonia “CURB- 65” severity score can be used-

@@ -1,0 +1,523 @@
+======================================================================
+  Topic: Diarrhea
+======================================================================
+  Source Document: Standard Treatment Protocol of Emergency Health Service Package
+  Source: WHO
+  Document URL: https://cdn.who.int/media/docs/default-source/nepal-documents/hss_nepal/standard-treatment-protocol-of-emergency-health-service-package.pdf
+  Keywords: diarrhea, diarrhoea, dysentery, dehydration, ORS, oral rehydration, gastroenteritis, watery stool
+  Extracted: 2026-07-21 07:25:10
+======================================================================
+
+Division Dr. Gunaraj Lohani, Chief of Quality Standard and Regulation Division Dr. Bikash Devkota,
+Chief of Health Coordination Division Prof. Dr. Jageshwar Gautam. I would like to sincerely thank
+the directors of different Divisions and centres of the Department of Health Services.
+I am indebted to the technical and financial support of WHO Country Office Nepal in developing
+this protocol. The hard work and regular contributions of Dr. Madan Kumar Upadhyaya,
+and Monitoring Division Dr. Gunaraj Lohani, Chief of Quality Standard and Regulation
+Division Dr. Bikash Devkota, Chief of Health Coordination Division Prof. Dr. Jageshwar
+Gautam. I would like to sincerely thank the directors of different Divisions and centres of
+Department of Health Services.
+We are indebted to the technical and financial support of WHO Country Office Nepal in
+ABG: Arterial Blood Gas
+AC: Alternating Current
+ACEI: Angiotensin Converting Enzyme Inhibitors
+ACS: Acute Coronary Syndrome
+AE COPD: Acute exacerbation of chronic obstructive pulmonary disease
+OP: Organophosphorus Poisoning
+OPIDN: Opioid Induced Delayed Neuropathy
+ORS: Oral Rehydration Solution
+PAD: Peripheral artery disease
+PALS: Paediatric Advanced Life Support
+STANDARD TREATMENT PROTOCOL OF EMERGENCY HEALTH SERVICE PACKAGE
+PPH: Post-partum Haemorrhage
+PPI: Proton Pump Inhibitors
+PSVT: Paroxysmal Supraventricular Tachycardia
+PT: Prothrombin Time
+mechanism of consultative meetings. The meeting was attended by key
+government officials from MoHP, Director General of the Department of
+Health Services, and Directors of the various divisions under the Department,
+PHRD Nepal and WHO- Nepal. (Participants listed in Annex IV)
+Step 2: A Consultative meeting with Technical Working Group (TWG) at Curative
+Step 5: A Consultative meeting about the final draft of STP of EHS was done with
+senior management team of MoHP, DoHS, WHO, PHRD Nepal, and subject
+experts, and submission and process for endorsement (Participants listed in
+Annex VIII).
+Utilization of the STP
+The guidelines provided in this Standard Treatment Protocol of Emergency Health Service
+Package is expected to be useful for all health workers including nurses and doctors and
+other health-care providers, and health promoters. This can be used to:
+Support the emergency health services by developing a national standard
+treatment protocol in all health institutions.
+Ensure that all the necessary equipments and resources are available.
+The STP is proposed to be used at the following levels of health service as endorsed
+recently by the Government of Nepal, depending on the resources available:
+1. Basic Health Service Centers (BHSC)
+Accidents, Guillain-Barre Syndrome (GBS), Raised Intracranial Pressure
+4. Gastrointestinal Emergencies: Abdominal pain, Acute Gastritis, Acute
+Gastroenteritis, Acute Appendicitis, Acute Cholecystitis, Gastrointestinal Bleeding
+(GIB), Fulminant Hepatic Failure, Acute Pancreatitis, Strangulated/ Obstructed
+Hernia, Intestinal Obstruction, Hollow Viscous Perforation, Peritonitis
+5. Genitourinary Emergencies: Renal Colic, Hematuria, Acute Retention of Urine,
+Testicular Torsion, Para phimosis
+6. Gynaecology and Obstetrical Emergencies: Ectopic pregnancy, Antepartum
+Haemorrhage, Ruptured uterus, Pregnancy Induced Hypertension (PIH), Obstructed
+Honey Poisoning, Dhatura Poisoning, Paracetamol Poisoning, Antidotes
+14. Snake Bite, Animal Bite-Rabies, Insect Bite.
+15. Paediatric Emergencies: Diarrhoea, Acute Respiratory Tract Infection-Acute
+epiglottitis, laryngitis and laryngotracheobronchitis, Pneumonia, Febrile
+Convulsions
+human resources, lab facilities, diagnostics, medications, infrastructure and
+equipment present in the level of health facility where s/he is working are
+important factors that affect compliance to this STP.
+v. Care should be taken for arrangement of referral services when the health care
+provider is unable to manage the patient either due to lack of experience or the
+O: Oxygen source for pre oxygenation and ventilation
+P: Positioning
+M: Monitors, including ECG, pulse oximetry, blood pressure
+A: Assistant; Ambu bag with face mask; Airway devices (ETTs, Syringe, Stylets, LMA);
+Airway assessment
+Assessment and treatment for MI, cardiac tamponade and cardiac arrhythmia
+If there is no clinical evidence of fluid overload, give fluids cautiously (250–500 ml).
+If there is clinical evidence of fluid overload, consider vasopressors.
+Septic shock
+Initial 1000 ml RL or NS bolus
+first 2 hours (including the initial bolus).
+Monitor SBP and clinical signs of perfusion (urine output, mental status).
+Consider adding vasopressors (Noradrenaline) if SBP remains <90 and signs of poor
+perfusion continue after fluid resuscitation (estimated 60 ml/kg) even within first 2
+hours.
+2. Establish the most likely cause of dyspnea and initiate treatment.
+3. Acute exacerbation of COPD/ Acute bronchial asthma
+a. Bronchodilators
+b. Steroids
+c. Antibiotics (if presence of infective exacerbation)
+It is a chronic slowly progressive irreversible airflow obstruction characterized by
+progressive dyspnea, chronic intermittent cough with sputum, recurrent lower respiratory
+tract infection with history of risk factors (smoking, indoor or outdoor pollution,etc)
+AE of COPD: Sudden increase in shortness of breath with increase in sputum volume and/
+or change in sputum colour.
+Chronic inflammatory disorder with airway hyper responsiveness characterized by
+variability of symptoms (wheeze, cough, shortness of breath and chest tightness) and
+proven reversibility with bronchodilators.
+Acute severe asthma Life threatening asthma
+Respiratory rate > 30/min Central cyanosis
+any adverse pulmonary consequences due to entry of gastric or oropharyngeal fluids or
+exogenous substances like ingested food particles or liquids into the lower airways.
+Predisposing factors
+Altered sensorium
+-Head trauma, seizures, drug overdose, alcoholism
+If no lung expansion,
+symptoms persist or
+If improvement worsen, refer
+Discharge
+CTVS consultation
+of pulmonary circulation.
+Usually displaced from deep vein of legs.
+Risk factors
+Any cause of immobility/ hypercoagulability
+Prolonged bed rest
+Acute Respiratory Distress Syndrome (ARDS)
+ARDS Berlin Definition
+Timing Within 1 week of known clinical insult or new or worsening respiratory
+symptoms
+Chest imaging Bilateral opacities – not fully explained by effusions, lobar/lung collapse, or
+n n
+squeezing No radiation
+n Radiation to left arm, shoulder n Worsening with movement or deep
+Aggravated by exertion /emotions inspiration
+Associated with diaphoresis, nausea Association with dyspnea, cough
+Lasts for > 20 minutes
+Not relieved by rest or nitroglycerine
+Precipitating factors: Exertion, large meal, cold, sexual intercourse
+Associated factors: Nausea, vomiting, profuse sweating, desire to urinate/
+defecate
+Investigations
+Risk Stratification: (TIMI Score)
+a) Age ≥ 65 years
+b) ≥ 3 Coronary artery disease (CAD) risk factors [family history of CAD, diabetes mellitus,
+hypertension, dyslipidemia, smoking, obesity]
+c) Known CAD (≥ 50% stenosis)
+9) Calcium channel blockers:
+Tab. Diltiazem 30-60 mg PO 8 hourly
+10) ACE inhibitors:
+Tab. Enalapril 2.5- 5 mg PO OD
+Disposition
+c) Duration: >30 minutes to several hours
+d) Radiation: Left arm, jaw, neck
+e) Precipitating factors: Exertion, emotional stress, heavy meal
+f) Associated factors: Nausea, vomiting, weakness, profuse sweating, pain
+epigastrium, urge to urinate and defecate, feeling of impending doom
+On examination
+- Monomorphic VT - VF - AVNRT
+- AVRT or AVNRT - Polymorphic - AVRT
+with aberrancy VT (Torsades) (WPW
+- Antidromic AVRT - AF with BBB syndrome)
+VT: Ventricular Tachycardia
+2. Hemodynamically stable patients
+Monomorphic Polymorphic with long QT
+(Torsades de pointes)
+a. Amiodarone: a. Magnesium sulphate
+150 mg IV over 10 minutes, then 1 mg/min for 2 gm IV in 100 ml NS/ D5 over 5-60
+b. If normal/ high BP
+Inj. Furosemide 40 mg IV stat, repeat dose (max 200 mg) OR,
+Inj. Torsinex 20 mg IV stat
+Inj. Morphine 2 mg IV stat
+Inj. GTN infusion @ 5-10 mcg/min, increase by 10 mcg every 15-30 min (Target
+stat *Titrate as per BP
+Inj. Furosemide 40 mg IV stat
+Correction of precipitating factors
+Ventilatory support
+Non-Invasive Ventilation
+Visual deficit or diplopia vertigo, nystagmus, ataxia
+n Dizziness, gait disturbance, or ataxia n Subarachnoid haemorrhage – severe
+‘worst’ headache of life.
+Non-traditional Symptom (SUDDEN)
+Impaired consciousness or syncope
+Osmotic diuresis Inj. 20% Mannitol 100 ml IV over
+30 minutes and 4-6 hrly
+If symptoms worsen, refer to higher
+centre with close monitoring and
+intensive care
+Early appendicitis
+Bowel Obstruction
+Gastroenteritis
+Diabetic Ketoacidosis
+Peritonitis
+n Psoas abscess n Psoas abscess
+n Pelvic inflammatory disease n Pelvic inflammatory disease
+n Ovarian torsion n Ovarian torsion
+n Testicular torsion n Testicular torsion
+n Ureteric calculi n Ureteric calculi
+History:
+Pain: Onset, provocative/ palliative factors, quality, radiation, associated symptoms,
+timing and what the patient has taken for pain.
+Concomitant symptoms: Ask for fever, hematemesis/ melena, vomiting, nausea,
+--- Page 124 ---
+Acute Gastroenteritis
+A very common emergency condition caused by the consumption of contaminated food
+or water.
+Common pathogens:
+Pathogens Signs/symptoms Sources
+Virus Vomiting, watery diarrhoea, mild fever Contaminated food and water
+- Rotavirus
+Bacteria Watery diarrhoea, vomiting Improperly refrigerated rice,
+- Bacillus cereus meat, eggs
+- Staphylococcus
+aureus
+Vibrio cholera Profuse rice watery diarrhoea Water, fish
+Shigella spp, E.coli Often mucoid, bloody diarrhoea Contaminated food and water
+Protozoa Mucoid diarrhoea, blood mixed. Contaminated food and water
+- Giardia lamblia
+- Entamoeba
+Watch for features of shock
+Tachycardia, hypotension, cold clammy extremities
+Watch for signs of dehydration
+Sunken eyes, dry tongue
+Investigations:
+--- Page 125 ---
+Initial assessment and Resuscitation (ABC)
+If patient in shock,
+• Inotropic support if still in shock after fluid resuscitation
+• Measure urine output (0.5 ml/kg/hr)
+If stable (No shock, no signs of dehydration)
+Supportive management
+Treat underlying causes
+Bacillary Cholera Watery
+dysentery diarrhoea
+Continue IV fluids Continue IV fluids Continue
+Inj. Ciprofloxacin 200mg IV BD Inj. Doxycycline IV fluids
+Improved
+Improved Improved
+ORS as
+Discharge on ORS, Discharge on ORS, tolerated
+oral antibiotics oral antibiotics,
+Tab Ciprofloxacin Tab Azithromycin
+Upper GIB Lower GIB
+Site Above ligament of Treitz Below ligament of Treitz
+Symptoms Nausea, vomiting, hematemesis, Diarrhoea, tenesmus, bright
+Signs coffee ground vomitus, pain red blood PR, hematochezia
+epigastrium, melena, vasovagal attack
+Absence of bowel sounds if paralytic or
+perforation/peritonitis
+Constipation Signs of dehydration, shock
+Per-rectal exam: empty, dilated rectum
+--- Page 151 ---
+Testicular Torsion
+It is a urological emergency.
+It is a condition wherein the testis rotate in its axis compromising its blood supply.
+If manual reduction fails
+Refer to surgery
+Emergency dorsal slit
+--- Page 153 ---
+Disability affecting pelvic bone
+hypotension, increased respiration, maternal/
+Obstetric history: indication for previous fetal distress, FHS, signs of dehydration,
+C-section, still birth, duration of labour pain decreased urinary output
+Uterine contractions increased or stopped
+electrolyte imbalance, weight loss of 5% or greater; and nutritional deficiency requiring
+hospital admission. The etiology is not well understood and it is thought to be caused by
+endocrine, infectious, psychosocial, and hereditary factors.
+Clinical Features:
+Nausea
+Vomiting- multiple episodes with retching
+Pain epigastrium
+Signs of severe dehydration:
+i. Sunken eyes
+ii. Dry, thick coated tongue
+- Strict input/output charting
+Symptomatic management
+Mild (Urine acetone-negative/trace, no dehydration)
+Antiemetic:
+Tab. Metoclopramide 10mg PO stat/BD
+Evaluate and follow up in OPD
+Severe (Urine acetone positive with signs of dehydration)
+Admission
+IV fluids 4 hourly
+Hypokalemia: Serum potassium: <3.5 mEq/L
+Causes
+1. Gastrointestinal: - Diarrhoea, Vomiting
+2. Renal
+Cushing’s Syndrome
+1. Excessive intake
+2. Drugs – ACE inhibitors, ARB, potassium sparing diuretics, NSAIDS
+3. Renal – Renal failure, hypoadrenal state, Addison’s disease
+4. Burns, rhabdomyolysis
+Type Water Sodium Causes
+Hypovolemic Decreased Decreased GI – vomiting,
+hyponatremia diarrhea
+(Depletional) Renal – renal tubular
+disease, diuretics
+• Comatose patients
+Increased water loss Increased sodium intake
+• Diarrhoea, vomiting • Drugs- NaHCO, penicillin
+• Renal loss – Diabetes insipidus • Hypertonic saline
+Clinical Features
+Lethargy, muscle twitching, confusion, coma
+Signs of dehydration, exaggerated reflexes
+Investigation
+Serum Na+
+Symptoms Signs
+Polyuria, thirst Signs of dehydration
+( loss of skin turgor, dry tongue)
+Nausea, vomiting Hypotension
+2. Direct nasal pressure
+3. Medical Management
+Topical vasoconstrictors
+Oxymetazoline drops
+4. Chemical cauterization
+Thermal burns are encountered by the emergency physician very commonly. The
+severity of the burns, the presence of inhalation injury, the patient’s comorbid condition
+and acute organ failure are the factors that influence the prognosis.
+Evaluation of Depth of Burns: (classified by degree of burns):
+- Warm the patient
+If symptoms subside If symptoms persist/
+and patient conscious worsen
+Discharge on oral - Plan referral after
+medications stabilization
+• Progressively neglect social responsibility or activity due to alcohol
+• Withdrawal symptoms (on reduction/cessation of alcohol for 24-48 hours)
+-Headache, nausea, vomiting, tremors, sweating, seizures.
+If >3 features for at least 1 month within 12 month period: Alcohol dependence.
+Alcohol withdrawal
+Anxiolytics:
+Tab. Clonazepam 0.5mg PO stat, then HS for 3 days
+If stable
+Psychosocial management
+• Time since ingestion
+• Clinical features
+• Patient factors/ Co-morbidities
+--- Page 223 ---
+Organophosphorus Poisoning
+It is the most common insecticide poisoning encountered in the ER due to its easy
+availability over the counter. These drugs are potent acetylcholinesterase inhibitors
+causing cholinergic toxicity.
+Trade Name: Diethyl OP: Chlorpyrifos [Durmet/ Dhanuban/ Radar]
+Muscarinic Effects:
+DUMBELS
+D Diarrhoea
+U Urination
+M Miosis
+Latent period: 6-24 hours
+GI symptoms: - Nausea, vomiting, pain abdomen
+- Profuse watery diarrhea → fluid/ electrolyte imbalance
+- Jaundice (after 24-72 hours) → Hypoglycemia, coma
+Bradycardia/ hypotension/ lacrimation/ blurring of vision
+• Intoxication is produced from the vector of a few species of rhododendron due to a
+toxin known as grayanotoxin.
+• It binds to receptors in the voltage gated sodium channels and manifests
+parasympathetic over activity.
+Intravenous infusion @ 2ml/ min (60-70 drops/ min)
+Repeat dose Neurological:
+- If neurological signs worsen, repeat 5 vials (50ml) antivenom IV
+@ 2ml/min.
+Haematological:
+Disposition:
+Discharge after observation if asymptomatic.
+Refer or admit in case of persistent or worsening symptoms.
+--- Page 251 ---
+15 PEDIATRIC EMERGENCIES
+Diarrhoea
+Diarrhoea is the passage of watery stools at least three times in a 24 hour period with
+recent change in the consistency of stools.
+Types:
+Acute Watery Diarrhoea Starts suddenly and lasts several hours
+(including cholera) Causes dehydration, weight loss
+Acute Bloody Diarrhoea Associated with blood in stool
+(dysentery) Causes dehydration, sepsis, malnutrition
+Persistent Diarrhoea Acute watery diarrhoea lasting 14 days or longer
+Causes dehydration, malnutrition
+Diarrhoea with severe malnutrition Causes severe systemic infection, dehydration,
+(Marasmus or Kwashiorkor) heart failure
+Assessment of dehydration in patients with diarrhoea:
+Look at Well, alert Restless, irritable Lethargic or
+condition unconscious, floppy
+pinch
+Decide The patient has If 2 or more If 2 or more signs,
+NO SIGNS signs, SEVERE DEHYDRATION
+OF DEHYDRATION SOME
+DEHYDRATION
+Treat Use Treatment plan A Weigh the Weigh the patient and
+patient if use Treatment plan C
+--- Page 253 ---
+Treatment plan A (to treat diarrhoea at home)
+Age Amount of ORS to give Amount of ORS to provide
+after each loose stool for use at home
+<24 months 50-100 ml 500 ml/day
+2-10 years 100-200 ml 1000 ml/day
+≥ 10 years As much as wanted 2000 ml/day
+• Show the mother to mix and give ORS.
+• If diarrhoea persists, repeated vomiting, marked thirst, fever, or blood in stool, take
+the child to health center.
+Treatment plan B
+Approx. Less than 5-7.9 8-10.9 11-15.9 16-29.9 ≥30
+(wt. in kg) 5
+ORS in ml 200-400 400-600 600-800 800-1200 1200-2200 >2200
+• Give 75 ml/kg ORS in first 4 hours.
+• Use child’s age only when weight is not known.
+• Reassess the child after 4 hours.
+If no signs of dehydration, shift to plan A
+If some signs of dehydration, continue plan B
+If severe dehydration, shift to plan C.
+--- Page 254 ---
+Treatment plan C
+• Start IV fluids immediately.
+• Give ORS if the patient can drink while the drip is set up.
+• Give 100ml/kg ringer’s lactate solution divided as
+Age First give Then give
+• Repeat once if radial pulse weak/ not detectable.
+• Reassess every 1-2 hours, if hydration not improving give IV drip more rapidly.
+• Give ORS (5ml/kg/hour) as soon as patient can drink.
+• Reassess and choose plan A, B, or C to continue
+Antimicrobial agents used for the treatment of specific causes of diarrhoea in
+children:
+Cause Antibiotics
+TMP 5mg/kg/dose + SM × 25mg/kg/dose 2 times a day × 3 days
+Shigella TMP 5mg/kg/dose + SM × 25mg/kg/dose 2 times a day × 5 days, OR
+dysentery Ampicillin
+25mg/kg 4 times a day × 5 days, OR
+Nalidixic acid
+Giardiasis Metronidazole
+10mg/kg 4 times a day × 5 days(10 days for severe disease)
+• Plenty of ORS to treat and prevent dehydration.
+--- Page 255 ---
+Inj. Ampicillin 100mg/kg/day or,
+Inj. Chloramphenicol 50mg/kg/day
+If obstruction worsens
+Urgent referral
+Endotracheal intubation
+comforted Agitated or
+Stridor Stridor on coughing, Stridor at rest, worse Stridor at rest and
+no stridor at rest when agitated worse on agitation
+Respiratory distress No distress Tachypnea Chest Marked tachypnea
+indrawing Chest indrawing
+2. Foods: Peanuts, fish, shellfish, milk, eggs, flour
+3. Insect sting, saliva: Bees, wasps, hornets, ticks, scorpions, jellyfish
+4. Environmental: Pollen, horse dander
+5. Physical: Exercise, heat, cold
+6. Idiopathic
+• Warmth breath • Arrhythmias • Anxiety cramps
+• Pruritis • Stridor • Chest pain • Lightheadedness • Nausea, vomiting
+• Urticaria • Hoarseness • Sweating • Diarrhea
+• Angiodema • Incontinence
+• coma
+2. H2 blockers: Inj. Ranitidine 50 mg IV stat
+3. Steroids: Inj. Hydrocortisone 100-200 mg IV stat (not useful in acute stage)
+4. Bronchodilators: Salbutamol nebulization
+Adrenaline nebulization (2.5 mg in 2 ml NS)
+5. Glucagon: 1-5 mg IV over 5 min, followed by 5-15 mcg/min infusion in patients on Beta blockers
+Pain is the physiologic response to any noxious stimulus. The pain assessment in the ED
+should determine the duration, location, quality, severity, exacerbating and relieving
+factors. Pain assessment could be performed by various pain scales.
+1. Adjective rating scale
+No pain Mild pain Moderate Severe pain Very severe Worst
+pain pain possible pain
+- Patient rates pain by choosing from list of pain descriptors, ranging from no
+pain to worst possible pain.
+- Easy to administer.
+2. Visual Analog Scale (VAS)
+No pain Worst
+imaginable pain
+- A 10cm linear scale marked at one end with ‘no pain’ and the other end with
+‘worst imaginable pain’.
+Severity VAS (0-100 mm)
+Mild VAS: 0 to 30-40 mm
+1. Numeric pain scale
+0 1 2 3 4 5 6 7 8 9 10
+No pain Moderate pain Worst possible pain
+2. Wong- Baker FACES Pain Scale
+No pain Mild Moderate Severe Worst
+Possible Pain
+Duration: 30-60 min IV wall rigidity
+Pethidine 25-50 mg IV Contraindication:
+50-150 mg IM/SC In patients taking MAO inhibitors within
+Onset: 5 min IV past 14 days
+Duration: 2-3 hour IV
+5 Urology Acute urinary retention Pyonephrosis
+Acute pyelonephritis Testicular torsion
+Acute renal failure Paraphimosis
+Hematuria Ruptured bladder
+Coma (or seriously reduced level of Shock (cold extremities with
+consciousness) capillary refill time >3 seconds
+Diarrhoea with signs of and weak and fast pulse)
+dehydration Seizures
+Neonatal emergencies (e.g. Rashes (viral exanthems)
+trachaeo-oesophageal fistula, Others
+Antivirals
+1. Dolutegravir Tablet 50mg HIV integrase
+inhibitors
+2. Lamivudine Tablet 300mg NRTIs (nucleoside
+reverse
+7. Isoprenaline Injection 0.2mg/ml Beta agonist
+Antianginal drugs
+1. Isosorbide dinitrate Tablet (Sublingual) 2.5mg Vasodilators
+2. Isosorbide Tablet 20mg Vasodilators
+mononitrate
+3. GTN (Glyceryl Injection 5mg/ml in 5ml vial Vasodilators
+trinitrate)
+4. Metoprolol Tablet 12.5 mg, 25 mg, 50 mg Beta blocker
+13. Sodium Injection Power for infusion: 50mg Vasodilator
+nitroprusside in ampoule
+Inotropes and vasopressors
+1. Noradrenaline Injection 1mg/ ml in 2 ml ampoule Vasopressor
+2. Dopamine Injection 40 mg (hydrochloride)/ Inotropic agent
+1. Furosemide Injection 20mg Loop diuretic
+2. Torsemide Injection 20mg Loop diuretic
+Drugs used for neurological conditions
+Anticonvulsants
+3. Acetazolamide Tablet 250mg Carbonic
+anhydrase
+Drugs used for gastrointestinal conditions
+Antiemetics
+Tablet: 150 mg, 300 mg
+(as hydrochloride)
+Proton pump inhibitors
+1. Omeprazole Capsule 20mg Proton pump
+2. Pantoprazole Tablet 40mg Proton pump
+Injection 40mg vial inhibitors
+Antiulcer drugs
+1. Sucralfate Suspension Ulcer protective
+norepinephrine
+reuptake
+inhibitors)
+4. Pregabalin Tablet 75mg Anticonvulsant
+Drugs used for gynaecological and obstetric emergencies

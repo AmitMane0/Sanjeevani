@@ -1,0 +1,119 @@
+======================================================================
+  Topic: Home-care advice
+======================================================================
+  Source Document: Emergency and Injury Care at District Hospitals (NITI/AIIMS Study)
+  Source: AIIMS
+  Document URL: https://www.niti.gov.in/sites/default/files/2023-02/AIIMS_STUDY_2_0.pdf
+  Keywords: home care, self-care, home management, home remedy, oral rehydration, rest, monitoring, follow-up, home treatment, conservative management
+  Extracted: 2026-07-21 07:22:27
+======================================================================
+
+the authenticity of data and accuracy of the methodology to prepare the
+report. NITI Aayog shall not be held responsible for findings or opinions
+expressed in the document. This responsibility completely rests with the
+Department of Emergency Medicine, JPNATC, AIIMS.
+Copyright: © 2020 Department of Emergency Medicine, JPNATC, AIIMS,
+IFS, Chief
+Conservator of Govt. of Arunachal
+5 Dr S Rajesh Forests Pradesh
+Former Director NITI Aayog, Govt. Of
+(Health) India, New Delhi
+Annexure-III: List of Scientific Advisory Committee Members 174
+Annexure-IV: Patient Information Sheet 176
+Annexure-V: Confidentiality / Conflict of Interest Agreement Form for National Assessor 178
+xiii
+management were found only in 26% of District Hospitals.
+ Specific protocols for definitive care for chest pain, suspected sepsis, stroke, trauma and
+cardiac arrest were found lacking across hospitals. Similar patterns were seen for Disaster
+management planning and systems to enforce continuous quality improvements.
+Computerized data entry systems
+with one doctor for every 1,700 people and 21% of the world’s burden of disease.(9) In India
+almost 23% of all trauma is transportation-related, with 13,74 accidents and 400 deaths every day
+on roads.(10) The rest of the 77.2% of trauma is related to other events such as falls, drowning,
+agriculture related, burns, etc.(11) According to World Health Organization, India has the highest
+snakebite mortality in the world estimates it at 30,000 every year.(12)
+national emergency care systems. It is the result of global consultations with policy-makers and
+emergency care providers across all regions, and provides a reference framework to characterize
+system capacity, set planning and funding priorities, and establishes monitoring and evaluation
+strategies.
+Figure 4a illustrates the essential functions of an effective emergency care system, and the key
+inadequate and not enough to cater the needs of even one state of India. Indo-US collaborative
+INDUSEM played a major role in shaping the academic emergency medicine in India and now
+in SEAR and rest of the world too.
+Emergency Medicine (EM) is a new academic discipline in its infancy in India. Dedicated
+emergency medicine faculty will be the keys for developing a national skilled emergency care
+Definitive care is the care that is rendered conclusively
+to manage patient’s condition, encompassing the full range of preventive, curative acute,
+convalescent, restorative, and rehabilitative medical care.
+In this study the following categories were assessed: emergency operative services, intensive care
+unit services and specialized care services.
+Government District Hospital, Tenali; Dr Shyam Prasad Mukharji Civil Hospital, Lucknow and
+Government Multispeciality Hospital, Sector 16, Chandigarh) had alert system for cardiac
+arrest, 3% district hospital had alert system for trauma, 3% district hospital had alert
+system for chest pain, only 3%district hospital had alert system for sepsis and 5% district
+hospitals had alert system for stroke (table 19 and figure 20).
+Emergency Care Protocols (>300 beds) (n=15) (<300 beds) (n=19)
+Yes Partial No Yes Partial No
+Code Blue: Cardiac Arrest 4 0 11 0 0 19
+Trauma 1 1 13 0 0 19
+Chest Pain 1 0 14 0 0 19
+department.
+5. There should be periodic drills and debriefing for disaster management.
+6. Regular monitoring and evaluation of implementation of disaster management protocols
+should be done by national disaster management authority.
+17. CONTINUOUS QUALITY IMPROVEMENT
+It is a process of creating an environment in which management and workers strive to create
+constantly improving quality. The purpose of continuous quality improvement programs is to
+improve health care by identifying problems, implementing and monitoring corrective action
+and studying its effectiveness.
+Table 22: Summary of Continuous Quality Improvement in District Hospitals
+clinical notes, registry and surveillance
+3. It will use the data for quality improvement initiative and research
+4. Develop various emergency conditions registries such as cardiac arrest, poisoning, snake
+bite including trauma registry
+19. FINANCING:
+Point of care lab for ED was observed in only 2 hospitals out of all 34 district hospitals. It was
+observed that in ~40-60% hospitals performed hemogram, random blood sugar, electrolytes,
+blood urea & serum creatinine, urinary ketones, pregnancy test for ED, while the rest of the tests
+were performed only in few hospitals ED.
+Point of care lab for hospitals did not perform the entire listed test of annexure-4 of study
+The time from entry of patient at emergency department to admission/transfer-out/discharge is
+disposition time.
+Ideally for time sensitive conditions (STEMI, stroke, trauma, cardiac arrest), patients should be
+immediately seen after arrival in emergency department. For red triage, patient should be seen
+within 10 min; for yellow triage, patient should be seen within 30 min and for green triage,
+emergency
+ There should be drill and debriefing for disaster management
+ Regular monitoring and evaluation of implementation of disaster
+management should be done from NDMA
+Computerized Data
+Management System  It will use the data for quality improvement initiative and research
+ Develop various emergency conditions registries such as cardiac arrest,
+poisoning, snake bite including trauma registry
+ Protected funding for emergency and injury care services and for
+saline
+65. Glycerine saline Score 90. Potassium chloride Score
+66. Oral rehydration salts Score 91. Ringer lactate Score
+67. Insulin (soluble) Score 92. Sodium bicarbonate Score
+68. Intermediate-acting insulin (Lente) Score 93. Sodium chloride Score
+ANNEXURE-V:
+CONFIDENTIALITY /
+CONFLICT OF INTEREST
+AGREEMENT FORM FOR
+NATIONAL ASSESSOR
+policies and any contractual obligations they may have to third parties.
+The Undersigned will immediately disclose to the Principal Investigator of project, any actual or
+potential conflict of interest that he/she may have in relation to any particular and to abstain from
+any participation in the project.
+When a National Assessor has a conflict of interest, the assessor should notify the Principal
+Investigator and except to provide information requested by the Principal Investigator.
+--- Page 199 ---
+Annexure-V: Confidentiality / Conflict of Interest Agreement Form for National Assessor
+AGREEMENT ON CONFIDENTIALITY AND CONFLICT OF INTEREST
+Please sign and date this Agreement, if the Undersigned agrees with the terms and conditions
+set forth above. The original (signed and dated Agreement) will be kept on file in the custody
+or notes I have made as part of my duties) to the Principal Investigator upon termination of my
+functions as a National Assessor.
+Whenever I have a conflict of interest, I shall immediately inform the Principal Investigator not
+to count me toward a quorum for candidate.
+Upon signing this agreement, I agree to take reasonable measures and full responsibility to keep

@@ -1,0 +1,153 @@
+======================================================================
+  Topic: Home-care advice
+======================================================================
+  Source Document: Intrapartum Care for Women with Medical Conditions (NG121)
+  Source: NICE
+  Document URL: https://www.ncbi.nlm.nih.gov/books/NBK576723/bin/bm1.pdf
+  Keywords: home care, self-care, home management, home remedy, oral rehydration, rest, monitoring, follow-up, home treatment, conservative management
+  Extracted: 2026-07-21 07:24:23
+======================================================================
+
+o fetal presentation
+o anaesthesia and analgesia
+o fetal monitoring
+o delivery position
+o equipment needs
+--- Page 7 ---
+Supplement 1: Methods
+o antimicrobial therapy
+o management for the woman immediately after the birth
+o mode of birth
+ Intrapartum care for women with a small-for-gestational age baby:
+ Intrapartum care for women with a large-for-gestational age baby:
+o management of the first and second stages of labour
+ Intrapartum care for women in labour after 42 weeks of pregnancy:
+o maternal and fetal monitoring
+For further details see the guideline scope on the NICE website.
+What this guideline does not cover
+guideline was developed in accordance with methods described in Developing NICE
+guidelines: the manual (NICE 2014).
+Until March 2018, declarations of interest were recorded and managed in accordance
+with NICE’s 2014 conflicts of interest policy. From April 2018, declarations were
+recorded and managed in accordance with NICE’s 2018 Policy on declaring and
+managing interests for NICE advisory committees.
+For this guideline there were 2 committees, each developing recommendations for
+part of the guideline (1 for women at high risk of adverse outcomes for themselves
+women at high risk of adverse outcomes for themselves and/or their baby because of
+obstetric complications or other reasons; see separate documents listing members of
+each committee and their declarations of interest). The chairs of the 2 committees
+attended the final pre-consultation meeting of each other’s committee to promote
+transparent and consistent decision making across the guideline as a whole. Both
+--- Page 10 ---
+ qualitative reviews – using population, phenomenon of interest and context
+(PICo).
+These frameworks guided the development of review protocols, the literature
+[C] Intrapartum Fluid management Which women with cardiac Intervention
+care for women conditions need additional
+with cardiac haemodynamic monitoring or
+disease management during childbirth:
+ input-output chart of fluid
+balance with a urinary
+catheter or urometer
+ invasive monitoring using an
+arterial line and central
+venous pressure
+ cardiac monitoring
+ fluid restriction?
+[C] Intrapartum Diagnosis and What is the most appropriate Diagnostic and
+care for women management of method of diagnosis for women prognostic
+obesity in the peripartum
+period?
+[I] Intrapartum Fetal monitoring What is the effectiveness of Intervention
+care for women intermittent auscultation
+with obesity compared with electronic fetal
+monitoring during labour in
+women with obesity?
+[I] Intrapartum Delivery position What is the optimal position in Intervention
+[L] Intrapartum Fetal blood Does the use of fetal blood Intervention and
+care for women sampling sampling (in conjunction with diagnostic
+with pyrexia electronic fetal monitoring) for
+women with pyrexia in labour
+improve outcomes for the
+with sepsis for women with sepsis in
+labour?
+[M] Intrapartum Fetal monitoring How should fetal monitoring be Intervention and
+care for women managed for women with diagnostic
+with sepsis sepsis who present in labour?
+Evidence Subtopic in scope Review question Type of review
+report
+[P] Intrapartum Fetal monitoring How should fetal monitoring be Intervention
+care for women managed during labour for
+with a small-for- women with a small-for-
+section
+[T] Intrapartum Maternal and fetal What maternal and fetal Intervention
+care for women monitoring monitoring should be carried
+in labour after out for women in labour after
+42 weeks of 42 weeks of pregnancy?
+evidence relevant to each review question.
+Databases were searched using medical subject headings, free-text terms and study
+type filters where appropriate. Where possible, searches were restricted to retrieve
+articles published in English. All searches were conducted in the following databases:
+Medline, Medline-in-Process, Cochrane Central Register of Controlled Trials (CCTR),
+the phrase ‘cost effectiveness’. For this question the NHS EED and HTA databases
+were searched as well as the Medline, CCTR and Embase databases, where an
+economic search filter was applied. Where possible, the searches were restricted to
+retrieve articles published in English; studies published in languages other than
+English were not eligible for inclusion.
+Subgroups for stratified analyses were agreed for some review questions as part of
+protocol development.
+When meta-analysis was undertaken, the results were presented visually using forest
+plots generated using RevMan5 (see Appendix F of relevant evidence reports).
+Statistical heterogeneity was assessed by visually examining forest plots and
+calculating the I-squared inconsistency statistic (with an I-squared value of more than
+50% indicating considerable heterogeneity, and more than 80% indicating very
+reported in published studies were extracted or calculated by the NGA technical team
+to examine relationships between risk factors and outcomes of interest. Ideally
+analyses would have adjusted for key confounders (such as age or parity) to be
+considered for inclusion. Recognising variation across studies in terms of
+review protocol
+Imprecision This occurs when a study has relatively few participants
+or few events of interest, resulting in wide confidence
+intervals around estimates of effect that include clinically
+important thresholds
+derived from a single study the rating ‘no serious inconsistency’ was used when
+assessing this domain, as per GRADE methodology (Santesso 2016).
+Inconsistency was assessed by visually inspecting forest plots and observing
+whether there was considerable heterogeneity in the results of the meta-analysis.
+This was assessed by calculating the I-squared statistic for the meta-analysis with an
+The MID for harm for a positive outcome means the threshold at which treatment A is
+less effective than treatment B by an amount that is clinically important to people with
+the condition of interest (favours B).
+When the CI of the effect estimate is wholly contained in 1 of the 3 zones there is no
+uncertainty about the size and direction of effect, therefore, the effect estimate is
+all dichotomous outcomes considered in intervention evidence reviews. For
+continuous outcomes default MIDs are equal to half the median SD of the control
+groups at baseline (or at follow-up if the SD is not available a baseline).
+Diagnostic reviews and clinical prediction models
+Adapted GRADE methodology for diagnostic reviews and prediction models
+The judgement of precision for diagnostic and prediction model evidence was based
+on the CI for test sensitivity as this was considered to be the primary measure of
+interest in this guideline. A difference in 95% confidence limits for sensitivity of 0-20
+percentage points was considered to represent ‘no imprecision’, whereas differences
+of 20-40 percentage points and more than 40 percentage points were taken to
+level
+High It is highly likely that the review finding is a reasonable representation of
+the phenomenon of interest
+Moderate It is likely that the review finding is a reasonable representation of the
+phenomenon of interest
+Low It is possible that the review finding is a reasonable representation of
+Very low It is unclear whether the review finding is a reasonable representation of
+Assessing risk of bias in qualitative reviews
+The risk of bias in qualitative studies was assessed using the Critical Appraisal Skills
+Study population in accordance with the guideline scope
+Full economic evaluations (cost-utility, cost-effectiveness, cost-benefit or cost-consequence
+analyses) assessing both costs and outcomes associated with interventions of interest
+Exclusion criteria
+Abstracts containing insufficient methodological details
+NICE 2018
+National Institute for Health and Care Excellence (NICE) (2014) NICE Policy on
+conflict of interest (updated 2017). Available from
+https://www.nice.org.uk/Media/Default/About/Who-we-are/Policies-and-
+procedures/declaration-of-interests-policy.pdf (accessed 15 June 2018)
+Santesso 2016
+Santesso N, Carrasco-Labra A, Langendam M et al. (2016) Improving GRADE

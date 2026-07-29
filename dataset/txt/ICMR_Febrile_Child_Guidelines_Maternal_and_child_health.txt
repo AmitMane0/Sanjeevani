@@ -1,0 +1,37 @@
+======================================================================
+  Topic: Maternal and child health
+======================================================================
+  Source Document: Consensus Guidelines: Febrile Child in Emergency Department
+  Source: ICMR
+  Document URL: https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952338_paediatrics_fever_in_children.pdf
+  Keywords: maternal, pregnancy, antenatal, postnatal, child, paediatric, neonatal, newborn, infant, IMCI, obstetric, gynecological, prenatal, perinatal
+  Extracted: 2026-07-21 07:22:29
+======================================================================
+
+Ministry of Health and Family Welfare, Government of India
+Standard Treatment Workflow (STW) for the Management of
+FEVER IN CHILDREN
+ICD-10-R50
+FEVER IS Core (rectal) temperature ≥ 38.0ºC (100.4ºF) or axillary temperature > 37.5ºC (100.4ºF).
+• Chest auscultation, abdominal palpation, lymphadenopathy, conjunctival
+CNS, CVS injection: Kawasaki disease
+INVESTIGATION OF THE FEBRILE CHILD
+(Consider if one or more of the following are warranted. Perform investigations only where result impacts management)
+<7 DAYS AND LOCALIZING <7 DAYS AND NON >7 DAYS AND FEVER ALONE >7 DAYS AND LOCALIZING
+ESSENTIAL: ESSENTIAL: As given in the ESSENTIAL: As given before ESSENTIAL: All mentioned in ESSENTIAL: All investigations
+If fever <72 hours and first box Essential & Desirable list in the mentioned in the prior
+child not looking sick: No DESIRABLE: As given prior boxes. Additionally boxes
+investigations before. Additionally consider Widal test.
+DESIRABLE:All investigations
+MANAGEMENT IN
+Manage urgent issues • All neonates (after appropriate • Consider based on • Afebrile > 48 hours or
+• Decrease body • Young infants with toxic stabilization and/or likely diagnosis, fever is showing
+temperature with appearance. initial management) : sickness status, and defervescence
+Paracetamol (15mg/kg • Severe malnutrition, toxic • Need for intensive care availability of • Feeding well
+KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES
+REFERENCES
+1. World Health Organization. Integrated Management of Childhood Illness: distance learning course.
+http://apps.who.int/iris/bitstream/handle/10665/104772/9789241506823_Module-5_eng.pdf;jsessionid=942F89F89671BA396EC7F46C9B5C1158?sequence=7
+2. Mahajan P, et al. Consensus Guidelines on Evaluation and Management of the Febrile Child Presenting to the Emergency Department in India. Indian Pediatr 2017; 54: 652-60.
+3. World Health Organization 2015. Government of India National Guidelines for Clinical Management of Dengue Fever.
+4. Kliegman RM (ed). Nelson Textbook of Pediatrics 20th edition, 2016.

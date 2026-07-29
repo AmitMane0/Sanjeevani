@@ -1,0 +1,222 @@
+======================================================================
+  Topic: Seizures
+======================================================================
+  Source Document: Standard Treatment Protocol of Emergency Health Service Package
+  Source: WHO
+  Document URL: https://cdn.who.int/media/docs/default-source/nepal-documents/hss_nepal/standard-treatment-protocol-of-emergency-health-service-package.pdf
+  Keywords: seizure, convulsion, epilepsy, status epilepticus, febrile seizure, tonic-clonic
+  Extracted: 2026-07-21 07:25:10
+======================================================================
+
+GPEM: General Practice and Emergency Medicine
+GRBS: General Random Blood Sugar
+GTCS: Generalized Tonic- Clonic Seizure
+GTN: Glyceryl trinitrate
+HA: Health Assistant
+PICU: Paediatric Intensive Care Unit
+PIH: Pregnancy Induced Hypertension
+PNES: Psychogenic Non epileptic Seizure
+PO: Per Oral
+xiv
+--- Page 23 ---
+STANDARD TREATMENT PROTOCOL OF EMERGENCY HEALTH SERVICE PACKAGE
+3. Neurological Emergencies: Coma, Seizures, Acute CNS Infections, Cerebrovascular
+Accidents, Guillain-Barre Syndrome (GBS), Raised Intracranial Pressure
+4. Gastrointestinal Emergencies: Abdominal pain, Acute Gastritis, Acute
+15. Paediatric Emergencies: Diarrhoea, Acute Respiratory Tract Infection-Acute
+epiglottitis, laryngitis and laryngotracheobronchitis, Pneumonia, Febrile
+Convulsions
+16. Miscellaneous: Anaphylaxis, Needle stick injuries, Pain management in the
+Emergency
+Predisposing factors
+Altered sensorium
+-Head trauma, seizures, drug overdose, alcoholism
+Dysphagia
+-Oesophageal strictures, neoplasms, achalasia
+Chest pain
+Shock
+Seizures
+--- Page 98 ---
+--- Page 109 ---
+Patient with seizures
+Treat causes A: Maintain airway, remove
+Resuscitation
+IV, or via rectal route
+Repeat in 3-5
+minutes if seizures
+persist.
+If seizures continue, Monitor
+Loading dose: Inj. Phenytoin 15-20 mg/kg - Rate at 50mg/min
+in 100 ml NS over 30 minutes - ECG for
+DO NOT mix with
+5% Dextrose
+If seizures controlled: If seizures continue, add
+Maintenance dose: - Inj. Levetiracetam 1gm in
+Inj. Phenytoin 100mg IV 8 hourly 100ml NS over 15 min.
+- Inj. Sodium Valproate 30 mg/kg
+in 100ml NS over 30 min.
+If seizures continue,
+- Consider referral to higher centre after stabilisation
+Intubation
+Fever , headache, vomiting, neck Fever, altered mental status, focal
+n n
+stiffness deficit, seizures.
+Abnormalities in brain function (early
+and common)
+2. Headache
+3. Altered mental status
+4. Seizure, focal deficit, photophobia
+5. Stiff neck/ meningismus
+Kernig’s sign: inability to perform full extension of knee when hip flexed at 90
+CT- head (prior to LP) if
+History of CNS disease
+History of seizures
+Immunocompromised
+Papilloedema
+Traditional Symptoms (SUDDEN) Sudden loss of consciousness with
+Numbness or weakness of face, arm, focal deficit
+or leg—especially unilateral Headache, vomiting, seizures.
+Aphasia or dysarthria Pontine haemorrhage- pinpoint
+reduction in 1-2 hours and another 15-20% in 6 hours)
+In hemorrhagic stroke, target blood pressure of 160/90 mmHg.
+Control seizures
+Treat raised ICP
+Control blood sugar: 140-180 mg/dl (Treat if <60mg/dl)
+- Recombinant tissue PO stat then 75 mg - Inj. 20% Mannitol 100
+plasminogen activator PO OD ml over 30 minutes.
+(rTPA) - Tab. Atorvastatin 80 Control seizures
+- Alteplase mg PO stat then 20 - Inj. Phenytoin 1 g in
+Dose: 0.9 mg/kg (max 90 mg) mg PO OD 100ml NS over 30
+Proteinuria (+2) +/- Pre- eclampsia
+Pathological edema +
+After 20 weeks gestation
+2 readings 4 hours apart
+Oedema (generalized)
+Shortness of breath (pulmonary oedema)
+Seizures- GTCS
+Investigations:
+CBC, RFT, uric acid, RBG
+IV access
+Left lateral position if
+seizures
+Foley catheterization
+Control BP (if DBP≥110mmHg) Control seizures
+Inj. Labetalol 20mg IV over 2 Drug of choice: Magnesium sulphate
+min, repeat at 10 min interval 1ampule (2ml) =1gm
+weeks of gestation): buttock.
+n Inj. Dexamethasone 6mg IM, 4 n MgSO4 continued for 24 hrs after last
+doses 12 hours apart for fetal seizure
+lung maturity Note:
+Disposition Watch for signs of MgSO4 toxicity:
+Hyperglycemia
+Hyperthermia
+Assessment
+A. History: Mechanism of injury.
+Secondary survey
+Inj. 3% NaCl 100ml IV over 30 min
+4 Seizures / depressed skull fractures/
+penetrating injuries
+Inj. Phenytoin 15-20mg/kg IV loading
+d) Prolonged dental procedures
+e) Direct laryngoscopy
+f) Epilepsy
+g) Drugs (dystonic reaction)
+h) Trauma
+Nausea, vomiting
+Headache, confusion, drowsiness
+Seizures, coma
+Serum Na+
+3% Sodium chloride (513 mEq/L)
+2. Indication
+Severe hyponatremia (< 120 mEq/L)
+Total sodium deficit = Body weight ×0.6× [Expected Na+ (135) – Measured Na+]
+Aim to correct by not more than 10-12 mEq/L/24 hrs.
+Avoid rapid correction since it can cause seizures and central pontine myelinolysis.
+Hypernatremia
+Hypernatremia (serum sodium): >145 mEq/L
+Clinical Features
+Neurogenic symptoms Neuroglycopenic symptoms
+Tremor, sweating, palpitation Mental confusion, disorientation, stupor, seizures, coma
+Investigations
+Plasma glucose, RFT
+Pain abdomen, nausea, vomiting
+Fever, high grade
+Confusion, coma, seizures
+Tachycardia, hypotension, tachypnea
+Skin rashes, pigmentation of face and buccal mucosa
+Cardiac arrest
+Neurological
+Seizure, coma
+Transient paralysis
+Renal
+• Progressively neglect social responsibility or activity due to alcohol
+• Withdrawal symptoms (on reduction/cessation of alcohol for 24-48 hours)
+-Headache, nausea, vomiting, tremors, sweating, seizures.
+If >3 features for at least 1 month within 12 month period: Alcohol dependence.
+Alcohol withdrawal
+Uncomplicated Withdrawal seizures Delirium tremens
+withdrawal
+- Insomnia - GCTS - Hallucinations (auditory and
+- Mild anxiety (generalized tonic tactile)
+- Tremulousness clonic seizures) - Agitation
+- GI upset - Occur within 12- - Diaphoresis
+- Anorexia 48 hours after last - Tachycardia
+Maintain ABC
+Uncomplicated withdrawal Withdrawal seizures Delirium tremens
+(CIWA Ar: 8-15)
+- Tab. Lorazepam 2mg PO - Inj. Lorazepam 2mg IV stat (repeat
+Motor symptoms: Abnormal movement, gait disturbances, weakness
+Sensory symptoms: Unilateral or bilateral paresthesia
+Seizure like episode known as PNES (psychogenic non epileptic seizures)
+Depressive or anxiety symptoms
+Secondary gain: attention seeking, sympathy seeking, avoid / miss work
+D: Detect and correct
+- Hypoglycemia
+- Seizures
+- Hypo/hyperthermia
+E: Emergency Antidote Administration
+- Insulin, Sodium bicarbonate
+Agitation/ delirium - Benzodiazepines
+Seizures - Benzodiazepines/ Barbiturates
+Body temperature - External rewarming/cooling
+Impaired renal function - Rehydration/ Hemodialysis
+5. Benzodiazepines:
+• For anxiety, restlessness, seizures, atropine toxicity
+• Inj. Diazepam 5-10 mg IV stat and sos
+6. Disposition:
+• Mydriasis
+• Decreased bowel activity, urinary retention
+• Disorientation, confusion, hallucinations, agitated delirium, seizure , coma
+Management
+1. Maintain ABC
+--- Page 260 ---
+†General danger signs: not able to drink, persistent vomiting, convulsions, lethargic or
+unconscious, stridor in calm child or severe malnutrition.
+Table: Doses of amoxicillin for children 2–59 months of age with pneumonia
+in drawing
+pneumonia 3 years up to 5 years (14–19 kg) 3 tabs twice a day x 5 days (30 tabs)
+Febrile Convulsions
+Characteristics
+Seizures during fever occurring between 6 months to five years of age.
+Absence of infection of central nervous system.
+Occurs with rise of temperature (fever ≥102°F).
+--- Page 261 ---
+Pericarditis
+Others
+3 Brain and Cerebrovascular Accident (CVA) Epilepsy
+neurology Coma of any cause Guillain-Barré Syndrome
+Encephalitis High-altitude Cerebral Oedema
+Encephalopathy (HACE)
+(Hypoxic/hepatic/uraemic) Meningitis
+Status epilepticus
+4 Gastrointestinal Acute appendicitis Intestinal obstruction
+consciousness) capillary refill time >3 seconds
+Diarrhoea with signs of and weak and fast pulse)
+dehydration Seizures
+Neonatal emergencies (e.g. Rashes (viral exanthems)
+trachaeo-oesophageal fistula, Others
+conditions
+treatment and referral
+Convulsion: Management and necessary referral
+Serious injuries from accidents: Stabilisation, necessary management
+and referral

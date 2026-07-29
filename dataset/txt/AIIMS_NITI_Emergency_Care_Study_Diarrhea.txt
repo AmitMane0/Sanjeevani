@@ -1,0 +1,396 @@
+======================================================================
+  Topic: Diarrhea
+======================================================================
+  Source Document: Emergency and Injury Care at District Hospitals (NITI/AIIMS Study)
+  Source: AIIMS
+  Document URL: https://www.niti.gov.in/sites/default/files/2023-02/AIIMS_STUDY_2_0.pdf
+  Keywords: diarrhea, diarrhoea, dysentery, dehydration, ORS, oral rehydration, gastroenteritis, watery stool
+  Extracted: 2026-07-21 07:22:27
+======================================================================
+
+--- Page 5 ---
+LIST OF
+INVESTIGATORS AND
+CONTRIBUTORS
+S. No. Name Designation Organization
+PRINCIPAL INVESTIGATOR
+JPNATC, AIIMS, New
+Delhi
+CO-INVESTIGATORS
+Department of
+Professor &
+Professor JPNATC, AIIMS, New
+Directorate General of
+Deputy Director
+definitive care.
+In this study, 34 district hospitals were randomly selected from 28 states and 2 union
+territories of our Country and were assessed by team of assessors.
+This study aims to find the available gaps in the emergency and injury care system in the
+healthcare facilities, both in government and private sector. It also studied the linkages
+co-operation both during this study and submission of its report.
+This study would not have been possible without the continued support. dedication and constant
+engagement of all our research staff and team of national assessors, especially given the limited
+time frame.
+We would also thank all the nodal officials and all the staff of various hospital sites, who were
+which we hope, would bear an important imprint for making key policy decisions to deliver
+optimal emergency care for the Nation.
+Team of Investigators
+JPNATC
+AIIMS, New Delhi
+--- Page 13 ---
+TABLE OF CONTENTS
+List of Investigators and Contributors iii
+Foreword v
+Message vii
+The selected health facilities consisted of 34 healthcare facilities: 15 District Hospitals >300 bed
+strength and 19 District Hospitals <300 bed strength. The assessments were conducted by trained
+assessors, selected from all over country who followed by the investigators and research team.
+--- Page 24 ---
+traffic injuries (18%), Respiratory Distress (9%), Chest Pain (8%), Pregnancy-related
+(7%), altered mental status (6%), Stroke (5%), Snake bite (5%) and Poisoning (3%).
+ Pediatric patients (n=250): Diarrhoea (6%), Trauma and road traffic injuries (5%),
+Fever (5%), Pain abdomen (4%), Respiratory distress (3%), Seizures (3%), Snake
+bite (2%) and altered mental status (1%).
+spacing for emergency department (68%).
+Human Resource
+ Most of the hospitals lacked presence of general doctors, specialists and nursing staff
+dedicated for Emergency Departments vis-à-vis the average footfall of patients, even
+though, the hospitals as such, had sufficient overall numbers of required human resource.
+ Besides, when present, most of the EDs were manned by junior doctors rather than
+specialists.
+ On study of efficiency of various time-bound procedures that need to be conducted for
+optimal management of Chest Pain, Stroke and Trauma; most of the District Hospitals
+fared worse.
+ Violence between relatives of the care-seekers and health care providers were noticed
+47% of hospitals. The reasons were largely due to delay in providing care.
+related conditions.
+8. Establish Academic Emergency Medicine departments to ensure continuous ongoing
+medical education and development of skills for doctors, nurses and paramedics.
+9. Create standalone Central/ State level efficient funding mechanisms to ensure continuous
+upgradation of emergency related issues at all hospitals, with built-in mechanisms for
+The emergency care system and facility-based care in India are in its infancy. It suffers from the
+fragmentation of services from pre-hospital care to facility-based care both in government as well
+as in private sectors. The system also suffers from the lack of trained human resources, finances,
+legislation, and regulations governing the system.
+The facility-based care in tertiary care lacks trained human resources due to the stunted growth of
+REVIEW OF LITERATURE
+Emergency care can be defined as the delivery of time-sensitive interventions needed to avert
+death and disability and for which delays of hours can worsen prognosis or render care less
+effective.
+All around the world, acutely ill and injured people seek care every day. Goal of an effective
+With more than 150,000 road traffic related deaths, 98.5% ‘ambulance runs’ transporting dead
+bodies, 90% of ambulances without any equipment/oxygen, 95% of ambulances having untrained
+personnel, most ED doctors having no formal training in EMS, misuse of government ambulances
+and 30% mortality due to delay in emergency care, India portrays a mirror image of the U.S. of
+the 1960s.
+conditions. Unfortunately, few courses in emergency care have been rigorously evaluated .
+The Advanced Trauma Life Support course, a meticulously controlled training course in clinical
+skills for doctors that was devised by the American College of Surgeons, has improved patients’
+outcomes in some settings, although it may be too expensive for most low- and middle-income
+countries, and it is clearly inappropriate for settings where most patients are not seen by doctors.
+In a tertiary hospital in Trinidad and Tobago, mortality from injury fell by 50% after doctors
+attended this course(21).Training in life-saving obstetric skills was found to contribute towards
+reducing maternal deaths in Kebbistate, Nigeria, and in other sites where the intervention was
+Selection of Healthcare Facilities
+Finalization of Healthcare Facilities
+Team formation of National Assessors
+Development of Study Tool
+Finalization of Study Tool through
+Scientific Advisory Committee
+Training of Assessors by tele /
+video-conference
+Field visit across country for
+METHODOLOGY
+Pilot testing was followed by collecting of data from the 34 randomly selected district hospitals(list
+is attached in Annexure-1) by a team of 3 assessors. The assessment was based on the administrative
+interview, facility visit and live observation of the healthcare facility.
+1. Identification of potential healthcare facilities: While selecting the institutions for assessment,
+the state health dignitaries to nominate a suitable nodal person for obtaining information
+about the healthcare facilities to assess suitability. These healthcare facilities were visited by
+the assessors’ team for assessment.
+2. Finalization of the sites: We have started the formal process of site selection from 20th May
+2019. The process of selection took 2 weeks and by 3rd June 2019, the sites were finalized.
+emergency and trauma, public health, research, and epidemiology. They provided technical
+guidance in study tool development, protocol development, and quality assurance.
+5. Training of assessors: A tele/video-conference was organized every week to train the
+assessors. Based on the received data from sites, the assessors were trained subsequently
+for the challenges and the problems/issues faced by the other assessors’ team during the
+assessment.
+6. Data Collection: Healthcare facilities data were collected by a team of assessors (one lead
+assessor and two co-assessors) at each site visit.
+a. One Lead assessor (overall in-charge) was responsible for the conduct of survey and
+major observations/assessment mainly through local administrator interview, data
+source (hospital records) and site/facility visit, etc. He/she acted as a nodal person for
+communication with the central project team at JPNATC, AIIMS, New Delhi.
+b. Two other Co-Assessors were responsible for emergency department data collection by
+live observation (mainly assessing the emergency department processes & infrastructure,
+manpower, equipment, supplies, etc).
+Emergency and Injury Care at District
+Hospitals in India
+These assessors were trained for this study and were not blinded regarding the purpose of
+the study. The assessors were trained with the study tool and assessors training manual for
+the assessment of healthcare facilities. Data for the assessment of healthcare facilities were
+obtained from face-to-face interviews with key staff at each facility.
+The presence of supplies including medications and equipment was assessed through direct
+observations. Assessors also checked the inventory of supplies in facilities which allowed
+them to do so.
+7. Definition and process of Live Data Recording: The assessment done by two Co-assessors
+(figure 7) included continuous observation for 24 hours in healthcare facility without any
+direct contact with patients admitted in the same premises. The live data recording done
+by the Co-assessors was observation of the treatment process and procedures of patients
+especially having three conditions: chest pain, stroke and trauma.
+The process involved for live data collection (as per the data collection tool) was as
+equipment, essential medicines and written protocols for the management whereas median
+with IQR and minimum, maximum were computed to present the distribution of continuous
+variables, for example, doctors per facility.
+We had calculated the percentages of all essential equipment and medicines. We assessed
+availability of equipments and essential medicines on three different scales: 50% or less
+of patients was 16%, which is much more than the available beds. It may be because mostly
+district hospitals are present in rural areas and semi-urban areas which cater to rural population
+(65.9% of population is rural according to the World Bank collection of development indicators
+in 2018). By the above observation, it is clear that the optimum utilization of resources is missing
+in district hospitals.
+5 5 5 0 9 10
+programs
+Key Indicators of Quality Monitored 5 5 5 4 13 2
+Quality Indicators for urgent and
+2 0 12 1 2 16
+interventional procedures monitored
+Shyam Prasad Mukharji Civil Hospital, Lucknow; Southern Railways Hospital, Chennai;
+District Hospital, Baramulla, J&K and Deen Dayal Upadhyay Hospital, H.P.)
+4. 5 hospitals had key indicators for quality monitored (Civil Hospital, Shillong; District
+Hospital, Baramulla, J&K; Dr Shyam Prasad Mukharji Civil Hospital, Lucknow; Southern
+Railways Hospital, Chennai and Deen Dayal Upadhyay Hospital, H.P.)
+5. 2 hospitals had quality indicators for urgent and interventional procedures monitored
+(District Hospital, Baramulla, J&K and Government Multispeciality Hospital, Sector 16)
+6. 5 hospitals had death review committee (Jallianwala Bagh Matyr Memorial Hospital,
+Hospital)
+3. None of the hospital had continuous education and training programs
+4. 4 hospitals had key indicators for quality monitored (Civil Hospital, Aizawl, Mizoram;
+District Hospital, Singtam; District Hospital, King Koti and North Goa District Hospital)
+5. Only 1 hospital had quality indicators for urgent and interventional procedures monitored
+(North Goa District Hospital)
+6. 4 hospitals had death review committee (Civil Hospital, Aizawl, Mizoram; District
+Demarcated station
+Parking in front of ED 13 12 9 10 11 13
+for doctors and nurses
+Separate Access for Demarcated plaster
+8 16 10 17 5 12
+18 7 9 10 12 11
+defined and displayed facility on same floor
+Names of doctors and Separate room for
+11 18 5 10 1 23
+staff are displayed sexual Assault victim
+is displayed for pts 12 14 8 7 4 23
+domestic violence
+and visitors
+cases
+Demarcated area for
+Clean facility with Demarcated duty
+14 17 3 25 7 2
+maintenance room for doctors
+Demarcated duty
+Cafeteria facility 13 9 12 25 9 0
+hospitals had police control room.
+Standard for physical infrastructure emergency mainly defines the access to ER, parking, staff service
+at doorstep, clinical services provided, facilities available, information display and facility upkeep.
+The hospitals conformed to the parameters of easy and direct access to ER, designated parking
+for ambulance, staff and public, but 13 hospitals parked vehicle in front of ER and 12 hospitals
+patients from ambulances. The information board displaying services being provided was found
+missing from 9 hospitals and 7 hospitals partially fulfilled the requirement by exhibiting only
+partial information. Similarly display of names of doctors and staff on duty, important telephone
+numbers along with relevant information were found missing from most of the hospitals. 13
+hospitals have adequate waiting area. Mostly hospitals have functional male and female toilets
+In this study, the number of specialist and super specialist were also recorded for the district
+hospitals. It was observed that the hospitals were having adequate number of specialist and super
+specialist in the hospital but the number of doctors in the emergency department was not found
+enough.
+7. Round the clock physical posting of Consultants/Faculty in emergency department for
+providing quality acute care.
+8. Rotatory posting of doctors and nursing students from different disciplines including
+interns for a defined period in emergency under the administrative control of ED.
+9. Creation of dedicated post of doctors, nurses and paramedics for emergency department.
+10. Establish academic emergency medicine, emergency nursing and EMT.
+11. Capacity building of emergency care providers.
+but basic items like cervical collar, pelvic binder and bed-sheets, broselow tape, fluid warmer
+were missing from most of the hospitals. It was also observed that only 23% hospitals had mobile
+resuscitation beds, 15% hospitals had cervical collar, 9% hospitals had transport ventilators, only
+5% had Laryngeal Mask Airway, 32% hospitals had vaginal speculum and only 3% hospital had
+capnography.
+Non-invasive and invasive
+Tourniquet 16 18 2 32
+ventilators
+Pelvic binder & bedsheets with
+4 30 Incubators 1 33
+clips
+Needle holder and suture Emergency Cricothyroidotomy
+ Suction machine (91%)  Broselow tape (3%)
+ Non-invasive and invasive ventilator  Phototherapy Unit (6%)
+(6%)  Incubators (3%)
+Suggestions:
+1. All essential equipments and supplies should be present in every hospital to improve
+District Hospitals >300 beds District Hospitals <300 beds
+(n=15) (Pts=24) (n=19) (Pts=31)
+Key Performance Indicators of Chest Pain
+Yes No Yes No
+Triage 6 18 7 24
+Factors affecting Chest Pain Management:
+1. Lack of manpower (such as ECG technician)
+2. Lack of training
+District Hospitals >300 District Hospitals <300
+beds (n=15) (Pts=8) beds (n=19) (Pts=14)
+Key Performance Indicators of Stroke
+Door to Doctor (<10 min) 7 1 9 5
+Figure 34: Chart of Stroke Management of patients in District Hospitals
+Factors affecting Stroke Management:
+1. Lack of manpower
+beds (n=15) (Pts=19) beds (n=19) (Pts=19)
+Key Performance Indicators of Trauma
+Door to Resuscitation time (<15 min) 11 8 7 12
+Factors affecting Trauma management:
+1. Lack of staff
+2. Lack of policy
+3. NABH Accreditation
+5. INCIDENCE OF VIOLENCE:
+During assessment, incidence of violence was observed in the hospital and assessors noted the
+observation in the given study tool. In the given table 38and figure 37, the ratio of incidence of
+violence is shown for district hospitals.
+1. Create a cadre of emergency nurse coordinator (ENC) from the existing pool of nursing
+officers with defined roles and responsibility.
+2. Training of staff on communication skills from under-graduate level (for doctors, nurses
+and paramedics).
+3. Establish a concept of shared decision making.
+1-11 1-3
+3 [2] 3 [1]
+Diarrheal Disease 22 2.6% 36 3.4%
+1-6 2-9
+1 [0] 1 [0]
+DISCUSSION
+In district hospitals >300 beds, it was observed that the maximum number of patients visiting in
+hospital emergency accounted for complaint of fever followed by those with diarrheal diseases
+along with seizure patients.
+In district hospitals <300 beds, it was observed that the maximum number of patients visiting in
+hospital emergency accounted for complaint of diarrheal diseases followed by those with trauma
+patients.
+decontamination area in ED, separate disaster stock in ED, absence of drill and debriefing for
+disaster management and the system for redistribution of patients to other network hospitals
+during disaster was present in few hospitals. The quality indicators for urgent and interventional
+procedures monitored were found missing from most of the hospitals.
+Also, gaps were observed in data management system, most of the district hospitals do not have
+allocate adequate space for emergency, start triage policy in emergency, etc.
+Lack of manpower was identified in most of the emergency department of district hospitals,
+while the hospital has sufficient and enough manpower in terms of doctors and nurses. This is
+suggested, rotate duties of specialist and super specialist residents from hospital to emergency
+department to save lives of patients in emergency department; it will help to increases manpower
+There are several limitations to the study. First, most of the information of the healthcare facilities
+was obtained from the direct interviews with one or two administrative official per facility. The
+number of patients seen by live observation assessors was likely to be more accurate. Second,
+most of the facilities did not have data systems to capture the information and the data was based
+on an individual person’s estimate in some cases.
+ There should be demarcated triage area
+ There should be small ICU in each hospital
+ Rotator posting of doctors and nursing students from different disciplines
+including interns for a defined period in emergency
+ Creation of dedicated post for emergency department of doctors, nurses
+Manpower in Emergency
+Department and paramedics
+ Training of staff on communication skills from under-graduate level (for
+Emergency Department
+doctors, nurses and paramedics)
+--- Page 137 ---
+hospitals which deals with high patient load in emergency.
+6. Continuous Training and Skill Development of ED Staff: There should be capacity
+building of doctors, nurses and paramedics. The staff of emergency should be trained
+for life support courses e.g., ACLS, BLS, PALS, ATLS and Point of care ultrasound.
+This might take the form of 2-3 days BLS courses or regular 1-2 hours sessions
+ Initiate data recording in each hospital
+ Optimization of existing manpower, infrastructure and supplies
+ Adequate dedicated emergency staff such as doctors, nurses and paramedics
+ Training of doctors, nurses and paramedics for treating patients with time sensitive
+conditions
+ Develop standardized care delivery template for time sensitive conditions
+7. Nations within a nation: variations in epidemiological transition across the states of
+India, 1990–2016 in the Global Burden of Disease Study. India State-Level Disease
+Burden Initiative Collaborators, Lancet 2017; 390: 2437–60.Available from http://
+dx.doi.org/10.1016/S0140-6736 (17)32804-0
+8. Subhan I, Jain A. Emergency care in India: The building blocks. Int J Emerg Med.2010;
+Section-D: Safety & Security (Score: 1-No, 2- Partial, 3- Yes)
+S. No. Objective Elements Check Point Score Remarks (If Any)
+Admin interview/smoke detectors, fire
+1. Do you have fire safety? extinguishers (class A, B , C or ABC SCORE
+type) Sign postings, Fire exits etc.
+2. Admin Interview SCORE
+safety?
+Do you have electrical Admin interview/UPS, Generators for
+3. SCORE
+safety? monitors and ventilators etc.
+Do you have patient and
+4. Side rails, window grills, etc. SCORE
+Do you have dedicated staff (Dedicated staff can be: Patient
+1. for gap identification and loop safety nurse, Infection control nurse, SCORE
+closure? Emergency nurse coordinators,
+Quality manager)
+Admin interview
+skill improvement?
+Do you have key indicators of [Key Indicators are Mortality rate,
+4. SCORE
+quality monitored? Referral rate, Return to ER, LAMA,
+Absconding rate]
+Are quality indicators for Admin interview
+urgent and interventional
+[e.g. 1. MI- (Door to needle -30
+9. the patients are clearly defined, signage/ boards Score
+displayed prominently?
+Does the names of the doctors and
+10. nursing staff on shift/duty/call are Score
+displayed and updated?
+displayed for the patients and
+on a board/printed on pamphlet/ personally
+12. visitors including user charges Score
+counseled, enquiry counter/Help desk/
+wherever applicable at the time of
+SN Objective Elements Check Point Score
+Do you have emergency department Admin interview / 1000 m2 per 100patient
+with adequate space as per patient load daily load (NQAS standards),Corridors are
+1. Score
+(Circulation space and open space)? broad enough (2-3m) for easy movement
+Do you have demarcated station for Preferably in the center from where all
+3. Score
+doctors and nurses? beds are visible
+4. Do you have demarcated plaster room? Score
+Do you have dedicated Isolation rooms Negative pressure and separate AHUe.g.
+Do you have demarcated duty room for
+18. Score
+doctors?
+19. Score
+41. Do you have spine board with sling and scotch tapes all sizes? Score Remarks
+42. Do you have splints for all types of fracture? Score Remarks
+43. Do you have non-invasive and invasive ventilators? Score Remarks
+44. Do you have incubators? Score Remarks
+45. Do you have emergency cricothyroidotomy kit? Score Remarks
+46. Do you have emergency thoracotomy set? Score Remarks
+saline
+65. Glycerine saline Score 90. Potassium chloride Score
+66. Oral rehydration salts Score 91. Ringer lactate Score
+67. Insulin (soluble) Score 92. Sodium bicarbonate Score
+68. Intermediate-acting insulin (Lente) Score 93. Sodium chloride Score
+Inadequate manpower in some shifts, 4: Adequate manpower with coverage5: Adequate
+manpower available for 24*7
+b. Training (Score 1-5) –1: None, 2: Only few are trained, 3:Only doctors are trained, 4: Mostly
+staff are trained, 5: All are trained
+c. Supply (Score 1-5)–1:No supply available, 2: Minimal Supply available, 3: Inadequate supply
+(Please tick one check box for one patient) (Please tick one check box for one patient)
+1. Chest Pain Patients 1. Respiratory distress
+2. Stroke 2. Diarrheal disease
+3. Altered Mental status 3. Altered Mental status
+Duration of participation: Your participation for this study is limited to one time contact only
+and shall end with end of the interaction. No further contact shall be required.
+Data collection during contact: The assessors shall collect the practices followed and opinions
+related to emergency and injury care at your facility. The assessors shall use a guide to collect
+the information and the process is expected to take about 2 days.
+Risks and Benefit: Your identification shall not be collected and used in analysis. The information
+All information collected will be labeled with a unique ID and not with your name or any other
+identifying information. All project documents and records will be kept under lock and key or
+computers with passwords under supervision of the Investigators. This information may be looked
+at ethics committee members reviewing the study.
+Compensation for participation: There will be no monetary compensation provided for

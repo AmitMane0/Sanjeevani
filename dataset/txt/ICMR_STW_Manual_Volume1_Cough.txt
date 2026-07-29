@@ -1,0 +1,263 @@
+======================================================================
+  Topic: Cough
+======================================================================
+  Source Document: STW Manual Volume 1 - Standard Treatment Workflows
+  Source: ICMR
+  Document URL: https://www.icmr.gov.in/icmrobject/custom_data/pdf/downloadable-books/STW_Manual_v1.pdf
+  Keywords: cough, respiratory tract, bronchitis, pneumonia, respiratory infection, cough management
+  Extracted: 2026-07-21 07:23:32
+======================================================================
+
+SEPSIS AND SEPTIC SHOCK IN CHILDREN
+SEVERE ACUTE MALNUTRITION
+SEVERE PNEUMONIA IN CHILDREN
+PSYCHIATRY
+ALCOHOL USE DISORDERS
+SOMATOFORM DISORDERS
+PULMONOLOGY
+ACUTE RESPIRATORY INFECTION
+ASTHMA
+CHRONIC OBSTRUCTIVE PULMONORY DISORDER
+• Rule out respiratory cause: Breathlessness REFER TO
+• Send for routine investigations
+with fever, cough and expectoration or COMMUNITY
+• ECG: Rule out acute ST-Elevation MI
+known patient of asthma or COPD
+• Urea/ Creatinine • Pulmonary venous • Chamber enlargement • Troponin • CT scan
+• Sodium/ Potassium congestion • Atrial fibrillation • Lipid profile • MRI
+• ECG • Pneumonia or other Note: If ST elevation present, manage as • Thyroid function test • PET
+• Chest X-ray PA view lung pathology STEMI • Iron profile • Myocardial biopsy
+• Electrophysiological study
+Symptoms with duration less than 7 days are treated as viral
+Usually a sequela of viral
+upper respiratory infection.
+infection which causes
+ciliary impairment and
+(maximum upto 3 months) the following are present: facial hyposthesia, facial skin/palatal/ turbinate
+discoloration and proptosis/ diplopia/ reduced or loss of vision
+Children may present with acute febrile illness/cough
+associated with these symptoms.
+ALTERNATIVE CLINICAL SCENARIOS
+ABBREVIATIONS
+JNA: Juvenile Nasopharyngeal Angiofibroma CT: Computerized Tomograms
+DSA: Digital Subtraction Angiography URTI: Upper Respiratory Tract Infection
+KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES
+October/
+CT: Computerized Tomogram AOM: Acute Otitis Media EAC: External Auditory Canal
+MRI: Magnetic Resonance Imaging CSOM: Chronic Suppurative Otitis Media URI: Upper Respiratory Infection
+REFERENCES
+• Otitis media (acute): antimicrobial prescribing. NICE guideline. Published: 28 March 2018. nice.org.uk/guidance/ng91
+Pharyngitis and sore throat may be the initial symptoms in epidemics of flu
+CLINICAL SCENARIOS
+Sore throat followed by high grade fever, cough, drooling, lymphadenopathy,
+Acute pharyngitis
+breathing difficulty suggest Epiglottitis or Laryngotracheobronchitis,
+may include a
+especially in pediatric patients
+• Purulent
+and
+streptococcal pharyngitis productive cough
+ascertain
+• Hepatosplenomegaly can be found in IM with tachypnea
+lymphadenopathy Score = 0-1 Score = 4 Score = 2-3 • Epidemic of flu
+Tonsillar exudate 1
+Absence of cough 1
+INVESTIGATIONS
+ESSENTIAL OPTIONAL DESIRABLE
+ABBREVIATIONS GERD: Gastro Esophageal Reflux Disease
+RADT: Rapid Antigen Detection Test
+LRTI: Lower Respiratory Tract Infection
+Cochrane Database Syst Rev. 21. CD004872.
+asymptomatic Mantoux +ve methylprednisolone)
+• Be on the lookout for common infections (e.g. • In case of relapse- • CNIs (cyclosporine/tacrolimus)
+peritonitis, pneumonia and skin infections) Prednisolone 2 • Cyclophosphamide
+mg/kg x 2w • Azathioprine
+followed by 1.5 • Mycophenolate mofetil
+IV tPA (0-4.5 hrs) or • Dysphagia assessment,
+STROKE ONSET TIME: <4.5 HOURS endovascular treatment • Blood pressure/blood sugar monitoring and IV fluids.
+according to eligibility • Prevention of Pneumonia
+and availability • Prophylaxis for deep venous thrombosis etc, monitor and record ECG
+* RECOMMENDED DIAGNOSTIC STUDIES
+• Physiotherapy, posture change, prevent bed sores and • Maintain euglycemia, hydration and control fever
+exposure keratitis • Treat raised intracranial pressure#, mild head-end elevation–15-30°
+• Complications: aspiration pneumonia, nosocomial • Treat seizures##; Give anticonvulsant if: history of seizures / GCS <8 /
+infections, coagulation disturbances child has features of raised ICP
+• Nutrition: early feeding • Steroids: Pulse steroids (methylprednisolone) to be given in children with
+• Duration • Locate the area on the child’s • Severe malnutrition/ HIV
+• Blood in stool abdomen halfway between the • Severe dehydration
+• Vomiting, fever, cough, recent umbilicus and the side of the • Hypernatremic (Na >145mmol/L) /
+measles, HIV status (if known) abdomen. hyponatremic dehydration (Na
+• Immunization status and pre • Use thumb and first finger to pinch <135 mmol/L)
+in stools
+• Nutritional status (weight/
+• Very slowly (longer than 2 seconds) pneumonia, sepsis, infants <4
+weight for height / MUAC)
+• Slowly (skin stays up even for a months of age, or when there is
+EXAMINATION CLUES TO A SPECIFIC DIAGNOSIS
+Vital signs: Temp, HR, RR, BP, CFT Fever + respiratory symptoms:
+Fever duration • Cough, runny nose: URTI
+• Membrane over tonsils/pharynx:
+Diphtheria
+Appearance: Sick, toxic, lethargic, irritable, • Paroxysmal cough: Pertussis like illness
+inconsolable, dehydrated • Barking cough:
+Localizing symptoms of: RTI, UTI, GI
+Laryngotracheobronchitis/ croup
+tract infection, CNS infection
+General Examination:
+antibiotic in suspected • Any reason deemed by investigation reports & continued on
+meningitis, severe the treating physician. local antimicrobial ambulatory basis
+pneumonia, or severe sensitivity. • Duration of i.v antibiotic
+malnutrition. • Anti tuberculosis therapy is completed
+• Consider anti-malarial in treatment (ATT)
+TBM
+ANA: Anti-nuclear antibody CSF: Cerebro-spinal fluid HR: Heart rate RTI: Respiratory tract infection
+BP: Blood pressure CT: Computed tomography JIA: Juvenile idiopathic arthritis TLC: Total leukocyte count
+CFT: Capillary filling time DLC: Differential leukocyte count PET: Positron emission tomography URTI: Upper respiratory tract infection
+CMV: Cytomegalovirus CVS: Cardiovascular system PS: Peripheral smear UTI: Urinary tract infection
+CNS: Central nervous system GI: Gastro-intestinal RR: Respiratory rate
+or without rashes/ Chest
+bluish shallow Stridor Prior hospitalisation
+pneumonia/ in drawing
+peripheries breathing
+diarrhoea) and they Chronic systemic illness
+Hospitalize
+Inter-current infections:
+• Pneumonia
+• Diarrhea INVESTIGATIONS
+• Sepsis ESSENTIAL DESIRABLE OPTIONAL
+Ministry of Health and Family Welfare, Government of India
+Standard Treatment Workflow (STW) for the Management of
+ICD10-J18.9
+ADDITIONAL INFORMATION
+Cough, cold, with or without
+CHECK FOR HISTORY OF
+fever, difficulty in breathing
+stridor, grunting. (SAM).
+DIAGNOSTIC ALGORITHM Child age 2–59 months RED FLAG SIGNS
+with cough and/or Irregular or gasping respiration,
+difficult breathing. cold extremities, altered
+sensorium, cyanosis.
+Fast breathing (2-12 Fast breathing (2-12months>50; 1-5 years>40 ;>5
+months >50; 1-5 years >20 ) and/or chest indrawing with any of the
+Cough and cold,
+years>40; >5 years >20 ) general danger signs (not able to drink, persistent
+no breathing
+difficulty.
+oxygen saturation>92%. stridor in a calm child or severe malnutrition).
+NO PNEUMONIA PNEUMONIA SEVERE PNEUMONIA
+Red flag signs positive
+No red flag signs
+DESIRABLE: Blood Gentamicin + 5-7.5 mg/kg as single dose daily. appropriate
+culture, pleural tap, • For children >5 years: Ampicillin/Amoxicillin, add macrolide treatment-change
+serum electrolytes, (Azythromycin/Erythromycin) if atypical pneumonia is suspected. antimicrobials.
+renal and liver • If suspected Staphylococcal pneumonia in any age (Pneumatocele on PLEURAL EFFUSION: diagnostic
+function tests. CXR, post measles, infected scabies or pyoderma) add Cloxacillin/ aspiration.
+OPTIONAL: ABG, lung Amoxiclavulanic acid. EMPYEMA: drainage with ICD.
+antibiotics for severe
+INFORMATION Amoxiclav Cefuroxime
+pneumonia: Ampicillin First gen Cephalosporins
+Cefotaxime/ Ceftrioxone
+WHEN TO REFER TO WHEN TO SUSPECT WHEN TO SUSPECT ACUTE WHEN TO SUSPECT WHEN TO SUSPECT CHRONIC
+VIRUS?
+Facilities (as described A child below 2 years of A child of age >3 years Child has any of the
+above) for treatment or Child with cold, cough, age fulfilling case with history of recurrent following: severe
+complications (if fever with similar illness definition of first episode cough, cold, wheezing malnutrition, clubbing,
+develops) are not in any family members, of severe pneumonia with or without fever with feeding difficulty, family
+available, suspecting consider H1N1 infection. with predominant good response to history of sibling death due
+chronic respiratory Start Oseltamivir (as per finding of wheezing on bronchodilator and to pneumonia, multi site
+problems. national guideline). auscultation. personal or family history infections (diarrhea, ear
+of asthma. discharge oral thrush).
+1. Integrated Management of Childhood Illness (IMCI) (revised). Geneva, World Health Organization/The United Nation Children’s Fund (UNICEF), 2014
+(http://www.who.int/maternal_child_adolescent/documents/IMCI_chartbooklet/en/).
+2. Revised WHO classification and treatment of childhood pneumonia at health facilities.
+http://apps.who.int/iris/bitstream/handle/10665/137319/9789241507813_eng.pdf;jsessionid=8BF6F1C94BD7BA81B8F464D4CBA40249?sequence=1
+3. Bradley JS, Byington CL, Shah SS, et al. Executive summary: the management of community-acquired pneumonia in infants and children older than 3 months of age: clinical practice guidelines by the Pediatric
+Infectious Diseases Society and the Infectious Diseases Society of America. Clin Infect Dis 2011;53:617-30.
+4. Lodha R, Kabra SK, Pandey RM. Antibiotics for community-acquired pneumonia in children. Cochrane Database Syst Rev. 2013 Jun 4;(6):CD004874
+This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are
+--- Page 61 ---
+Standard Treatment Workflow (STW) for Management of
+ACUTE RESPIRATORY INFECTION IN ADULTS
+WHEN TO
+SUSPECT
+PROCEED FOR FURTHER ASSESSMENT
+PATHWAYS BASED ON INITIAL ASSESSMENT FINDINGS
+PATHWAY 1: ACUTE URI (RESPIRATORY CATARRH) PATHWAY 2: ACUTE BRONCHITIS PATHWAY 3: COMMUNITY ACQUIRED PNEUMONIA
+SEVERITY ASSESSMENT
+LABORATORY INVESTIGATION: LABORATORY INVESTIGATION:
+H/ o recent travel, symptoms of upper Erythromycin estolate 250mg q 6 hrly
+• Confusion
+respiratory infection, diarrhoea, myalgia, X5 days with food
+• Respiratory rate ≥30/ min
+breathlessness Refer to higher centre for • If asthma is suspected refer to asthma STW
+PAST
+HISTORY
+• Cough with
+yellow/rusty sputum
+• Breathlessness
+symptoms
+• TB
+• Airway disease
+• Diabetes
+maxillary sinus tenderness), throat
+examination ( pharynx and tonsils)
+b. Lower respiratory tract: breath
+sounds (type, intensity), added
+sounds (crackles, wheeze, pleural
+examination: Normal any of these 2 illnesses is there is a history of any of these 2 illnesses
+INVESTIGATIONS TREATMENT
+Preliminary 1. Targeted towards Streptococcus pneumoniae
+Chest radiogram 2. Oral antibiotics after checking for comorbidities* (Diabetes, CVDs, CKD, CLD, Hepatic
+Repeat if: Pathology, Cancer, Alcohol Abuse, H/ o antibiotics within last 3 months.)
+disorders – see Table 1 for the mainstay
+• Cough and/ or chest tightness
+features that favour asthma • Airway obstruction, and
+over COPD bronchodilator
+TRY AND RULE OUT
+Symptoms – chronic
+cough, progressively
+Other obstructive airway
+worsening breathlessness
+sputum AFB examination in case
+SUSPECT? Supportive features: Barrel
+shaped chest, hyperresonant of cough ( >2 weeks)
+note , diminished breath
+sounds and rhonchi on chest
+RESPIRATORY FAILURE
+ICD 10 : J96.0
+SYMPTOMS Cough 1 Shortness of 1 Wheezing 1 Chest
+breath tightness
+Tachycardia Restlessness Anxiety 1 Confusion
+Look for underlying causes in hypercapnia, headache, bounding pulse, tremor/flap, papilloedema, coma.
+HYPOXIA (SPO2 <90%)
+HEART FAILURE PNEUMONIA/ LRTI PULMONARY EMBOLISM
+SYMPTOMS SIGNS SYMPTOMS SIGNS SYMPTOMS SIGNS
+• Dyspnea or • Tachycardia • Cough with or • Tachypnea • Sudden Shortness • Syncope
+exertion or rest • Pulsus Alterans without Sputum • Tachycardia of Breath • Arrhythmia
+• Chest Pain • Weak Rapid Thready Pulse • Chest Pain • Crackles and Rhonchi • Chest Pain • Tachycardia
+ACUTE ASTHMA AE OF COPD BRONCHIOLITIS
+• Wheeze • Tachypnea • Worsening of • Tachypnea • Cough • Cyanosis
+• Shortness of • Tachycardia Dyspnea • Hypoxemia • Shortness of • Nasal Flares
+Breath • Fall in SPO2 • Increase in • Hypercarbia Breath • Tachypnea
+• Chest Tightness • Use of Accessory Sputum • Confusion • Wheezing • Paradoxical Breathing
+• Cough Muscle Production • Drowsy (children)
+• Increased Cough • Peripheral Edema • Crackles and or Rattling
+sounds in Lung
+TREATMENT
+Heart Acute Severe
+Pneumonia Pulmonary
+DIAGNOSIS AE COPD ARI
+failure Asthma
+Ceftriaxone IV
+tazobactam or ceftazidime
+Atypical pneumonia:
+or cefepime
+Influenza suspect: Azithromycin IV/ PO or
+Stabilize CAB, transfer to higher center
+• LRTI : Lower Respiratory Tract Infection • SABA : Short Acting Beta Agonist • CAP: Community Acquired Pneumonia
+• LMWH: Low Molecular Weight Heparin • SAMA: Short Acting Muscarinic Antagonist • UFH : Unfractionated Heparin
+Inability to conceive marriage is Technique (ART) volume of ejaculate
+even after one year of consummated, • Identify underlying medical • Medical illness: STD, diabetes,
+regular unprotected couple has conditions responsible for recent fever, chronic bronchitis and
+infertility any debilitating medical conditions
+intercourse. frequent • H/o Chemotherapy, Radiotherapy

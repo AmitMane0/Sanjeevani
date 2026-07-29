@@ -1,0 +1,425 @@
+======================================================================
+  Topic: Common infectious diseases
+======================================================================
+  Source Document: IPHS Guidelines for District Hospitals (101-500 beds)
+  Source: NHM
+  Document URL: https://nhm.gov.in/images/pdf/guidelines/iphs/iphs-revised-guidlines-2012/district-hospital.pdf
+  Keywords: infectious, infection, bacterial, viral, antimicrobial, antibiotic, epidemic, outbreak, sepsis, dengue, malaria, typhoid, cholera
+  Extracted: 2026-07-21 07:24:17
+======================================================================
+
+based upon the Bio-medical Waste (Management & Handling) Rules, 1998 76
+Annexure II B Guidelines to Reduce Environmental Pollution due to Mercury Waste 81
+AnnexureIII Guidelines for Air Borne Infection Control 82
+AnnexureIV Steps for Safety in Surgical Patients 84
+AnnexureV Referral Laboratory Networks 86
+Essential (Minimum Assured Services) and Desirable (which we should aspire to achieve). Besides the basic
+specialty services, due importance has been given to Newborn Care, Psychiatric services, Physical Medicine and
+Rehabilitation services, Accident and Trauma Services, Dialysis services, Anti-retroviral therapy and Patient Safety
+and Infection control norms. District Hospital should be in a position not only to provide all basic specialty services
+but should aim to develop super-specialty services gradually. District Hospital also needs to be ready for epidemic
+and disaster management all the times. In addition, it should provide facilities for skill based trainings for different
+levels of health care workers.
+geographical area containing a defined population. provide facilities of Special Newborn Care Units (SNCU)
+Its objective is to provide comprehensive secondary with specially trained staff. Provisions for Patient Safety,
+health care services to the people in the district at infection control and Health Care workers Safety have
+an acceptable level of quality and being responsive been added. It is desirable that every District Hospital
+and sensitive to the needs of people and referring should have a Post Partum Unit with dedicated staff
+all basic speciality services and should aim to The guidelines of hospital building, planning and
+develop super-specialty services gradually. District layout, signage, disaster prevention measures for
+Hospital also needs to be ready for epidemic and new facilities, barrier free access and environmental
+disaster management all the times. In addition, it friendly features have been included. Provisions for
+should provide facilities for skill based trainings quality assurance in clinics, laboratories, blood bank,
+Newborn Care, Psychiatric services, Physical Medicine environmental pollution due to mercury waste,
+and Rehabilitation services, Accident and Trauma Surgical Safety Checklist for safety of Surgical Patients
+Services, Dialysis services and Anti-retroviral therapy. in ward and Operation Theatre, Management
+It is desirable that Super-specialties and related Information System format for monthly reporting, list
+MedicalsocialWork
+nursingservices
+CSSD - Sterilization and Disinfection
+Horticulture (Landscaping)
+Refrigeration
+Hospital Infection Control
+Referralservices
+1 As per guidelines notified by state Government.
+Services under various National Health and Family Welfare
+Programmes.
+EpidemicControlandDisasterPreparedness
+Integrated Disease surveillance, epidemic investigation and
+emergency response
+Note: Facilities for training of candidates who will be enrolled in the proposed Bachelor of Rural Health Care (BRHC of three and half year) shall be provided,
+as per the guidelines, once implemented. As per the proposal, the facilities with more than 300 beds can enroll 50 candidates, and those with 150 to
+300 can enroll 25 candidates for the proposed course (BRHC).
+Financial powers of Head of the Institution: Medical Patient Safety and Infection Control
+Superintendent to be authorized to incur expenditure
+from Rs. 20 lakhs to Rs. 25.00 lakhs depending upon bed Essential
+of Rogi Kalyan Samiti/Hospital Management Society.
+2. Safe clinical practices as per standard protocols
+All equipment should have annual maintenance to prevent health care associated infections and
+contract for regular servicing and repair to ensure other harms to patients.
+that they are in optimum working conditions and no 3. There shall be proper written handing over
+equipment/instruments should remain non-functional system between health care staff.
+for unreasonably long time. Outsourcing of services 4. Formation of Infection control team and
+like laundry, ambulance, dietary, housekeeping provision of trained Infection Control nurses.
+Hospital shall develop standard operating
+and sanitation, waste disposal etc. should be
+surveillance and determination of hospital
+outsourcing work could be done through local tender
+acquired infections.
+mechanism.4
+5. Safe Injection administration practices as per
+1. Immunization of Health care workers against
+9. Regular Training of Health care workers in Tetanus and Hepatitis B.
+Patient safety, infection control and Bio-medical
+2. Provision of round the clock Post exposure
+waste management.
+members. 8 Abdominaltapping
+9 Liver Biopsy
+4. Guidelines for Airborne Infection Control as
+10 Liver Aspiration
+giveninAnnexureIII should be followed.
+11 Fibroptic Endoscopy
+5. Antibiotic Policy – Hospital shall develop its
+12 Peritoneal dialysis
+own antibiotic policy to check indiscriminate
+13 Hemodialysis
+use of antibiotics and reduce the emergence of
+14 Bone Marrow Biopsy
+resistantstrains.
+strategic locations in the hospitals. 11 Blood Transfusion
+12 Hydrotherapy
+4. Implementation of Infection control practices
+13 Bowel Wash
+and Safe BMW Management.
+5. Regular Training of Health care workers in
+1 Chemical Cautery
+Universal precautions, Patient safety, infection
+2 Electro Cautery
+control and Bio-medical waste management.
+PROM, Obstructed labour)
+6 PPH treat
+7 Puerperalsepsis treat
+8 Ectopic Pregnancy treat
+9 Hypertentive disorders (Severe preeclampsia & Investigate, treat and refer if necessary
+1 Fever a) Short duration (<1 week) Basic investigation and Treatment
+b) Long duration (>1 week) Investigation and treatment
+c) Typhoid treat
+d) Malaria/Filaria. treat
+e) Pulmonary Tuberculosis. treat
+f) Viral Hepatitis treat
+If HBs, Ag +ve refer to tertiary care
+g) Leptospirosis/Meningitis and Haemorrhagic fever Confirm by MAT/CSF Analysis and treat
+c) Malignancy Treat & decide further
+7 CommunicableDiseases
+Cholera treat
+Measles
+Mumps
+5 Meconium aspiration syndrome treat
+6 Convulsions (seizures) Investigate & Treat
+7 neonatalsepsis Investigate & Treat
+8 LBW Investigate & Treat
+9 Neonatal Jaundice treat
+21 MetabolicDisorders Manage
+22 Hyaline Membrane diseases Diagnose & treat with CPAP
+23 neonatalMalaria Manage
+24 Blood disorders Manage
+25 Developmental Delays CBR
+Sl. Name of The Illness RecommendedServiceMix
+No. (suggested actions)
+1 Infections treat
+a)V iral - HIV - Verrucca
+MolluscumContagiosa
+1 Epilepsy Investigate and Treat
+2 C. V. A. Investigate and Treat
+3 Infections Investigate and Treat
+4 trauma Investigate and Treat
+5 Chronic headache Investigate and Treat
+Sl.No. NameoftheIllness RecommendedServiceMix
+(suggested actions)
+1 Superficial Infection Treatment with drugs
+2 Deep Infections treat
+3 Refractive Error treat
+4 Glaucoma treat
+social service department. Doctor chamber should have 5. Computerized Registration
+ample space to sit for 4-5 people. Chamber size of 12.0 6. Public Telephone booth
+sq meters is adequate. The clinics for infectious and
+7. ProvisionofoPDmanager
+communicable diseases should be located in isolation,
+blood components.
+of workload as well as maintenance of high level of
+hygiene to prevent the infection. Storage space shall 7. Use of blood component shall be encouraged.
+be adequate (10% of total floor space) with separate
+V) Intermediate Care Area 
+5. Ophthalmology Ward
+Bank should follow all existing guidelines and fulfill
+6. MalariaWard
+all requirements as per the various Acts pertaining
+to setting up of the Blood Bank. Separate Reporting 7. Infectious Disease Ward
+Room for doctors should be there. 8. Private ward: Depending upon the requirement
+of the hospital and catchment area, appropriate
+ There shall be at least 2.5 metre between
+haemorrhage, acute coronary occlusion, kidney and
+centres of two beds to prevent cross infection
+and allow bedside nursing care. respiratory catastrophe, poisoning etc. It should be
+the ultimate medicare the hospital can provide with
+resuscitation and observation area. Screens location of Operation theatre should be in a quite
+shall be available for privacy. environment, free from noise and other disturbances,
+6. Separate provision for examination of rape/ free from contamination and possible cross infection,
+sexual assault victim should be made available maximum protection from solar radiation and
+in the emergency as per guidelines of the convenient relationship with surgical ward, intensive
+micro organisms. There may be four well defined
+Theatre refuse, such as, dirty linen, used instruments
+zones of varying degree of cleanliness/asepsis namely,
+and other disposable/non disposable items should be
+Protective Zone, Clean Zone, Aspectic or Sterile
+the activities required for preventing and controlling
+2 Nurse for one Labour room
+public health emergency situation like epidemic,
+One Nurse for a load of 100 patient Injections
+disaster an event affecting the community at large. The
+45%leavereserve
+activities shall include Integrated Disease surveillance,
+epidemic investigations, establishing community and
+equipmentnorms
+Laboratory diagnosis, implementing public health
+measures required in epidemic and disaster situations equipment norms are worked out keeping in mind
+and emergency response the assured service recommended for various grades
+1. oneepidemiologist of the district hospitals. The equipment required are
+2-disposable in plenty-reusable neonatal probe, at least 4)
+Room Thermometer 4 (essential)
+B. Equipment for disinfection of Special Newborn Care Unit
+Item Requirement for the unit
+Electric heater/boiler 2 (essential)
+(80% should be electrically operated & 20% foot operated)
+Oxygen Hood (unbreakable-neonatal/infant size) 1 for each bed (essential)
+20% extra (in case of repair/disinfection)
+Non stretchable measuring tape (mm scale) 1 for each bed (essential)
+Infusion pump or syringe pump 1 for every 2 beds (essential)
+Weekly surveillance reports (AFP, Measles)
+seriousAeFIreports
+outbreakreports
+VI. Ear Nose Throat Equipment
+Sl.No. Name of the Equipment 0-00Bedded 0-00Bedded 0-500Bedded
+Laboratory Services at District Hospital
+The District Hospital Laboratory shall also serve the purpose of public health laboratory and should be able to
+perform all tests required to diagnose epidemics or important diseases from public health point of view. Following
+facilities will be ensured at all district hospital laboratories. For advanced diagnostic tests, a list of National
+Reference Laboratories has been provided as Annexure V.
+Peripheral Blood Smear
+ 
+Malaria/FilariaParasite
+  Plateletcount
+ c. Stool Analysis Stool for Ovacyst (Ph),
+Hanging drop for V. Cholera
+occultblood
+Bacterial culture and sensitivity
+ Indian Public Health Standards (IPHS): Guidelines forDIstRICtHosPItAls
+etc.
+Bactriological analysis of water by H sbasedtest
+Stool culture for Vibrio Cholera and other bacterial
+enteropathogene
+Supply of different media* for peripheral Laboratories
+10 Inj. Drotavarine 28 Cap. Amoxycillin250 + cloxacillin 250
+11 Inj. Buscopan 29 Cap. Rifampicin 150 mg, 300 mg, 450 mg, 600 mg
+B) Antibiotics & Chemotherapeutics 30 Cap. Amoxycilline 250 mg, 500 mg
+1 Tab. Trimethoprim + Sulphamethazol ss 31 Cap. Doxycycline 100 mg
+2 Tab. Erythromycin 250 mg 32 Cap. Cephalexin 250 mg
+4 Ciprofloxacin eye/ear drops 11 Inj. Adrenaline Bitartrate IP
+5 Gentamycin eye/ear drops 12 Inj. Pheniramine maleate
+6 Local antibiotic steroid drops H) Drugs acting on Digestive system
+7 Timolol 0.5% 1 Tab. Cyclopam
+8 Homatropine 2% 2 Tab. Piperazine citrate
+18 Glycerine Mag sulphate ear drops, ointment
+14 Inj. Cyclopam
+19 Antifungal + Antibiotic ear drops (clotrimazole +
+15 Inj. Prochlorperazine (Stemetil)
+polymyxin B)
+16 Inj. Ranitidine 2 ml
+20 Steroid + Antibiotic ear drops (OTEK AC plus ear
+drops) 17 Inj. Metoclopramide
+11. Antifungal Skin Cream
+7. 5%, 10%, 25% Dextrose
+12. Antibiotic Skin Cream
+8. Normal saline
+13. 2% Glutaraldehyde
+22. Gentian violet 1%
+4. Injection Magnesium Sulphate 50%
+23. Antibiotic Eye Drop
+5. Injection Vitamin K
+* This is not an exhaustive list for an emergency situation in any Sick Newborn Care Units. A stock of 1 set per bed per month should always be maintained
+work instructions and clinical protocols should be 7. Blood Bank/Storage Management
+displayed at point of use. For proper monitoring and
+delivery of services District hospitals would develop 8. Hospital Infection Control Management
+and implement checklists for various processes ie.
+9. Data and Information Management
+(MANAGEMENT & HANDLING) RULES, 1998
+The Bio-Medical Waste (Management & Handling) of its safe transportation to a specific site for specific
+Rules, 1998 were notified under the Environment treatment. Certain categories of infectious waste require
+Protection Act, 1986 (29 of 1986) by the Ministry of specific treatment (disinfection/decontamination)
+Environment and Forest, Govt. Of India on 20th July, before transportation for disposal. These categories of
+1998. The guidelines have been prepared to enable each Bio-medical waste are mentioned as below:
+The policy statement aims “to provide for a system for
+animal used in research; waste generated by veterinary
+management of all potentially infectious and hazardous
+hospitals and colleges: discharge from hospital and
+waste in accordance with the Bio-Medical Waste
+vaccines, human and animal cell culture used in research
+pertaining thereto or in the production or testing
+and infectious agents from research and industrial
+of biological, including categories mentioned in the
+laboratories, wastes from production of biological,
+This contains chemical used in production of biological
+autoclaving and other items should be
+and chemical used in disinfection, insecticides, etc. put into blue or white bag after chemical
+treatment and mutilation/shredding.
+Segregation of Waste
+require pre-treatment (decontamination/
+The Hospital.
+disinfection) at the site of generation such as
+plastic and sharp materials, etc. should be a. Notwithstanding anything contained in
+removed from the site of generation only after the Motor Vehicles Act, 1988 or rules
+1. General waste (Non-hazardous, non-toxic,
+1. No untreated Bio-medical waste shall be kept
+non-infectious). The safe disposal of this waste
+stored beyond a period of 48 hours.
+should be ensured by the occupier through
+only after chemical treatment/Microwaving/
+out the waste.
+Autoclaving, ensuring disinfection.
+g. Proper hygiene shall be maintained at,
+Needles destroyers can be used for disposal
+1% hypochlorite solution or any other discarded medicines, cytotoxic substances
+equivalent chemical reagent to ensure and solid chemical waste should be treated
+disinfection. by this option (cat. 5,9 & 10).
+Incineration: The incinerator should be It may be noted there are multiple options
+installed and made operational as per available for disposal of certain category of
+training about colour coded bags, categorization
+5. Special Foot wear, e.g., gum boots for Hospital
+and chemical disinfections can be given to
+waste Handler.
+concerned employees.
+Annexure III
+GUIDELINES FOR AIR BORNE 
+InFeCtIonContRol
+Infection control measures include Work practices and c. As a last, exposures should be controlled at
+other measures designed to prevent transmission of the leveloftheperson (personal protection
+infectious agents. These infections generally occur equipment).
+1. Patient to patient EnvironmentalControlmeasuresare
+2. Patient to Health Care Worker (HCW) 1. The HVAC(Heating Ventilation & Air conditioning)
+5. Visitors In the planning parameter the first important feature
+isZoning in which the usage of area are identified
+The possible source of air borne infections are i.e.
+and put in a proper zone in terms of Preventive
+i. Insidefacility (patient Health Care Worker, visitors
+renovation, cooling towers, soil etc.
+ Patient
+The fundamental of infection control depends on 
+the various measures of controlling, in which   Doctors/Para Medical Staff
+hierarchy is:  Movementofmaterial
+--- Page 95 ---
+useofenvironmentalcontrolmeasuresistoprevent c. Gases
+the spread and reduce the concentration of infectious i. VOC (Volatile Organic Compound) which are
+droplet nuclei in ambient air. The environmental control found in smoke, carpets, cleaning agents,
+is divided into: paint, new construction, pressed wood
+ Primary environmental control consists of
+irritation, headache nausea etc.
+controlling the source of infection by using
+ii. odourscaused by odorant molecules dissolved
+local exhaust ventilations e.g., hoods etc. and
+in the air i.e., food odor perfume etc.
+diluting and removing contaminated air by
+using general ventilations. The precautions to prevent air borne infections, to be
+ Secondary ventilation control consists followed are:
+of controlling the air flow to prevent i. Private room with monitored negative air
+Signature of Anaesthetist
+Record boldly on 1stpageofcase Follow pre-op orders
+sheet -- Antibiotic sensitivity test done
+--History of drug allergies.
+Blood transfusion
+equipment issue or any concern?
+Difficult Airway/Aspiration Risk? condition of the patient &
+Has Antibiotic prophylaxis been given specimen to be shown
+ no
+with in the last 60 minutes?  Histopathologyform to be filled
+CentralZone SouthZone NorthZone EastZone West Zone
+Advance Diagnostic Facilities
+Bacterialdiagnosis
+Enteric bacteria: Vibrio CMCVellore PGIMeR RMRC keM NICED & NICD
+cholerae, Shigella, trivandrum Chandigarh Dibrugarh, Mumbai,
+Salmonella Medical AIIMS Delhi Cuttack Medical AFMCPune
+College CRIkasauli College
+Labs
+ViralDiagnosis
+entericviruses DRDe CMC, Vellore AIIMS & nICeDkolkata – EVRC, Mumbai,
+Villupuram NIV & NICD
+ICGEB, Delhi
+Parasitic Diagnosis
+Malaria All State Public Health Laboratories MRC, Delhi
+Filaria All State Public Health Laboratories NVBDCP,
+Pondicherry
+Zoonoses
+Dengue DRDe VCRC, AIIMs nICeD nIV nIV
+Pondicherry ICGEB, Delhi
+Institute of
+Unknown pathogens Other laboratories to perform support functions NIV, NICD,
+HsADl
+Outbreak investigation Medical Colleges and state public health laboratories as L3/L4 NICD, NIV,
+support NICED, VCRC
+Laboratory data Medical Colleges, state public health laboratories and all the L4 & L5 NIV, NICD
+phototherapy, uncomplicated low birth weight
+3. Managing sick newborns (except those for observation esp. weighing more than
+requiring mechanical ventilation and major 1800 gm and superficial infections etc.
+surgical interventions).
+4. Follow up area: This should be an additional
+the two rooms. This would facilitate temporary
+ Out born mothers’ Room
+closure of one section for disinfection. A couple of
+ Sister-in-charge’s Room
+bedscanbeseparatedforbarriernursingofinfected
+Cleaning
+ Laboratory
+Infection control is crucial in the SNCU, so a flooring  toilets
+material for patient care areas should be such that  sluiceRoom
+Table: Summary of Flooring considerations
+--- Page 110 ---
+Sr.No. Title Metric How Value/Details
+11 Surgical site Infection Rate Rate No. of Post surgical infected cases x 100/Total
+No. of surgeries
+(D)Maternal&ChildHealth
+19 Sputum Positive Rate No. of slide found positive in AFB x 100 ÷ Total
+Rate slidePreparedfortest
+20 M P Positive Rate Rate No. of slide found positive for Malaria Parasite
+x 100 ÷ Total slide Prepared for test
+21 Cycle Time for Diagnostic Hours Sum of total time in delivering reports ÷ Total
+Laundry services Total no of bed sheets washed in a month/
+Patient bed days in a month
+(I) HOSPITAL INFECTION CONTROL
+26 numberofCulture number Number of Culture Surveliance with details of
+survelianceconducted departments in which they are conducted.
+h. Availability of sodium hypochlorite solution
+andpunctureproofboxes
+i. Mutilation and disinfection of the plastic
+wastebeforedisposal
+j. Authorization under BMW management
+undelivered normal assisted (forceps or vacuum) surgical intervention (C-section)
+iii. Puerperium:
+Uneventful Eventful (PPH/Sepsis etc.)
+Comments on labour, delivery and puerperium: (in box below)
+iv. NeonatalOutcome
+Annexure xI
+LIST OF ABBREVIATIONS
+ANC : Ante Natal Care MRC Malaria Research Centre
+ANM : Auxiliary Nurse Midwife NACP : National AIDS Control Programme
+AYUSH : Ayurveda, Yoga & Naturopathy, Unani, NHP : National Health Programme
+NEERI : National Environmental Engineering Institute
+CBR : Community Based Rehabilitation
+NICED : National Institute of Cholera and Endemic
+CRI : Central Research Institute
+Diseases
+RMRC : Regional Medical Research Centre
+Inj : Injection
+RTI/STI : Reproductive Tract Infections/Sexual Tract
+IPHS : Indian Public Health Standards
+Infections
+I/V : Intravenous
+SNCU : Special Newborn Care Unit

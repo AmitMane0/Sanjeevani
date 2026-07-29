@@ -1,0 +1,21 @@
+======================================================================
+  Topic: Pregnancy emergencies
+======================================================================
+  Source Document: OBG STWs - Antenatal Management
+  Source: ICMR
+  Document URL: https://www.icmr.gov.in/icmrobject/uploads/STWs/1771568619_ante-natalmanagementofnormalpregnancy-7.pdf
+  Keywords: pregnancy emergency, eclampsia, preeclampsia, haemorrhage, abortion, ectopic, ante partum, post partum, obstetric emergency, labor
+  Extracted: 2026-07-21 07:22:33
+======================================================================
+
+Ministry of Health and Family Welfare, Government of India
+ICD-11-QA42
+• Post partum contraception
+ABBREVIATIONS
+ANC: Antenatal Care FHS: Foetal Head Station
+TSH: Thyroid Stimulating Hormone
+APH: Antepartum Haemorrhage GDM: Gestational Diabetes Mellitus
+UPT: Urine Pregnancy Test
+BOH: Bad Obstetrics History PPH: Post Partum Haemorrhage
+USG: Ultrasound Sonography
+CVS: Chorionic Villus Sampling RCH: Reproductive and Child Health

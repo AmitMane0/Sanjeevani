@@ -1,0 +1,235 @@
+======================================================================
+  Topic: Emergency warning signs (red flags)
+======================================================================
+  Source Document: Early Warning Alert and Response in Emergencies (EWAR)
+  Source: WHO
+  Document URL: https://applications.emro.who.int/docs/EMRPUB_2018_20364_EN.pdf
+  Keywords: emergency, red flag, warning sign, life-threatening, critical, urgent, danger, emergency department, triage, red flags, escalation, immediate, critical care
+  Extracted: 2026-07-21 07:24:53
+======================================================================
+
+Description: Cairo: World Health Organization. Regional Office for the Eastern Mediterranean, 2018
+Identifier: ISBN 978-92-9274-525-7 (pbk.) | ISBN 978-92-9274-526-4 (online)
+Subjects: Emergencies | Emergency Responders | Program Evaluation - standards | Evaluation Studies as Topic | Surveys
+and Questionnaires | Communicable Disease Control | Disaster Planning | World Health Organization
+Classification: NLM WA 295
+--- Page 7 ---
+Acknowledgements
+This document was prepared by the Emergency Response and Recovery Branch (ERRB),
+Division of Global Health Protection, Center for Global Health at the Centers for Disease
+Control and Prevention (CDC)1, and the Technical Unit of Pandemic and Epidemic Diseases at
+They also demonstrated poor data quality and seldom resulted in public health action.
+Furthermore, implementation delays and lack of an exit strategy hindered its effectiveness
+and utility in an emergency setting. For these reasons, this guidance emphasizes both
+process (e.g. implementation) and operational (e.g. public health action and data quality)
+procedures.
+health of the affected country, or its equivalent, with support from WHO and other partner
+agencies. It is implemented as an adjunct to the national surveillance system during the
+acute phase of an emergency, when existing communicable disease surveillance systems
+may be underperforming or disrupted.
+Since its introduction in 1999, EWARN has been implemented in response to emergencies in
+demonstrated poor data quality and seldom resulted in public health action. Furthermore,
+implementation delays and lack of an exit strategy hindered its effectiveness and utility
+in an emergency setting. For these reasons, this guidance emphasizes both process (e.g.
+implementation) and operational (e.g. public health action and data quality) procedures.
+Approach
+facilities and personnel may often be limited.
+Evaluation objectives
+· Describe the EWARN system and how it operates within the emergency-affected area.
+· Assess the effectiveness and usefulness of EWARN to detect, confirm, and respond to
+priority diseases.
+Pre-evaluation: planning and preparation
+Evaluation methods
+When planning an evaluation following a humanitarian emergency, it is important to consider
+possible limitations such as access to health facilities, security concerns, time constraints or
+other restrictions. In order to minimize biases introduced by only evaluating accessible sites,
+documents, Strategic and Humanitarian Response Plans (formerly Flash Appeals),
+country reports, UN situational reports (sitreps), system proposal, funding proposal, etc.
+onset, cause and type of emergency
+security conditions
+distribution and characteristics of displaced persons, including any relevant factors
+implementation:
+§ trigger to implement
+§ time to implement from emergency onset
+§ time to establish/roll-out
+§ motivators and barriers to implement including:
+assistance? No
+organization
+partner (immediately)
+Contact
+Ministry of
+· Data quality:
+quality control practices
+critical discussion of data and reports with partners
+use of standardized tools and forms
+staff who can correctly identify immediately notifiable diseases
+staff who accurately provide case definitions
+staff who accurately provide alert thresholds
+· Simplicity:
+priority conditions that can be laboratory-confirmed
+method for reporting results of immediately notifiable conditions.
+use of standardized forms
+II. System implementation
+6. What was the trigger to initially implement EWARN in this
+emergency?
+Purpose of system
+appropriately
+matched (usefulness)
+7. Was there a routine surveillance system in the area before the
+emergency (i.e. for the affected population)?
+YES/NO
+If yes, please describe the routine surveillance system and its status
+at the time of EWARN initial implementation.
+Time from
+8. How long after the start of the emergency was EWARN
+emergency onset to
+initiated?
+trigger (timeliness)
+17. What is the transition plan from EWARN to routine reporting
+(simplicity, stability)
+once the emergency phase is over?
+34 Evaluation Protocol
+xidneppA
+Question Indicator
+18. If routine surveillance existed before the emergency, does
+the transition plan include activities for strengthening or (re-)
+when implementing future EWARN systems in crises?
+6. What is the transition plan from EWARN to routine reporting (simplicity)
+7. Routine surveillance existed before the emergency, does the (simplicity)
+transition plan include activities for strengthening or
+(re-)establishing the Routine surveillance system?
+III. Outbreak detection and response
+23. Of the EWARN priority conditions, which illness(es) require Percentage of
+immediate reporting (instead of waiting until the end of the surveillance
+reporting period)? (Only circle respondent’s answers and record officers who can
+number correct; ask, “Is there anything else” a couple of times; do correctly report
+not read responses aloud) To be modified based on system all immediately
+reportable
+a. Suspected cholera
+Average number
+c. Acute bloody diarrhoea
+of immediately
+d. Suspected measles
+h. Neonatal tetanus
+who cannot report
+i. Influenza-like illness any immediately
+j. AFP conditions (data
+8. What do you do with forms with missing data or blanks? (data quality)
+9. What do you do with forms that are submitted late? (simplicity)
+10. Do you ever identify and report an immediately notifiable (simplicity, data
+condition or unusual finding that has not already been quality, usefulness)
+reported? (Outbreak detection and response)
+If yes, whom do you report to? What is the process of passing
+on that information?
+Can you describe the most recent example of an immediately
+notifiable condition you reported?
+11. How are the data stored? (simplicity)
+On what topic?
+If no, why not?
+14. Do you have a response plan for each immediately notifiable Percentage of
+condition? YES/NO priority conditions
+for which a response
+22. Of the EWARN priority conditions, which condition(s) require Percentage of
+immediate reporting (instead of waiting until the end of the respondents who
+reporting period)? (Only circle respondent’s answers and record can correctly report
+number correct; ask, “Is there anything else” a couple of times; do all immediately
+not read responses aloud). To be modified based on system reportable
+conditions
+b. Acute bloody diarrhoea of immediately
+c. Suspected measles
+f. Malaria respondents who
+cannot report
+g. Neonatal tetanus any immediately
+h. Influenza-like illness
+8. Of the EWARN priority conditions, which condition(s) require Percentage of
+number correct, do not read responses aloud). To be modified all immediately
+based on system reportable
+b. Acute bloody diarrhoea
+respondents who
+g. Neonatal tetanus cannot report
+any immediately
+thresholds (data
+quality)
+14. What do you do if you see a condition that requires immediate Percentage of
+reporting? respondents who
+can correctly explain
+(data quality)
+a. What is the fastest method for reporting results of
+immediately notifiable conditions? (Choose one of the Method for
+following; do not read responses aloud) reporting results
+i. Email
+notifiable conditions
+II. Specimen collection (cholera and measles, can be adapted for
+other priority conditions)
+9. From the prior material reviewed, choose 2 (two) immediately
+notifiable conditions (i.e. one case is an alert) for which the
+laboratory tests regularly. If only one immediately notifiable
+condition is tested regularly, then choose a second condition
+that requires more than one case to trigger an alert (e.g.
+III. Referrals
+10. From the prior material received, choose 2 (two) immediately Time from specimen
+notifiable conditions for which the laboratory routinely refers arrival to results from
+to another laboratory for confirmation. What is the expected referral laboratory
+9. From the prior material reviewed, choose 1 (one) or 2 (two)
+tests that are immediate priority conditions for which the
+laboratory tests regularly. If none, then include one that
+requires more than one case, such as malaria.
+10. From the prior material received, choose 2 (two) immediately notifiable conditions for
+which the laboratory routinely refers to another laboratory for confirmation. What is the
+expected time from receipt of a sample at your laboratory until you get the results back
+II. Outbreak detection and response
+10. Can you tell me what an alert is? (data quality)
+11. Do you know which illness(s) require immediate reporting? Percentage of
+(Circle respondent’s answers and record number correct) community
+To be modified based on system respondents who
+can correctly report
+all immediately
+b. Acute watery diarrhoea
+e. Suspected meningitis reportable
+k. Viral haemorrhagic fever
+l. Other (specify): reportable
+conditions (data
+1. What is your title?
+2. How do you hear about immediately notifiable conditions? Main alert
+(Circle all that apply; ask person to tell you about the topics, ask, notification method
+“Is there anything else” a couple of times; do not read responses (simplicity)
+State/district/governorate/national: central database
+B1. For weekly surveillance review of the 5 selected epi weeks, select 2 priority conditions that are
+not immediately notifiable and complete the table below:
+1) From the patient register, count the total number of cases of each selected condition (review
+all pages for the 5 epi weeks) and enter into columns 1 below;
+State/district/governorate/national: alert logbook, central database
+C1. For review of alerts from the 5 selected epi weeks, select 2 priority conditions that are
+immediately notifiable and for which alerts have been recorded and complete the table below:
+1) From the patient register, count the total number of cases of each selected condition
+(review all pages for the 5 epi weeks) and enter into columns 1 below;
+X X
+definition?
+For immediate reporting
+3.6 How are laboratory results used by Surveillance staff at all levels
+the surveillance system? Are changes
+attribute listed below.
+Data quality
+· percentage of staff who can correctly identify immediately notifiable diseases
+· percentage of staff who accurately provide case definitions
+· percentage of staff who accurately provide alert thresholds
+II. Evaluation
+Evaluation component YES NO
+Describe the emergency/context
+Describe the system
+Initial implementation process and evolution to current status
+Alert A signal or early warning that could indicate an outbreak or cluster of an epidemic-
+prone disease.
+Alert threshold The critical number of cases (or indicator, proportion, rate, etc.) that is used
+to sound an early warning, launch an investigation at the start of an epidemic and prepare
+to respond to the epidemic.
+Outcomes All possible results that may stem from implementing surveillance and response
+activities.
+Output The immediate result of implementing surveillance and response activities.
+Predictive value positive of case definition (PVPcd) Ability of the case definition to identify
+real cases or the proportion of true cases of the disease that meet the case definition.
+condition in the population under surveillance, and b) validation of the data collected by
+the system. Often, EWARN is the only surveillance system capturing data on priority health
+events during a humanitarian emergency and laboratories may not be functioning, therefore,
+sensitivity is difficult to assess if no “gold standard” data are available.
+Sensitivity of case definition Ability of the case definition to detect all cases of the disease

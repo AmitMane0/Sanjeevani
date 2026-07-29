@@ -1,0 +1,100 @@
+======================================================================
+  Topic: Primary care guidance
+======================================================================
+  Source Document: Emergency and Injury Care at District Hospitals (NITI/AIIMS Study)
+  Source: AIIMS
+  Document URL: https://www.niti.gov.in/sites/default/files/2023-02/AIIMS_STUDY_2_0.pdf
+  Keywords: primary care, general practice, community health, outpatient, clinic, general practitioner, HWC, health centre, first line, initial management
+  Extracted: 2026-07-21 07:22:27
+======================================================================
+
+Computerized data entry systems
+ Though computerized patient registration system were present at most of the hospitals;
+specific computerized systems for electronic health records, patient clinical examination
+notes, lab investigation reports and for data retrieval for research were largely deficient
+in most of the District Hospitals.
+EMERGENCY CARE HUMAN RESOURCES FUNCTIONS V IN E F H O IC R L M E A S T , I E O Q N U T I E P C M H E N N O T, L S O U G P IE P S LIES, H
+SYSTEM FRAMEWORK
+CLINICAL OR
+All around the world, acutely ill and injured people seek care every day. O P P R E O R T A O T C IO O N L A S L INPATIENT
+Frontline providers manage children and adults with injuries and infec-
+transport alone while neglecting the role of care that can be provided in the community and at
+a health-care facility. Perhaps most common is the perception that emergency care is inherently
+expensive; this myth focuses attention on the high-technology end of clinical care as opposed to
+the strategies that are simple and effective. Efforts to improve emergency care, however, need not
+lead to increased costs for many people around the world, emergency care is the primary point
+Hospitals in India
+Simple, low-cost interventions to strengthen timely emergency care delivery can have dramatic
+impact on clinical outcomes, and well-integrated emergency care has enormous potential to save
+lives even with limited input of new material resources.
+BURDEN OF EMERGENCY CONDITIONS IN THE SOUTH-EAST
+SECTOR IN INDIA
+Definitive care for victims with emergencies is offered by government hospitals, corporate hospitals
+and a large number of small clinics. Government hospitals generally offer free care, but the quality
+of that care differs between centres. Most university hospitals provide a reasonable level of
+emergency care. District hospitals often lack trained staff, adequate infrastructure, and supply of
+There are no dedicated trauma surgeons and very few designated trauma centres in India.
+Orthopedic surgeons lead the trauma response in 50% of facilities.(15) In the remainder; the
+responsibility is not clearly defined. In the absence of defined roles amongst specialists, clinical
+decisions are often delayed. Multi-system injury patients are at the greatest risk.
+Typically, most of the “emergency care” in the hospitals in India is provided in areas known
+(19, 20)
+conditions. Unfortunately, few courses in emergency care have been rigorously evaluated .
+The Advanced Trauma Life Support course, a meticulously controlled training course in clinical
+skills for doctors that was devised by the American College of Surgeons, has improved patients’
+outcomes in some settings, although it may be too expensive for most low- and middle-income
+EHR 5 4 6 4 6 9
+Patient Registration System 13 0 2 9 2 8
+Patient Clinical Examination Notes 2 1 12 0 1 18
+Patient Investigation Lab Reports 6 2 7 3 3 13
+Patient Radiological Investigation
+had computerized patient registration system, only 2 hospitals (Dr Shyam Prasad Mukharji
+Civil Hospital, Lucknow and Jai Prakash Narayan District Hospital, Bhopal) had computerized
+patient clinical examination notes, 9 hospitals had computerized patient investigation
+lab reports and 9 hospitals had computerized patient radiological investigation reports.
+In addition, it was also observed that 3 hospitals had trauma registry (Civil Hospital,
+1. Develop National Emergency Department Information System (EDIS)
+2. Implement and integrate the computerized care delivery template which will serve as
+clinical notes, registry and surveillance
+3. It will use the data for quality improvement initiative and research
+4. Develop various emergency conditions registries such as cardiac arrest, poisoning, snake
+hospitals had police control room.
+Standard for physical infrastructure emergency mainly defines the access to ER, parking, staff service
+at doorstep, clinical services provided, facilities available, information display and facility upkeep.
+The hospitals conformed to the parameters of easy and direct access to ER, designated parking
+for ambulance, staff and public, but 13 hospitals parked vehicle in front of ER and 12 hospitals
+ Develop National Emergency Department Information System (EDIS)
+ Implement and integrate the computerized care delivery template which
+will serve as clinical notes, registry and surveillance
+Computerized Data
+Management System  It will use the data for quality improvement initiative and research
+hospital
+Green (ESI: 5)
+5. Total number of patients visited in hospital outpatient Adult Pediatric
+department (OPD ) (During 1st Jan 2018 to 31st Dec 2018) (Age - 0 to …..)
+6. Total number of patients visited in emergency (During 1st Adult Pediatric
+be guided by them (e.g.
+c. If implemented, off-on SCORE
+Clinical Protocol/Treatment
+implemented/regular?
+guidelines.)
+2. SCORE
+your hospital? analysis etc./
+Clinical audit]
+Do you have continuous
+education and training Admin interview
+(If Any)
+Do you have Integrated Computerized EHR
+1. (Registration, Clinical care, Lab, Radiology, Admin interview SCORE
+Others and Disposal)?
+Do you have Computerized Patient
+2. Admin interview SCORE
+Registration system?
+Do you have Computerized Patient clinical
+3. Admin interview SCORE
+examination notes?
+documenting the current status of emergency and injury care in the tertiary care and district health
+care facilities through collection of data sets from the hospitals including live data recording of
+de-identified clinical cases for 24 hours.
+Participation: For the study, we have received the administrative approval from state and district
+authorities. As the concerned health staff of the health facility, we wish to obtain your feedback on

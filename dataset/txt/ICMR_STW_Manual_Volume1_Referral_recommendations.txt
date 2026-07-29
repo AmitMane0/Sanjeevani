@@ -1,0 +1,783 @@
+======================================================================
+  Topic: Referral recommendations
+======================================================================
+  Source Document: STW Manual Volume 1 - Standard Treatment Workflows
+  Source: ICMR
+  Document URL: https://www.icmr.gov.in/icmrobject/custom_data/pdf/downloadable-books/STW_Manual_v1.pdf
+  Keywords: referral, transfer, specialist, hospital, secondary care, tertiary care, higher centre, consultation, escalation, admission
+  Extracted: 2026-07-21 07:23:32
+======================================================================
+
+Ministry of Health and Family Welfare, Government of India
+GOAL
+To empower the primary, secondary and tertiary care physicians/ surgeons towards
+achieving the overall goal of Universal Health Coverage with disease management
+protocols and pre-defined referral mechanisms by decoding complex guidelines
+OBJECTIVES
+Primary Objective:
+PROCESS OVERVIEW
+• 100 Meetings 650 hours
+Consultations
+DEVELOP STWS & (5200 person hours)
+CONVERT THEM
+• Participation also from
+INTO
+Public Health Specialists
+INFOGRAPHICS
+TOPIC Search Strategists
+• Refer if indicators for early intervention
+RHYTHM CONTROL
+AT DISTRICT HOSPITAL:
+DESIRABLE INVESTIGATIONS:
+• Admit if indicators of early interventions
+2. TEMPORARY PACEMAKER INSERTION • Non-diagnostic ECG
+(iv dopamine or adrenaline may be given till the time TPI can be placed)
+INDICATIONS FOR URGENT TREATMENT/REFERRAL GENERAL APPROACH TO PATIENTS WITH SYMPTOMATIC BRADYCARDIA
+• Hypotension (SBP <90 mmHg), impaired consciousness or 1. Rule out associated conditions
+ongoing chest pain - Renal dysfunction, hyperkalemia
+REFER TO A
+and oxygen saturation
+MANAGEMENT AT DISTRICT HOSPITAL DISTRICT
+2. BP and heart rate
+HOSPITAL 3. Electrolytes and renal
+• Admit and re-assess
+parameters
+• Optimise therapy with furosemide/ enalapril/
+spironolactone/ O2 and stabilize
+• Consider non-invasive ventilation if marked respiratory MANAGEMENT AT TERTIARY HOSPITAL
+distress and O2 saturation < 90% 1. Re-assess and confirm diagnosis of HF
+• Echocardiography: confirm diagnosis of HFrEF: LV 2. Categorize acute (< 3 months) vs chronic (> 3 months) and HFrEF
+6. Investigate for etiology and manage
+7. Consider non-pharmacological invasive therapy
+REFER TO TERTIARY CARE IF
+a. ICD: In selected patients (Ref Arrhythmia STW)
+• CHF uncontrolled,
+7. Plain X-ray chest
+MANAGEMENT
+MANAGEMENT AT PHC/ CHC MANAGEMENT AT DISTRICT HOSPITAL LEVEL MANAGEMENT AT TERTIARY LEVEL
+LEVEL
+1. Optimise anti-anginal treatment 1. Reassess and optimise drug therapy: If
+3. Aspirin & high intensity • Echo reveals abnormality ECG
+statins • Non-ambulatory patient or un-interpretable ECG • Exercise treadmill test result is
+4. Refer to higher centre • High risk on exercise stress test for possible equivocal
+electively re-vascularization • Compromised LV function
+DRUGS & DOSAGE
+1. Optimal anti-anginal therapy revascularization and dual anti-platelet therapy 3. Complete re-vascularization is preferable
+2. Follow up 3-6 monthly at 2. Angiography, if any of following 4. Use invasive functional and imaging
+primary/ secondary care - Angina not controlled on optimal medical modalities (FFR, IVUS, OCT) when
+centre therapy indicated
+3. Refer to tertiary centre when - High risk on non-invasive testing 5. Stress on continuing dual anti-platelets
+ECG REVEALS ST ELEVATION MI* GENERAL MEASURES
+Refer to primary angioplasty/ 1. Admit in ICU equipped with continuous ECG monitoring & defibrillation
+thrombolysis capable hospital 2. Routine bio-chemistry and serial cardiac enzymes (troponin)
+3. Pain relief by opioid
+4. O2 if saturation less than 90%
+6. Echocardiography, particularly for mechanical complication
+PCI INCAPABLE CENTRE
+PCI CAPABLE HOSPITAL
+A. Tranfer to PCI capable hospital if PCI can be performed within 120 min
+1. Proceed for PCI
+2. Radial route preferred B. If Transfer to PCI capable hospital not feasible
+3. Preferably within 90 minutes THROMBOLYSE
+1. Within 12 hours of symptom onset, if no contra-indication
+4. DES to be preferred
+is successful ( >50% ST settlement with pain relief) or not
+2. If successful, transfer patient for PCI within 3-24 hours
+POST PROCEDURE
+3. If thrombolysis failed, transfer patient immediately for PCI capable hospital
+4. Enoxaparin (preferred over unfractionated heparin) to be continued till PCI OR discharge
+1. Continue dual antiplatelets for at least 1 year
+Neuralgia or herpes
+PATIENT WITH STEMI IN 12-24 HOURS
+Transfer to PCI capable hospital immediately If ongoing pain, thrombolysis and transfer immediately
+PATIENT WITH STEMI AFTER 24 HOURS
+Angiography with a view to PCI only if any of following/ Contra indications of angiography:
+Long acting: 25 -100 mg OD Thrombolyic Therapy:
+Nitrates: Tenecteplase Immediate
+transfer to
+PCI centre
+Isosorbide mono-nitare 20 to 60 mg in 2 divided dose 35 mg IV bolus if 60-70 Kg
+Morphine: 50 Kg weight, then 0.5 mg/Kg Yes
+Immediate
+Titrated in a dose of 2-4 mg IV every 15 minutes over 60 min up to 35 mg PCI centre
+Beta-blocker: Streptokinase
+characteristic (less than a minute) below epigatrium pain arms or respiration
+PHC/ CHC LEVEL DISTRICT HOSPITAL TERTIARY CENTRE
+1, ECG, Troponin. 1.Admit in ICU equipped with 1. Admit, reassess clinically and monitor in ICCU
+2. Start ECG monitoring and 2. Continue aspirin and heparin
+UNSTABLE ANGINA OR NSTEMI DIAGNOSIS
+Other risk factors Points
+Cardiac arrest at admission 39
+Very high risk High risk Intermediate risk Low risk
+ST-Segment Deviation 28
+Immediate invasive Early invasive Delayed invasive Medical/ non-invasive
+Sum Total= GRACE score of patient <2 h 2-24 h 25-72 h strategy
+If at non-PCI-capable hospital Clinical instability. rise in
+Very high risk: Immediate transfer to cTn, or ECG changes
+INVESTIGATIONS PCI-capable hospital
+High risk: same-day transfer
+ESSENTIAL INVESTIGATIONS Intermediate risk: transfer for PCI withing 72 h Non-invasive
+1. Hemogram Low risk: transfer if pursuing invasive Invasive evaluation ischaemic testing
+2. Creatinine treatment
+3. Sugar, HbA1C
+∙ Rhinorrhoea and nasal congestion in second trimester of pregnancy is considered hormonal in etiology and is to be managed with
+saline irrigation/ drops
+RED FLAGS FOR REFERRAL TO DISTRICT HOSPITAL
+∙ Known diabetic/ immunocompromised
+∙ Suspicion of complications viz. (A) Orbital involvement (Periorbital edema/ erythema, displaced globe,
+on oral antibiotics
+∙ Antihistaminics (patients with co-existing allergy).
+DISTRICT HOSPITAL
+TERTIARY LEVEL
+• Surgical interventions to manage: Underlying anatomical conditions causing recurrent acute
+sinusitis like- DNS/ adenoid hypertrophy/ anatomical variations seen on CT
+complicated acute bacterial sinusitis
+• Ophthalmology referral for suspected intraorbital complications
+and patients with
+• Dental deferral for suspected dental origin infection.
+1. Indian Council of Medical Research. Treatment Guidelines for Antimicrobial Use in Common Syndromes. New Delhi, India, 2017.
+2. Fokkens W, Lund V, Mullol J, et al. EPOS 2012: European Position Paper on Rhinosinusitis and Nasal Polyps 2012. Rhinol 2012;50(Suppl 23):1-298.
+3. Sharma V, Saxena RK, Sharma S, Sharma G, Dhasmana DC, Mishra KC. Comparative Efficacy and safety of various anti-microbials in patients of acute rhinosinusitis at tertiary-care hospital in Uttarakhand. Indian
+Jour Otol Head & Neck Surg, 2011, Oct ; 63 (4): 364 - 9
+4. Blomgren K, Eliander L, Hytönen M, Ylinen S, Laitio M, Virkkula P. How patients experience antral irrigation. Clin Med Insights Ear Nose Throat. 2015;8:13-7.
+4. Tamponade of bleeders by anterior nasal packing/ epistaxis balloon
+5. Posterior nasal packing if bleeding is not controlled with above measures
+6. Antibiotic prophylaxis and hospitalizarion is recommended after nasal packing
+7. H2blockers/ PPI to be given in case of blood aspiration to avoid gastritis
+8. Persisting bleeding despite nasal packing > consider arterial ligation (sphenopalatine /
+middle ear status by otoscopy/ otoendoscopy. adenoid hypertrophy/ cold climate
+2. Age appropriate audiological/ behavioral observation tests in a soundproof room by 3. Tympanic membrane perforation
+audiologist/ ENT specialist. 4. Sensorineural Hearing loss (SNHL) due
+3. Tympanic membrane mobility test/ tympanometry. to various causes as indicated earlier
+RED FLAGS POINTING FOR URGENT HEARING EVALUATION
+Middle ear fluid (OME) may be
+Wax removal under direct associated with adenotonsillar disease Appropriate
+vision by ENT specialist which needs to be treated. Initially amplification,
+relieves hearing impairement medical treatment and surgery to be preferential seating in Screening for
+considered for OME persisting for more classroom developmental
+• Suspect HL 2. Hearing aid dispensing (mould fitting and HA programming)
+• Initial evaluation 3. Rehabilitation by speech therapist
+• Referral if initial evaluation is suggestive of HL 4. Appropriate surgery for CHL
+• Follow up of rehabilitated/ treated patients with HL 5. Training programme for parents of hearing impaired children
+• Prevention of HL to enhance pre-school language development
+CLINICAL EXAMINATION
+• Airway assessment to rule out stridor or respiratory compromise
+• Look for signs of dehydration
+• Monitor temperature, heart rate, respiratory rate, BP, and signs
+3. Abscess Cultures with Gram stain to direct antimicrobial therapy. Anaerobic culture, when available.
+PHC/PRIMARY LEVEL DISTRICT HOSPITAL
+INDICATIONS FOR I&D
+1. Cautiously assess the 1. Hospitalization: As an emergency for close watch and intensive
+airway. If found management. • Necrotizing fibrofascitis
+compromised, do 2. Airway management: In progressive disease, in view of impending • Abscess formation
+spectrum antibiotics and 4. Antibiotics: Early and aggressive IV antibiotic therapy with a • Airway compromise or impending
+pain killers. combination of Crystalline Penicillin, Aminoglycoside and airway compromise
+3. Transfer the patient to Metronidazole or Clindamycin is preferred. • Mediastinal spread
+hospital with facility for 5. Incision and drainage: Peritonsillar abscess is drained intraorally. All • Vascular complication like venous
+surgical drainage other abscesses are drained via an external approach thrombosis
+QUALITY ASSESSMENT PARAMETERS FOLLOW UP SERVICES
+Neoplasia
+• Watery otorrhoea (may be associated with trauma) : CSF Otorrhoea
+CLINICAL EXAMINATIONS INVESTIGATIONS RED FLAGS FOR REFERRAL TO DISTRICT LEVEL
+• Otoscopy as a part of Complete • Pure tone audiometry
+• Periaural abscess or cellulitis
+• Suspected tuberculosis/ neoplasm
+PHC / PRIMARY LEVEL DISTRICT HOSPITAL
+• Acute otitis externa: Oral Ciprofloxacin/ Amoxycillin clavulanic acid combination for 7-10 days (2 weeks • Surgical interventions except
+maximum) and analgesics. Ichthammol gycerine (1:9) packing of EAC in moderate to severe edema. Refer neurosurgical interventions (eg I&D,
+• AOM / Resolving AOM: Oral amoxicillin / Erythromycin / Clarithromycin for 10 days. With no response in 3 co-morbidities such as diabetes,
+days start Amoxycillin clavulanic acid combination for 10 days. Refer to DH if no resolution tuberculosis, meningismus/
+• Inactive CSOM: Referral to DH for surgery. meningitis
+• Active CSOM: Ciprofloxacin ear drops with dry mopping & referral to DH for surgery. A course of oral
+antibiotics maybe prescribed in ase of persistant otorrhoea after topical antibiotics TERTIARY LEVEL
+• Traumatic perforation: Topical antibiotics for otorrhoea if any and maintain ear dry till healing complete Surgical management particularly
+smear to look for atypical lymphocytes (seen in IM).
+1. Assess the patient for signs of toxicity, epiglottitis or oropharyngeal abscess
+2. Ensure vitals/ hydration of the patient
+in 100 ml 25% or 50% dextrose
+PRIMARY CARE SECONDARY CARE TERTIARY CARE
+• Detailed history and physical • Detailed history and physical • Detailed history and physical examination
+examination examination • Identify and correct volume deficit
+oxygen deliver if indicated genetic tests)
+• PD if indicated • Look for underlying CKD • Kidney biopsy
+• Timely referral after stabilisation • Dialysis (PD or HD) • Dialysis (PD or HD)
+RED FLAGS FOR URGENT INDICATIONS FOR DIALYSIS FOLLOW-UP OF AKI
+REFERRAL • Fluid overload • UO > 1L, stable or falling creatinine, no symptoms: stop
+• Pericarditis dialysis
+• Hyperkalemia • Not resolving for >2 weeks: CECT to exclude cortical
+for age. peas, rice, bread hyperparathyroidism
+PRIMARY CARE INDICATIONS FOR REFERRAL
+• Detailed history and physical examination • Initial evaluation of all newly diagnosed cases
+• Identify and correct reversible factors • Rapid disease progression
+• Stop nephrotoxic agents • New complication
+• Referral after stabilization • Discussion for Renal Replacement Therapy (RRT)
+ADMISSION CRITERIA DISTRICT HOSPITAL
+• Initial evaluation or when patient presents with specific • Detailed history and physical examination
+problems – like acute worsening, development of a new • Investigate to ascertain cause of CKD
+• Discussion regarding RRT
+• Vascular access creation or PD Catheter insertion
+TERTIARY CARE • Send patient back to community with treatment plan
+• Detailed history and physical examination
+• Investigate to ascertain cause of CKD
+• Infections
+PHC/CHC INDICATIONS FOR REFERRAL DISTRICT HOSPITALS
+• Detailed history and • All cases >12 years old and less than 1 year old • Detailed history and clinical examination
+clinical examination • In children: • 24-hr urinary protein estimation
+and diuretics if • Persistent asymptomatic urinary abnormalities • Infrequent relapses
+needed (>6 months) • Prepare treatment plan and refer back to primary care
+ADMISSION CRITERIA: Initial evaluation, kidney biopsy, or management of complications
+RED FLAG SIGNS
+TERTIARY CARE HOSPITALS Cold Peripheries Accelerated hypertension
+• Detailed history and clinical examination
+• 24-hr urinary protein estimation DO NOT USE DIURETICS
+• Children • Pyelonephritis or complicated UTI PO BD x 3d
+• Pregnancy • Pelvic/perineal pain (prostatitis) • If no response refer
+• Recurrent UTI (> 2 to higher centre
+episodes/ 6 months)
+• Catheter associated UTI
+• Others as per c/s- Carbapenem, after Rx to confirm clearing - Rx as complicated of Ceftrioxone 250mg IM post menopausal
+Piperacillin Tazo • Repeat urine culture in each UTI for gonorrhoea • Complicated RUTI
+antenatal visit • No role of routine • Rx- 6 weeks - Urology referral
+IV therapy required until afebrile x • If recurrent- Antibiotic antibiotic prophylaxis • Imaging to rule out - Cystoscopy,
+48 hrs, then switch to PO If no prophylaxis till term for prevention abscess urodynamics (post
+(due to toxin/drug) • If retention of urine present
+then catheterize
+• Transfer/ refer to nearest district
+Likely to be : MANAGEMENT hospital/ medical college with
+• Guillain Barre Syndrome (GBS) or MRI facility
+• Hypokalemic periodic paralysis. • Treatment will depend on MRI
+hospital/ medical college with
+and other investigation
+NCS and EMG facilities.
+and breath holding time low and
+chest expansion poor
+• Transfer/ refer to nearest District
+Hospital/ medical college with
+facility for doing plasma exchange
+or giving IVIg and presence of
+• After treatment follow up at CHC
+for medications and rehabilitation
+ADMISSION CRITERIA
+If the weakness is fatigable
+If no sensory impairment and
+sentences, single breath count low kinase
+• Able to breathe on his own
+and breath holding time low and • Transfer/ refer to nearest district
+• If present care of tracheostomy taught to
+chest expansion poor hospital/ medical college with
+care giver
+• Transfer/ refer to nearest district facility for NCS & EMG
+• If not swallowing- Ryles tube in place and
+hospital/ medical college with • After treatment follow up at CHC
+care giver has been taught feeding
+facility for doing NCS, plasma for medications and rehabilitation
+TSH, vit. B12
+FOLLOW UP OF DIAGNOSED & TREATED PATIENTS INTERVENTION MATRIX FOR DEMENTIA ACROSS PLATFORMS OF CARE
+DISTRICT HOSPITAL (SPECIALIST- PHYSICIAN/
+REASONS FOR
+PRIMARY HEALTH CENTRE (MEDICAL OFFICER)
+GERIATRIC SPECIALIST/ NEUROLOGIST/
+REFERRAL
+PSYCHIATRIST)
+• Diagnose dementia after detailed history
+• Screening for:
+adequate dose and
+• Careful evaluation of all the referral patients of dementia
+- Treatable causes of dementia - thyroid disorders, B-12
+duration of
+D level
+• Lab investigations- CBC, liver function tests, biochemistry,
+• Referrals for MRI/CT
+hemogram, lipd profile, vit D levels, TFT, VDRL, retrovirus
+• Initiation of treatment/drugs; treatment for co-morbid
+• Encourage healthy lifestyle
+• Seizures
+• Upward referral linkages with tertiary care and
+• Assess for palliative care
+• Recent head
+downward referral with PHC.
+• Learn and share facts about dementia to provide
+injury
+• Follow-up of difficult patients under the guidance of
+ongoing clinical support and supervision
+higher centre.
+MEDICATIONS RECOMMENDED FOR USE FOR ALZHIEMERS DEMENTIA
+FOR COGNITION
+out of context
+brief jerks tongue bite, drooling (usually<5 mins) MEDICAL EMERGENCY
+PRIMARY HEALTH CENTRE (MEDICAL OFFICER) REASONS FOR REFERRAL DISTRICT HOSPITALS
+• Clinical diagnosis of epilepsy: detailed history from an eyewitness (centres with specialists like • Careful evaluation of all
+• Differentiate between provoked seizures and epilepsy (provoked due to fever, paediatrician, referral patients, provide
+acute CNS insult, antibiotics, and metabolic causes) neurologist) specialized management
+• Laboratory investigations: CBC, liver function tests, routine biochemistry,
+• Basic management of co-morbidities (behaviour, cognition, reproductive health, services for persons with
+• Vomiting
+bone health) epilepsy or upon referral
+• Altered Sensorium
+• Alert to signs of abuse and neglect from PHC/UPHC
+• Severe Giddiness
+• Maintain upward referrals with paediatrician/physician at DH
+• Loss of function of body
+AED– BROAD SPECTRUM (GENERALIZED SEIZURES) DOSE (MAINTENANCE: MG/D) ADVERSE EFFECTS
+5 MIN 30 MIN 60 MIN 2 IV drugs fail (Benzo + IV AED)
+FIRST ABCS TO BE DONE FROM WHEN YOU SEE PATIENT SIMULTANEOUSLY WITH MEDICATION
+Out of Hospital/home : Buccal/Intranasal IMDZ with acute repititive seizures/status (0.3-0.5 mg/kg) ICU
+IV Midazolam loading 0.2 mg/kg
+EMERGENCY ROOM
+onset persisting more than 1 week to with MR angiogram
+• Possibilities: Cerebral Venous Thrombosis, higher • Lumbar puncture
+Intra Cranial Space Occupying Lesion, centre • Refer to tertiary care
+Meningitis, Brain abscess centre
+CHRONIC TENSION HEADACHE Start Amitriptyline Brain imaging
+ATYPICAL MIGRAINE Analgesics for pain • CT/ MRI with MR angiogram or CT
+Management at Hemiplegia, visual Refer to higher angiogram if required
+district hospital impairment, centre with • Migraine prophylaxis after ruling out
+vertigo imaging facility stroke and other diseases
+TRIGEMINAL AUTONOMIC CEPHALGIAS Indomethacin Refer to
+Rapid onset peri orbital and temporal (25mg TID) for tertiary care
+pain with autonomic features 7 days centre
+CLUSTER HEADACHE, PAROXYSMAL HEMICRANIAS, SHORT Refer to Refer to
+LASTING UNILATERAL NEURALGIFORM PAIN WITH tertiary tertiary
+CONJUNCTIVAL INJECTION AND TEARING SYNDOME (SUNCT) care centre care centre
+• First or worst • Headache with fever, change in • Rapid onset with strenuous exercise REASONS FOR REFERRAL
+headache of the personality, mental status, level of • Sudden onset (maximal intensity
+patient’s life consciousness occurs within seconds to minutes, • Non responding
+Angiogram, Stroke unit Intravenous UFH /
+Surgery,
+clipping/ admission and subcutaneous Antibiotics/
+radiation,
+coiling of neurosurgery for heparin/LMWH antivirals
+hemorrhage
+with herniation
+INDICATIONS FOR ADMISSION CRITERIA FOR DISCHARGE FOLLOW UP OF HEADACHE PATIENTS
+• Patient with unrelenting • Primary headache disorders- CAUSES OF HEADACHE TREATMENT OF HEADACHE
+headache symptomatically improved severe
+or hypothermia(< 36.5°C) • Inj Steroids
+Establish IV access-urgent blood for hemogram/sugar/electrolytes/malaria testing-peripheral smear/rapid CRITERIA FOR
+antigen detection REFERRAL
+Altered
+Correct hypoglycemia (blood sugar 50 mg/dl) with IV 100ml of 25% dextrose solution
+When IV access not available-intra nasal or buccal Midazolam 0.2 mg/kg /intra rectal Diazepam 0.3-0.4 mg/kg and ICU
+management are
+Urgent referral to higher centres with intensive care facilities required.
+AT SECONDARY CARE LEVEL( TALUK, DISTRICT) HEADQUARTERS HOSPITAL
+ESSENTIAL DESIRABLE
+In addition to all the steps given above :
+Quinine 20 mg/kg bolus
+mass lesions/herniations.
+• Urgent referral to higher centres with Intensive
+Emergency CT/referral to centre with 24 hour CT facilities care facilities
+CRITERIA FOR REFERRAL
+• Altered sensorium/seizures/focal deficits/hemodynamic instability –where imaging and ICU management are required.
+• If no definite diagnosis achieved after preliminary investigations
+AT TERTIARY CARE HOSPITALS-SELECTED DISTRICT HOSPITALS/MEDICAL COLLEGES
+• Neuroimaging-MRI/CT with contrast to rule out abscess/herniations.
+If abscess-emergency neurosurgical consultation for favour of aspiration –open/stereotactic
+• Blood cultures-aerobic/anaerobic
+• CSF analysis-biocehmistry/cytology/gram staining/culture-bacterial , AFB and fungal/viral PCR/TB-PCR/fungal antigen
+COMPLICATIONS
+Raised ICP SIADH Vasculitis Hydrocephalus
+*If uncomplicated-back referral to Secondary care centre for completing treatment regimen/monitoring.
+CRITERIA FOR DISCHARGE
+Afebrile,hemodynamically stable,seizure Diagnosis and treatment plan made and Continuation of treatment with monitoring can
+• Determine time of symptom onset or last known normal, and obtain family • Blood Sugar
+contact information, preferably a cell phone • Lipids
+• Triage and RAPID TRANSFER of patient to nearest district hospital with CT • Renal parameter
+Scan facility or Stroke center with facility for thrombolysis
+• Referal hospital to be notified to handle the referred patient with stroke
+ISCHEMIC: * HAEMORRHAGIC:
+· Medical and Nursing staff : control of blood pressure; control of diabetes; swallow assessment; DVT prophylaxis; antiplatelet drugs
+· Rehabilitation staff:
+» Acute phase: basic bed mobility, transfer techniques, communication training, prevention of complications
+» Subacute and chronic phase: mobility, gait and balance training, training of activities of daily living (grooming, eating, dressing etc), bowel/bladder
+training, perceptual and cognitive rehabilitation, provision of assistive devices.
+• Measurement of • Urine albumin at one time & not > 3 times a week) and refer patient with Hb < 7g% to higher
+abdominal girth • Optional USG for fetal centre
+and Symphysiofundal growth and liquor • Refer to higher centre if any discrepancy between fundal height and period of
+Height gestation
+HIGH RISK PREGNANCY
+• Passing lesser amounts of urine and/ or burning sensation during
+• Malpresentation at term
+hospital/medical college
+micturition
+• Previous uterine surgery
+Adolescents Women of Reproductive Age Age > 40 years
+Refer to
+Higher centre R/o pregnancy*
+INVESTIGATIONS Any Refer to higher
+Supportive
+• Hemoglobin
+• CBC with peripheral smear If no relief, CANCER
+• BT / CT Refer to higher centre
+If no relief or recurrence Patient having:
+• ABO and Rh typing
+Refer to higher centre - Obesity
+• Thyroid function test
+- Diabetes
+Uterine Ovarian Internal Iliac artery ligation 1 The WOMAN trial, The Lancet, 2017
+• Hysterectomy 2 WHO update on Tranexamic Acid, 2017
+Timely Referral to a higher centre must be considered if facilities for blood transfusion or exploration and surgical intervention are not available.
+Patient must be transported with I/V fluids containing oxytocin on flow and preferably with uterine/vaginal tamponade in situ.
+• Aortic compression may be used as a short time measure to reduce blood loss while awaiting definitive steps.
+All patients need to be admitted.
+If any of the following signs are present, the child should be referred to tertiary care facility with PICU and facilities for mechanical ventilation:
+• Glasgow Coma Scale < 8 • Abnormal breathing pattern • Shock not responding to fluid bolus • Decerebrate or decorticate posturing
+• Seizures persisting despite benzodiazepine and phenytoin
+• Initial bolus of Mannitol(0.25 g/kg), then 0.25 g/kg q 6 h as per requirement, up to 48 1mg/kg/min)
+hours. If seizures still persist:
+• In the presence of hypotension, hypovolemia, and renal failure: hypertonic (3%) saline Refractory status: Transfer to PICU -> midazolam infusion
+(preferable to mannitol) 0.1–1 mL/kg/hr by infusion; serum sodium to be targeted to (1-18 microgram/kg/min)
+145-155 meq/L If ICU facilities not available: sodium valproate (20 mg/kg) or
+ACUTE DIARRHEA
+ICD-10-R19.7
+ASK FOR SKIN PINCH TEST REFER TO HOSPITAL
+• Duration • Locate the area on the child’s • Severe malnutrition/ HIV
+• Blood in stool abdomen halfway between the • Severe dehydration
+d) Skin pinch - goes back very slowly d) Skin pinch - goes back slowly
+NO DEHYDRATION: PLAN A SOME DEHYDRATION: PLAN B SEVERE DEHYDRATION: PLAN C
+• Fluids • Manage in clinic /daycare facility with recommended • Urgent referral to hospital
+• Give extra fluids (as much as child amount of ORS (75ml /kg) over 4 hour period • Mother to continue rehydration by giving
+will take) until diarrhea stops. • If weight is not known frequent sips of ORS during transport or use
+sweetened tea & coffee, other consciousness and recognize early shock
+• Appropriate feeding practices
+medicinal teas / infusions. • Refer for hospitalization
+• Vaccination as per IAP guidelines
+• Zinc supplement (Zinc sulphate/ • If prevalance of cholera –
+WHEN CONSIDERING ALTERNATIVE DIAGNOSIS OF dehydration child appears relatively less ill /
+• Follow up in 5 days if no improvement PERSISTENT DIARRHEA AND DYSENTRY more ill respectively and needs to be
+referred for hospitalization
+DISCHARGE CRITERIA
+• Suffcient rehydration (indicated by wt gain
+B) Treat Non intestinal such as UTI / Otitis Media Metronidazole 10mg/kg/dose 8 hourly x 7
+• Follow up in 5 days days (10 days in severe cases)
+• Refer to hospital (See box) • Refer to hospital (See box)
+REFERENCES
+1. IMCI (WHO) module on Diarrhea 2014.
+ASSESSMENT
+warning signs warning signs dengue
+TREATMENT OF PROBABLE DENGUE SEVERE REASONS FOR REFERRAL
+DENGUE
+WITHOUT WARNING SIGNS
+Look for anemia, acidosis,
+myocardial dysfunction and
+In case of shock, start bolus and arrange for urgent referral with continuous monitoring
+treat accordingly
+by a health professional to facilities with a PICU.
+STEP1 STEP2 STEP3 STEP4 STEP5
+INITIAL ASSESSMENT AND CONSIDER HOSPITALIZATION CONSIDER REFERRAL TO
+STABILIZATION FOR OBSERVATION/ TERTIARY CARE CENTRE EMPIRIC MANAGEMENT CONSIDER DISCHARGE WHEN
+MANAGEMENT IN
+Manage urgent issues • All neonates (after appropriate • Consider based on • Afebrile > 48 hours or
+Cold/ Rapid or
+or without rashes/ Chest
+bluish shallow Stridor Prior hospitalisation
+pneumonia/ in drawing
+peripheries breathing
+ml NS or 5% dextrose at 1 ml/hr will give 0.1
+microgram/kg/min Start Inj Adrenaline infusion
+@0.1 microgram/kg/min and refer to higher centre
+#For severe acute malnutrition – consider SAM STW
+#For suspected Dengue follow Dengue Fever STW
+• No facility for continuous • Hepatomegaly or basilar crept ventilation
+monitoring. • Congestive heart failure- Dobutamine / Milrinone
+• Before referral counsel the parents If it is suspected be careful in giving fluid bolus infusion and Furosemide
+and inform referring facility • Infections on other sites- explore and treat accordingly
+• Seizures HOME TREATMENT
+(thinness)
+Hospitalize
+Inter-current infections:
+• Pneumonia
+HYPOGLYCEMIA and IVF
+(RBS <54mg/dL)
+Transfer to intensive care Unconscious: 5 ml/kg of 10% Dextrose IV
+facility to manage shock
+NO IMPROVEMENT treat as shock
+SEVERE and IVF
+DEHYDRATION
+facility to manage shock NO IMPROVEMENT treat as shock
+ELECTROLYTE Facilities for supportive
+distress with close monitoring and hy. Furosemide (1 mg/kg) at start of transfusion
+investigations and IVF
+B. REHABILITATION PHASE (Transfer to NRC when child meets criteria for discharge* & accepts home available foods)
+FEEDING ELECTROLYTES VITAMINS
+Place of treatment: Facilities for supportive monitoring Place of treatment: Facilities for supportive Place of treatment: Nutritional
+b. Below 6 months: same as above with return to exclusive c. Iron: 3 mg/kg/day once weight gain iu if food not fortified
+breastfeeding where ever possible has started orally for 6 weeks b. Vitamin D, A, B Complex: RDA
+*CRITERIA FOR DISCHARGE FROM HOSPITAL TO OUTPATIENT CARE: Clinically well and alert; no or resolving medical complications; no or resolving oedema (if present); satisfactory oral intake
+has a good appetite (taking at least 75% of target calorie intake of 150- 200 kcal/kg/day & 0-6 months old have weight gain of 3-5 gm/kg/day for three days).
+PRIMARY FAILURE OF TREATMENT: (a.) Failure to regain appetite by day 4 (b.) Failure to lose oedema by day 4 (c.) Oedema still present Day 10 (d.) Failure to gain at least 5g/Kg/day for 3
+antibiotics, arrange transport and inform
+film (desirable).
+to the referral centre.
+INVESTIGATIONS TREATMENT COMPLICATIONS AND THEIR
+TREATMENT
+CARE IF
+• Recurrent failed
+SECONDARY CARE
+attempts at treatment
+• Treatment of withdrawal symptoms
+• Closer monitoring and nursing care
+• Treatment of additional psychiatric disorder or substance use disorder
+TERTIARY CARE
+• Treatment of delirium tremens
+• R/ o head injury, hepatic encephalopathy, Wernicke’s encephalopathy
+• Major medical • Management in ICU setting when indicated
+TERTIARY problems
+• Consult with other medical specialists (like gastroenterology or medicine for
+CARE IF • Additional substance
+hematemesis).
+they can make changes in their alcohol use and lifestyle
+• Develop strategies to deal with them effectively
+INDICATIONS FOR ADMISSION
+H/o withdrawal seizures/ delirium Co-morbid significant medical
+Failure of outpatient treatment
+cleaning, checking, ordering etc.)
+PRIMARY CARE LEVEL SECONDARY CARE LEVEL TERTIARY CENTRE (MEDICAL COLLEGE,
+(DISTRICT HOSPITAL) REGIONAL MEDICAL CENTRE, PSYCHIATRIC
+Psychoeducation HOSPITAL)
+• Reassurance • Review diagnosis and treatment
+• Explain symptoms are of anxiety/ fear and mimic history if there is no improvement • Evaluate reasons for treatment resistance like
+improvement in another 4-6 weeks, refer to a
+CBT.
+specialist.
+• If response to medications is poor or
+• If referral to tertiary centre is not
+• Severe and unbearable anxiety: Diazepam (5 -10
+unsatisfactory:
+• Escitalopram to be continued for at least 1-2 years
+personality disorders)
+“tertiary care” at the secondary
+after remission
+• Pharmacological augmenting strategies if
+(time-out) – Unfair comparison
+– Encourage age appropriate responsibilities – Yielding to unreasonable demands
+REASONS FOR REFERRAL
+Severe, complicated presentation Lack of response to treatment Severe aggression Highly dysfunctional family Alcohol and substance abuse
+SECONDARY CARE (DISTRICT HOSPITAL) TERTIARY CARE (MEDICAL COLLEGE / REGIONAL REFERRAL CENTRE)
+• Review and reassess diagnosis (clinical evaluation • Evaluate and manage severe behavior disorders – severe ADHD, ODD, and CD, if necessary on
+using Rutter’s multi-axial system) and all the short-term inpatient basis
+• Inform adverse effects: behavioral activation (marked restlessness and REASONS FOR
+• Severe symptoms
+irritability), onset of hypomanic symptoms, and worsening of suicidal ideas. REFERRAL
+• Complicated picture, or features of
+Stop drug if they are troublesome
+• No response to interventions in 4-6 weeks
+severe anxiety attacks or panic attacks - Clonazepam 0.25- 1 mg /day)
+SECONDARY CARE (DISTRICT HOSPITAL) TERTIARY CARE (MEDICAL COLLEGE / REGIONAL REFERRAL
+• Review and reassess diagnosis through detailed clinical examination using Rutter’s CENTRE)
+multi-axial system • Thorough diagnostic evaluation
+simple terms, and suggest ways by which school can help) • Appropriate psycho-social steps if there is abuse,
+• Recognize and manage less common problems such as obsessive compulsive maltreatment or neglect
+disorder, psychoses and bipolar disorders • Neurology referral in suspected cases of epilepsy and
+• Manage adolescents with mild / moderate suicidal risk organicity
+KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES
+• Ask mother to estimate the (club-foot) or unusual facial appearance and care being given
+mental age of child • Motor abnormalities (stiffness / spasticity or EMOTIONAL PROBLEMS: to the child,
+• Ascertain if delay is global (all weakness of limbs, unsteady gait) • Excessive crying • Past consultations and
+milestones) or restricted to one • Any other problems (heart murmurs, • Irritability treatment
+area (motor or speech) organomegaly) • Shyness and fears educational history
+FOR • Suspected SLD
+• Definite family history of
+REFERRAL • Genetic counselling
+developmental problems (h/o similar
+• Speech therapy or physiotherapy
+problem in the sibling)
+SECONDARY CARE (DISTRICT HOSPITAL)
+• Psychological testing for ID, SLD and diagnosis of ASD
+• Basic management of ASD – home-based parent-mediated training in social, communicative, and self-help skills
+• Appropriate management of behavior problems with medication / psychosocial or behavioral intervention (see relevant STW’s)
+• Help parents access relevant services such as District Early intervention centres (DEIC’s), parent organizations, and benefits
+TERTIARY CARE (MEDICAL COLLEGE / REGIONAL REFERRAL CENTRE)
+• Evaluate and manage children with severe IDD, ASD, multiple disabilities, and those with severe comorbid disorders such as ADHD, aggression,
+bipolar disorder, and psychotic disorders through multi-disciplinary approach
+• Validate the problems and ensure frequent follow-up weeks, then continue treatment for 6 to 9
+• If no improvement in 4 to 6 weeks, consider pharmacotherapy months and taper and stop
+REFERRAL TO SECONDARY CARE BROAD MANAGEMENT PLANS AT SECONDARY CARE
+• Difficulty in making diagnosis • Selective Serotonin Reuptake Inhibiters (SSRI) are • Confirm Diagnosis and Suicide risk
+• No improvement after 4 to 6 usually first choice (watch for GI bleed and drug assessment
+• Suicidal risk assessment • Watch for risk of overdose with TCA (Amitriptyline / Problem Solving Therapy
+Imipramine) and Mirtazapine • Add on Yoga Therapy / Meditation
+REFERRAL TO TERTIARY CARE SPECIAL POPULATION AT TERTIARY CARE
+• No improvement in 2nd • Pregnancy / Lactation period - • Reconfirm Diagnosis
+line treatment Pre Conception counselling and • Assess other psychiatric comorbidities
+PRIMARY CARE LEVEL
+WELLNESS CENTERS PHC
+Identify, educate and refer to PHC INITIATE TREATMENT: FOLLOW UP: REASONS FOR REFERRAL TO TALUK / DISTRICT LEVEL:
+If immediate threat to self/ others, • T. Risperidone • 2 weeks after initial contact: Check for changes • Diagnostic confusion / suspicion of
+refer to Taluk / District center 2mg HSx1 week f/b in symptoms and adverse effects (excess sleep, organic condition
+continued poor outcomes effects of with wellness center for ensuring continuity of sexual dysfunction
+medications care
+SECONDARY CARE (TALUK/DISTRICT HOSPITALS) #
+INDICATION Intolerance Poor
+Diagnostic Poor response Comorbid Challenging Rehabilitation
+FOR REFERRAL confusion to Risperidone to adherence to conditions situations needs Pregnancy
+FROM PHC Risperidone treatment
+MANAGEMENT Clarify Positive symptoms: Follow • Assessment • Depression/ • Suicidality: • Assess disability & counsel • Proactively
+addressing
+depression/ anxiety ment • Substance of expressed emotions and relevant
+referral issues
+and extrapyramidal • Consider use: comorbidity; attitudes & behaviors • Educate
+* Watch for
+over-protected primary care (see SUD -Verbal cognitive & social-skill risk of
+increase
+• Consider for assertive module) de-escalation deficits relapse &
+serum levels
+less-sedating follow up • -IV sedation, - Address vocational/ risk of
+adding SSRIs* l disabilities: inpatient care involving governmental/ the
+Behavioral non-governmental offspring
+TERTIARY CARE CENTERS
+INTERVENTION CONTEXT IN WHICH USEFUL
+Referral to tertiary care if
+Psychoeducation Poor adherence; high family expressed emotions
+Family therapy High family expressed emotions; family discord
+mental status examination,
+diagnostic psychometry, brain CT Vocational rehabilitation and Poor occupational functioning, challenges in
+Scan or MRI, neurology consultation supported education studying or getting / pursuing gainful occupation
+and urine toxicology screen Day care with interventions including Negative symptoms, poor socio-occupational
+vocational training, recreational functioning, combination of other symptoms
+the most common reason for
+SOMATIZATION satisfied with repeated
+consultation with health
+reassurance
+DISORDER/ professionals
+∙ Explain that onset of medication effect will take 2-3 weeks
+∙ Validate the somatic symptoms
+∙ Advise to engage in routine activities, physical exercise and relaxation SECONDARY CARE
+techniques like deep breathing ∙ Investigations – to rule out any medical illnesses that
+∙ Discuss with family members that the symptom, distress and might explain the symptoms
+(Venlafaxine 75 – 150 mg, Duloxetine 30- 60 mg)
+∙ Combination of two psychotropic medications (might be
+TERTIARY CARE required if poor response to single medication)
+∙ Inpatient care if needed ∙ Brief counselling
+∙ Combination of two psychotropic medications (when required) ∙ Psycho education – focusing on relationship between
+∙ Collaborative approach – involve Physician, Neurology team and Pain
+3. Needing intense counselling/ TERTIARY
+Clinic referral (where indicated)
+psychotherapy CARE IF
+∙ Vocational rehabilitation if needed
+respiratory infection, diarrhoea, myalgia, X5 days with food
+• Respiratory rate ≥30/ min
+breathlessness Refer to higher centre for • If asthma is suspected refer to asthma STW
+• Low BP (DBP ≤60 mm Hg or SBP ≤90 mm Hg)
+diagnosis, notification and treatment.
+OUT-PATIENT BASED CARE OF CAP (CRB-65 SCORE 0-1)
+INPATIENT MANAGEMENT OF CAP
+ANTIBIOTIC THERAPY IN THE HOSPITALIZED NON-ICU SETTING
+a. Single agent IV β-lactam
+b. If suspected atypical pathogens, other end organ disease, diabetes, malignancy,
+grams TID ) + ORAL macrolide (Tab Azithromycin 500 mg PO OD/ Tab
+Clarithromycin 500 mg PO BD)
+ANTIBIOTIC THERAPY IN THE HOSPITALIZED ICU SETTING
+i. Patients withoutr isk factors for Pseudomonas aeruginosa: Manage as above
+ii. Suspected P. aeruginosa (diabetes, chronic lung disease like bronchiectasis,
+through face mask at 4-6 litres per minute during shift
+2. If the patient is drowsy, has copious secretions, consider
+calling for help from the SUB-DISTRICT/ DISTRICT hospital
+for endotracheal intubation and shifting on a transport
+ventilator
+Accepting orally, Afebrile and Hemodynamically stable for a
+period of at least 48 h
+REFERRAL TO A HIGHER CENTRE : CLINICAL CRITERIA
+1. Frank hemoptysis and /or Signs of respiratory failure [listed
+under in the history and evaluation sections]
+bradycardia (heart rate <60 bpm) – immediately
+• Continue additional inhaler doses as needed
+refer to higher centre with ICU facility
+• Oral prednisolone 0.5 mg/ kg daily for five days
+• Schedule follow-up outpatient visit at one week
+ipratropium (1.25 mg/ 0.5 mg),
+repeated as needed at
+20-minute interval RED FLAG SIGNS FOR PEOPLE HAVING EXCERBATION ADMISSION CRITERIA
+• Amoxycillin 500 mg TDS/ • Altered sensorium 1. Severe symptoms; sudden worsening of
+resting dyspnea,
+diabetes, renal or liver failure) failure, newly occurring arrhythmias, etc.)
+SEVERE EXACERBATION
+Treatment as under Mild Refer to higher centre for further management, DISCHARGE CRITERIA
+Exacerbation and ensure continued supplemental oxygen and 1. Normalization of clinical and laboratory
++ nebulization during transfer data to pre-admission levels
+Supplement oxygen with target 2. Patient able to follow maintenance therapy
+spO2 of 92% (if spO2 monetoring SCHEDULE FOLLOW UP VISIT ONE WEEK AFTER DISCHARGE 3. Completion of acute medications
+LMWH
+No relief OR Need for mechanical ventilation OR life threatening features:
+Stabilize CAB, transfer to higher center
+ABBREVIATIONS
+• LRTI : Lower Respiratory Tract Infection • SABA : Short Acting Beta Agonist • CAP: Community Acquired Pneumonia
+As AUR is an acute emergency, no investigation is required before catheterization to relieve symptoms. The volume of urine
+drained should be documented.
+DESIRABLE OPTIONAL (ONLY BY SPECIALISTS)
+CBC, S. Glucose,S. Creatinine and Electrolytes, USG KUB Urine NOT TO BE DONE ROUTINELY
+analysis& Urine culture of the drained urine • Cystoscopy,CT / MRI,RGU + MCU,Urodynamic studies
+Urinary/ peri anal Infection symptoms T.W.O.C catheterization
+Treat the cause Surgery
+Succeeds Fails INDICATIONS FOR HOSPITALIZATION
+Trial without catheter
+• Patients of AUR with
+PHC/CHC
+• History and Physical examination( PE)
+• Hormonal assay and Testicular biopsy
+surgeon available.
+techniques, Cryopreservation and sperm banking
+• For further evaluation refer to district/ tertiary hospital.
+• Advanced ART: IVF-ET/IVF ICSI
+TREATMENT ALGORITHM
+EDO: Ejaculatory Duct Obstruction TRUS: Trans Rectal Ultrasonography SV & ED: Seminal Vesicle & Ejaculatory AID: Artificial Insemination Donor
+CABVD: Congenital Absence of Bilateral Vas PESA: Percutaneous Epididymal Duct ICSI: Intra Cytoplasmic Sperm Injection
+deferens Sperm Aspiration TURED: Trans Urethral Resection of IVF-ET: Invitro Fertiliztion - Embryo Transfer
+VVA: Vaso Vasostomy ASA: Anti Sperm Antibodies Ejaculatory Duct GUTB: Genito Urinary Tuberculosis
+October/
+Warning signs for
+∙ Increase daily fluid Analgesics Flank Pain,
+immediate referral
+intake to ensure a Hydration Hematuria
+∙ Anuria
+HIGHER
+CENTRE
+Department of Health Research
+strategies Potaasium Nitrate
+• Management of sexual and ejaculatory dysfunction
+• O/E tender enlarged testis, pain (More common in REFER URGENTLY FOR
+increases on elevating testis adolescents)
+ATTEMPT EXPERT CONSULTATION
+• Severe pain
+• Manual detorsion if patient
+• Scrotal USG
+• Solid testicular swelling is felt
+(Testicular Tumor) EXPERT CONSULTATION
+• Serum tumor markers
+INVESTIGATIONS
+Dr. Surjit Singh, PGIMER, Chandigarh Member
+Dr. Kuldeep Singh, AIIMS, Jodhpur Member
+Dr. Himanshu Chaturvedi, Balrampur Hospital, LKO Member
+Dr. Shinjini Bhatnagar, THSTI, Faridabad Member
+UROLOGY
+Dr. Jeyaraj Pandiyan, CMC, Ludhiana Chair
+Dr. Manjari Tripathi, AIIMS,New Delhi Co-Chair
+Dr. Salil Gupta, R & R Hospital, New Delhi Member
+Dr. Shefali Gulati, AIIMS,New Delhi Member
+Dr. Sylaja PN, SCTIMST, Trivandrum Member
+Dr. Vivek Nambiar, AIMS, Kochi Member
+Dr. Karamvir Goyal, Ludhiana Member
+Dr. P K Misra, Lucknow District Hospital Member
+Dr. Sapna Erat Sreedharan, SCTIMST, Trivandrum Member
+NEPHROLOGY
+Dr. Arpana Iyengar, St John’s Medical College, Bangalore Member
+Dr. Vijay Kher, Medanta, Gurgaon Member
+Dr. Gopesh Modi, Samarpan Noble Hospital, Bhopal Member
+Dr. Swaranjeet Kaur Gill, Bathinda Member
+Dr. Anant Kumar Jha, Civil Surgeon, Godda Member
+Dr. Vikram Singh, Dehradun Member
+Dr. Ranjeet Nair, R&R Army Hospital, New Delhi Member
+Dr. Vivek Kumar, PGIMER, Chandigarh Member
+Dr. Vishal Golay, Anandalok Hospital, Siliguri Member
+Dr. Mukta Mantan, MAMC, New Delhi Member
+Dr. Natarajan Ramakrishnan Member
+Dr. A Ramesh, St John’s Medical College, Bangalore Member
+Dr. Harpreet Kochar, Private Practice, Greater Noida Member
+Col Dr. B. K. Prasad, Command Hospital, Lucknow Member
+Dr. Anuja Bhargava, Ira Medical College, Lucknow Member
+Dr. Prem Sagar, AIIMS Delhi Member
+Dr. Uma Mohan, St John’s Medical College, Bengalluru Member
+Dr. DJ Christopher, CMC, Vellore Member
+Dr. Deepak Talwar, Metro Hospital, Noida Member
+PSYCHIATRY
+Dr. BN Gangadhar, Director, NIMHANS Member

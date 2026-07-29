@@ -1,0 +1,20 @@
+{
+  "id": "74764715",
+  "timestamp": "2026-07-21T21:59:09.595505",
+  "triage_level": "routine",
+  "symptoms": [
+    "I have L4 Biscubalge."
+  ],
+  "emergency_flags": [],
+  "recommendation_summary": "ROUTINE: Your symptoms (I have L4 Biscubalge.) do not appear to require immediate emergency care.\n\nRECOMMENDED ACTION:\n1. Rest and stay hydrated\n2. Monitor your symptoms over the next 24-48 hours\n3. I",
+  "evidence_sources": [
+    "ICMR_STW_Manual_Volume1",
+    "NHM_Emergency_Care_District_Hospital",
+    "WHO_Emergency_Treatment_Protocol",
+    "WHO_EWAR_Emergencies",
+    "AIIMS_NITI_Emergency_Care_Study"
+  ],
+  "num_nodes": 9,
+  "num_edges": 8,
+  "visualization_path": "knowledge_graph_data/triage_graph_74764715.html"
+}

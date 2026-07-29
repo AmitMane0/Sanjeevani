@@ -1,0 +1,125 @@
+======================================================================
+  Topic: Diarrhea
+======================================================================
+  Source Document: Paediatrics STWs - Diarrhea Management
+  Source: ICMR
+  Document URL: https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952338_paediatrics_diarrhea.pdf
+  Keywords: diarrhea, diarrhoea, dysentery, dehydration, ORS, oral rehydration, gastroenteritis, watery stool
+  Extracted: 2026-07-21 07:22:35
+======================================================================
+
+Ministry of Health and Family Welfare, Government of India
+Standard Treatment Workflow (STW) for the Management of
+ACUTE DIARRHEA
+ICD-10-R19.7
+ASK FOR SKIN PINCH TEST REFER TO HOSPITAL
+• Duration • Locate the area on the child’s • Severe malnutrition/ HIV
+• Blood in stool abdomen halfway between the • Severe dehydration
+• Vomiting, fever, cough, recent umbilicus and the side of the • Hypernatremic (Na >145mmol/L)
+measles, HIV status (if abdomen. / hyponatremic dehydration (Na
+known) • Use thumb and first finger to pinch <135 mmol/L)
+DIARRHEA IS
+• Immunization status and pre and not finger tips. • Dysentery with age <1 yr/ measles
+• >3 loose or watery
+illness feeding practices • The fold of the skin should be in a line in past 6 weeks/ dehydration/
+stools/ day
+• Fluids/ food/ drugs and other up and down the child’s body. sick
+• Acute Diarrhea
+remedies taken during illness • Firmly pick up all layers of the skin • Dysentery with no improvement
+<14 days
+and tissue under them. on antibiotics
+• Persistent diarrhea
+• Pinch the skin for one second and • Persistent diarrhea with
+>14 days
+EXAMINATION then release it. Look to see if the skin dehydration
+• Dysentery – blood
+• General condition of child
+pinch goes back: • Persistent diarrhea with serious
+in stools
+• Nutritional status (weight
+• Classify malnutrition if any
+• Slowly (skin stays up even for a months of age, or when there is
+• Signs of dehydration &
+brief instant) no improvement with treatment
+classify dehydration
+• Immediately (normal) over 5 days
+MANAGEMENT
+CLASSIFY DEHYDRATION
+2 of following: 2 of following:
+Not enough signs to a) Restless , irritable a) Lethargy / unconscious
+classify some or b) Sunken eyes b) Sunken eyes
+severe dehydration c) Drinks eagerly, thirsty c) Not able to drink/ drinking poorly
+d) Skin pinch - goes back very slowly d) Skin pinch - goes back slowly
+NO DEHYDRATION: PLAN A SOME DEHYDRATION: PLAN B SEVERE DEHYDRATION: PLAN C
+• Fluids • Manage in clinic /daycare facility with recommended • Urgent referral to hospital
+• Give extra fluids (as much as child amount of ORS (75ml /kg) over 4hour period • Mother to continue rehydration by giving
+will take) until diarrhea stops. • If weight is not known frequent sips of ORS during transport or
+• Use WHO ORS after each loose use NG tube when possible in patients with
+stool (in addition to usual fluid < 4 4 -11 12 -23 2 – 4 5-14 15 years poor drinking
+AGE
+(IV) FLUIDS IMMEDIATELY?
+200 - 400 - 600 - 800 - 1200 - 2200 -
+• On ORS packet check whether IN mL 400 600 800 1200 2200 4000
+200ml or 1 litre of clean water is
+needed • After 4 hours reassess the child, classify dehydration • Start IV fluid immediately
+• Frequent small sips with spoon or and select appropriate plan (A /B/C) • Ideal fluid is Ringer lactate solution / Normal
+cup. saline (DNS in malnourished)
+and clean water, unsweetened
+• Danger signs*
+fresh fruit juice and coconut water • If child can drink, give ORS by mouth while
+• Hygiene practices
+• Unsuitable fluids - carbonated the drip is set up
+INVESTIGATIONS
+• Counsel Mother/ Attender 12.5mg/kg 4 times a day x 3 days
+• Some dehydration:
+• Feeding advise • Associated vomitings –
+Preferable Tests- electrolytes
+• Infants on breast feed, to Ondanstetron 0.15 mg/kg/dose IV/oral in
+• Severe dehydration:
+continue more frequent breast addition to rehydration therapy
+Essential tests- CBC, electrolytes
+stool culture
+• Give age appropriate foods to • After 6 hours (infants) and 3 hours (older
+• Dysentery: (no response to antibiotic in 2
+>6 months old based on their patients) - evaluate for dehydration and
+days) Preferable test- stool culture & stool
+pre illness feeding pattern choose the appropriate plan (A, B, or C) to
+routine for trophozoites of Ameoba
+continue treatment
+• Persistent diarrhea:
+• Give ORS (about 5 ml/kg/hour) as soon as
+• Danger signs (return immediately) Preferable test- stool routine microscopy,
+the child can drink: usually after 3-4 hours
+• Passing many watery stools urine routine microscopy, urine culture ,
+(infants) or 1-2 hours (children)
+• Repeated vomitings / very thirsty sepsis screen
+• Develops fever / blood in stools
+• In hypernatremic and hyponatremic
+WHEN CONSIDERING ALTERNATIVE DIAGNOSIS OF dehydration child appears relatively less ill /
+PERSISTENT DIARRHEA AND DYSENTRY more ill respectively and needs to be
+• Follow up in 5 days if no improvement
+referred for hospitalization
+DISCHARGE CRITERIA
+• Suffcient rehydration (indicated by wt gain
+PERSISTENT DIARRHEA
+• Appropriate fluids to prevent or treat dehydration &/or clinical status)
+• Nutrition: • IV fluids no longer needed
+• If breastfeeding, give more frequent, longer breastfeeds, day and night. • Oral intake = / > losses
+• For other foods, follow feeding recommendations for the child’s age: give
+small, frequent meals (at least 6 times a day), and avoid very sweet foods or
+DYSENTERY
+drinks.
+• Treat dehydration according to assessment.
+• Zinc for 14 days
+• Ciprofloxacin 15mg/kg twice a day and
+A) Intestinal infection:
+• No improvement → Cefixime 10 mg//kg/d, 2
+• If blood in stool: Treat like dysentery
+div doses. Reassess after 2 days. If better
+• If stool routine suggestive of Amoebiasis: Treat for it
+• Refer to hospital (See box) • Refer to hospital (See box)
+REFERENCES
+1. IMCI (WHO) module on Diarrhea 2014.
+2. WHO Treatment for Diarrhea - A manual for physicians and other senior health workers 2005.
+3. WHO GLOBAL TASK FORCE ON CHOLERA CONTROL 2010.
+KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES

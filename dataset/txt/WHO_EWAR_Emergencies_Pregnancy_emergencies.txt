@@ -1,0 +1,361 @@
+======================================================================
+  Topic: Pregnancy emergencies
+======================================================================
+  Source Document: Early Warning Alert and Response in Emergencies (EWAR)
+  Source: WHO
+  Document URL: https://applications.emro.who.int/docs/EMRPUB_2018_20364_EN.pdf
+  Keywords: pregnancy emergency, eclampsia, preeclampsia, haemorrhage, abortion, ectopic, ante partum, post partum, obstetric emergency, labor
+  Extracted: 2026-07-21 07:24:53
+======================================================================
+
+Reporting site staff questionnaire 70
+Clinician questionnaire 81
+Central laboratory questionnaire 88
+Peripheral laboratory questionnaire 97
+Health partner (supporting EWARN) questionnaire 107
+Community questionnaire 115
+Key informant interviews 157
+Document review 158
+Laboratory review 159
+Example calculations 160
+Evaluation checklist 169
+and any other data collection and reporting tools;
+· outbreak detection and response: alert notification, verification, and investigation forms,
+laboratory registers, and outbreak logbook/register;
+· laboratory: list of laboratory facilities, specimen referral and reporting forms, registers,
+laboratory standard operating procedures;
+· outputs (e.g. reports, epi bulletins, etc.);
+· documentation of previous training (e.g. training manuals, presentations, etc.);
+email, etc.) and will require advance planning.
+The following documents are required for the document review section (see Appendix 2):
+· at health facility-level: patient registers, laboratory registers and weekly reporting forms
+time period: 5 non-consecutive epi weeks from the evaluation period. Ensure epi
+weeks are the same for all materials
+· at district/governorate/central level: alert logbook, laboratory register, epi bulletins,
+outbreak investigation forms and database
+time period: entire evaluation period.
+or additional members participating in alert verification and outbreak
+investigation and response at central level, central level data manager,
+central public health laboratory technician or infectious disease specialist
+Questionnaires Technical lead and implementation, central level surveillance staff, rapid
+needed response team, data manager, central laboratory (see Appendix 1 for
+questionnaire templates)
+Data sources to Outbreak/alert log, alert investigation forms, central database, weekly
+review bulletins, laboratory registers
+Mid-level key informants include personnel supporting EWARN at the sub-central level,
+which may be state, region or district depending on the organization of the system. Table 3
+governorate-level surveillance officers), rapid response team leader and/
+investigation and response at the sub-central level, at least one laboratory
+technician or infectious disease specialist per state or region public health
+laboratory, at least one partner organization supporting health facilities
+that participates in EWARN per sub-central administrative unit
+Questionnaires Surveillance officer, rapid response team, peripheral laboratory, EWARN
+needed partners (see Appendix 1 for questionnaire templates)
+Data sources to Alert notification and verification forms (if available), outbreak/alert log,
+review alert investigation forms
+Field level data collection at the reporting site includes interviews with EWARN staff,
+partners supporting reporting sites, clinicians and laboratory personnel, community health
+workers (if applicable) and non-EWARN facilities (if applicable). Table 4 provides guidance on
+key informants to interview and documents to review at reporting sites. Criteria to consider
+Table 4. Field level data collection requirement
+Key informants EWARN focal points at all selected reporting sites, at least one health care
+to interview provider at all selected reporting sites, laboratory technician at all selected
+reporting sites (if applicable), at least one community health worker or
+leader in the catchment area of all selected reporting sites, at least one
+sub-central administrative unit in which an EWARN reporting site has been
+selected for evaluation
+Questionnaires Reporting site, clinician, peripheral laboratory, community, non-EWARN
+needed facilities (see Appendix 1 for questionnaire templates)
+Data sources to Patient registers, weekly reporting forms, laboratory registers
+review
+Community members and non-EWARN facilities in the same area as EWARN reporting sites
+§ motivators and barriers to implement including:
+- selection of priority conditions and consensus process
+- selection of sites, referral laboratory and criteria used
+- timeline for weekly reporting (epi week)
+- alert notification, verification, and investigation process
+transport and fuel requirements for system maintenance, operation (including
+specimen transport) and supervision
+laboratory capacity, including tests performed or referred
+cost of the system and source of funding;
+mechanism of IHR (2005) notification and any notifications over the preceding 12
+time from verification to implementation of control measures (Question F2)
+sites reporting by the weekly deadline (Question H).
+Laboratory review: Use the laboratory questionnaire in Appendix 1 to calculate the
+minimum key information per attribute listed below.
+· Simplicity:
+priority conditions that can be laboratory-confirmed
+method for reporting results of immediately notifiable conditions.
+· Data quality:
+use of standardized forms
+legibility of laboratory registers (Question 14a)
+completeness of laboratory registers (Question 14a)
+diagnostic tests for which standard operating procedures are available
+diagnostic tests for which quality control is performed
+§ specimens with date and place of specimen collection on form (Question 9a)
+§ specimens with all other data entries on form completed (Question 9a)
+§ specimens with receipt time at laboratory recorded (Question 9a).
+· Timeliness:
+samples expected to be analysed within 24 hours, within 48 hours
+time from specimen arrival at laboratory to results from referral laboratory
+26 Evaluation Protocol
+--- Page 29 ---
+time from specimen collection to arrival in laboratory (Questions 15a and 15b)
+time from specimen arrival at laboratory to testing (Questions 15a and 15b)
+time from testing until result reported to collection site (Questions 15a and 15b)
+time from specimen collection until results reported (Questions 15a and 15b).
+d. Non-EWARN health professionals
+e. Donors
+f. Laboratory facilities
+g. Other partners
+h. Other (specify):
+d. Transportation (specify): YES/NO
+e. Other (specify):
+36. What laboratories do the reporting sites you supervise use? (timeliness, data
+What is the process of finding out a positive or negative quality, usefulness)
+laboratory result for a suspected outbreak?
+IV. Weekly reporting
+37. Do you have the following resources to collect and report data Percentage of
+dissemination
+f. Laboratory facilities (acceptability)
+Question Indicator
+33. What is the process of finding out a positive or negative Percentage of
+laboratory result for a suspected outbreak? respondents who
+receive feedback on
+laboratory results
+(acceptability, data
+quality, usefulness)
+34. Is there a method to update cases in the register or data Percentage of
+collection form when you receive laboratory results? respondents who
+have systematic
+method to update
+complete rapid response team questionnaire)
+18. What is the process of finding out a positive or negative Percentage of
+(acceptability)
+19. Is there a method to update cases in the register or data Percentage of
+--- Page 90 ---
+Central laboratory questionnaire
+The laboratory questionnaire should be used to interview laboratory personnel at central
+level.
+An abridged questionnaire for lower levels is provided in the “Peripheral laboratory
+questionnaire” below.
+Name of agency/site/governorate:
+Name of interviewer:
+Date of interview (dd/mm/yy):
+Laboratory location: hospital Stand-alone laboratory
+I. General
+2. What are your primary responsibilities (Ask technician to
+explain his/her responsibilities, do not read responses aloud)?
+a. Laboratory sample collection
+b. Conducting laboratory tests on samples
+c. Recording of results of laboratory tests
+d. Laboratory quality control
+e. Laboratory administrative tasks
+f. Laboratory supervision
+g. Other laboratory-related duties (specify):
+h. Other non-laboratory related duties (specify):
+3. What days of the week is the laboratory open (Circle all that
+apply)?
+Sun Mon Tues Wed Thurs Fri Sat
+5. Is there any capacity for accepting samples after hours?
+YES/NO
+6. At this laboratory, which types of samples can be Priority conditions
+tested or which types of tests can be performed? that can be
+laboratory-confirmed
+(simplicity)
+7. At this laboratory, which types of samples or which Samples expected to
+tests are expected to be analysed within 24 hours? be analysed within
+24 hours
+Within 48 hours?
+(timeliness)
+8. Does the laboratory use a standardized reporting form for Use of standardized
+results? (Ask to see it to verify) YES/NO forms
+(data quality)
+iii. Cell phone
+iv. Landline
+v. In-person visit from laboratory personnel
+vi. Centralized database
+vii. Other (specify):
+b. Does the laboratory have a written policy for rapid
+notification of outbreak specimens (e.g. for measles,
+cholera)? YES/NO (Ask to see it to verify)
+9. From the prior material reviewed, choose 2 (two) immediately
+notifiable conditions (i.e. one case is an alert) for which the
+laboratory tests regularly. If only one immediately notifiable
+condition is tested regularly, then choose a second condition
+that requires more than one case to trigger an alert (e.g.
+No. of specimens for which receipt time Percentage of
+at the laboratory was recorded specimens with
+receipt time at
+laboratory recorded
+III. Referrals
+10. From the prior material received, choose 2 (two) immediately Time from specimen
+notifiable conditions for which the laboratory routinely refers arrival to results from
+to another laboratory for confirmation. What is the expected referral laboratory
+time from receipt of a sample at your laboratory until you get
+the results back from the referral laboratory?
+a. Test 1 (disease/ test/ days):
+/ / days
+11. Do you use a standardized referral form to transfer specimens Use of standardized
+to another laboratory? (Ask to see it to verify) YES/NO forms
+a. What is the system in place for tracking specimens from
+and diagnostic
+testing (stability)
+13. What is lacking in the laboratory for effective and efficient (stability)
+sample testing?
+14 IATA training and certification, https://www.iata.org/training/courses/Pages/dgr-initial-cat-3tcgp13.aspx
+V. Data quality
+14. Is there a specimen logbook? YES/NO
+14a. If yes, arbitrarily go to 10 different pages of the laboratory register
+from the last six months and review the following fields: name,
+source of specimen, test, result and dates for legibility and
+1 2 3 4 5 6 7 8 9 10
+Legibility (if all Legibility of
+fields legible give laboratory
+1, otherwise give registers
+Completeness Completeness
+(if all fields of laboratory
+complete give 1, registers
+otherwise give 0)
+subtracting C from D, and then subtracting A from D. Add all the results in each column
+E to H for the total days in each column. Finally, divide by 10 to get the average time for
+the laboratory for that type of sample.
+15a1. Entry for A. Date of B. Date C. Date test D. Date result
+specimen received by performed reported back
+collection at laboratory (dd/mm/yy) to collection
+(specimen name)
+collection site (dd/mm/yy) site
+Sample No. 6
+Sample No. 7
+samples for
+to arrival at days), C–B to collection result reported
+laboratory (in site (in days), (in days), D–A
+days), B–A D–C
+Sample No. 1
+15b1. Entry for A. Date of B. Date C. Date test D. Date result
+to arrival at C–B to collection result reported
+laboratory site (days), (days), D–A
+(days), B–A D–C
+Sample No. 5
+--- Page 99 ---
+xidneppA
+Peripheral laboratory questionnaire
+The laboratory questionnaire should be used to interview laboratory personnel at peripheral
+laboratories.
+Name/ID number of staff:
+Laboratory location:
+· Hospital Health post Health centre (clinic)
+· Mobile Other medical point
+laboratory-
+confirmed
+Within 48 hours? Within 48 hours
+9. From the prior material reviewed, choose 1 (one) or 2 (two)
+tests that are immediate priority conditions for which the
+laboratory tests regularly. If none, then include one that
+requires more than one case, such as malaria.
+For each, the specimens received on the date of
+--- Page 102 ---
+No. of specimens for which Percentage of
+receipt time at the laboratory specimens with
+was recorded receipt time at
+10. From the prior material received, choose 2 (two) immediately notifiable conditions for
+which the laboratory routinely refers to another laboratory for confirmation. What is the
+expected time from receipt of a sample at your laboratory until you get the results back
+from the referral laboratory? IF NONE referred, skip to question 10.
+a. Test 1 (disease/test/days): / / days
+b. Test 2 (disease/test/days): / / days
+11. Do you use a standardized referral form to transfer specimens to another laboratory? Ask
+to see it to verify. YES/NO
+a. What is the system in place for tracking specimens from collection to return of
+Trained and certified for / /
+shipping15 YES/NO (date trained)
+13. What is lacking in the laboratory for effective and efficient sample testing?
+15 IATA training and certification, https://www.iata.org/training/courses/Pages/dgr-initial-cat-3tcgp13.aspx
+100 Evaluation Protocol
+14a. If yes, arbitrarily go to 10 different pages of the laboratory register from the last six
+months and review the following fields: name, source of specimen, test, result and dates
+for legibility and completeness.
+from Column B, then subtracting Column B from C, then subtracting C from D, and then
+subtracting A from D. Add all the results in each column E to H for the total days in each
+column. Finally, divide by 10 to get the average time for the laboratory for that type of
+sample.
+days), B–A D-C
+to arrival at C–B reported to result reported
+laboratory collection site (days), D–A
+(days), B–A (days), D–C
+the spreadsheet: diagnostic tests for which SOPs are available (data quality) and diagnostic tests for
+which quality control is performed.)
+16. Enter all relevant tests performed in the laboratory (one test/line) and provide requested
+details for each test
+Possible answers (unless otherwise advised): 1.Yes; 2.Partial; 3.No; 4.Non applicable
+disease outbreaks detected by all systems)
+Overall predictive value positive (PVP)
+(No. of laboratory-confirmed alerts divided by total No. of alerts/
+rumours)
+Disease-specific PVP (indicate disease: )
+(No. of laboratory-confirmed alerts for disease divided by total No.
+of alerts for disease)
+Average time from alert notification to verification
+definition?
+For immediate reporting
+3.6 How are laboratory results used by Surveillance staff at all levels
+the surveillance system? Are changes
+Health facility-level staff X
+made to surveillance data based on
+laboratory results?
+Table A3.4. Acceptability
+Question Respondent ODR WS
+--- Page 152 ---
+Document/laboratory review
+· Obtain copies of relevant documents (patient registers, weekly forms, logbooks,
+database, etc.) via photocopies or pictures using smartphones; provide examples of
+desired registers or other documents to describe information you are trying to obtain.
+· Obtain hard copies of older health facility/laboratory registers, if time and logistics allow.
+· Plan additional time and logistics for transfer of documents – i.e. how to pick-up
+photocopies or have them delivered, how to scan large files and send via email, etc.
+· Percentage of alerts investigated within 48 hours (Question F2)
+· Percentage of sites reporting by the weekly deadline (Question H)
+Laboratory review
+Use the laboratory questionnaire (Appendix 1) to calculate the minimum key information
+per attribute listed below.
+Simplicity
+· Number of priority conditions that can be laboratory-confirmed
+Data quality
+· Average score for legibility of laboratory registers (Question 15a)
+· Average score for completeness of laboratory registers (Question 15a)
+· Number of diagnostic tests for which standard operating procedures are available
+· Number of diagnostic tests for which quality control is performed
+Percent with date and place of specimen collection on form (Question 7a)
+Percent with all other data entries on form completed (Question 7a)
+Percent with receipt time at laboratory recorded (Question 7a)
+--- Page 162 ---
+Timeliness
+· Average time from specimen collection to arrival in laboratory (Questions 16a and 16b)
+· Average time from specimen arrival at laboratory to testing (Questions 16a and 16b)
+· Average time from testing until result reported to collection site (Questions 16a and 16b)
+· Average time from specimen collection until results reported (Questions 16a and 16b)
+8. Predictive value positive (PVP) of alerts
+Example:
+· PVP = (No of laboratory-confirmed alerts)/(total number of alerts with results) = 5/8 ×
+100 = 63%
+63% of the alerts detected by the system are true outbreaks.
+lack of feedback and supervision
+high burden of work and/or competing priorities
+limited laboratory capacity
+Barriers to geographic remoteness
+participation
+poor data quality
+limited analysis and interpretation
+variability in reporting and frequency of laboratory confirmation
+inadequate training
+limited supplies, funding and logistical support
+an outbreak can be used to characterize the efficiency of the system. In emergencies, the
+ability to determine if outbreaks occurred may make determining PVP difficult as this
+requires laboratory confirmation, which might not be available.
+Priority diseases Diseases/conditions that have been identified to be of important/major
+public health concern.
+condition in the population under surveillance, and b) validation of the data collected by
+the system. Often, EWARN is the only surveillance system capturing data on priority health
+events during a humanitarian emergency and laboratories may not be functioning, therefore,
+sensitivity is difficult to assess if no “gold standard” data are available.
+Sensitivity of case definition Ability of the case definition to detect all cases of the disease

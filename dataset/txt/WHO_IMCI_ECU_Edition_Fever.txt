@@ -1,0 +1,279 @@
+======================================================================
+  Topic: Fever
+======================================================================
+  Source Document: Integrated Management of Childhood Illness (ECU Edition)
+  Source: WHO
+  Document URL: https://knowledgehub.health.gov.za/system/files/elibdownloads/2023-05/2022%20IMCI%20chart%20booklet_final.pdf
+  Keywords: fever, pyrexia, hyperthermia, temperature, febrile, febrile child, fever management
+  Extracted: 2026-07-21 07:25:41
+======================================================================
+
+Possible Bacterial Infection 3 Wheezing 25 Salbutamol for Wheeze 40 HIV Infection not on ART 50
+Jaundice 3 Diarrhoea 26 Paracetamol 40 Ongoing HIV Exposure 50
+Diarrhoea 4 Fever 27 Iron 41 HIV-exposed 50
+Congenital Problems 5
+Measles 28 Ready to Use Therapeutic Food (RUTF). 20&41 Suspected Symptomatic HIV infection 50
+Jaundice 15 Azithromycin 37 Anaemia 48
+Feeding Problems 15 Ciprofloxacin 37 Acute Malnutrition 48
+Poor Growth 15 Penicillin 37 Fever - Other Cause 49
+Thrush 15 INH 38 Malaria or Suspected Malaria 49
+COUNSEL THE MOTHER OR CAREGIVER ON ANTI-RETROVIRAL SKIN
+• DETERMINE IF THIS IS AN INITIAL, FOLLOW UP or ROUTINE VISIT
+• Ensure that an infant who has come for an INITIAL VISIT (i.e. because they are sick) is fast-tracked
+• Measure the infant’s weight and temperature
+IF THE INFANT BEEN BROUGHT TO THE FACILITY IF THIS IS A FOLLOW-UP VISIT: IF THE YOUNG INFANT HAS BEEN BROUGHT FOR
+BECAUSE S/HE IS SICK (INITIAL VISIT): • Complete the YOUNG INFANT assessment A ROUTINE POST-NATAL OR WELL CHILD VISIT:
+• Has the • Is the infant • Bulging fontanelle
+infant had convulsing now?
+• Fever (37.5°C or above or feels hot) or low body
+convulsions? • Count the breaths in one temperature (less than 35.5°C or feels cold)
+• Has the minute • Only moves when stimulated
+infant had Repeat the count if elevated
+stiff or blue fontanelle
+(apnoea)?
+• Measure temperature (or
+feel for fever or low body
+temperature)
+• Look at the young infant’s
+movements. Does he/ she
+• Poor feeding
+• Poor weight gain
+• Fever
+• Lethargy/ irritability
+• Fast breathing/ shortness of breath
+• Check for anaemia and breast problems • Foul smelling vaginal discharge
+• Ask mother about contraceptive usage, and counsel/ offer family planning • Severe abdominal pain
+• Check HIV status and assess for ART if eligible • Fever
+• If already on ART, ask about the mother’s last VL • Excessive tiredness or breathlessness
+• Screen for TB and manage appropriately • Swelling of the hands and face
+• Suspect low blood sugar in any infant or child that: • Use Skin to skin to keep the baby warm, unless the mother is too ill, or if the baby is too ill and requires
+- is convulsing, unconscious or lethargic OR observation. (If this is the case, then nurse the infant in a transport incubator or wrap in blankets.)
+- has a temperature below 35ºC
+Skin-to-Skin
+• Confirm low blood sugar using blood glucose testing strips
+expressed (or morning, afternoon, evening) on the container before storing
+• The baby will become alert
+- Defrost frozen breastmilk in a fridge or at room temperature over 12 hours or by
+• Do not pour milk into the baby’s mouth
+letting the container with frozen breastmilk stand in cold water to defrost
+How long can breast milk be stored
+• If the baby has not had the required amount, wait and
+Temperature Duration then offer the cup again, or offer more frequent feeds
+• Room temperature • Up to 8 hours • Give volumes as per guideline (p. 20)
+• Fridge • Up to 6 days
+• Ice box freezer (-18°C) • 3-6 months
+• Mix by stirring with a clean spoon sure that all remaining feed is removed using a bottle brush. Rinse with clean water
+- The bottles and other equipment must be sterilised after each use as described below
+• Cool the feed to body temperature under a running tap or in a container with cold water. Pour
+• Sterilisation should be done as follows:
+the mixed formula into a cup to feed the baby
+--- Page 29 ---
+DOES THE CHILD HAVE FEVER?
+By history, by feel, or axillary temp is
+37.5° C or above
+IF YES, DECIDE THE
+CLASSIFY
+CHILD’S MALARIA RISK FEVER
+• Malaria Risk means: Lives in malaria zone
+or visited a malaria zone during the past 4
+• Look for a cold with runny nose
+AND IF
+• Look for another adequate cause of fever MALARIA
+RISK
+CONSIDER MEASLES IF
+DETCEPSUS SITIGNINEM • Give first dose of ceftriaxone IM (p. 35)
+• Test for low blood sugar, then treat or prevent (p. 35)
+• Give one dose of paracetamol for fever 38°C or above (p.
+40)
+• Refer URGENTLY
+ESUAC
+REHTO
+• Give paracetamol for fever 38°C or above (p. 40)
+• If fever present for more than 7 days, consider TB (p. 33)
+• Treat for other causes
+• Advise caregiver when to return immediately (p. 45)
+• Follow-up in 2 days if fever persists (p. 49)
+• Any general danger sign
+• Stiff neck or bulging fontanelle
+• Treat for SUSPECTED MENINGITIS
+• If age less than 12 months, refer URGENTLY
+• If older than 12 months, treat for malaria (p. 40)
+• Notify confirmed malaria cases
+• Malaria test not done and PNEUMONIA
+• Malaria test not done and no other
+adequate cause of fever found
+DETCEPSUS
+AIRALAM
+• Refer child to facility where Malaria Rapid Test can be done
+• If fever present for more than 7 days, assess for TB (p. 33)
+• Malaria test negative
+• Malaria test not done and a cold with
+runny nose, or other adequate cause of
+fever found
+REVEF
+--- Page 30 ---
+MEASLES Use this chart if the child has Fever and Generalised rash
+WITH Runny nose or Cough or Red eyes
+ASK: LOOK: CLASSIFY • Any general danger sign
+possible
+NOTE:
+IF FEVER IS STILL PRESENT AFTER THE THIRD DAY OF THE RASH,
+A COMPLICATION SHOULD BE SUSPECTED
+28 ASSESS AND CLASSIFY THE SICK CHILD AGE 2 MONTHS UP TO 5 YEARS
+LACCOCOTPERTS
+NOITCEFNI • Give penicillin (p. 36)
+• Treat pain and fever (p. 43)
+• Soothe the throat with a safe remedy (p. 44)
+• Follow-up in 5 days if symptoms worse or not resolving (p. 49)
+• Cough for more than 2 weeks?
+FOR TB
+• Fever for more than 7 days?
+• Not growing well?*
+• Suspect low blood sugar in any infant or child that: GIVE CEFTRIAXONE IM
+- is convulsing, unconscious or lethargic; OR
+- has a temperature below 35ºC • Wherever possible use the weight to calculate the dose
+• Children with severe malnutrition are particularly likely to be hypoglycaemic • Dilute 250 mg vial with 1 ml of sterile water, or 500 mg with 2 ml sterile water (250 mg per ml)
+• Confirm low blood sugar using blood glucose testing strips • Give the injection in the upper thigh, not the buttocks
+It is advisable to consult the provincial guidelines on a regular basis.
+Artemether + Lumefantrine (Co-Artem) GIVE PARACETAMOL
+• Watch the caregiver give the first dose of Co-Artem in the clinic and observe for one hour. If the child FOR FEVER 38°C OR ABOVE, OR FOR PAIN
+vomits within an hour repeat the dose
+• Give Co-Artem with fat-containing food/milk to ensure adequate absorption
+• Give a dose for fever 38oC or above
+• Give first dose immediately
+• For pain: give paracetamol every 6 hours until free of pain
+• Second dose should be taken at home 8 hours later. Then twice daily for two more days
+(maximum one week)
+• Treat the underlying cause of fever or pain
+WEIGHT CO-ARTEMETHER TABLET (20mg/120mg)
+• Refer if no pain relief with paracetamol
+SOME DEHYDRATION - if diarrhoea not improving
+Advise caregiver to return immediately if the child has any of these signs:
+MALARIA - if fever persists
+2 days
+Any sick child • Becomes sicker SUSPECTED MALARIA - if fever persists
+• Not able to drink or breastfeed FEVER - OTHER CAUSE - if fever persists
+• Has convulsions MEASLES
+• Vomiting everything SUSPECTED MEASLES
+• Develops a fever
+COUGH OR COLD - if no improvement
+• Develops oedema
+• Assess the child for cough or difficult breathing - Has the diarrhoea stopped?
+• Ask: - Is the child’s breathing slower? See ASSESS & CLASSIFY (p. 25) - How many loose stools is the child having per day
+- Is there less fever? Assess feeding
+- Is the child eating better? Treatment:
+Treatment: • Check if zinc is being given
+• If there is chest indrawing or a general danger sign, give first dose of ceftriaxone IM. (p. 35) Also give first dose • If the diarrhoea has not stopped reassess child, treat for dehydration, then
+cotrimoxazole (p. 38) unless the child is known to be HIV-negative. Then REFER URGENTLY refer
+• If breathing rate, fever and eating are the same, or worse, check if caregiver has been giving the treatment correctly. If • If the diarrhoea has stopped:
+yes, refer. If she has been giving the antibiotic incorrectly, teach her to give oral medicines at home. Follow-up in 2 days - Counsel on feeding (p. 17 - 20)
+• If breathing slower, less fever or eating better, complete 5 days of antibiotic. Remind the caregiver to give one extra meal - Suggest caregiver gives one extra meal every day for one week
+daily for a week - Review after 14 days to assess weight gain
+WHEEZE - FIRST EPISODE DYSENTERY
+again, and return to clinic immediately if child has not improved within 4 hours - Are there fewer stools?
+- Is there less blood in the stool?
+- Is there less fever?
+DIARRHOEA - Is there less abdominal pain?
+- Is the child eating better?
+• If child dehydrated, treat for dehydration, and REFER URGENTLY
+• Check if zinc is being given
+• If number of stools, amount of blood, fever or abdominal pain is the same
+• If blood in the stools, assess for dysentery
+See ASSESS & CLASSIFY (p. 26) or worse, refer
+• Ask:
+• If child is better (fewer stools, less blood in stools, less fever, less
+- Are there fewer stools?
+abdominal pain, eating better), complete 3 days of Ciprofloxacin
+NOT GROWING WELL • Is the child finishing the weekly amount of RUTF? Are there any new problems?
+LOOK FOR:
+After 14 days: • General danger signs, medical complications, fever and fast breathing. If present or there is a new
+• Weigh the child and determine if the child is still low weight for age problem, assess and classify accordingly
+• Determine weight gain • Weight, MUAC, oedema and anaemia
+• Care for the child who returns for follow-up using all the boxes that match the child’s previous classifications
+• If the child has a new problem, assess, classify and treat the new problem as on the ASSESS AND CLASSIFY chart (p. 24-34)
+FEVER: OTHER CAUSE EAR INFECTION
+If fever persists after 2 days: Reassess for ear problem. See ASSESS & CLASSIFY (p. 29)
+Do a full reassessment of the child
+Treatment:
+Treatment: • If there is tender swelling behind the ear or the child has a high fever, REFER
+• If the child has any general danger sign or stiff neck or bulging fontanelle, treat for SUSPECTED MENINGITIS (p. 27) and URGENTLY
+REFER URGENTLY
+• If fever has been present for 7 days, assess for TB (p. 33) ACUTE EAR INFECTION:
+• Treat for other causes of fever After 5 days:
+• If ear pain or discharge persists, treat with amoxicillin for 5 more days
+• Continue dry wicking if discharge persists
+MALARIA OR SUSPECTED MALARIA • Follow-up in 5 more days
+• After two weeks of adequate wicking, if discharge persists, refer
+If fever persists after 2 days: CHRONIC EAR INFECTION:
+• Do a full reassessment of the child After 14 days:
+• Assess for other causes of fever • If some improvement, continue dry wicking, and review in 14 days
+Treatment: • If no improvement, refer
+• If the child has any general danger signs, bulging fontanelle or stiff neck, treat as SUSPECTED SEVERE MALARIA (p. 27)
+and REFER URGENTLY
+POSSIBLE STREPTOCOCCAL INFECTION
+• If malaria rapid test was positive at initial visit and fever persists or recurs, REFER URGENTLY
+• If malaria test was negative at the initial visit, and no other cause for the fever is found after reassessment, repeat the test:
+• - If malaria test is negative or unavailable, refer After 5 days:
+- If malaria rapid test is positive, treat for malaria
+• Assess and monitor dehydration as some children with a sore throat are
+• Treat for any other cause of fever
+reluctant to drink or eat due to pain
+• Stress the importance of completing 10 days of oral treatment
+MEASLES • If no improvement, follow-up in 5 more days
+• After 10 days: If symptoms worse or not resolving, refer
+If fever persists after 2 days or caregiver complains of new problems, do a full reassessment (p. 24 - 34)
+• Look for mouth ulcers and clouding of the cornea
+• Check that the child has received two doses of Vitamin A (p. 34)
+• If child has any danger sign or severe classification, provide prereferral treatment, and REFER URGENTLY
+• If child is still feverish, has mouth or eye complications, DIARRHOEA WITH SOME DEHYDRATION, PNEUMONIA or has lost
+weight, refer
+• If child has improved, advise caregiver to provide home care, including providing an extra meal for one week. Make sure
+• Recurrent oral ulcerations responding to standard treatment: pneumonia)
+• Linear gingival erythema - Diarrhoea for 14 days or more • Pneumocystis pneumonia (PCP/ PJP)
+• Angular cheilitis - Fever for one month or more • Kaposi sarcoma
+- Anaemia (Hb <8 g/dL) for one month or more
+• Unexplained persistent enlarged parotid • Extrapulmonary TB
+- Symptoms tend to worsen in the hours immediately after the dose, and worsen with each • If side-effects are mild continue treatment
+subsequent dose • If the child has severe symptoms, REFER URGENTLY
+- Common side-effect symptoms include fever and rash (usually raised and itchy), gastrointestinal
+symptoms (nausea, vomiting, abdominal pain) and respiratory symptoms (dyspnoea, sore throat,
+cough)
+• Dolutegravir belongs to a ARV drug class called integrase inhibitors
+• It is not recommended for children and adolescents weighing <20kg
+• The solution should be stored in a fridge. However it can be stored at room temperature up to 25OC for
+• Dolutegravir is well tolerated and can be taken with or without food
+up to 6 weeks
+PROVIDE ART
+- Yellow eyes
+- Fever, vomiting, rash (only if on abacavir) • Check ARV doses —these will need to increase as the child grows
+• Check for main symptoms (p. 5 - 10 or 24 - 31). Treat and follow-up accordingly. • Check if child is eligible to transition onto a new ARV regimen. See p. 52 and 59
+• Consider (screen for) TB: Assess, classify and manage (p. 33)
+SIGNS/SYMPTOMS MANAGEMENT
+Yellow eyes (jaundice) or abdominal pain • Stop medicines and REFER URGENTLY
+Rash • If on abacavir, assess carefully. Are there any signs & symptoms of Abacavir hypersensitivity: Is there any fever, nausea, vomiting, diarrhoea or
+abdominal pain? Is there generalized fatigue or achiness? Is there any shortness of breath, cough or pharyngitis? If the child has at least 2 of the
+above, do NOT stop medicine but call for advice or refer URGENTLY
+• If on efavirenz or nevirapine:
+• If the rash is severe and associated with symptoms such as fever, vomiting, oral lesions, blistering, facial swelling, conjunctivitis and skin peeling,
+STOP all mediciness and refer URGENTLY
+• If the rash is mild to moderate, with no systemic symptoms; the medicine can be continued with no interruption but under close observation
+Diarrhoea • Assess, classify and treat using diarrhoea charts (p. 4, 26, 42-43). Reassure caregiver that if due to ARV, it will improve in a few weeks. Follow-up as
+per Chart Booklet (p. 47). If not improved after two weeks, call for advice or refer
+Fever • Assess, classify and manage according to Fever Chart (p. 3, 27)
+Headache • Give paracetamol (p. 40). If on efavirenz, reassure that this is common and usually self-limiting. If persists for more than 2 weeks or worsens, call for
+advice or refer
+IF SKIN HAS BLISTERS/SORES/PUSTULES
+LOOK SIGNS CLASSIFY TREAT FEATURES IN HIV INFECTION
+• Mild fever preceding the rash. CHICKEN POX • Limit contact with other children and pregnant women • Atypical presentation in
+• Rash begins on the trunk and face, until all lesions have crusted. immunocompromised children.
+later spreads to the arms and legs. • Ensure adequate hydration. • May last longer.
+days and forms scabs after they • Treat itching: infection, myocarditis, hepatitis,
+rupture. - Apply calamine lotion encephalitis, meningitis and pneumonia
+• Contagious from the fever starts until - In severe cases, give an oral antihistamine: are more frequent.
+all lesions have crusted. Chlorphenamine 0.1 mg/kg/dose 6–8 hourly NB: only • Chronic infection with continued
+• Usually lasts for about 1 week. children >2 years). appearance of new lesions for >1 month;
+25mg/kg/dose 6 hourly OR Flucloxacillin, oral, 500mg 6
+hourly.
+• Refer urgently if child has fever and or if infection
+extends to the muscles.
+62 SKIN PROBLEMS

@@ -1,0 +1,298 @@
+======================================================================
+  Topic: Diarrhea
+======================================================================
+  Source Document: IMCI - Integrated Management of Childhood Illness (Booklet)
+  Source: WHO
+  Document URL: https://platform.who.int/docs/default-source/mca-documents/policy-documents/operational-guidance/AFG-MN-62-01-OPERATIONALGUIDANCE-2015-eng-IMCI-Booklet.pdf
+  Keywords: diarrhea, diarrhoea, dysentery, dehydration, ORS, oral rehydration, gastroenteritis, watery stool
+  Extracted: 2026-07-21 07:25:16
+======================================================================
+
+Afghanistan
+Check for General Danger Signs ..................................... 2
+Then Ask About Main Symptoms: Plan A: Treat Diarrhoea at Home ............................ 12
+Does the child have cough or difficult breathing? ................ 2 Plan B: Treat Some Dehydration with ORS ............. 12 SICK YOUNG INFANT
+Does the child have diarrhoea? ....................................... 3 Plan C: Treat Severe Dehydration Quickly .............. 13
+AGE BIRTH UP TO 2 MONTHS
+Does the child have fever? ............................................. 4
+Check for Possible Bacterial Infection ............................................ 22
+Assess Other Problems ................................................... 6 Pneumonia ............................................................. 14
+Then ask: Does the young infant have diarrhoea? .......................... 23
+Persistent Diarrhoea ............................................... 14
+Then Check for Feeding Problem or Low Weight ........................... 24
+Dysentery ............................................................... 14
+Then Check the Young Infant’s Immunization Status ...................... 25
+TREAT THE CHILD Malaria (Low or High Malaria Risk) ......................... 15
+Oral Antimalarial ....................................................... 8 Very Low Weight .................................................... 16 Oral Antibiotic ................................................................................. 26
+Paracetamol .............................................................. 8 Intramuscular Antibiotics ................................................................ 26
+Vitamin A .................................................................. 8 To Treat Diarrhoea, See TREAT THE CHILD Chart .................. 12-13
+Iron ........................................................................... 8 COUNSEL THE MOTHER Immunize Every Sick Young Infant ................................................. 27
+Mebendazole ............................................................ 8 Treat Local Infections at Home ....................................................... 27
+Determine if this is an initial or follow-up visit for this problem—
+If initial visit assess as follows; if a follow-up for this problem go to follow-up
+►ASK if cough, fever, diarrhea, sore throat & LOOK for severe
+2) CHECK FOR GENERAL DANGER SIGNS
+malnutrition
+manage the airway
+ASK: ►If cough or sore throat give Ampicillin & T G RE en A t T a M m E ic N in T and refer
+ Child is unable to drink or breastfeed VERY SEVERE DISEASE ►If diarrhea, hydrate (Plan C)(U, rgernet pares-rsefeersrasl t reaatmnednt s airfe in cbohldi lpdri nt.)d id not
+ Child vomits everything respond to hydration, refer
+ Child had convulsions If YES ►If fever give quinine (if malaria endemic), Ampicillin, Gentamicin
+ Child is convulsing now
+►If severe malnutrition give Vit A and refer
+3) IF NO DANGER SIGNS ASSESS COUGH, FEVER, DIARRHOEA, THROAT/EAR PROBLEM:
+Does the child have cough or difficult breathing? If yes...
+►Give first dose Ampicillin & Gentamicin
+--- Page 3 ---
+Does the child have diarrhoea? If yes...
+► Give fluid for severe dehydration (Plan C). OR
+LOOK Two of the following signs: If child also has another severe illness:
+- Refer URGENTLY to hospital & tell mother to give frequent
+Yes  Lethargic or unconscious SEVERE sips of ORS & breastmilk on the way.
+If child has sunken eyes?  Sunken eyes Yes DEHYDRATION ►If cholera exists in your area & child is 2 years or older give
+ Child unable to drink or drinks poorly antibiotic for cholera.
+If child lethargic or unconscious
+ Skin pinch goes back very slowly ►Give Zinc after rehydration
+If skin pinch is slow or very ►Give fluid and food for some dehydration (Plan B).
+Two of the following signs: ►If child also has a severe classification:
+slow?
+Yes  Restless, irritable SOME - Refer URGENTLY to hospital & tell mother to give
+if child drinks poorly or eagerly/  Sunken eyes Yes DEHYDRATION frequent sips of ORS & breastmil on the way.
+►Follow-up in 2 days if not improving
+thirsty  Child drinks eagerly, thirsty ►Give Zinc
+ Skin pinch goes back slowly
+►Advise mother when to return immediately.
+►Give fluid and food to treat diarrhoea at home (Plan A).
+Ask/look If child is irritable or Not enough signs to classify as some or NO ►Advise mother when to return immediately.
+restless severe dehydration Yes DEHYDRATION ►Give Zinc
+►Advise the mother on feeding a child who has PERSISTENT
+PERSISTENT DIARRHOEA.
+ASK if diarrhea more than 14 Diarrhea for more than 14 days DIARRHOEA ►Give Zinc, folic acid & Vitamin A
+Yes Yes ►If SOME DEHYDRATION hydrate, encourage feeding and refer
+days?
+for assessment
+►If no dehydration, follow-up in 5 days if not improving
+►Treat for 5 days with Ciprofloxacin /cotrimoxazole
+Blood in stool ►Give Zinc
+ASK if blood in the stool? Yes Yes DYSENTERY ►Treat SOME DEHYDRATION if present
+LOOK for other source of fever: High or Low ►Give one dose of paracetamol in clinic for high fever (38.5°C or
+None Malaria Risk Yes MALARIA above).
+- Sore throat, ear infection, ARI, diarrhea or any ►Advise mother when to return immediately.
+other cause of fever ►Follow-up in 2 days if fever persists.
+►Treat with oral antimalarial ( Choroquine + Sulphadoxine Pyremethamin
+►If fever is present every day for more than 7 days, refer for assessment.
+** These temperatures are based on axillary temperature. Rectal temperature readings are approximately 0.5°C higher.
+*** Other important complications of measles - pneumonia, stridor, diarrhoea, ear infection, and malnutrition - are classified in other tables.
+--- Page 5 ---
+12 months up to 5 years (10 - 19 kg)
+► Tell the mother the reason for giving the drug to the child. 1 1 1
+► Explain carefully how to give the drug ►FOR DYSENTERY:
+Give antibiotic recommended for Shigella for 5 days.
+► Check the mother’s understanding before she leaves the clinic. FIRST-LINE ANTIBIOTIC FOR SHIGELLA: CIPROFLOXACIN OR COTRIMOXAZOLE
+2 months up to 12 months 1/2 1/2 1/2 7.5 ml 7.5 ml 5.0 ml 1/2 ► For vitamin supplementation for a child 6 months or older who receive no vitamin A within the last
+(4 - <10 kg) 6 months, give first dose in clinic
+12 months up to 3 years 1 1 1/2 15.0 ml 15.0 ml 5.0 ml 1 ► For persistent diarrhea, give one dose
+(10 - <14 kg)
+3 years up to 5 years 1 1/2 1 1/2 1/2 1 AGE VITAMIN A CAPSULES
+paracetamol every 6 hours until high fever or ear pain is gone.
+► Zinc Tablets Folic Acid ►Mebendazole
+ For Diarrhea give one dose daily for 10 days.  For persistent diarrhoea, give 1 tablet for 14 days
+1 mg/day ► Give one dose of mebendazole if
+AGE ZINC TAB 20mg  child is 1 year of age or older, and
+--- Page 12 ---
+GIVE EXTRA FLUID FOR DIARRHOEA AND CONTINUE FEEDING
+(See FOOD advice on COUNSEL THE MOTHER chart)
+►Plan A: Treat Diarrhoea at Home ►Plan B: Treat Some Dehydration with ORS
+Hydrate child with ORS while in clinic over 4-hour period
+Consider the following four principles:
+ AMOUNT OF ORS TO GIVE DURING FIRST 4 HOURS.
+1. GIVE EXTRA FLUID UNTIL DIARRHEA STOPS
+AGE* Up to 4 months 4 months up to 12 months up to 2 years up to
+12 months 2 years 5 years
+► TELL THE MOTHER:
+- Breastfeed as much & as often as the child will take WEIGHT < 6 kg 6 - < 10 kg 10 - < 12 kg 12 - 19 kg
+- If child exclusively breastfeeds or is less than 6 months old, give ORS or clean water
+In ml 200 - 400 400 - 700 700 - 900 900 - 1400
+after breastmilk as much as child will take
+- If the child is not exclusively breastfed, give ORS solution, soup, rice water, yoghurt
+drinks, or clean water.
+* Use the child’s age only when you do not know the weight. The approximate amount of ORS required (in ml) can
+- Give frequent small sips from a cup.
+also be calculated by multiplying the child’s weight (in kg) times 75.
+- If the child vomits, wait 10 minutes. Then continue, but more slowly.
+- Continue giving extra fluid until the diarrhoea stops.  If the child wants more ORS than shown, give more.
+- Offer the child a drink after each loose stool  For infants under 6 months who are not breastfed, also give 100-200 ml clean water during this
+period.
+►TEACH THE MOTHER HOW TO MIX AND GIVE ORS & GIVE HER 2 PACKETS OF ORS ► SHOW THE MOTHER HOW TO GIVE ORS SOLUTION.
+TO USE AT HOME. Tell her to give as much as the child will take after breastfeeding  Give frequent small sips from a cup.
+ If the child vomits, wait 10 minutes. Then continue, but more slowly.
+ Continue breastfeeding whenever the child wants.
+3. GIVE ZINC ► AFTER 4 HOURS:
+ Reassess the child and classify the child for dehydration.
+4. WHEN TO RETURN  Select Plan A, B or C according to the new classification.
+ Begin feeding the child in clinic.
+► IF THE MOTHER MUST LEAVE BEFORE COMPLETING TREATMENT:
+ Show her how to prepare ORS solution at home.
+ Show her how much ORS to give to finish 4-hour treatment at home.
+ Give her enough ORS packets to complete rehydration. Also give her 2 packets
+as recommended in Plan A and explain Plan A.
+1. GIVE EXTRA FLUID
+--- Page 13 ---
+► Plan C: Treat Severe Dehydration Quickly
+►FOLLOW THE ARROWS. IF ANSWER IS “YES”, GO ACROSS. IF “NO”, GO DOWN.
+START HERE · Start IV fluid immediately. If the child can drink, give ORS by mouth while the drip is set up. Give 100 ml/kg
+Ringer’s Lactate Solution (or, if not available, normal saline), divided as follows:
+Can you give * Repeat once if radial pulse is still very weak or not detectable.
+(12 months up to 5 years) 30 minutes* 2 1/2 hours
+ Reassess the child every 1- 2 hours. If hydration status is not improving, give the IV drip more rapidly.
+ Also give ORS (about 5 ml/kg/hour) as soon as the child can drink: usually after 3-4 hours (infants) or 1-2
+hours (children).
+ Reassess an infant after 6 hours and a child after 3 hours. Classify dehydration. Then choose the appropriate
+plan (A, B, or C) to continue treatment.
+Is IV treatment
+available nearby
+(within 30 minutes)? YES  Refer URGENTLY to hospital for IV treatment.
+ If the child can drink, provide the mother with ORS solution and show her how to give frequent sips during
+the trip.
+Are you trained to
+use a naso-gastric
+ Start rehydration by tube (or mouth) with ORS solution: give 20 ml/kg/hour for 6 hours (total of 120 ml/kg).
+(NG) tube for
+ Reassess the child every 1-2 hours:
+- If there is repeated vomiting or increasing abdominal distension, give the fluid more slowly.
+- If hydration status is not improving after 3 hours, send the child for IV therapy.
+NO YES  After 6 hours, reassess the child. Classify dehydration. Then choose the appropriate plan (A, B, or C) to
+continue treatment.
+Can the child drink?
+NOTE:
+ If possible, observe the child at least 6 hours after rehydration to be sure the mother can maintain hydration
+giving the child ORS solution by mouth.
+Refer URGENTLY to
+hospital for IV or NG
+ Whether the child needs referral. Use the boxes that match the child’s previous diagnoses.
+► PNEUMONIA
+After 2 days: ► DYSENTERY
+-Check the child for general danger signs
+-And reassess cough or difficulty breathing by using the ASSESS & CLASSIFY Chart: After 2 days:
+ Ask is the child breathing slower
+ Is there less fever Assess the child for diarrhoea. > See ASSESS & CLASSIFY chart.
+Ask:
+ Is the child eating better - Are there fewer stools?
+Treatment:
+ If breathing rate, fever and eating are the same, change to the second-line antibiotic and advise
+the mother to return in 2 days. Refer if this child had measles within the last 3 months.  If the child is dehydrated, treat dehydration.
+ If number of stools, amount of blood in stools, fever, abdominal pain, or eating is the
+ If child has slower breathing, less fever, or is eating better, complete the 5 days of antibiotic. same or worse:
+Change to second-line oral antibiotic recommended for Shigella in your area.
+Give it for 5 days. Advise the mother to return in 2 days.
+► PERSISTENT DIARRHOEA
+Exception: refer to hospital if the child is
+After 5 days: - is less than 12 months old, or
+- was dehydrated on the first visit, or
+Ask: - had measles within the last 3 months
+- Has the diarrhoea stopped?
+- How many loose stools is the child having each day?  If fewer stools, less blood in the stools, less fever, less abdominal pain, and eating better,
+continue giving the same antibiotic until finished.
+ If the diarrhoea has not stopped (child is still having 3 or more loose stools per day), do a full
+reassessment of the child. Give any treatment needed. Then refer to hospital.
+ If the diarrhoea has stopped (child having less than 3 loose stools per day), tell the mother to
+follow the usual feeding recommendations for the child’s age.
+► If no pus or redness, stop the treatment.
+Treatment for Mouth Ulcers:
+► If mouth ulcers are worse, or there is a very foul smell from the mouth, refer to hospital.
+► If mouth ulcers are the same or better, continue using half-strength gentian violet for a total of 5
+days.
+► Advise the mother to continue feeding the child
+PNEUMONIA, PERSISTENT DIARRHOEA, DYSENTERY
+MALARIA, FEVER, MEASLES
+FOLLOW-UP
+√ Lety:
+Feeding Recommendations For a Child Who Has PERSISTENT ASH MOQAWI MASH ABA: √ FERNY
+DIARRHOEA Make flour of 1 glass rice, 1 glass Cook 1 and half table Half glass rice flour, Half glass of flour, half glass of
+corn, beans, after that roast each spoon vetch or LETY for 20 half glass cow’s or cow or goat milk, one and half
+minutes, first make soup spoon sugar and one spoon oil to
+► Breastfeed more frequently and for longer at each feed.
+► Increase fluid. For example, give soup, rice water, yoghurt drinks or clean water.
+FOR CHILD WITH DIARRHOEA:
+► Giving extra fluid can be lifesaving. Give fluid according to Plan A or Plan B on TREAT THE CHILD chart.
+WHEN TO RETURN
+follow-up in:
+PNEUMONIA
+DYSENTERY
+MALARIA, if fever persists 2 days
+FEVER-MALARIA UNLIKELY, if fever persists
+ME ASLES WITH EYE OR MOUTH COMPLICATIONS
+PER SISTENT DIARRHOEA
+ACU TE EAR INFECTION WHEN TO RETURN IMMEDIATELY
+CHRONIC EAR INFECTION 5 days
+NEXT WELL-CHILD VISIT COUGH OR COLD, also return if:  Difficult breathing
+Advise mother when to return for next immunization according to
+immunization schedule. If child has Diarrhoea, also return if:  Blood in stool
+ Drinking poorly
+--- Page 23 ---
+ASK: Does the young infant have diarrhoea?
+Two of the following signs: ►If infant does not have POSSIBLE
+SERIOUS BACTERIAL INFECTION:
+ Lethargic or unconscious
+- Give fluid for severe dehydration
+ Is the infant: for  Sunken eyes (Plan C).
+Lethargic or unconscious? DEHYDRATION  Skin pinch goes back very OR
+Restless and irritable? slowly. SEVERE ►If infant also has POSSIBLE
+DEHYDRATION SERIOUS BACTERIAL INFECTION:
+ Look for sunken eyes - Refer URGENTLY to hospital with
+mother giving frequent sips of
+ORS on the way. Advise mother to
+ Does skin pinch of abdomen return
+continue breastfeeding.
+T ION:
+ Skin pinch goes back SOME - Refer URGENTLY to hospital
+slowly. DEHYDRATION w
+i t
+i v
+Advise mother to continue
+breastfeeding.
+ Not enough signs to ►Give fluids to treat diarrhoea at home
+classify as dehydration NO DEHYDRATION (Plan A).
+ Diarrhoea lasting 14
+► If the young infant is dehydrated,
+If diarrh oea 14 days or more SEVERE treat dehydration before referral
+PERSISTENT unless the infant has also POSSIBLE
+days or more DIARRHOEA SERIOUS BACTERIAL INFECTION.
+► Refer to hospital.
+ Blood in the stool ►Advise the mother to keep the
+** If referral is not possible, see Integrated Management of Childhood Illness, Treat the Child, Annex: “Where Referral Is Not Possible.”
+BACTERIAL INFECTION
+DIARRHOEA
+ASSESS AND CLASSIFY
+TR EAT THE YOUNG INFANT AND COUNSEL THE MOTHER
+►To TREAT CONVULSIONS, See TREAT THE CHILD Chart
+►To Treat Diarrhoea, See TREAT THE CHILD Chart
+►Immunize Every Sick Young Infant, if Needed
+► Teach the Mother to Treat Local Infections at Home
+► Explain how the treatment is given.
+► Watch her as she does the first treatment in the clinic.
+► Tell her to do the treatment twice daily. She should return to the clinic if the infection worsens.
+Treat Skin Pustules or Umbilical Infection Treat Thrush (ulcers or white patches in Treat Eye Infection:
+mouth)
+After 2 days: See if the treatment is working and to see if the child needs to be referred
+For infected umbilicus and skin pustules
+► REFER TO HOSPITAL if pus or redness remains or is worse OR if infant has signs of possible serious bacterial infection
+► CONTINUE SAME TREATMENT if pus and redness are improved
+For eye infection
+► THRUSH
+After 2 days: Reassess white patches or ulcers in mouth. Reassess feeding exam: See ―Check for Feeding Problem or Low Weight‖
+► REFER TO HOSPITAL if thrush is worse, or the infant has problems with attachment or suckling
+► If thrush is the same or better, and if the infant is feeding well, continue half-strength gentian violet for a total of 5 days.
+LOCAL INFECTIONS
+BREASTFEEDING
+HOME CARE
+LETHARGIC OR UNCONSCIOUS
+CONVULSING NOW
+If General Danger Sign present, urgently ask about cough, fever, sore throat & look for severe malnutrition and if diarrhea ( assess for dehy-
+dration, hydrate) – give first dose of appropriate medication and refer urgently
+COUGH OR DIFFICULT BREATHING? Yes___ No___
+Stridor
+Wheeze ( If wheeze, go to treatment of wheezing)
+DIARRHOEA? Yes ___ No ___
+For how long? ____days • Child is irritable or restless
+Not able to drink or drinks poorly • Lethargic or unconcious

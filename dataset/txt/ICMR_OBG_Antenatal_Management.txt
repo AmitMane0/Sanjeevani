@@ -1,0 +1,162 @@
+======================================================================
+  Sanjeevani Health Dataset - Document Text Extract
+======================================================================
+  Source: ICMR
+  Title: OBG STWs - Antenatal Management
+  URL: https://www.icmr.gov.in/icmrobject/uploads/STWs/1771568619_ante-natalmanagementofnormalpregnancy-7.pdf
+  Topics: Pregnancy emergencies, Maternal and child health, Symptom assessment, Referral recommendations
+  Extracted: 2026-07-21 07:22:33
+======================================================================
+
+--- Page 1 ---
+Standard Treatment Workflow (STW) for
+ANTE-NATAL MANAGEMENT OF NORMAL PREGNANCY
+FIRST VISIT (PREFERABLY IN FIRST TRIMESTER)
+ASK EXAMINE INVESTIGATIONS DO
+• Age
+• LMP • Height, weight ESSENTIAL TESTS • UPT if in doubt
+• Calculate EDD • Calculate BMI (BMI=weight(kg)/height(m)²) • Hemoglobin • Fill up Mother and Child
+• Parity & obstetric history • Pallor, Jaundice, Pedal edema • Urine R & M protection card or
+• Any complaints especially excessive • Pulse, BP, RR, temperature • ABO & Rh grouping ANC card, make entry
+nausea & vomiting/ bleeding PV • Thyroid DESIRABLE TESTS on RCH portal &
+• H/o medical illness : diabetes, • Breast • VDRL/ RPR generate RCH
+hypertension, cardiac problem, • Respiratory and CVS exam - • HIV number
+TB, epilepsy or any other chronic illness ination
+• HBsAg • Give filled Mother and
+• Consanguinity, multiple pregnancy • P/A examination, P/S and P/V
+• DIPSI test Child protection card
+• H/o blood transfusion and H/o prior examination
+• TSH in high risk cases (BOH, goiter, & safe motherhood
+surgical intervention # If woman presents with
+obesity or residing in iodine deficiency booklet to woman
+• Personal history : tobacco/ alcohol bleeding per vaginum do P/A
+prone areas) • Give Tab Folic Acid
+intake & P/S to confirm amount of
+OPTIONAL TESTS* daily
+• Family history : diabetes, hypertension, bleeding & rule out local
+Aneuploidy screen* by USG & double • Give first dose of Td
+genetic disorders/ congenital causes. All such cases to be
+marker • Single booster dose
+problems, multiple pregnancy, referred to CHC or higher
+if received the first
+infections including tuberculosis centre
+dose within last 3 years
+SECOND VISIT (SECOND TRIMESTER)
+ASK EXAMINE INVESTIGATIONS DO
+• IFA tablet one (if Hb >11g%) or twice (if Hb
+ESSENTIAL TESTS
+• Any com- • Weight <11g%) daily with water or lemon juice
+• Hemoglobin
+• Refer to higher centre if no rise in Hb after
+plaints since • Pallor
+• Urine albumin
+4 weeks of oral tablets
+last visit • Pedal edema DESIRABLE TESTS
+• Calcium carbonate 500 mg with vitamin D
+• Quickening • Pulse, BP in
+• USG ( Level II between 18-20 weeks for gross congenital
+250 units twice daily with meals.
+foetal sitting
+malformations) • Calcium Carbonate and IFA not to be given
+movements position
+• DIPSI test if >24weeks & at least 4 weeks have together
+• Adherence to • P/A
+elapsed after 1st test • Single dose of Albendazole 400mg
+medications examination OPTIONAL TESTS* • Ensure compliance for investigations and
+for fundal Quadruple test as per availability treatment
+height & fetal • Discuss birth preparedness
+heart • Give second dose Td at least four weeks after
+*Should be performed only if adequate counselling facilities are available
+auscultation first dose
+THIRD (28 – 34 WEEKS) AND FOURTH VISIT (36 - 40 WEEKS)
+EXAMINE DO
+ASK INVESTIGATIONS
+• Same as above • Continue IFA and calcium tablets and ensure compliance
+• Same as
+• Auscultate FHS • Hemoglobin • If non compliant or Hb < 9g% give parenteral iron sucrose therapy (not > 200mg
+above
+• Measurement of • Urine albumin at one time & not > 3 times a week) and refer patient with Hb < 7g% to higher
+• Record abdominal girth • Optional USG for fetal centre
+POG and Symphysiofundal growth and liquor • Refer to higher centre if any discrepancy between fundal height and period of
+Height gestation or danger signals
+HIGH RISK PREGNANCY
+DANGER SIGNALS FOR PATIENT TO REPORT TO HEALTH
+FACILITY
+• Any H/o medical illness, previous caesarean section, past obstetric
+• Fever
+mishap or congenital malformation
+• Persistent vomiting
+• Past H/o PPH
+• Abnormal vaginal discharge
+• Age > 35 years or < 19 years or parity > 4
+• Palpitations, easy fatigability and breathlessness at rest and/ or on
+• Malnourished (BMI < 18.5 kg/m2 or > 30 kg/m2)
+mild exertion.
+• Hemoglobin < 7g%
+• BP > 140/90mm Hg on 2 occasions 6 hours apart
+• Vaginal bleeding
+• APH
+• Decreased or absent fetal movements at > 28 weeks gestation
+• Discrepancy between fundal height and period of gestation > 4 weeks
+• Leaking of watery fluid per vaginum (P/V)
+• GDM/ overt DM
+• Severe headache/ blurring of vision/ convulsion * High risk pregnancy to be
+• Multiple pregnancy
+delivered at district
+• Passing lesser amounts of urine and/ or burning sensation during
+• Malpresentation at term
+hospital/medical college
+micturition
+• Previous uterine surgery
+* Preferably to have antenatal
+• Itching all over the body
+care also at these centres
+COUNSELLING AT ALL VISITS BIRTH PREPAREDNESS MUST INCLUDE
+• Timing and place of next ANC visit based on presence or absence of risk factor
+IDENTIFICATION OF THE FOLLOWING
+• Rest, nutrition, balanced diet and exercise
+• Facility for delivery
+• Counselling for HIV testing • Support persons
+• Danger signs • Birth companion
+• Institutional delivery • Means of transport in emergency (Including contact number)
+• Blood donors (if required in emergency)
+∙ Birth preparedness
+∙ Early & exclusive breastfeeding for six months
+ASSESSMENT OF FUNDAL HEIGHT & ITS CORRELATION WITH
+GESTATIONAL AGE
+At 12 th week : Just palpable above the symphysis pubis
+At 16 th week : At lower one-third of the distance between the symphysis pubis and
+umbilicus
+At 20th week : At two-thirds of the distance between symphysis pubis and umbilicus
+At 24th week : At the level of umbilicus
+At 28th week : At lower one-third of the distance between the umbilicus and
+xiphisternum
+At 32nd week : At two-thirds of the distance between the umbilicus and xiphisternum
+At 36th week : At the level of xiphisternum
+At 40th week : Sinks back to the level of the 32
+that in the 32 nd week nd week, but the flanks are full, unlike
+WHO Standard Of Care for Antenatal Care
+December/
+Department of Health Research
+Ministry of Health and Family Welfare, Government of India
+ICD-11-QA42
+• Post partum contraception
+ABBREVIATIONS
+ANC: Antenatal Care FHS: Foetal Head Station
+TSH: Thyroid Stimulating Hormone
+APH: Antepartum Haemorrhage GDM: Gestational Diabetes Mellitus
+UPT: Urine Pregnancy Test
+BOH: Bad Obstetrics History PPH: Post Partum Haemorrhage
+USG: Ultrasound Sonography
+CVS: Chorionic Villus Sampling RCH: Reproductive and Child Health
+EDD: Estimated Due Date Td: Tetanus Diphtheria
+REFERENCES
+CARING FOR EVERY STEP OF YOUR MOTHERHOOD JOURNEY
+This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and
+are based on expert opinions and available scientific evidence. There may be variations in the management of an individual patient based on his/her specific condition, as decided by
+the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit our web portal (stw.icmr.org.in) for more information.
+© Indian Council of Medical Research and Department of Health Research, Ministry of Health & Family Welfare, Government of India.
+
+======================================================================
+  END OF DOCUMENT
+======================================================================

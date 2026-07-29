@@ -1,0 +1,152 @@
+======================================================================
+  Topic: Emergency warning signs (red flags)
+======================================================================
+  Source Document: National Treatment Guidelines for Antimicrobial Use in Infectious Diseases
+  Source: NCDC
+  Document URL: https://ncdc.mohfw.gov.in/uploads/resource/1769332642_File622.pdf
+  Keywords: emergency, red flag, warning sign, life-threatening, critical, urgent, danger, emergency department, triage, red flags, escalation, immediate, critical care
+  Extracted: 2026-07-21 07:23:44
+======================================================================
+
+to spread infection from one infected person to another at a very rapid rate may cause worldwide pandemics, epidemics or
+outbreaks. With the discovery of the first antibiotic, "the magic bullet" Penicillin in the year 1943, patients could be effectively
+cured of many life-threatening infections. This gave a huge relief to the medical practitioners. Next three decades saw the
+development and discovery of a wide variety of antimicrobial agents. Subsequently, the pace of discovery of newer molecules
+declined from 1970 to 1987. It has reached a “discovery void” level from 1987 onwards up till now. This is the post-antibiotic
+after the culture reports are available.
+Empirical Therapy si justified in patients with life threatening infections, in ICU settings and while awaiting results of culture.
+The timing of initial therapy should be guided by the patient’s condition and urgency of the situation. In critically ill patients
+e.g. patients in septic shock or bacterial meningitis therapy should be initiated immediately after or concurrently with
+collection of diagnostic specimens. In other conditions wehere patient is stable, antimicrobial therapy should be deliberately
+withheld until appropriate specimens have been collected and submitted to the microbiology laboratory e.g when treating a
+patient of osteomyelitis or sub-acute endocarditis. Premature usage of antimicrobial in such cases can preclude opportunity to
+establish a microbiological diagnosis, which is critical in the management of these patients.
+Merits and limitations of empiric vs definitive antimicrobial therapy should be very clear to the treating doctor prescribing
+antimicrobials.As the laboratory results pertaining to microbiological tests do not become available for 24 to 72 hours, initial
+associated with the specific clinical syndrome. However, once laboratory results of microbiology tests are available with
+identification of pathogen alongwith antimicrobial susceptibility data, every attempt should be made to narrow the antibiotic
+spectrum. This is a critically helpful and integral component of antimicrobial therapy because it can reduce cost and toxicity
+and significantly delay the emergence of antimicrobial resistance in the community. Antimicrobial agents with a narrower
+spectrum should be directed at the most likely pathogens for the duration of therapy for infections such as community-acquired
+synergism of antimicrobials established or cases of infection withspecific microbes, where monotherapy is not generally
+recommended (e.g., treatment of endocarditis caused by Enterococcus species with a combination of penicillin and
+gentamicin). It also includes critically ill patients who may require empiric therapy before microbiological etiology and/or
+antimicrobial susceptibility can be determined (e.g. suspected healthcare-care associated infections with Acinetobacter
+baumannii or Pseudomonas aeruginosa). Other conditions where combination therapy may be required include cases where
+Negative bacilli
+post trauma.
+Endophthalmits Post-ocular surgery S.epidermidis Immediate Adjuvant systemic
+Bacterial S. aureus, Streptococci, ophthalmological antibiotics
+enterococci, Gram- negative consultation. ( doubtful value in
+bacilli Immediate vitrectomy+ post cataract
+intravitreal antibiotics surgery
+(Inj Vancomycin + Inj endophthalmitis)Inj
+--- Page 27 ---
+L .FUNGAL INFECTIONS
+Routine antifungal prophylactic therapy in critically ill patients is NOT recommended. Fungal therapy is usually started
+based on positive cultures or systemic evidence of fungal infection. It is advised to take paired cultures if fungal infection is
+suspected. Evidence includes persistent sepsis / SIRS despite broad spectrum antibiotic (exclude sepsis, abscess, drug fever,
+ Neutropenic patients may not have usual signs of infection. Redness, tenderness and fever may be the only signs.
+Protocol:
+ Critical examination of areas usually harboring infections, including but not limited to, oral cavity, axillary region,
+scalp, groin, perineal region.
+ Send blood Cultures 2 sets (each bottle 10ml x 4 bottles)
+Empirical Antifungal Therapy
+ No response to broad spectrum antibiotics (3-5 days)-add L-Ampho B / echinocandin
+ When a patient is located at a remote area and may not have access to emergency healthcare services, febrile
+neutropenia can be lifethreatening. Under such circumstances, availability of broad-spectrum oral antibiotics with the
+patient can help them gain time to reach emergency healthcare service.
+Useful tips
+ Febrile after 72 hrs-CT chest and consider empirical antifungal.
+Combination
+1 Sternotomy site Not known BL-BLI Daptomycin/ Consider de-
+infection (Piperacillin- Linezolid with escalation to 1) Removal of
+tazobactam, carbapenem TMP/SMX , the foreign
+Cefoperazone- doxy/minocycline, body (steel
+teicoplanin
+2 Infection of Not known BL-BLI Carbapenem Consider de-
+vascular (Piperacillin- escalation as per the
+catheters tazobactam, (Empirical isolate,
+Cefoperazone- anti-MRSA susceptibility,
+3 Pneumonia Not known BL-BLI Carbapenem Consider de-
+(Piperacillin- escalation as per the
+tazobactam, isolate,
+Cefoperazone- susceptibility,
+without amikacin effects, drug allergy
+4 Mediastinitis Not known BL-BLI Carbapenem Consider de-
+(Piperacillin- with or escalation as per the
+tazobactam, without isolate,
+5 Urinary tract Not known BL-BLI Carbapenem Consider de-
+infection (Piperacillin- with or escalation as per the
+Cefoperazone- Amikacin susceptibility,
+agents
+1 Sternotomy site Coagulase Vancomycin, Daptomycin Consider de-escalation 1) Consider
+infection Negative Teicoplanin Linezolid to Cotrimoxazole or MICs, risk of
+Staphylococc Cloxacillin or nephrotoxicity
+i Cefazolin , bone
+penetration
+Consider de-escalation for choosing
+to TMP/SMX or the antibiotic
+doxy/minocycline 2) Removal of
+Teicoplanin, Linezolid body (steel
+wires) should
+Consider de-escalation be considered
+to Ampicillin/ Ampi- 3) Longer
+sulbactam duration of
+Enterococcus Vancomycin, duration – 6-
+Teicoplanin, Consider de-escalation 12 months
+to oral agent if may be
+possible after 2-6 required
+sulbactam, with or
+without amikacin
+De-escalation to For Candida
+L-AmB/AmB-d for Fluconazole 800 mg osteomyelitis,
+Candida
+--- Page 36 ---
+Presumptive therapy for initial antimicrobial coverage in critically ill children with severe sepsis and septic shock
+Antibiotics should be administered within 1 hour of the identification of severe sepsis and septic shock, if possible, after
+obtaining appropriate cultures. The initial empiric antibiotic therapy should include one or more drugs that have activity
+b. severely ill patients with sepsis
+c. patients known to be colonized with such pathogens, until the culture and susceptibility data are available and de-
+escalation of the antibiotic regimen can be done.
+4. Empirical therapy for suspected CRBSI involving femoral catheters in critically ill patients should include coverage
+for gram-positive pathogens, gram-negative bacilli and Candida species.
+5. Empirical therapy if catheter-related candidemia is suspected *-
+10. Once culture reports are available, the physician should step down to the narrowest spectrum, most efficacious and most
+cost effective option. If there is no step down availed, the reason shall be documented and is subjected to clinical audit.
+11. Some guiding principles for de-escalation /Escalation:
+a. If ESBL +ve: drug choice is monotherapy with carbepenems. Preferably choose group I carbepenem. Piperacillin
+–Tazobactum and Cefoperazone –Sulbactam can be used if in-vitro sensitive and for mild infections.
+newer preparations of amphotericin.
+Collectively, these are among the drugs most frequently prescribed irrationally which is largely responsible for the current
+escalation of antibiotic costs. They also account for a significant proportion of serious antibiotic toxicity including Clostridium
+difficilediarrhoea and CNS toxicity/seizures as well as the emergence of major antimicrobial resistance. Safer, cheaper and
+equally effective alternatives are often available which allow such agents to be kept in reserve for occasions when there are
+clear cut microbiological indications. It is critical, therefore, that these Alert antibiotics be prescribed only on the
+recommendation of senior medical staff or after discussion with the on-call Clinical Microbiologist or ID physician.
+E. Alert Antibiotics And Their Indications
+coli, Klebsiella spp., Enterobacter spp., Pseudomonas aeruginosa, other non-fermenting Gram-negative bacilli) resistant
+to other classes of antimicrobials and susceptible only to carbapenemsin-vitro
+2. Initial empiric treatment for severe, life-threatening infections (associated with multi-organ dysfunction, septic shock)
+caused by Gram-negative bacteria.
+ Febrile neutropenia
+ Complicated intra-abdominal infections
+Once the culture and susceptibility reports are available, choose the most appropriate antibiotic based on spectrum of
+activity, toxicity and cost (‘de-escalation’).
+Indications for Ertapenem use:
+Ertapenem has excellent in-vitro and in-vivo activity against ESBL producing Enterobacteriaceae, but lacks activity against
+metronidazole, may be useful in delaying or sometimes totally avoiding intervention, thus decreasing morbidity and mortality.
+ACUTE BACTERIAL MENINGITIS
+Acute bacterial meningitis (ABM) is a potentially life-threatening neurological emergency.
+Patients generally presents with short history of high-grade fever with prominent headache, neck stiffness, photophobia,
+nausea, vomiting and altered mental status (lethargy to coma). Infants, elderly, and immunocompromised patients may show
+on the location of abscess.
+INFECTIVE ENDOCARDITIS
+Bacterial endocarditis is a life-threatening infectious disease. Clinical manifestations of bacterial endocarditis include fever,
+toxaemia, clubbing, splenomegaly, anaemia, microscopic haematuria, a new onset or changing murmur, evidence of immune
+phenomena such as roth spots, osler nodes.
+Dr. Anita Kotwani, Ex-Associate Professor, Pharmacology, Vallabhbhai Patel Chest Institute, Delhi
+Dr. Charoo Hans, Head Microbiology, PGIMER and associated Dr. RML Hospital, New Delhi
+Dr. Sudha Chandelia, Assistant Professor, Pediatrics & Division of Critical care, PGIMER and associated Dr. RML Hospital, New Delhi
+Dr. Piyush Jain, Assistant Professor, Medicine, PGIMER and associated Dr. RML Hospital, New Delhi
+Dr. Shashi Khare, Ex-Additional Director, Microbiology, National Centre for Disease Control, New Delhi.

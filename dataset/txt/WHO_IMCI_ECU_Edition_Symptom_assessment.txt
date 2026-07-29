@@ -1,0 +1,289 @@
+======================================================================
+  Topic: Symptom assessment
+======================================================================
+  Source Document: Integrated Management of Childhood Illness (ECU Edition)
+  Source: WHO
+  Document URL: https://knowledgehub.health.gov.za/system/files/elibdownloads/2023-05/2022%20IMCI%20chart%20booklet_final.pdf
+  Keywords: symptom, assessment, evaluation, clinical signs, history, examination, presentation, complaint, clinical assessment, diagnostic
+  Extracted: 2026-07-21 07:25:41
+======================================================================
+
+Diarrhoea 4 Fever 27 Iron 41 HIV-exposed 50
+Congenital Problems 5
+Measles 28 Ready to Use Therapeutic Food (RUTF). 20&41 Suspected Symptomatic HIV infection 50
+Risk Factors 6
+HIV Infection 7 Ear Problem 29 Multivitamins 41 Confirmed or Probable TB 51
+Support Mothers to Breastfeed 17 Feeds 20 Adapted WHO Clinical Staging 53 Non-itchy Skin Rash 63
+Successfully 17 Appetite Test 20 First-line ART Regimens for Children 53 Drug and Allergic Reactions 64
+Breastfeeding Assessment Feeding Assessment 21 Follow-up Care for Children on ART:
+Support on Expressing Breastmilk and 18 Counsel the Caregiver about Follow the 7 Steps 54- 56
+Cup Feeding Feeding Problems 22 Routine Laboratory Tests 58
+• Measure the infant’s weight and temperature
+IF THE INFANT BEEN BROUGHT TO THE FACILITY IF THIS IS A FOLLOW-UP VISIT: IF THE YOUNG INFANT HAS BEEN BROUGHT FOR
+BECAUSE S/HE IS SICK (INITIAL VISIT): • Complete the YOUNG INFANT assessment A ROUTINE POST-NATAL OR WELL CHILD VISIT:
+• URGENTLY ASSESS and CLASSIFY for POSSIBLE including ASSESS and CLASSIFY for POSSIBLE • Complete the YOUNG INFANT assessment
+SERIOUS BACTERIAL INFECTION (p. 3) SERIOUS BACTERIAL INFECTION (p. 3) including ASSESS and CLASSIFY for POSSIBLE
+• Then complete the YOUNG INFANT assessment (p. 4 - 10) • Provide FOLLOW-UP CARE (p. 15) SERIOUS BACTERIAL INFECTION (p. 3)
+• Provide treatment (including pre-referral treatment and • Counsel the caregiver on Home Care for the • TREAT (if necessary)
+referral if required) Young Infant and When to Return (p. 14) • Counsel the caregiver on Home Care for the
+appear yellow (p. 15)
+• Follow-up in 1 day (p. 15)
+• If the young infant is older than 14 days, refer for assessment
+• No jaundice ON
+ECIDNUAJ
+• Address any feeding problems and support mother to
+breastfeed successfully (p. 20-21)
+• Refer for assessment
+• If not able to breastfeed, give EBM 3ml/kg per hour on the
+way
+HEALTH BOOKLET INFANTS
+• Infant has one or more
+AND/OR ASK: symptoms/ signs of
+congenital TB
+• Has the mother or a close contact had
+• Did the mother start TB treatment
+more than 2 months before delivery?
+• Assess the infant for symptoms and
+signs of congenital TB (box below)
+• How much did the infant weigh at
+• Is the infant exclusively breastfed?
+CHECK FOR SIGNS
+AND SYMPTOMS OF
+CONGENITAL TB
+Congenital TB may be asymptomatic.
+Symptoms suggestive of TB:
+• Low birth weight
+• Poor feeding
+delivery
+AND
+• Infant has no symptoms/
+signs of congenital TB
+DESOPXE
+• Conduct home visits to assess feeding and growth
+• Encourage mother to attend follow-up appointments and refer to other services if indicated
+(further medical assessment, social worker, support group)
+• Make sure that the birth has been registered and that the child is receiving a child support grant
+if eligible
+--- Page 19 ---
+SUPPORT MOTHERS TO BREASTFEED SUCCESSFULLY
+BREASTFEEDING ASSESSMENT TEACH CORRECT POSITIONING AND ATTACHMENT
+• Has the baby breastfed in the previous hour? • Seat the mother comfortably
+• If baby has not fed in the last hour, ask mother to put baby to the breast. Observe the • Show the mother how to hold her infant:
+--- Page 23 ---
+FEEDING ASSESSMENT
+ASSESS THE CHILD’S FEEDING IF THE CHILD IS: RECOMMENDED PHYSICAL
+ACTIVITY BABIES
+breastfeed? or unconscious? • Give any pre-referral treatment immediately
+danger sign DISEASE
+• Does the child vomit • Is the child • Quickly complete the assessment
+everything? convulsing now? • Keep the child warm
+• Has the child had convulsions • Refer urgently
+during this illness?
+A CHILD WITH ANY GENERAL DANGER SIGN NEEDS URGENT ATTENTION AND REFERRAL:
+Quickly complete the assessment, give pre-referral treatment immediately and refer as soon as possible
+24 ASSESS AND CLASSIFY THE SICK CHILD AGE 2 MONTHS UP TO 5 YEARS
+--- Page 27 ---
+THEN ASK ABOUT MAIN SYMPTOMS
+IF YES, LOOK, LISTEN, CLASSIFY
+COUGH OR • Any general danger sign
+--- Page 29 ---
+DOES THE CHILD HAVE FEVER?
+By history, by feel, or axillary temp is
+37.5° C or above
+LOOK
+• PNEUMONIA MEASLES
+• Has the child been in • Look for mouth ulcers OR
+contact with anyone -Are they deep and extensive? • Symptomatic HIV infection
+with measles? • Look for pus draining from the eye OR
+• Look for clouding of the cornea • Clouding of cornea
+(a close contact is defined as who has been in the same
+room or vehicle as the child with measles)
+• Measles symptoms present
+• Measles test positive
+• Measles test results not available
+DETCEPSUS
+SELSAEM
+• Treat pain and fever (p. 43)
+• Soothe the throat with a safe remedy (p. 44)
+• Follow-up in 5 days if symptoms worse or not resolving (p. 49)
+• Not enough signs to classify as streptococcal
+sore throat
+2 years and older, use an HIV antibody (rapid) test as the firsts HIV test. If positive, use a confirmatory
+HIV antibody (rapid) test kit. If the confirmatory test is positive, this confirms HIV infection. If the second
+test is negative, refer for ELISA test and assessment.
+32 ASSESS AND CLASSIFY THE SICK CHILD AGE 2 MONTHS UP TO 5 YEARS
+VIH
+treatment is commenced, where good quality CXR are not available, do not delay
+treatment.
+• If you are unsure about the diagnosis of TB, refer the child for assessment and
+investigation.
+• Any child with suspected complicated TB, e.g. TB meningitis or miliary TB should
+• Trace contacts and manage according to TB guidelines
+• Follow-up monthly to review progress (p. 51)
+One or more symptoms and signs of
+TB risk
+One or more symptoms or signs of TB
+risk, BUT
+• No TB contact
+• CXR not suggestive of TB
+ELBISSOP
+• Refer for further assessment or investigation if not done
+• Close TB contact or TST positive
+• TB culture negative
+• GXP negative
+• No symptoms present
+ASK
+• Any history of TB contact in the past 12
+months?
+CLASSIFY
+progress, and to provide medication
+(< 1 year of age) clinical stage and CD4 count
+ISONIAZID (INH) 100 mg tablet HIV-positive children 1-5 All symptomatic children: WHO Stop if clinically well on ART and CD4 ≥25%
+WEIGHT years of age. clinical stage 2, 3 or 4 or ≥500 cells/μl on ≥2 occasions 3-6
+Once daily
+AT THE EARLIEST TIME LISTED
+• Counsel the mother to feed her child based on the child’s age and findings of feeding
+assessment (p. 17 - 23)
+If the child has: Return for follow-up in:
+2. WHEN TO RETURN
+• Wheezing
+ACUTE EAR INFECTION - if pain / discharge persists
+POSSIBLE STREPTOCOCCAL INFECTION - if symptoms persist
+If child has DIARRHOEA, also • Blood in stool FEEDING PROBLEM
+return if • Drinking poorly
+HIV-INFECTION
+ONGOING HIV EXPOSURE
+SUSPECTED SYMPTOMATIC HIV
+HIV EXPOSED Monthly
+TB EXPOSED
+FEVER: OTHER CAUSE EAR INFECTION
+If fever persists after 2 days: Reassess for ear problem. See ASSESS & CLASSIFY (p. 29)
+Do a full reassessment of the child
+Treatment:
+Treatment: • If there is tender swelling behind the ear or the child has a high fever, REFER
+• After two weeks of adequate wicking, if discharge persists, refer
+If fever persists after 2 days: CHRONIC EAR INFECTION:
+• Do a full reassessment of the child After 14 days:
+• Assess for other causes of fever • If some improvement, continue dry wicking, and review in 14 days
+Treatment: • If no improvement, refer
+POSSIBLE STREPTOCOCCAL INFECTION
+• If malaria rapid test was positive at initial visit and fever persists or recurs, REFER URGENTLY
+• If malaria test was negative at the initial visit, and no other cause for the fever is found after reassessment, repeat the test:
+• - If malaria test is negative or unavailable, refer After 5 days:
+- If malaria rapid test is positive, treat for malaria
+• Stress the importance of completing 10 days of oral treatment
+MEASLES • If no improvement, follow-up in 5 more days
+• After 10 days: If symptoms worse or not resolving, refer
+If fever persists after 2 days or caregiver complains of new problems, do a full reassessment (p. 24 - 34)
+• Look for mouth ulcers and clouding of the cornea
+• Check that the child has received two doses of Vitamin A (p. 34)
+--- Page 52 ---
+GIVE FOLLOW-UP CARE
+HIV INFECTION NOT ON ART SUSPECTED SYMPTOMATIC HIV INFECTION
+All children with confirmed HIV should be initiated on ART Children with this classification should be tested immediately with an age-
+appropriate HIV test, and reclassified on the basis of their test result
+See the child at least once a month. At each visit:
+The following should be provided at each visit:
+• Provide routine child health care: immunization, growth monitoring, feeding assessment and
+• Routine child health care: immunisation, growth monitoring, feeding assessment and counseling and
+counseling, and developmental screening
+developmental screening
+• Provide cotrimoxazole prophylaxis (p. 38)
+• Ask about the caregiver’s health. Provide HIV testing and appropriate treatment
+• Assessment, classification and treatment of any new problem
+• Ask about the caregiver’s health. Provide HIV testing and treatment if necessary
+HIV-EXPOSED: ON ARV PROPHYLAXIS, ONGOING HIV EXPOSURE OR HIV-EXPOSED
+• At 10 weeks of age
+NB: All HIV-exposed • At 6 months of age HIV-exposed HIV PCR 2nd HIV PCR
+infants not on ART • If the child becomes ill or develops symptoms of HIV < 18 months Exposure A positive HIV antibody test confirms exposure.
+• At 18 months of age (all infants regardless of HIV 2nd HIV PCR
+should be tested/ unknown HIV PCR test to determine if child is infected.
+• Ensure that the child is receiving regular treatment, ideally as Directly Observed Treatment, 7 days a week.
+Remember to switch to the continuation phase after two months treatment (p. 39)
+• Ask about symptoms and check weight
+• If symptoms are not improving or if the child is not growing well, refer
+• Counsel regarding the need for adherence, and for completing six months treatment
+• Counsel and recommend HIV testing if the child’s HIV status is not known
+TB EXPOSURE (ON TREATMENT)
+• Follow-up monthly
+• If symptoms develop, or if child is not growing well, refer
+• Ensure that the child is receiving medication, and provide treatment for one month where necessary (p. 38)
+- TB
+- Fast breathing
+STEP 1: RECORD PATIENT DETAILS AND HISTORY - Any WHO stage 4 condition
+• If any of these are present, refer to next level of care for ART initiation
+Record the following information in the HIV clinical chart. • If none present, move to Step 5
+• Patient details.
+• Caregiver details: Details of primary and secondary caregiver.
+• Past medical history: STEP 5: ASSESS AND RECORD BASELINE
+- Allergies INFORMATION
+- Mode of transmission
+- ARVs prior to ART start date including PMTCT prophylaxis
+- ART transfer in details • Nutrition assessment:
+- Disclosure status • Weight, height/length, head circumference (if <2 years), MUAC
+- Immunisation status (update from RTHB) • BMI or WFH z-score. Classify based on findings
+- Past medical history including surgical history • Assess and classify for anaemia (p. 31)
+• TB screening and TB contacts (p. 33)
+• Developmental screening, school attendance and school performance
+• If in doubt, discuss the child with a colleague or refer
+STAGE 1 STAGE 2 STAGE 3 STAGE 4
+• No symptoms • Unexplained persistent enlarged liver and/ • Unexplained Moderate Malnutrition not • Unexplained severe wasting or Severe
+• Persistent generalised lymphadenopathy or spleen adequately responding to standard therapy Malnutrition not adequately responding to
+• Papular pruritic eruptions • Oral thrush (outside neonatal period) standard therapy
+• Chronic HIV-associated lung disease, including
+bronchiectasis
+• Symptomatic Lymphoid Interstitial Pneumonitis
+ANTI-RETROVIRAL THERAPY (ART) 53
+• A hypersensitivity (allergic) reaction to abacavir may occur in a very small number of children. This amount of water or food—if this is done they must be given immediately
+usually happens in the first six weeks of treatment • Side-effects are minimal ,but include headache, tiredness, abdominal pain and red cell aplasia
+- Symptoms tend to worsen in the hours immediately after the dose, and worsen with each • If side-effects are mild continue treatment
+subsequent dose • If the child has severe symptoms, REFER URGENTLY
+- Common side-effect symptoms include fever and rash (usually raised and itchy), gastrointestinal
+symptoms (nausea, vomiting, abdominal pain) and respiratory symptoms (dyspnoea, sore throat,
+cough)
+LAMIVUDINE / 3TC (choose one option)
+• Creatinine and estimated GFR are done before starting Tenofovir and then monitored at month 3, 6 of food (e.g. yogurt, to disguise peppery taste) and immediately ingested
+and 12, and thereafter every 12 months • Side-effects include skin rash, sleep disturbances and confusion/abnormal thinking. REFER
+• If eGFR <80 ml/min: start or change to ABC in place or TDF and refer children who develop these symptoms
+• Estimated GFR will need to be calculated for children/ adolescents 10-<16 years: • Best given at bed time to reduce central nervous side effects, especially during the first two
+eGFR (ml/min) = height [cm] x 40 x creatinine [μmol/l] weeks
+- Yellow eyes
+- Fever, vomiting, rash (only if on abacavir) • Check ARV doses —these will need to increase as the child grows
+• Check for main symptoms (p. 5 - 10 or 24 - 31). Treat and follow-up accordingly. • Check if child is eligible to transition onto a new ARV regimen. See p. 52 and 59
+• Consider (screen for) TB: Assess, classify and manage (p. 33)
+• If child has TB, refer to next level of care
+• Ask about adherence and how often, if ever, • Significant side-effects despite appropriate
+the child misses a dose management • Use every visit to educate and provide support to the caregiver
+• Record your assessment • Higher WHO stage than before (clinical • Key issues to discuss include: How the child is progressing, feeding, adherence, side-effects and
+deterioration)
+ASSESS DRUG RELATED SIDE-EFFECTS:
+>42 weeks gestational age • If body weight is <3 kg, obtain expert advice on dosing
+Children and adolescents weighing ≥20 kg ABC + 3TC + LPV/r* ABC + 3TC + DTG • If VL <50 copies/mL in the last 6 months or alternatively VL 50-999 copies/
+OR mL twicee in the last 6 months, provided adequate assessment (cause of
+ABC + 3TC + EFV elevated VL) and enhanced adherence counselling is provided
+• If VL >1000 copies/mL on 2 successive tests, refer to doctor
+Children and adolescents weighing ≥35 kg and ABC + 3TC + LPV/r* TDF + 3TC + DTG • If VL <50 copies/mL in the last 6 months or alternatively VL 50-999 copies/
+≥10 years of age OR mL twice in the last 6 months, provided adequate assessment (cause of
+--- Page 62 ---
+SIDE EFFECTS OF ARVs
+SIGNS/SYMPTOMS MANAGEMENT
+Yellow eyes (jaundice) or abdominal pain • Stop medicines and REFER URGENTLY
+Rash • If on abacavir, assess carefully. Are there any signs & symptoms of Abacavir hypersensitivity: Is there any fever, nausea, vomiting, diarrhoea or
+abdominal pain? Is there generalized fatigue or achiness? Is there any shortness of breath, cough or pharyngitis? If the child has at least 2 of the
+above, do NOT stop medicine but call for advice or refer URGENTLY
+• If on efavirenz or nevirapine:
+• If the rash is severe and associated with symptoms such as fever, vomiting, oral lesions, blistering, facial swelling, conjunctivitis and skin peeling,
+STOP all mediciness and refer URGENTLY
+• If the rash is mild to moderate, with no systemic symptoms; the medicine can be continued with no interruption but under close observation
+Nausea and vomiting • Advise that the medicines should be given with food. If persists for more than 2 weeks or worsens, call for advice or refer. If vomiting everything, or
+vomiting associated with severe abdominal pain or difficult breathing, REFER URGENTLY
+IF SKIN HAS BLISTERS/SORES/PUSTULES
+LOOK SIGNS CLASSIFY TREAT FEATURES IN HIV INFECTION
+• Mild fever preceding the rash. CHICKEN POX • Limit contact with other children and pregnant women • Atypical presentation in
+• Rash begins on the trunk and face, until all lesions have crusted. immunocompromised children.
+later spreads to the arms and legs. • Ensure adequate hydration. • May last longer.
+Tick the boxes above if the caregiver says that the child CAN do the following or if it was
+OBSERVED during the visit. Try to elicit the behaviour or movement if not observed through
+spontaneous play and interaction. initial developmental assessment: Doctor/physiotherapist/occupational therapist/speech therapist
+If the child can complete the task, tick the box ✓. If the child cannot complete the task,
+cross the box ✕. If you were unable to assess the task, indicate ND (not done) next to the

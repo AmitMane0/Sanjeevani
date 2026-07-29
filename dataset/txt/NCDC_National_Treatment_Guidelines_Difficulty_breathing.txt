@@ -1,0 +1,26 @@
+======================================================================
+  Topic: Difficulty breathing
+======================================================================
+  Source Document: National Treatment Guidelines for Antimicrobial Use in Infectious Diseases
+  Source: NCDC
+  Document URL: https://ncdc.mohfw.gov.in/uploads/resource/1769332642_File622.pdf
+  Keywords: breathing, dyspnea, shortness of breath, respiratory distress, tachypnea, wheezing, stridor, asthma, respiratory failure
+  Extracted: 2026-07-21 07:23:44
+======================================================================
+
+Azithromycin 500mg 10mg/kg Oral Single Dose
+1) LOWER RESPIRATORY TRACT INFECTION –
+Community acquired Pneumonia is categorized in to 2 types –Severe pneumonia (those with respiratory distress) and
+pneumonia (those with fast breathing only, treated on OPD basis).
+(a) For Severe Pneumonia (Children with respiratory distress requiring indoor care)-
+ Under 2 months of age:
+o Inj Cefotaxime / Ceftriaxone and Gentamicin for 10 days
+and drug intolerance.
+ Clinical features suggestive of drug allergy:
+One or more symptoms developed during or following drug administration including difficulty breathing, swelling,
+itching, rash, and anaphylaxis, swelling of the lips, loss of consciousness, seizures or congestion involving mucous
+membranes of eyes, nose and mouth.
+--- Page 62 ---
+Sudden onset of fever, productive cough, chest pain, shortness of breath and (in some cases) pleuritic chest pain; systemic
+symptoms like headache, bodyache and delirium are more severe with atypical pneumonia.
+For assessment of the severity of pneumonia “CURB- 65” severity score can be used-
